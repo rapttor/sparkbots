@@ -1,20 +1,26 @@
-import type { SimNode, SimThread } from "./schema";
+import { OPT_IN, type SimNode, type SimThread } from "./schema";
 
-/** Pick a thread the agent has not had yet (fresh ones first; once everything was seen, the oldest-seen is reused). `rng` returns [0,1). */
-export function pickThread(pool: SimThread[], seen: string[], rng: () => number = Math.random, topic?: string): SimThread | null {
-  const scoped = topic ? pool.filter((t) => t.topic === topic) : pool;
-  const list = scoped.length ? scoped : pool;
+/** How many of the latest chats (with any agent) are not told again while there is something else to say. */
+export const RECENT = 20;
+
+/** Pick a thread: never one of the `recent` ones if the topic has others, then one the agent has not had yet (once everything
+ *  was seen, the oldest-seen is reused). `rng` returns [0,1). */
+export function pickThread(pool: SimThread[], seen: string[], rng: () => number = Math.random, topic?: string, recent: string[] = []): SimThread | null {
+  const scoped = topic ? pool.filter((t) => t.topic === topic) : [];
+  const list = scoped.length ? scoped : pool.filter((t) => !OPT_IN.includes(t.topic)); // opt-in topics only when asked for
   if (!list.length) return null;
-  const fresh = list.filter((t) => !seen.includes(t.id));
-  if (fresh.length) return fresh[Math.floor(rng() * fresh.length)];
-  const oldest = [...list].sort((a, b) => seen.lastIndexOf(a.id) - seen.lastIndexOf(b.id));
+  const rested = list.filter((t) => !recent.includes(t.id));
+  if (!rested.length) return [...list].sort((a, b) => recent.lastIndexOf(a.id) - recent.lastIndexOf(b.id))[0]!; // a small topic: the longest ago
+  const fresh = rested.filter((t) => !seen.includes(t.id));
+  if (fresh.length) return fresh[Math.floor(rng() * fresh.length)]!;
+  const oldest = [...rested].sort((a, b) => seen.lastIndexOf(a.id) - seen.lastIndexOf(b.id));
   return oldest[0];
 }
 
 /** Resolve a node's `chain` into the next thread to start (or null). "random" prefers the same topic. */
-export function chainTarget(node: SimNode, from: SimThread, pool: SimThread[], seen: string[], rng: () => number = Math.random): SimThread | null {
+export function chainTarget(node: SimNode, from: SimThread, pool: SimThread[], seen: string[], rng: () => number = Math.random, recent: string[] = []): SimThread | null {
   if (!node.chain) return null;
-  if (node.chain === "random") return pickThread(pool.filter((t) => t.id !== from.id), seen, rng, from.topic);
+  if (node.chain === "random") return pickThread(pool.filter((t) => t.id !== from.id), seen, rng, from.topic, recent);
   return pool.find((t) => t.id === node.chain) ?? null;
 }
 

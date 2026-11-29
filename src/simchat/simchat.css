@@ -7,6 +7,15 @@
 .sc-bub.me::after{border-top-color:#3b82f6}
 .sc-prev{font-size:11px;opacity:.45;margin-bottom:3px;max-height:2.8em;overflow:hidden}
 .sc-ghost{visibility:hidden}
+.sc-src{font-size:11px;font-weight:600;color:#6d4a9c;margin-bottom:3px}
+.sc-bub.bot.fx-overload{background:#ffe3d6;animation:sc-in .35s ease-out,sc-hot .12s linear .35s 22}
+.sc-bub.bot.fx-overload::after{border-top-color:#ffe3d6}
+.sc-bub.bot.fx-overload .sc-text::after{content:" 💨"}
+.sc-bub.bot.fx-laugh{animation:sc-in .35s ease-out,sc-laugh .3s ease-in-out .35s 6}
+.sc-bub.bot.fx-laugh .sc-text::after{content:" 😂"}
+@keyframes sc-laugh{0%,100%{rotate:0deg}30%{rotate:-2.5deg}70%{rotate:2.5deg}}
+@keyframes sc-hot{0%,100%{translate:0 0}25%{translate:-3px 1px}75%{translate:3px -1px}}
+@media (prefers-reduced-motion:reduce){.sc-bub.bot.fx-overload,.sc-bub.bot.fx-laugh{animation:none}}
 .sc-cont{margin-top:4px;text-align:right}
 .sc-cont button{font-size:12px;padding:2px 9px;border-radius:999px;border:1px solid #c5ccdb;background:#f1f4fa;color:#14171f;cursor:pointer}
 .sc-opts3{transform:translateY(-8px);display:flex;flex-direction:column;gap:5px;width:max-content;max-width:min(320px,80vw);padding:8px;border-radius:14px;background:rgba(18,24,38,.94);border:1px solid #33405c;font:13px system-ui,sans-serif;color:#e8ecf8}
@@ -19,7 +28,7 @@
 
 .sc-cont{display:flex;gap:6px;justify-content:flex-end;align-items:center}
 .sc-cont .sc-mini{font-size:11px;padding:1px 8px;opacity:.75}
-.sc-topics{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+.sc-topics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;width:min(304px,76vw);max-height:min(300px,42vh);overflow-y:auto;overflow-x:hidden}
 .sc-opts3 .sc-topics button{display:flex;flex-direction:column;align-items:center;gap:1px;padding:5px 4px;border-radius:12px;font-size:11px;text-align:center}
 .sc-ti{font-size:20px;line-height:1}
 

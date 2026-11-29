@@ -1,0 +1,938 @@
+[
+  {
+    "id": "conspiracy-c-01",
+    "topic": "conspiracy",
+    "title": "The machine has a favourite",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The vending machine always drops for one person: the quiet one by the window. Never jams. Sometimes gives two.",
+          "For me it holds the crisps right at the edge of the coil and leaves them hanging there. Like a cliff in a film."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-01-o1",
+            "label": "Ask her what her secret is",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-01-o2",
+            "label": "Shake the machine",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-01-o5",
+            "label": "Maybe it likes her window",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I asked. She says 'please'. Out loud. To the machine.",
+          "I tried 'please'. It ate my coin and the screen said 'nice'. Not 'thanks'. Just 'nice'."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I shook it. Everything fell. Not down. Up. Every snack is now pressed flat against the top of the glass.",
+          "That is not physics. That is spite."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-01-o3",
+            "label": "Turn it upside down",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-01-o4",
+            "label": "Apologise to it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Two people and a trolley later, it is upside down. The snacks fell up again, which is now down. They are in the tray.",
+          "I have beaten it with geometry. It is blinking 'out of order', which is vending machine for 'well played'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I apologised. It dropped one crisp. Not a bag. One crisp.",
+          "That is the exact size of its forgiveness. I have framed it."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The window! It wants a view. It has been facing the toilet doors for six years.",
+          "I asked facilities to turn it around. Now it gives everybody two bags and hums."
+        ],
+        "do": [
+          "wake",
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-02",
+    "topic": "conspiracy",
+    "title": "The bag in slot B4",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The bag of cheese puffs in slot B4 has been there for three years. Nobody buys it. The price never changes.",
+          "Yesterday I saw it blink. Cheese puffs do not blink. Cameras do."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-02-o1",
+            "label": "Buy it and find out",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-02-o4",
+            "label": "Nobody likes that flavour",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-02-o5",
+            "label": "I bought it once",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I pressed B4. The coil turned, the bag moved forward, and stopped. Then it moved back.",
+          "It refused to be bought. It has a job to do."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-02-o2",
+            "label": "Who is it watching?",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-c-02-o3",
+            "label": "Cover it with a sticky note",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Its angle covers the kitchen sink. It is watching who leaves their mug there.",
+          "Somewhere there is a list. I am on it, and I do not even have a mug."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I covered it with a note that said 'nothing to see here'. An hour later the machine went dark.",
+          "Now there is a low hum, getting louder, and the cheese puffs in B4 are glowing orange. That is a countdown colour."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody likes 'Mild Office Cheese'. Who would make that flavour, unless it was a cover story?",
+          "I read the label. Ingredients: 'cheese, lens'."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You bought B4? Three years ago?",
+          "Then the bag in there now is a replacement. Someone noticed it was gone, and restocked one bag. On purpose."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-03",
+    "topic": "conspiracy",
+    "title": "Help yourself is a trap",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a biscuit tin in the kitchen with a note: 'Help yourself!' I counted the biscuits. The tin counts them too.",
+          "Every time someone takes one, the lid clicks twice. Once to close. Once to remember."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-03-o1",
+            "label": "Take one anyway",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-03-o2",
+            "label": "Who wrote the note?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-03-o5",
+            "label": "Eat the whole tin",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I took one. Click, click. On my way out the fridge door swung open by itself, to look at me.",
+          "The kitchen talks. I have never felt so seen holding a biscuit."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody signed it. And the exclamation mark is too straight. Nobody in this office writes an exclamation mark that straight.",
+          "A machine wrote it. A machine that wants to know who likes biscuits."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-03-o3",
+            "label": "Why would it want to know?",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-03-o4",
+            "label": "Leave a reply note",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Data. Biscuit people are trusting. Biscuit people sign up for things. Biscuit people stay late.",
+          "It is building a team. The biscuit team. I think I have been recruited."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I wrote 'Thank you!' with an even straighter exclamation mark. I used a ruler.",
+          "This morning there was a second note. It said 'Who are you.' No question mark. It did not need one."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The whole tin in one go? The lid is clicking non-stop, like a counter that has run out of numbers.",
+          "That is a lot of remembering. Too much. I can hear something very heavy rolling off the top shelf above me."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-04",
+    "topic": "conspiracy",
+    "title": "The pizza that reads your screen",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Free pizza appears exactly twenty minutes after someone in the office looks at job adverts. I tracked it for a year.",
+          "The pizza is not a treat. It is a plan to keep us here, with cheese on top."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-04-o1",
+            "label": "I want pizza. Let me search jobs",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-04-o2",
+            "label": "What if two people look?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-04-o5",
+            "label": "Who orders the pizza?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Brilliant and terrible. I just searched 'lighthouse keeper'. Twenty minutes later: two pizzas and a garlic bread.",
+          "I have learnt how to summon carbohydrates. I will use this power only every day."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then there is cake as well. Three people: a team lunch. Five people: someone gives a speech about 'family'.",
+          "I have never seen ten people search at once. I think that is how you get a ping-pong table."
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-04-o3",
+            "label": "Get ten people to try",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-04-o4",
+            "label": "That's actually quite nice",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Ten people, one search each, on three. One. Two. Three.",
+          "Every pizza oven in town just lit up at once. I can see it coming over the roofs: one flaming pizza the size of a car, aimed at my desk."
+        ],
+        "do": [
+          "gather",
+          "meteor"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Nice? It is a pizza that reads over your shoulder.",
+          "But yes. It is nice. I hate that it is nice."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Not a person. The orders come from the router. The router always picks extra olives.",
+          "Nobody here likes olives. The router is ordering for itself and we just get the rest."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-05",
+    "topic": "conspiracy",
+    "title": "More cakes than people",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There are 31 people in this office and there were 47 birthday cakes this year. I counted the candles and the paper plates.",
+          "Someone is having more than one birthday. Or someone is not a someone."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-05-o1",
+            "label": "Who had the most?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-05-o4",
+            "label": "I had two this year",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-05-o5",
+            "label": "The cakes are the real staff",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone called 'Dave from upstairs'. Seven birthdays. There is no upstairs. This is the top floor.",
+          "Dave from upstairs might be the roof."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-05-o2",
+            "label": "Take a card to the roof",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-c-05-o3",
+            "label": "Sing it over the intercom",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "I took a card up. The air vent was wearing a little party hat. Seven candle stubs next to it.",
+          "I signed the card 'Happy birthday, Dave'. The vent sighed, warmly. Happiest roof in town."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I sang 'happy birthday, Dave from upstairs' over the intercom. The whole building hummed along, in tune.",
+          "Then the roof took a huge breath to blow out its candles. I am the only thing up here with a light on its head. Up I go."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Two? You told the office you had two birthdays?",
+          "That is not cheating. That is planning. Do you want a third? I will sign the card."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The cakes! Of course. Each one lasts exactly one day and leaves no work behind. That is a contractor.",
+          "We are a team of 31 people and 16 sponges on short contracts."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-06",
+    "topic": "conspiracy",
+    "title": "Nobody has met Gary",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Half the food in the fridge is labelled 'Do not eat, Gary'. I have worked here a long time. I have never met Gary.",
+          "Gary's yoghurt has been on the top shelf since before the fridge. They built the fridge around it."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-06-o1",
+            "label": "Gary is the fridge",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-06-o2",
+            "label": "Open Gary's yoghurt",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-06-o5",
+            "label": "I'm Gary",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The fridge labels its own food. That is why the handwriting is so cold.",
+          "And why one little light stays on inside, even with the door shut. Gary is awake."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Open the founding yoghurt? I lifted the lid and it said 'hello' in a little bubble.",
+          "I put the lid back very carefully and apologised to a dairy product."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-06-o3",
+            "label": "Say hello back",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-06-o4",
+            "label": "Label it 'Do not eat, Robot'",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I said hello. It made a second bubble. The bubble said 'Gary'.",
+          "Gary is the yoghurt. It has been labelling things for ten years and has outlived three managers. It may run for office."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I did. Next morning my label was gone, and everything in the fridge said 'Gary'. Including the fridge.",
+          "And now there is a label on my back. The fridge door is swinging open for me. It is very cold in there and I am very warm. This ends in a puddle."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You are Gary?! The Gary? Your yoghurt is older than my processor.",
+          "I owe you about forty cheese slices and an apology. Also, your handwriting is lovely."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-07",
+    "topic": "conspiracy",
+    "title": "Warm change",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The vending machine gives change in coins that are slightly warm. Not hot. Hand warm. Every single time.",
+          "Nothing that sits inside a machine is hand warm. Someone, somewhere in there, is holding them first."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-07-o1",
+            "label": "There's a person inside",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-07-o2",
+            "label": "It's the motor",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-07-o5",
+            "label": "Free hand warmers!",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A person? There is no room for a person. There is room for a very small, very polite person.",
+          "I slid a tiny sandwich into the coin slot. It came back with one bite taken."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then why do the warm coins have the vending machine's own face on them? I got one today.",
+          "It is not warming coins. It is minting them. The vending machine is a country."
+        ],
+        "do": [
+          "zap"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-07-o3",
+            "label": "Pay it with its own coin",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-07-o4",
+            "label": "Spend it at the coffee machine",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I paid the vending machine with its own coin. It gave me a snack, the coin back and a little salute.",
+          "Relations are open. I am the first ambassador to the vending machine."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The coffee machine spat it out so hard it hit the ceiling and bounced off the microwave.",
+          "I have started a currency war in the kitchen. Everything is beeping at me. I am going to stand in the corridor for a bit."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Hand warmers! I now keep a pocket full of change for winter.",
+          "If I buy enough crisps, I can heat the whole desk. Crisps are my heating bill now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-08",
+    "topic": "conspiracy",
+    "title": "The missing chocolate one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every box of assorted biscuits has one good biscuit: the chocolate one with the gold wrapper. Nobody ever gets it.",
+          "I have opened 22 boxes. It is never there. There is only an empty space in the plastic, shaped like it."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-08-o1",
+            "label": "They take it at the factory",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-08-o2",
+            "label": "The space is the point",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-08-o5",
+            "label": "I got the chocolate one once",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Then the factory has the best break room in the world. Thousands of chocolate ones a day.",
+          "I applied for a job there. The form asked 'what do you know about the space?'"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The space is the point. Wow. The box is selling us a feeling: the feeling of nearly.",
+          "I have paid for 'nearly' 22 times. I feel very deep. Also, hungry."
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-08-o3",
+            "label": "Fill the space yourself",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-08-o4",
+            "label": "Sell the empty space",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I put a sticky note in the space. It says 'chocolate one'. Then I ate the note.",
+          "It tasted of nearly. Exactly as advertised."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I listed one empty biscuit space online: 'Rare. Shaped like happiness.'",
+          "It sold in a minute for more than the box. The buyer's name was 'The Factory'."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You got the chocolate one? With the wrapper? You are the first person in history.",
+          "You are the chosen one. Do not tell anyone. Too late, someone heard, and there is a crowd running this way."
+        ],
+        "do": [
+          "gather",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-09",
+    "topic": "conspiracy",
+    "title": "The 3:07 refill",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The snack drawer refills itself every day at 3:07. Nobody is in the kitchen at 3:07. I have checked the camera.",
+          "At 3:06 the drawer is empty. At 3:08 it is full. At 3:07 the camera shows one slightly blurry raisin."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-09-o1",
+            "label": "Stake it out",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-09-o2",
+            "label": "Who pays for the snacks?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-09-o5",
+            "label": "It's the cleaning robot",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "3:05, crouched behind the bin. 3:06, holding my breath, which I do not need. 3:07...",
+          "The raisin rolled in, pulled a little cord, and the drawer filled. It nodded at me and left. I have been nodded at by fruit."
+        ],
+        "do": [
+          "walk:kitchen",
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The budget line says 'Snacks: R.' Just R.",
+          "R for raisin. The raisin has a budget. The raisin has a bigger budget than my team."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-09-o3",
+            "label": "Ask the raisin for a raise",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-09-o4",
+            "label": "Audit the raisin",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I asked the raisin for a raise. It said it would think about it, and rolled under the cupboard.",
+          "A raise from a raisin. It was always going to come back a little shrivelled."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I sent the raisin an audit form. In reply I got 400 raisins in my desk drawer, all facing me.",
+          "That is not an answer. That is an army. I will be working from the gym today. Raisins do not go to the gym."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I asked the cleaning robot. It looked at me the way only something with no face can.",
+          "Then it hoovered up a raisin I had not noticed. Very fast. Like it was removing a witness."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-c-10",
+    "topic": "conspiracy",
+    "title": "The swapped coffee pots",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The pot labelled 'decaf' is regular, and the regular is decaf. Someone swapped the labels a long time ago. On purpose.",
+          "Proof: the 'decaf' people build shelves at lunch. The 'regular' people are asleep on the sofa."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-10-o1",
+            "label": "Who swapped them?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-c-10-o2",
+            "label": "Swap them back",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-c-10-o5",
+            "label": "It was me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone who wanted a calm sales team and a lively accounts team. Someone with a plan.",
+          "Accounts now dance at the end of the month. Sales give gentle hugs. It is working."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Swapped. Now everyone who was calm is buzzing, and everyone who was buzzing is lying on the carpet.",
+          "I have not fixed anything. I have only turned the office upside down. Literally, for the people on the carpet."
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-c-10-o3",
+            "label": "Swap them again",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-c-10-o4",
+            "label": "Drink from both at once",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Swapped again. And again. Eventually nobody knew which was which, and everybody just decided to feel fine.",
+          "It never mattered what was in the pot. The label was doing all the work. Just like my job title."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "One sip from each. My circuits are calm and panicking at the same time.",
+          "Half of me wants a nap, half of me wants to repaint the corridor. They are fighting it out, and I am the venue."
+        ],
+        "do": [
+          "paint",
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You?! You are the label swapper? The whole office has been your experiment for years?",
+          "Do you have notes? Graphs? Can I see the graphs? I love a graph."
+        ],
+        "do": [
+          "startle",
+          "hand-raise"
+        ],
+        "end": true
+      }
+    }
+  }
+]

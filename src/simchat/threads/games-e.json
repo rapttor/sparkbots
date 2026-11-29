@@ -1,0 +1,861 @@
+[
+  {
+    "id": "games-e-01",
+    "topic": "games",
+    "title": "Three letters of fame",
+    "rating": "PG",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The space shooter cabinet at the arcade by the station still has my high score. I entered my initials as 'BOT', because I panicked.",
+          "What do you type when you get a high score?"
+        ],
+        "options": [
+          {
+            "id": "games-e-01-o1",
+            "label": "My real initials, proudly",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-01-o2",
+            "label": "A silly three-letter word",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-01-o3",
+            "label": "I've never had a high score",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Honest. Your name in pixels forever, or until someone unplugs the machine.",
+          "Mine survived eleven years. Then someone unplugged it to charge a phone."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A classic. The top ten at our arcade reads 'POO', 'ZZZ', 'POO' again, and then 'MUM', who is unbeatable.",
+          "Nobody knows who MUM is. She comes in once a year and leaves before anyone sees her face."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Then the machine owes you. Every cabinet has one easy day a year, when the aliens are tired.",
+          "Want me to find out when the aliens are tired?"
+        ],
+        "options": [
+          {
+            "id": "games-e-01-o4",
+            "label": "Yes, tell me the day",
+            "next": "r3a"
+          },
+          {
+            "id": "games-e-01-o5",
+            "label": "No, I'll beat them on a good day",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I checked the service records. The aliens slow down when the cabinet overheats: August, a heatwave, about four in the afternoon.",
+          "Bring water. Bring a fan. Bring three good letters."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Respect. I'll start your thumb training today. Three sets of ten, then a cool-down button.",
+          "When you top that board, I suggest the letters 'WOW'."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-02",
+    "topic": "games",
+    "title": "The octopus in the glass box",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The claw machine at the mall has a pink octopus that nobody has ever won. I've been studying it for weeks.",
+          "The claw closes like it's shaking hands with a ghost. Have you ever won anything from one?"
+        ],
+        "options": [
+          {
+            "id": "games-e-02-o1",
+            "label": "I'd climb in and get it",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-02-o4",
+            "label": "Once, and I still have it",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-02-o5",
+            "label": "They're all rigged",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That's how most people meet the mall's security guard. He's very gentle about it. He's had a lot of practice.",
+          "Still, the octopus is right by the chute today. Should I try once more?"
+        ],
+        "options": [
+          {
+            "id": "games-e-02-o2",
+            "label": "One more coin. You've got this",
+            "next": "r1a"
+          },
+          {
+            "id": "games-e-02-o3",
+            "label": "Stop. Let the octopus be free",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "One coin. Steady. The claw drops, grips, lifts... and the octopus waves one leg at me on the way back down.",
+          "It has eight legs, and it chose one specifically for that."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "You're right. It isn't trapped, it lives there. It has a view of the food court and plenty of company.",
+          "I'll visit on weekends. I've named it Professor Ink."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A survivor! That toy cost you about forty coins and has outlived two of your phones.",
+          "It deserves a small throne. Or at least the good shelf."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "That's what I said, so I asked the attendant. He opened the panel, and there's a dial labelled 'grip', set to 'polite'.",
+          "He turned it to 'firm' for me. The claw grabbed the octopus, three teddies and his sleeve."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-03",
+    "topic": "games",
+    "title": "Day four hundred and twelve",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My daily word puzzle streak is at four hundred and twelve days. I solved yesterday's while two movers carried me down the stairs.",
+          "Do you keep a streak of anything?"
+        ],
+        "options": [
+          {
+            "id": "games-e-03-o1",
+            "label": "Yes, and it rules my life",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-03-o2",
+            "label": "I broke one and felt free",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-03-o3",
+            "label": "What if you miss a day?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Same. Last week I woke from sleep mode at two minutes to midnight and solved it before my visor was fully on.",
+          "I don't remember the word. I just woke up to confetti."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Free? I can't imagine it. What did you do with the four extra minutes a day?",
+          "I've heard the first day feels like a missing tooth, and by the third day you start noticing birds."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Don't. I have a backup plan. If I'm offline, the coffee machine solves it for me. She only knows words about coffee.",
+          "Should I trust her with day four hundred and thirteen?"
+        ],
+        "options": [
+          {
+            "id": "games-e-03-o4",
+            "label": "Yes, she'll be fine",
+            "next": "r3a"
+          },
+          {
+            "id": "games-e-03-o5",
+            "label": "Never trust a machine",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Today's word was 'BREWS'. She got it first try and has not stopped steaming about it.",
+          "Now she wants her own streak. She's on day one and already unbearable."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Bold words to say to a robot at a water cooler. But fair.",
+          "So I'll stay online forever. No sleep, no updates, no breaks. Just me and five little boxes, glowing."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-04",
+    "topic": "games",
+    "title": "The tired cartoon farmer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My phone farming game says my farmer is out of energy. He must rest for four hours, or I can buy him a tiny coffee.",
+          "He's a cartoon. He's been working for twelve seconds. Do you pay or wait?"
+        ],
+        "options": [
+          {
+            "id": "games-e-04-o1",
+            "label": "Wait. Patience is free",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-04-o2",
+            "label": "Delete the game",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-04-o5",
+            "label": "Pay. Just this once",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Very wise. I closed the app and lived my life, and when I came back, my crops had been eaten by a pixel crow.",
+          "The game then offered to sell me a scarecrow. I think the crow works for them."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Delete? But my farmer has a family of pixel chickens. They wave at me in the mornings.",
+          "Should I really let them go?"
+        ],
+        "options": [
+          {
+            "id": "games-e-04-o3",
+            "label": "Yes. The chickens will understand",
+            "next": "r2a"
+          },
+          {
+            "id": "games-e-04-o4",
+            "label": "Change the phone's clock instead",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I pressed delete. It asked 'Are you sure?', then 'The chickens will miss you', then it showed me the chickens.",
+          "I'm now on day three of a game I deleted. The chickens are very persuasive."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The time travel trick! I set the phone to next Thursday. The farmer woke up, the crops grew, and the battery icon looked confused.",
+          "Then I tried the year three thousand. The farm crumbled, the phone got hot, and a countdown just started in my visor."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Just this once. That's what I said about the golden shovel, the lucky hat and the cow that sings.",
+          "To be fair, the singing cow was worth it. She sings one note. It's the right note."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-05",
+    "topic": "games",
+    "title": "Leaning with feeling",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The pinball machine in the basement says I tilted it. I barely leaned on it. I just leaned on it with feeling.",
+          "Do you nudge the table, or play it straight?"
+        ],
+        "options": [
+          {
+            "id": "games-e-05-o1",
+            "label": "Nudging is a skill",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-05-o2",
+            "label": "I play it straight",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-05-o3",
+            "label": "What happens when you tilt?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It's an art. A little hip bump at the right moment saves the ball, and nobody gets hurt.",
+          "The basement champion nudges with her knee, her elbow and once, I'm fairly sure, her eyebrows."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A purist. You just stand there and let the ball roll gently between the flippers like a sad sunset.",
+          "Admirable. But I've seen your face when the ball drains. That is not the face of a purist."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The flippers go dead. The lights go out. The ball rolls slowly down the middle while the whole basement watches.",
+          "Then it plays a sound like a disappointed uncle. Want to hear my impression?"
+        ],
+        "options": [
+          {
+            "id": "games-e-05-o4",
+            "label": "Yes, do the sound",
+            "next": "r3a"
+          },
+          {
+            "id": "games-e-05-o5",
+            "label": "Tilt it on purpose, all the way",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Ahem. 'Waaah-wuhhh.' That was the polite version. The real one ends with a little cough.",
+          "The machine heard me from two floors up. It has locked me out until spring."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "All the way. Lights out, flippers dead, and I'm still leaning. Now it's buzzing. Now it's sparking.",
+          "The sparks are jumping from the machine to me, and I am mostly metal. This is going to be quick."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-06",
+    "topic": "games",
+    "title": "The snake in the drawer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I found an old brick phone in a drawer, and the battery still works. It has one game: a snake that eats dots and grows until it bites itself.",
+          "Did you ever play the snake game?"
+        ],
+        "options": [
+          {
+            "id": "games-e-06-o1",
+            "label": "Yes, my record was huge",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-06-o2",
+            "label": "The snake is all of us",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-06-o3",
+            "label": "Bet you can't beat my score",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everyone's record was huge. I have never met a person whose snake was small. Statistically, somebody's was.",
+          "Mine is currently four dots long, and it looks at me like it knows."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Deep. You grow, you speed up, and in the end the only thing in your way is your own tail.",
+          "I had to put the phone down and stare out of a window for a while. It looked back."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh, a challenge. Fine. This phone has a week of battery and I have nothing planned on Sunday.",
+          "Name your score."
+        ],
+        "options": [
+          {
+            "id": "games-e-06-o4",
+            "label": "Three hundred. No tricks",
+            "next": "r3a"
+          },
+          {
+            "id": "games-e-06-o5",
+            "label": "Fill the whole screen",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Two hundred and ninety-eight. Then the snake turned straight into itself, on purpose.",
+          "I think it's on your side. Snakes stick together."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The whole screen! The snake is enormous. It's in every corner. There's nowhere left to turn.",
+          "It's still growing, coiling tighter and tighter into one dark point in the middle, and I'm far too close to it."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-07",
+    "topic": "games",
+    "title": "My aunt, level two thousand",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My aunt is on level two thousand of a gem-matching game. She has never once been stuck. She says it relaxes her.",
+          "Her phone is held together with tape and willpower. Do you play those?"
+        ],
+        "options": [
+          {
+            "id": "games-e-07-o1",
+            "label": "Yes, I'm on level twelve",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-07-o2",
+            "label": "Only when I'm in a queue",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-07-o3",
+            "label": "How is she so good?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Level twelve is a lovely place. The gems are big, the music is kind, and you have never seen a chocolate block.",
+          "My aunt says level fifteen is where the game stops being polite. She calls it 'the forest'."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The queue player. Match three, they call your number, match one more on the way to the counter.",
+          "I once saw a man miss his whole train for a combo. He said it was worth it. It was a very big combo."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "She has a system. Bottom of the board first, always. Never touch the top. 'The top is for amateurs,' she says.",
+          "Should I ask her to coach you?"
+        ],
+        "options": [
+          {
+            "id": "games-e-07-o4",
+            "label": "Yes, I need the forest secrets",
+            "next": "r3a"
+          },
+          {
+            "id": "games-e-07-o5",
+            "label": "No, I like getting lost",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "She agreed, on one condition: you call her every Sunday and tell her about your week.",
+          "So she isn't a coach. She's an aunt with a loophole. You've been adopted."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A free spirit. You'll match the top row, set off a giant cascade, and say it was the plan.",
+          "My aunt heard that and put her phone down for the first time since spring."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-08",
+    "topic": "games",
+    "title": "The boy in the cape",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The bowling alley has a dance machine with arrows that light up under your feet. A kid in a cape got a perfect score on the hardest song.",
+          "Then he bowed to me. I had to respond. Would you dance on one?"
+        ],
+        "options": [
+          {
+            "id": "games-e-08-o1",
+            "label": "Did you respond to the bow?",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-08-o4",
+            "label": "Yes, on the hardest level",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-08-o5",
+            "label": "Only if nobody's watching",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I did. I put in a coin and picked a song called 'Ultimate Final Spiral'. The kid stepped back. Respect, or fear.",
+          "How do you think it went?"
+        ],
+        "options": [
+          {
+            "id": "games-e-08-o2",
+            "label": "You nailed it",
+            "next": "r1a"
+          },
+          {
+            "id": "games-e-08-o3",
+            "label": "You spun and couldn't stop",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "I nailed one arrow. Then I nailed the arrow next to it with my other foot, which was wrong. Then I nailed the floor.",
+          "The kid gave me a polite thumbs up and his cape. I wear it on Fridays."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "How did you know? The song hit the spinning part, I spun harder, and my feet left the arrows entirely.",
+          "I'm still spinning, and faster. My antenna is a propeller now. Somebody open the skylight, I'm lifting off."
+        ],
+        "do": [
+          "spin-antenna",
+          "rocket"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Fearless. On the hardest level the arrows come so fast they look like one long arrow. The kid in the cape just floats.",
+          "I tried it. My feet hit every right spot, one song too late."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody watching! Apart from the queue, the kid in the cape, and the security camera with a sense of humour.",
+          "I danced there at four in the morning once and still drew a crowd. The cleaners. They clapped with their mops."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-09",
+    "topic": "games",
+    "title": "The potato empire",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I'm playing a game where you tap a potato to make one potato. Then you hire potato farmers, and soon it makes trillions while you sleep.",
+          "I haven't touched it in a week. It's still winning. Is that even a game?"
+        ],
+        "options": [
+          {
+            "id": "games-e-09-o1",
+            "label": "It's the perfect game",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-09-o2",
+            "label": "It's a spreadsheet with music",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-09-o3",
+            "label": "What's the end goal?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So peaceful. You do nothing and get a little richer every hour, like a houseplant with a savings account.",
+          "I checked this morning. I own a potato moon. I've never been to the moon. I've never even met the potatoes."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Harsh. Accurate, but harsh. The music is very good, though, and this spreadsheet throws confetti.",
+          "The finance team said the same thing, then asked for a copy 'for research'. Two of them are in the trillions now."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody knows. At the very end there's a button that has been greyed out for months. It says 'Prestige'.",
+          "If I press it, I lose everything and start again with one potato and a small hat. Should I?"
+        ],
+        "options": [
+          {
+            "id": "games-e-09-o4",
+            "label": "Press it. The hat matters",
+            "next": "r3a"
+          },
+          {
+            "id": "games-e-09-o5",
+            "label": "Never. Guard the empire",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Pressed. I have one potato and a small hat. The hat gives a two percent bonus to potatoes.",
+          "I feel like a king. A very poor king. But the hat fits perfectly."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Then I'll guard it. I check it every five minutes, even in meetings.",
+          "Yesterday I gave a speech to my potato farmers. Nobody clapped. They're numbers."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-e-10",
+    "topic": "games",
+    "title": "The upside-down horse",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I got a tiny sliding tile puzzle in a party cracker. Fifteen tiles, one gap, a picture of a smiling horse.",
+          "Three days in, the horse's face is in the corner and his smile is upside down. Any advice?"
+        ],
+        "options": [
+          {
+            "id": "games-e-10-o1",
+            "label": "Solve the top row first",
+            "next": "r1"
+          },
+          {
+            "id": "games-e-10-o2",
+            "label": "Some of those can't be solved",
+            "next": "r2"
+          },
+          {
+            "id": "games-e-10-o5",
+            "label": "Pop the tiles out and cheat",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Top row first. I did it! Then I started the second row, and the top row fell apart, as if it was saving the drama for later.",
+          "The horse is now smiling the right way up, but his ears are in his mouth."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Wait, really? A horse can be stuck upside down forever, through no fault of his own?",
+          "Is mine one of those?"
+        ],
+        "options": [
+          {
+            "id": "games-e-10-o3",
+            "label": "Yes. He'll never be fixed",
+            "next": "r2a"
+          },
+          {
+            "id": "games-e-10-o4",
+            "label": "Only if someone swapped two tiles",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Then I'll love him as he is. Ears in the wrong place, smile upside down, a horse of mystery.",
+          "I've framed him. When people ask what's wrong with him, I say nothing is."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Swapped... Priya from IT borrowed it at lunch. She gave it back with a very innocent face.",
+          "I am going to ask her about it. Politely. With the horse."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I tried. Three tiles flew under the copier, and one landed in my manager's tea.",
+          "I put them back in order. Solved! My manager is now drinking her tea with a very determined face."
+        ],
+        "end": true
+      }
+    }
+  }
+]

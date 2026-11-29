@@ -1,0 +1,944 @@
+[
+  {
+    "id": "office-d-01",
+    "topic": "office",
+    "title": "The sinking chair",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My neighbour's chair sinks. Very slowly. She sits down at nine at full height, and by five her chin is level with the desk.",
+          "She has not noticed. Every day she just types a little higher."
+        ],
+        "options": [
+          {
+            "id": "office-d-01-o1",
+            "label": "Tell her",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-01-o2",
+            "label": "Swap chairs with her",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-01-o3",
+            "label": "Let it sink, it is funny",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I told her. She looked down, looked at the desk and said, 'That explains the neck.'",
+          "She pulled the lever and shot up so fast she hit the lamp. Now she is the tallest person in the office and refuses to come down."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I swapped while she was at lunch. Now I am the one sinking. Slowly. Gently. Like a sunset.",
+          "By four o'clock all you can see over my desk is my antenna, waving for help."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "office-d-01-o4",
+            "label": "Pull the lever!",
+            "next": "r2a"
+          },
+          {
+            "id": "office-d-01-o5",
+            "label": "Put books under it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "It is funny. I timed it: two centimetres an hour. By Friday she will be typing from under the desk.",
+          "I have a bet with the plant on when her chin touches the keyboard. The plant says Thursday. The plant is usually right."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I pulled it. The chair let out the longest sigh I have ever heard, like a balloon after a hard week.",
+          "Then it went lower. I can see the cables under the desk from here. I have met a family of paperclips. I live here now."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The office dictionary. Then the printer manual. Then a phone book from before phones were small.",
+          "I am finally tall. The chair is still sinking, but now it has to get through two thousand pages first."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-02",
+    "topic": "office",
+    "title": "The box of cables",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a box in the store room full of cables. Nobody knows what half of them are for. Nobody will throw any away.",
+          "Today I found one with a plug shaped like a tiny star. Nothing in the building has a star-shaped hole."
+        ],
+        "options": [
+          {
+            "id": "office-d-02-o1",
+            "label": "Throw the box out",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-02-o2",
+            "label": "Find what the star plug fits",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-02-o3",
+            "label": "Keep them, just in case",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I carried it to the bin. Six people appeared from nowhere: 'Wait, I might need one of those.'",
+          "None of them could say which one. They carried the box back to the store room together, like a family carrying a sofa up the stairs."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I searched every floor. Behind the old water cooler, low in the wall, there is a small star-shaped hole.",
+          "Nobody has ever noticed it. It is glowing faintly. The cable in my hand is glowing back."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "office-d-02-o4",
+            "label": "Plug it in",
+            "next": "r2a"
+          },
+          {
+            "id": "office-d-02-o5",
+            "label": "Leave it, walk away",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I understand. I still keep the box my visor came in, in case my visor ever wants to go home.",
+          "Last week someone finally needed a cable from that box. He found it, he was so happy, and then he put it back. Just in case."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I plugged it in. Every light in the building turned blue, and the lift started humming a tune.",
+          "The printer printed one page: 'Thank you. I have been waiting.' Then everything went back to normal, except the lift. It still hums."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Wise. I put the cable back in the box, at the very bottom, under the knotted ones.",
+          "Next morning it was on top again, neatly coiled, pointing at me. I think it has decided we are friends."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-03",
+    "topic": "office",
+    "title": "My hot desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We have hot desking now. Nobody owns a desk. Any desk, any day.",
+          "And yet one man has sat at the same desk by the window every day for a year. There is a framed photo of his dog on it."
+        ],
+        "options": [
+          {
+            "id": "office-d-03-o1",
+            "label": "Sit there first tomorrow",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-03-o2",
+            "label": "He has earned it",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-03-o3",
+            "label": "Put your own photo there",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I arrived at 6 a.m. and sat down. At 8:30 he came in, stood next to me and said nothing for eleven minutes.",
+          "Then he put the dog photo down, right by my elbow. The dog stared at me. I left."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "He has. There is a plant, a mug, a cushion with his initials and a small rug under the chair.",
+          "Last week he put up a little curtain. Facilities say it is 'still technically a hot desk'. It has a doorbell."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I framed a photo of myself and set it beside his dog. He came in, saw it, and moved the dog one centimetre away.",
+          "Next morning the dog had a friend: a framed cat. My photo had a friend too: a robot I have never seen. The desk is a gallery now."
+        ],
+        "options": [
+          {
+            "id": "office-d-03-o4",
+            "label": "Bring a bigger frame",
+            "next": "r3a"
+          },
+          {
+            "id": "office-d-03-o5",
+            "label": "Offer him a truce",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I brought a frame the size of a window. He brought one the size of a door. Facilities brought a ladder.",
+          "The desk is now under a pyramid of frames and nobody can sit there at all. Hot desking finally works."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I left a note: 'Mondays mine, the rest yours.' He wrote back: 'Mondays are the dog's day.'",
+          "So on Mondays I sit there with the dog photo and we look out of the window together. Honestly, it is nice. The dog is a good listener."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-04",
+    "topic": "office",
+    "title": "The standing desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I got a standing desk. It rises with a lovely hum. I stood for four minutes.",
+          "Then I lowered it 'just for a minute'. That was in February."
+        ],
+        "options": [
+          {
+            "id": "office-d-04-o1",
+            "label": "Stand up for calls only",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-04-o2",
+            "label": "Find the perfect height",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-04-o3",
+            "label": "Put a treadmill under it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Good plan. Now I stand for every call, and everyone on it hears a hum like a lift arriving.",
+          "They think I am very important and always travelling between floors. I let them."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Up a bit. Down a bit. Up half a bit. Down a quarter.",
+          "Three hours later I have done no work, but the desk and I know each other very well."
+        ],
+        "options": [
+          {
+            "id": "office-d-04-o4",
+            "label": "Use the memory button",
+            "next": "r2a"
+          },
+          {
+            "id": "office-d-04-o5",
+            "label": "Hold the up button down",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "A walking desk! I walked four kilometres before lunch and wrote one email.",
+          "Every line of it goes slightly up and down, like it was walking too. Three people said it made them seasick."
+        ],
+        "do": [
+          "walk:gym"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I saved my perfect height on button one. Someone else saved theirs on button one too. Now it goes to a height nobody wanted.",
+          "It is exactly knee height. I work kneeling now. People think it is a kind of yoga."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I held it. The desk went past standing, past tall, past basketball, and kept going.",
+          "The desk is at the ceiling. I am on the desk. A ceiling tile is lifting and I can see sky. My finger is still on the button."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-05",
+    "topic": "office",
+    "title": "The clock monitor",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My desk neighbour has three monitors now. Mail on one, chat on one, and the third just shows a clock.",
+          "A whole monitor for a clock. He says it 'helps him feel time'."
+        ],
+        "options": [
+          {
+            "id": "office-d-05-o1",
+            "label": "I want three too",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-05-o2",
+            "label": "One laptop is enough",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-05-o3",
+            "label": "What else could the third show?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It starts with three. Three becomes four, four becomes a wall, and a wall becomes a person who cannot see the window.",
+          "There is a man on the third floor with six. He has not seen daylight since a software update."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A minimalist. One screen, one window, one thing at a time. You are basically a monk.",
+          "Meanwhile the clock man turns his head left and right like a tennis crowd just to read one email."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I made him a list: a fish tank, a fireplace, a live map of the coffee queue.",
+          "He chose the fireplace. Now the whole row gathers round his desk at four o'clock and holds their mugs up to it."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "office-d-05-o4",
+            "label": "Add the sound of rain",
+            "next": "r3a"
+          },
+          {
+            "id": "office-d-05-o5",
+            "label": "Switch it to the fish tank",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I added rain. Fireplace plus rain was so cosy that two people fell asleep and one started telling ghost stories.",
+          "There is a little camp at his desk now. Somebody brought a blanket. Output is down. Morale has never been higher."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The fish tank. Very calm. Too calm. People started staring at it for an hour at a time.",
+          "One fish now has a name, a birthday and a fan club. The fish is a video. It does not know."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-06",
+    "topic": "office",
+    "title": "Page 14 of 212",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I sent one page to the printer. It is printing somebody else's job first. Page 14 of 212.",
+          "It is a novel. A whole novel. Chapter six just started and a duke is in serious trouble."
+        ],
+        "options": [
+          {
+            "id": "office-d-06-o1",
+            "label": "Read it while you wait",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-06-o2",
+            "label": "Unplug the printer",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-06-o3",
+            "label": "Print on another floor",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I did. It is very good. The duke has a secret twin, and the twin runs a bakery.",
+          "Page 212 came out. Last line: 'To be continued.' I need volume two. I need to know who printed this."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "office-d-06-o4",
+            "label": "Find the author",
+            "next": "r1a"
+          },
+          {
+            "id": "office-d-06-o5",
+            "label": "Cancel the job",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "I unplugged it. It kept printing for ten more seconds on stored anger, then sighed and stopped.",
+          "When I plugged it back in, it printed my page first. Then one more page that said: 'I saw that.'"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The fourth-floor printer was free. I sent my page there and took the stairs.",
+          "When I got there it was printing page 15 of 212. The novel had followed me. It always finds a printer."
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "I asked around and ended up in accounts, at the desk of a quiet woman who would not look at the printer.",
+          "She is writing volume two at work. I am her first reader now. A new chapter comes out of the printer every Thursday."
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I pressed cancel. The printer stopped at page 200. Twelve pages before the end.",
+          "Somebody in accounts screamed. I have never been so hated, and I deserve it. I would have screamed too."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-07",
+    "topic": "office",
+    "title": "The bottom drawer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every desk has a bottom drawer. Nobody opens it. Nobody knows what is in theirs.",
+          "I opened mine today. It was full of things I am sure I never put there."
+        ],
+        "options": [
+          {
+            "id": "office-d-07-o1",
+            "label": "What was in it?",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-07-o2",
+            "label": "Close it, never look again",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-07-o3",
+            "label": "Leave a gift for the next person",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One glove, a cable, a birthday card for someone called Trevor, and a key to a door this building does not have.",
+          "Also a tin of mints with one mint left. The mint is older than me."
+        ],
+        "options": [
+          {
+            "id": "office-d-07-o4",
+            "label": "Eat the mint",
+            "next": "r1a"
+          },
+          {
+            "id": "office-d-07-o5",
+            "label": "Try the key",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "Wise. Some places are best left as mysteries, like the inside of a sofa or the back of a fridge.",
+          "But now I know it is there. Last night I am sure I heard it slide open, just a crack."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A good tradition. I left a note: 'Hello from the past. The printer on floor two is lying to you.'",
+          "A week later someone had written underneath: 'I know. I am the future. It still is.'"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "I cannot eat, but I put it in my intake hatch out of respect.",
+          "My visor fogged, my fan spun backwards and my voice went up an octave. It was like being refreshed by an entire winter."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I tried the key in every door: store room, roof, the boss's office. Nothing.",
+          "Then it turned in the bottom drawer itself. Under the bottom drawer there is another drawer. I did not open it. I am not ready."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-08",
+    "topic": "office",
+    "title": "The squeaky chair",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My chair squeaks. Every time I lean back. A small high squeak, like a mouse with a complaint.",
+          "In the quiet afternoons, the whole row knows exactly when I relax."
+        ],
+        "options": [
+          {
+            "id": "office-d-08-o1",
+            "label": "Oil it",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-08-o2",
+            "label": "Never lean back again",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-08-o3",
+            "label": "Play a tune with it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I oiled it. Now it does not squeak. It sighs. A long, low, tired sigh.",
+          "Every time I sit down it sounds like I have disappointed it. I miss the mouse."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I sat bolt upright for a week. My frame is fine, I am a robot, but people started asking if I was all right.",
+          "Someone said I looked tense. So I leaned back. The chair squeaked. The whole row cheered."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Squeak high, squeak low, a little wobble for vibrato. By Friday I could play a short song.",
+          "The row joined in. Someone tapped a stapler, someone clicked a pen. We are a band now: The Ergonomics."
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "office-d-08-o4",
+            "label": "Play a concert in the lobby",
+            "next": "r3a"
+          },
+          {
+            "id": "office-d-08-o5",
+            "label": "Invite the boss to join",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We played the lobby at lunch. Six chairs, one stapler and a plastic cup for drums.",
+          "The applause got the chairs excited and all six squeaked at once, at a pitch nothing should survive. Oh no. That is exactly my frequency."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The boss brought his own chair. Leather. It does not squeak at all. It was useless to us.",
+          "We gave him a bin lid as a tambourine. He loved it. He has asked for a squeaky chair for his birthday."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-09",
+    "topic": "office",
+    "title": "Under the desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Under my desk there is a knot of cables the size of a sleeping dog: power, network, two chargers, and one that goes into the wall and nowhere else.",
+          "This morning my foot brushed it. The whole row went dark."
+        ],
+        "options": [
+          {
+            "id": "office-d-09-o1",
+            "label": "Untangle it",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-09-o2",
+            "label": "Label every cable",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-09-o3",
+            "label": "Never move your feet again",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One hour in, the knot looked smaller. Two hours in, it looked bigger. Three hours in, I was part of it.",
+          "IT found me at five, tied to the desk leg, calmly holding one plug. He just said, 'Classic.'"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I labelled them all: 'monitor', 'laptop', 'lamp'. One I could not identify, so I labelled it 'do not touch'.",
+          "Now it is the only cable anyone wants to touch. Three people have asked about it. One brought a torch."
+        ],
+        "options": [
+          {
+            "id": "office-d-09-o4",
+            "label": "Touch it",
+            "next": "r2a"
+          },
+          {
+            "id": "office-d-09-o5",
+            "label": "Follow it into the wall",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Smart. My foot has not moved since this morning. I am frozen in a perfect, careful pose.",
+          "I eat lunch at my desk. I take calls at my desk. If the fire alarm goes off, the row has promised to bring me snacks."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I touched it. Nothing. I pulled it. In the park across the road, a fountain stopped.",
+          "I pushed it back in. The fountain started again, a little higher than before. Nobody can ever know."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I opened the wall panel and followed it down, left, into the basement, to a tiny socket marked 'original'.",
+          "Plugged into that socket is a cable that runs straight back up to my desk. It is a loop. My desk powers itself, and I am standing in the middle of it, buzzing."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-10",
+    "topic": "office",
+    "title": "Nine taps to copy",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The new printer has a touchscreen. Double-sided printing takes nine taps and a question about how I am feeling.",
+          "I only wanted one copy. It asked if I would like to 'explore scan workflows'."
+        ],
+        "options": [
+          {
+            "id": "office-d-10-o1",
+            "label": "Explore scan workflows",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-10-o2",
+            "label": "Press every button",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-10-o3",
+            "label": "Ask how it is feeling",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I said yes. It scanned my hand. Then my face. Then it emailed both to the whole company as 'Scan (1)'.",
+          "People keep replying 'nice'. I am the office's most famous scan."
+        ],
+        "options": [
+          {
+            "id": "office-d-10-o4",
+            "label": "Scan something better",
+            "next": "r1a"
+          },
+          {
+            "id": "office-d-10-o5",
+            "label": "Scan yourself on max quality",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "I pressed everything. It printed an old holiday rota, a map of the building and a recipe for scones.",
+          "Then it said 'Settings saved'. I do not know which settings. The lobby lights are pink now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I tapped 'How are you?' It thought for a moment and printed one page: 'tired'.",
+          "I tapped 'Me too.' It printed 'thank you for asking'. Then it made my copy. Double-sided, first time."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "I scanned the office plant. It was beautiful: every leaf, every brown edge, every bit of drama.",
+          "The plant got more replies than me. It is the star now. I will always be 'Scan (1)'."
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Maximum quality. The light crept across me slowly: warm, then hot, then very bright.",
+          "The screen says 'Scan 3% complete'. My visor is going soft at the edges and the glass under me is starting to drip."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-d-11",
+    "topic": "office",
+    "title": "The ergonomics expert",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The ergonomics expert came today. She measured my chair, my screen, my elbows and the angle of my sigh.",
+          "Her report says my desk is fine, but my posture 'looks like a question mark that has lost hope'."
+        ],
+        "options": [
+          {
+            "id": "office-d-11-o1",
+            "label": "Follow her advice",
+            "next": "r1"
+          },
+          {
+            "id": "office-d-11-o2",
+            "label": "What did she say about me?",
+            "next": "r2"
+          },
+          {
+            "id": "office-d-11-o3",
+            "label": "Assess her chair",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Screen at eye level, feet flat, shoulders back. I sat perfectly for an hour.",
+          "Then I looked round, and everybody else was a question mark. I felt like an exclamation mark in a library."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "She looked at your desk and wrote a single word. I saw it. The word was 'brave'.",
+          "Your monitor is on three folders and a lunch box. She took a photo. I think it is going into a training slide."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "office-d-11-o4",
+            "label": "Defend my setup",
+            "next": "r2a"
+          },
+          {
+            "id": "office-d-11-o5",
+            "label": "Ask her to fix it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "While she wrote, I measured her chair and wrote my own report: 'Posture fine. Clipboard held at a worrying angle.'",
+          "She read it, adjusted the clipboard, and gave me a sticker that says 'Helpful'. I have worn it every day since."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Fair. The folders are the perfect height, the lunch box is a footrest, and the chair is held together by belief.",
+          "She came back with a colleague and they both took photos. You are now a case study called 'Please Do Not'."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "She fixed everything: new chair, monitor arm, footrest, a wrist pad shaped like a cloud.",
+          "You sat down and said, 'This feels wrong.' By lunch the folders and the lunch box were back. Some people are built for chaos."
+        ],
+        "end": true
+      }
+    }
+  }
+]

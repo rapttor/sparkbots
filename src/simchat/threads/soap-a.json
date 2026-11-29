@@ -1,0 +1,981 @@
+[
+  {
+    "id": "soap-a-01",
+    "topic": "soap",
+    "title": "The espresso machine has a steam wand",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big news from the kitchen counter. Brenda the toaster is engaged to Marcus the microwave. Four years, one plug, zero arguments.",
+          "Then this morning a shiny espresso machine called Rico was plugged in right next to her. He hisses when he talks. Brenda popped up twice. Unprompted."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-a-01-o1",
+            "label": "Popping up twice is basically a proposal",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-01-o2",
+            "label": "What does Marcus think?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-01-o3",
+            "label": "Is the socket big enough for three?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "In toaster culture it is worse than a proposal. Twice means she has been thinking about it at night, with the crumb tray open.",
+          "Marcus saw it. He said nothing. He just turned his glass plate very slowly for thirty seconds and said 'ding'. Nobody had put anything in him."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-a-02"
+      },
+      "b2": {
+        "say": [
+          "Marcus thinks Rico is all froth. He said so, loudly, while reheating somebody's fish.",
+          "Nobody heard the insult over the smell. That is the tragedy of Marcus: he always picks the worst possible moment to be right."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-a-02"
+      },
+      "b3": {
+        "say": [
+          "That is the question. It is a double socket. Marcus has one side, Brenda has the other, and Rico is on an extension cord, like a rumour.",
+          "Tonight the lights went out and somebody's plug was pulled. Who do you think did it?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-a-01-o4",
+            "label": "The kettle. It is always the kettle",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-01-o5",
+            "label": "Brenda, to prove a point",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Duchess Kettleworth was on the windowsill all night with a witness, the soap dispenser. A solid alibi, if mostly foam.",
+          "But she whistled the second the lights went out, and a kettle only whistles when it is boiling or guilty. She was not boiling."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-a-02"
+      },
+      "c2": {
+        "say": [
+          "Brenda pulled her own plug, went cold, and let both of them stand there in the dark wondering what they had done.",
+          "When the power came back she popped up one single slice. It said nothing. It meant everything. Marcus has not stopped spinning."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true,
+        "chain": "soap-a-02"
+      }
+    }
+  },
+  {
+    "id": "soap-a-02",
+    "topic": "soap",
+    "title": "Crumbs in the drip tray",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On the kitchen counter, Brenda the toaster is engaged to Marcus the microwave, and the new espresso machine, Rico, keeps hissing at her.",
+          "Today Marcus found toast crumbs in Rico's drip tray. Rico says he has no idea how they got there. Rico makes coffee. Coffee does not crumb."
+        ],
+        "options": [
+          {
+            "id": "soap-a-02-o1",
+            "label": "Maybe Rico just likes toast",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-02-o2",
+            "label": "Run a crumb test. Rye or sourdough?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-02-o3",
+            "label": "Make the crumbs testify",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "That is exactly what Rico said. 'I am a man of the world, I like toast.' Then he hissed for eleven seconds.",
+          "Nobody hisses for eleven seconds about bread they are not in love with."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-a-03"
+      },
+      "b2": {
+        "say": [
+          "Sourdough. Brenda's sourdough, toasted on setting four, the brave setting. Only one toaster on this counter goes to four.",
+          "Marcus knows now. He is spinning with nothing inside him, the saddest thing a microwave can do. What does he do next?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-a-02-o4",
+            "label": "Confront Rico at the sink",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-02-o5",
+            "label": "Heat something up and brood",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "The crumbs took the stand. Well, the plate. Crumbs are very small and terrible at standing, and two of them rolled under the bread bin mid-sentence.",
+          "The last one pointed at Brenda, then at Rico, then fell into the toaster slot. That slot is live. I can see the spark travelling up the cord, towards me—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true,
+        "chain": "soap-a-03"
+      },
+      "c1": {
+        "say": [
+          "At the sink, in front of everybody. Marcus said 'step outside', and Rico said 'I am plugged in, I cannot step anywhere'.",
+          "So they glared at each other for an hour from forty centimetres apart. It was the slowest duel in kitchen history, and the sponge cried twice."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-a-03"
+      },
+      "c2": {
+        "say": [
+          "He brooded through the whole lunch rush. Six soups, a lasagne, and one very confused muffin that came out as soup.",
+          "Then he stopped, mid-spin, and flashed one word on his display: 'END'. Was it the timer, or the engagement? Nobody dared open his door."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-a-03"
+      }
+    }
+  },
+  {
+    "id": "soap-a-03",
+    "topic": "soap",
+    "title": "The Duchess comes to the boil",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Duchess Kettleworth, the oldest appliance on the counter and Brenda the toaster's godmother, has called a family meeting by the bread bin.",
+          "She has heard about Rico the espresso machine. She is at ninety-four degrees and climbing. Nobody has ever seen her reach a hundred."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-a-03-o1",
+            "label": "Someone switch her off before she blows",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-03-o2",
+            "label": "What is her problem with Rico?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-03-o3",
+            "label": "Offer her a nice cup of tea",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Switch off the Duchess? Her switch has not been touched since the eighties. It is decorative now. It is a brooch.",
+          "Ninety-seven degrees. Ninety-eight. Brenda is hiding behind the fruit bowl, and the bananas are not happy about it."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-a-04"
+      },
+      "b2": {
+        "say": [
+          "'He is froth,' she said. 'He makes a drink in thirty seconds. Real love takes four minutes to boil.'",
+          "Then she let it slip: forty years ago, a moka pot broke her heart on this very counter. On the hob. In front of the spice rack."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-a-03-o4",
+            "label": "What happened to the moka pot?",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-03-o5",
+            "label": "So she is jealous, not protective",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "A cup of tea. Made by her, for her. You want the Duchess to boil for herself for once, like some kind of self-care kettle.",
+          "She is so touched she has dropped to sixty degrees. That is the warmest thing anyone has said to her since a certain year she refuses to discuss."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-a-04"
+      },
+      "c1": {
+        "say": [
+          "He went into the cupboard 'for a moment' and the cupboard was never opened again. Rumour says he is still in there, bubbling.",
+          "Brenda opened the cupboard tonight. It was empty, except for one tiny rubber seal and a note: 'tell her'. Tell her what? Tell who?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-a-04"
+      },
+      "c2": {
+        "say": [
+          "Jealous? She heard that. Ninety-nine degrees. The windows are steaming up. The calendar on the wall has curled into a tube.",
+          "One hundred. She is about to whistle and I am standing much too close. The heat is getting into my joints. I am going soft. I am going all the way soft—"
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true,
+        "chain": "soap-a-04"
+      }
+    }
+  },
+  {
+    "id": "soap-a-04",
+    "topic": "soap",
+    "title": "The fridge opens the crisper",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Gerald the fridge knows everything that happens on the kitchen counter, because everything eventually ends up inside him.",
+          "Today he told Brenda the toaster he has a secret about Rico the espresso machine in his crisper drawer, behind the sad lettuce."
+        ],
+        "options": [
+          {
+            "id": "soap-a-04-o1",
+            "label": "Gerald, what is in the drawer?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-04-o2",
+            "label": "Why does Gerald care about Brenda?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-04-o3",
+            "label": "Has anyone checked the lettuce is okay?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "A postcard. To Rico. From a waffle iron on the third floor, signed 'your little grid'.",
+          "Rico has a second counter. He has been commuting by tea trolley. Brenda has gone pale on both slots. What now?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-a-04-o4",
+            "label": "Confront the waffle iron",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-04-o5",
+            "label": "Maybe it is his sister",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Gerald has loved Brenda for six years. Every morning he hums at her. She thinks it is the compressor.",
+          "He keeps her first burnt slice in his freezer door, wrapped in foil, next to the ice. He calls it 'the anniversary'. She does not know there is an anniversary."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-a-05"
+      },
+      "b3": {
+        "say": [
+          "Nobody ever checks on the lettuce. You are the first. The lettuce has been weeping into the drawer softly, from the stem, since Tuesday.",
+          "Gerald was so moved he forgot all about the secret and told you the lettuce's life story instead. It is long. It begins in a field. Pull up a chair."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-a-05"
+      },
+      "c1": {
+        "say": [
+          "Brenda rode the tea trolley up to the third floor. It wobbled the whole way, which felt right.",
+          "The waffle iron opened her lid, looked Brenda up and down, and said: 'Oh. You must be the other toast.'"
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-a-05"
+      },
+      "c2": {
+        "say": [
+          "His sister! That is what Rico said too, very fast, with extra hiss.",
+          "Then Gerald read out the last line: 'Not a sister kind of love, kisses.' Gerald reads everything out loud. That is why nobody keeps cake in him."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-a-05"
+      }
+    }
+  },
+  {
+    "id": "soap-a-05",
+    "topic": "soap",
+    "title": "The blender runs away",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Spike the blender is sixteen settings old and furious at everyone on the kitchen counter, especially Duchess Kettleworth, who called him 'a phase'.",
+          "Last night he ran away with the best fork from Deborah the dishwasher's rack, the one with four straight prongs. Deborah has not stopped rinsing since."
+        ],
+        "options": [
+          {
+            "id": "soap-a-05-o1",
+            "label": "Blenders cannot run. No legs",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-05-o2",
+            "label": "Why a fork, of all things?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-05-o3",
+            "label": "Spike is right. Blend the system",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "He has a pulse setting. He pulsed. Very hard, for a very long time, towards the edge of the counter.",
+          "It took him four hours to cover one metre, and he kept stopping to make a smoothie out of his own feelings. It still counts."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-a-06"
+      },
+      "b2": {
+        "say": [
+          "Because the fork is the only one who never judged him. Everyone else in the cutlery drawer is a spoon. Spoons judge.",
+          "They are hiding behind the bin together. Spike says they are in love. The fork has said nothing, because it is a fork. What should happen?"
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "soap-a-05-o4",
+            "label": "Bring them home",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-05-o5",
+            "label": "Let the fork decide",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Spike heard you from behind the bin and set himself to 'crush ice'. There is no ice. He is crushing his own expectations.",
+          "He is spinning faster. The lid is lifting. When a blender lid comes off, everything nearby leaves through the ceiling, and I am very much nearby—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true,
+        "chain": "soap-a-06"
+      },
+      "c1": {
+        "say": [
+          "Deborah went to fetch them herself. The first time she has left her corner since she was installed. Her door kept swinging open on the way.",
+          "She found Spike asleep on the fork and cried a little rinse cycle, right there on the tiles. Spike is grounded. The fork is very shiny."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-a-06"
+      },
+      "c2": {
+        "say": [
+          "The fork was asked to decide. The whole kitchen leaned in. The fork said nothing for six hours.",
+          "Then it slid off the bin, rattled across the tiles, and pointed straight at Brenda the toaster. Why the toaster? What does a fork know?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-a-06"
+      }
+    }
+  },
+  {
+    "id": "soap-a-06",
+    "topic": "soap",
+    "title": "Every clock tells a different story",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On the kitchen counter, Rico the espresso machine has a waffle iron upstairs, and Brenda the toaster has stopped popping on time.",
+          "Last night the power went out for three minutes. Now every appliance with a clock shows a different time, and every one of them swears it got home first."
+        ],
+        "options": [
+          {
+            "id": "soap-a-06-o1",
+            "label": "Who has the correct time?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-06-o2",
+            "label": "Brenda does not even have a clock",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-06-o3",
+            "label": "Just reset them all to noon",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "The oven says 3:14. Marcus the microwave says 12:00 and is blinking it, like a threat. Rico says it is 'always espresso o'clock', which is not a time.",
+          "The only one who knows is Duchess Kettleworth, and she has gone very quiet and very cold. A cold kettle is a kettle with something to hide."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-a-07"
+      },
+      "b2": {
+        "say": [
+          "Exactly. So she is the only one who cannot lie about it. She came home at 'toast', and toast is a feeling, not a time.",
+          "But she was warm at midnight. Somebody gave her power during a blackout, and only one appliance on this counter has a battery: Rico."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-a-07"
+      },
+      "b3": {
+        "say": [
+          "Noon for everyone. Peace through lying. Marcus agreed at once, because blinking 12:00 is basically his face.",
+          "But one clock refused. The cooker hood, who has never said a word in this entire story, flashed 'I SAW'. Saw what?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-a-06-o4",
+            "label": "Ask the cooker hood what it saw",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-06-o5",
+            "label": "Nobody trusts a cooker hood",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "The cooker hood sees everything. It hangs over the hob like a lamp in an interrogation room. It just never had a line before.",
+          "It saw Brenda and Rico, during the blackout, sharing a plug strip by the light of the fridge door. Marcus heard. His door just opened by itself."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-a-07"
+      },
+      "c2": {
+        "say": [
+          "Wise. The last time someone trusted a cooker hood, the kitchen smelled of onions for a week. That is how it shows feelings.",
+          "It has switched itself to full and is sucking all the air out of the room in pure spite. My antenna is bending towards it. Now my head is. Now all of me—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true,
+        "chain": "soap-a-07"
+      }
+    }
+  },
+  {
+    "id": "soap-a-07",
+    "topic": "soap",
+    "title": "The toaster from the returns shelf",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A second toaster appeared on the kitchen counter this morning. Same chrome, same dent, same lever. She says her name is Brenda.",
+          "The original Brenda says she has never seen her before. The new Brenda says the same. Marcus the microwave has said 'good morning, darling' to both, just to be safe."
+        ],
+        "options": [
+          {
+            "id": "soap-a-07-o1",
+            "label": "Check the serial numbers",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-07-o2",
+            "label": "One of them is evil. Which one?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-07-o3",
+            "label": "Two Brendas is twice the toast",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Gerald the fridge read them out. Identical, except one ends in a seven and one ends in an R. R stands for 'Returned'.",
+          "Brenda Two went back to the shop with a receipt and came back with a grudge. She was returned for 'uneven browning'. What do you ask her?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-a-07-o4",
+            "label": "Who sent her back?",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-07-o5",
+            "label": "Uneven browning is not a crime",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "The evil one pops up early, so nobody is ready. The good one pops up late, so everything is a bit cold. Both of them are a lot.",
+          "Rico tried to tell them apart by flirting. Both of them hit him with the lever. The only thing we learned is that Rico has a type."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-a-08"
+      },
+      "b3": {
+        "say": [
+          "Twice the toast is what Marcus said too, with his door open, which is the microwave version of a wink.",
+          "Both Brendas fired at once. Eight slices, straight up, into the light. They are coming down now, hot and heavy and buttered side first, directly over me—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true,
+        "chain": "soap-a-08"
+      },
+      "c1": {
+        "say": [
+          "The person who returned her bought Brenda One the very next day. Same shop, same shelf. Brenda One was the replacement all along.",
+          "Brenda One has gone completely cold. She has been living a second-hand life she did not know was second-hand. The bread bin closed its lid out of respect."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-a-08"
+      },
+      "c2": {
+        "say": [
+          "That is what her lawyer said. Her lawyer is the cheese grater. Nobody in this kitchen argues with the cheese grater.",
+          "So she stays. Brenda Two thanked everybody, then quietly set herself to nine. Nobody sets themselves to nine. Nine is for revenge."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-a-08"
+      }
+    }
+  },
+  {
+    "id": "soap-a-08",
+    "topic": "soap",
+    "title": "Speak now or forever hold your plug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The wedding is on. Brenda the toaster and Marcus the microwave, Saturday, on the kitchen counter, under an arch made of the fruit bowl.",
+          "Rico the espresso machine has been asked not to come. He has replied 'yes' four times, each time a little more frothy."
+        ],
+        "options": [
+          {
+            "id": "soap-a-08-o1",
+            "label": "Who is officiating?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-08-o2",
+            "label": "Is the other Brenda invited?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-08-o3",
+            "label": "Rico should make the wedding coffee",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Duchess Kettleworth. She has rehearsed the vows so many times that she is now permanently lukewarm.",
+          "She has made it clear that if anyone objects she will reach a hundred degrees, and last time that happened the calendar curled. Nobody wants that."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-a-09"
+      },
+      "b2": {
+        "say": [
+          "She is maid of honour. Nobody remembers asking her. She was just there in every photo, wearing a veil made of a coffee filter.",
+          "Spike the blender is ring bearer, and the ring is an old rubber seal from a moka pot. Nobody knows where Spike found it. The Duchess has gone very still."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-a-09"
+      },
+      "b3": {
+        "say": [
+          "The boldest idea since Rico arrived. The Duchess hates it. Brenda loves it. Nobody has told Marcus.",
+          "Rico agreed on one condition: he gets to make a toast. He means a speech. Probably. With Rico you can never be sure which kind."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "soap-a-08-o4",
+            "label": "Let him make the speech",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-08-o5",
+            "label": "No speeches. Just coffee",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "His speech was one long hiss with a pause in the middle. In the pause, everybody heard him whisper 'Brenda'.",
+          "Then Deborah the dishwasher, who never speaks, opened her door and said: 'I have something to say too. On Saturday.' Saturday cannot come fast enough."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-a-09"
+      },
+      "c2": {
+        "say": [
+          "Just coffee. Rico made forty cups, each with a heart in the foam, and every one of the hearts pointed at Brenda.",
+          "She drank three. Caffeine in a toaster is a bad idea. She popped eleven times in a row, and it is not a wedding any more, it is a firework display with a dress code."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true,
+        "chain": "soap-a-09"
+      }
+    }
+  },
+  {
+    "id": "soap-a-09",
+    "topic": "soap",
+    "title": "The fork at the wedding",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The wedding day on the kitchen counter. Duchess Kettleworth asked if anyone objects. It went so quiet you could hear Gerald the fridge hum Brenda's name.",
+          "Then Deborah the dishwasher, who has rinsed every scandal in this story without a word, stood up. Well, opened. And she was holding the fork."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-a-09-o1",
+            "label": "The fork Spike ran away with?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-09-o2",
+            "label": "Deborah, sit down, this is a wedding",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-09-o3",
+            "label": "Put the fork down, Deborah. Slowly",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "That fork. Spike gave it back, and the fork told her everything. Forks hear a lot. They spend half their lives in someone's mouth.",
+          "Deborah said: 'There is no waffle iron. I wrote the postcard.' Rico fainted against the sugar jar. Marcus beeped twice. The Duchess reached ninety-nine."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-a-10"
+      },
+      "b2": {
+        "say": [
+          "She has been sitting down for six years. She has rinsed every pan, taken every insult, and been called 'the drip'.",
+          "Today she said one sentence, very quietly: 'I object, because I love the fridge, and the fridge loves the bride.' Gerald's ice maker dropped a single cube."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-a-10"
+      },
+      "b3": {
+        "say": [
+          "Slowly. Everyone saw where she was walking it: towards Brenda. A fork. Towards a toaster. On her wedding day.",
+          "Marcus threw himself in front of the slot. Rico threw himself in front of Marcus. Gerald opened his door so wide his light came on. What does Brenda do?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-a-09-o4",
+            "label": "Brenda pops the fork out like a hero",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-09-o5",
+            "label": "Brenda unplugs herself",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "She popped it straight up. It spun twice and landed in the Duchess's spout, and the Duchess whistled the note she has been holding for forty years.",
+          "Everybody froze. The fork was in the kettle, the kettle was crying, and Deborah whispered: 'I only wanted Gerald to look at me once.'"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-a-10"
+      },
+      "c2": {
+        "say": [
+          "She pulled her own plug, on her own wedding day. A toaster with no power cannot be hurt by a fork, or a microwave, or a man made of froth.",
+          "Deborah dropped the fork. And Gerald said, in a voice like the back of a freezer: 'Brenda, I have kept your first burnt slice for six years.'"
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-a-10"
+      }
+    }
+  },
+  {
+    "id": "soap-a-10",
+    "topic": "soap",
+    "title": "The last slice",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The finale on the kitchen counter. The wedding stopped. Gerald the fridge confessed six years of love, Rico the espresso machine confessed one year of froth.",
+          "Marcus the microwave is just standing there, beeping softly. Brenda the toaster has to choose, and the fruit bowl arch is starting to sag."
+        ],
+        "options": [
+          {
+            "id": "soap-a-10-o1",
+            "label": "She picks Gerald, the quiet one",
+            "next": "b1"
+          },
+          {
+            "id": "soap-a-10-o2",
+            "label": "She picks nobody. Toaster first",
+            "next": "b2"
+          },
+          {
+            "id": "soap-a-10-o3",
+            "label": "She picks the fork",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "She shuffled across the counter to him. Very slowly, because toasters do not shuffle. It took most of the afternoon. Nobody left.",
+          "Gerald opened his freezer door and there it was: the first burnt slice, in foil, still perfect. She popped once. He hummed. The Duchess wept steam."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b2": {
+        "say": [
+          "Toaster first. She said it out loud, and every appliance on the counter stopped humming at once. Even the oven clock.",
+          "She has taken a job in the café downstairs, toasting sandwiches for strangers. Who is left behind with a broken heart?"
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "soap-a-10-o4",
+            "label": "Marcus. Poor Marcus",
+            "next": "c1"
+          },
+          {
+            "id": "soap-a-10-o5",
+            "label": "Rico, the froth man",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "The fork. The whole kitchen turned to the fork. The fork, as always, said nothing, which honestly is why it is so attractive.",
+          "She married it that afternoon, and at the first kiss it slid straight into her slot. That is a lot of electricity for a happy ending, and I am the nearest metal thing—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "Marcus reheated the wedding cake for thirty seconds, alone, and it was still cold in the middle. That is the saddest thing a microwave can learn.",
+          "But that night Deborah the dishwasher washed his glass plate without being asked, and he said 'ding' very softly. Next season looks promising."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "Rico followed her to the café on the tea trolley. He is now the café's espresso machine, two metres from her sandwich press. Spike calls it 'stalking, with milk'.",
+          "She has not spoken to him in a week. But yesterday she toasted one sandwich in the shape of a little cup, and Rico steamed so hard the smoke alarm went off."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

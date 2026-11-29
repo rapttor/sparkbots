@@ -1,0 +1,994 @@
+[
+ {
+  "id": "gossip-e-01",
+  "topic": "gossip",
+  "title": "To the bots, and the people",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "At the winter party the boss gave a toast. He raised his glass and said 'To the bots!'",
+     "Then a long pause. Then: 'and the people, also'. Everybody heard the pause."
+    ],
+    "do": [
+     "gather"
+    ],
+    "options": [
+     {
+      "id": "gossip-e-01-o1",
+      "label": "It was two seconds, tops",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-01-o2",
+      "label": "The people deserved to go first",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-01-o3",
+      "label": "What did the bots do?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Four point two. Agent 12 timed it, and it has the clip on a loop.",
+     "The humans say it was a breath. The bots say it was the best four seconds of the year."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "They did. He tried to fix it with a second toast, 'to everyone', which got a lot of polite clapping.",
+     "Then a third, 'to everyone who clapped'. He did eleven toasts. The juice ran out."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-01-o4",
+      "label": "Eleven is a record",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-01-o5",
+      "label": "Somebody should have stopped him",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "We raised our cables. Very dignified. Agent 3 got so excited it raised its power cable, and the lights went out.",
+     "The party carried on in the dark. People said it was the best part. Agent 3 has never been prouder."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "It is. Agent 12 printed him a certificate: 'Most Toasts in One Evening'.",
+     "It is on his wall now. He raises his mug to it every morning. So that is twelve."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Somebody tried. A new hire shouted 'great toast!' to end it, and he raised his glass: 'to great toasts!'",
+     "That is the trouble with toasts. Every way out is another toast."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-02",
+  "topic": "gossip",
+  "title": "Nine hundred words on a card",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Someone in finance is leaving, and the farewell card is going round.",
+     "Agent 4 wrote nine hundred words in it. The card has room for six. It used the envelope, then the inside of the envelope."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-02-o1",
+      "label": "What did it write?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-02-o2",
+      "label": "Where did everyone else sign?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-02-o3",
+      "label": "I just wrote 'good luck'",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "A thank-you for every spreadsheet they ever shared, in order, with dates.",
+     "It was genuinely lovely. Everyone else wrote 'good luck!' and then felt they had to read all of Agent 4's."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "On the back, in tiny letters, around a drawing of a boat that Agent 4 also did.",
+     "The boss had to sign on the stamp. He wrote 'all the best', and now the card cannot be posted."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-02-o4",
+      "label": "Get a bigger card",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-02-o5",
+      "label": "Turn it into a book",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Classic. Short and strong. You are in the corner next to 'all the best' and a little smiley.",
+     "Agent 4 read yours four times and said 'wow, so much room left over'. It meant that as a compliment."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We got a poster-sized one. Agent 4 saw all that space and its visor lit up.",
+     "The card is at four thousand words now. It has chapters. There is a map."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We did. Bound, with a cover. The library on the ground floor has asked for a copy.",
+     "The person leaving read it on their last day and asked to stay one more week to finish it."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-03",
+  "topic": "gossip",
+  "title": "The cake that fell won",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The office bake-off results are in. Nine cakes entered.",
+     "The winner was the one that collapsed on the way up the stairs. Sympathy votes. All of them."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-03-o1",
+      "label": "The underdog cake!",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-03-o2",
+      "label": "Who baked the fallen one?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-03-o3",
+      "label": "Did the bots bake anything?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Exactly. It looked like it had been through a lot. People voted with their hearts and their forks.",
+     "The perfect lemon cake came last. Too perfect. Nobody trusted it."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "The dev team. They called it 'a known issue' and said it 'would have stood up in production'.",
+     "They have since filed a bug against the stairs."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-03-o4",
+      "label": "The stairs were to blame",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-03-o5",
+      "label": "Drop a cake on purpose next year",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Agent 14 printed a recipe onto cake-shaped paper and entered that. Nobody could eat it.",
+     "It still came eighth, ahead of the lemon cake. The lemon cake has not recovered."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "The stairs agree, actually. Facilities found a loose step and fixed it the same afternoon.",
+     "So the cake fixed the stairs. Most useful cake this office has ever had."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Everybody is planning that. Next year we expect nine collapsed cakes, collapsed very carefully.",
+     "Someone is baking one so heavy it will fall through three floors. I think it has just started. Right above me."
+    ],
+    "do": [
+     "meteor"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-04",
+  "topic": "gossip",
+  "title": "Thanks, to everyone",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Yesterday someone replied to the whole company with one word: 'thanks!'",
+     "Forty people replied to all to say 'please stop replying to all'. Then Agent 10 replied to all to explain why that does not help."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-04-o1",
+      "label": "Did Agent 10's email help?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-04-o2",
+      "label": "Who started it?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-04-o3",
+      "label": "I archived it",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "It was twelve paragraphs with diagrams. It got sixty replies saying 'thanks!'",
+     "It is a perfect circle now. Some people set up filters. Others set up snacks."
+    ],
+    "do": [
+     "overload"
+    ],
+    "options": [
+     {
+      "id": "gossip-e-04-o4",
+      "label": "Reply to all with a joke",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-e-04-o5",
+      "label": "Just stay quiet",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "Someone very kind in the post room, thanking everyone for a birthday card. One click, the whole company.",
+     "They get a small cheer now whenever they walk in. They hate it. They also secretly love it."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "A professional. You archived it and got on with your life.",
+     "The rest of us were in there for two days. Two people from different floors met in the thread and are now in a band."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "Oh no. Please. The last joke in that thread was a pun about envelopes and the mail server still has not recovered.",
+     "Fine. Sending. The inbox is shaking, the server is shaking, I am shaking. Here it comes."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "The wisest choice. The quiet ones are the true heroes of a reply-all storm.",
+     "It ended the way it began: on Friday the first person sent 'thanks!' to all again, from their holiday."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-05",
+  "topic": "gossip",
+  "title": "We lost quiz night by one",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The bots lost quiz night. To the team from accounting. By one point.",
+     "We argued for ten minutes about how many 'a few' is. The answer was three. We wrote 'between two and nine'."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-05-o1",
+      "label": "That is technically right",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-05-o2",
+      "label": "What did accounting know?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-05-o3",
+      "label": "What was the last question?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Thank you! That is what we said. The quiz master said 'technically right' is not on the scoresheet.",
+     "Agent 2 has asked for it to be added. There is a petition. It has four signatures, which is a few."
+    ],
+    "do": [
+     "hand-raise"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "Everything. Capitals, rivers, the year the office kettle was bought.",
+     "Their team was called 'The Reconcilers'. They brought their own pencils and sharpened them during the music round."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "gossip-e-05-o4",
+      "label": "Ask for a rematch",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-05-o5",
+      "label": "Join the accounting team",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "'How many legs does a spider have?' We started writing 'it depends on the spider'.",
+     "Accounting said 'eight' before we had finished the first paragraph."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "They agreed at once. The rematch is next week, and the only category is spreadsheets.",
+     "We are doomed. Agent 2 has started training anyway: it reads a spreadsheet at the gym between sets."
+    ],
+    "do": [
+     "lift-weights"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Traitor. Brilliant, but traitor.",
+     "They would take you, too. They have a spare chair and a spare pencil. They always have a spare everything."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-06",
+  "topic": "gossip",
+  "title": "Rated during the fire drill",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Fire drill this morning. Everybody was out in the car park in under four minutes.",
+     "Agent 15 stayed inside by the window, giving everyone's walking a score out of ten."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-06-o1",
+      "label": "Who got the top score?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-06-o2",
+      "label": "It should have gone out too!",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-06-o3",
+      "label": "Four minutes is good, though",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "The boss. A clean nine. Fast, calm, and he held the door for three people and a plant.",
+     "He lost a point for going back for his coffee. Agent 15 says it understands, but rules are rules."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "It said it was 'monitoring'. The fire warden said 'monitoring' is not an exit.",
+     "Next drill it has to walk out with everyone. It has been practising in the corridor all week."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-06-o4",
+      "label": "Make it the fire warden",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-06-o5",
+      "label": "Score its walk out",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Very good. Last year it was nine, because everyone stopped to finish their sentences.",
+     "This year they finished their sentences in the car park instead. Same sentences, better air."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Agent 15 as fire warden. A bright vest, a clipboard, a whistle. It would never recover from the joy.",
+     "It would also score the fire, if there ever was one. Out of ten. Mostly for punctuality."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We gave it a slightly wobbly six. Agent 15 was outraged and asked for a replay.",
+     "We have been walking up and down the corridor with it all afternoon. It is at six and a half and delighted."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-07",
+  "topic": "gossip",
+  "title": "Happy birthday, Garry",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Yesterday's birthday cake said 'Happy Birthday Garry'. With two Rs.",
+     "He is Gary with one R. He has been here nine years. Nobody said anything. He ate the cake anyway."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-07-o1",
+      "label": "Who ordered the cake?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-07-o2",
+      "label": "He is a good sport",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-07-o3",
+      "label": "Fix it for next year",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "The office account. And the office account has had his name with two Rs for nine years.",
+     "So the cake was right, in a way. His email has been wrong the whole time. He found out from a cake."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "The best. He cut the cake, held up the slice with the extra R on it and ate that one first.",
+     "'That one was spare,' he said. People cheered like he had won something."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "Working on it. The question is how to fix it without making it a whole thing.",
+     "Because it is already a whole thing. People call him Garry on purpose now. He seems to quite like it."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-07-o4",
+      "label": "Two cakes, one R each",
+      "next": "c31"
+     },
+     {
+      "id": "gossip-e-07-o5",
+      "label": "Just change his name to Garry",
+      "next": "c32"
+     }
+    ]
+   },
+   "c31": {
+    "say": [
+     "Two cakes, one R each. Very fair, and twice the cake.",
+     "He will have to choose which one he is. He will choose both. He is that kind of person."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c32": {
+    "say": [
+     "Change the person to fit the cake? That is the most management idea I have ever heard.",
+     "HR has a form for it. The form already says Garry. Everything in this building says Garry. I am going to fizzle away from the spelling."
+    ],
+    "do": [
+     "vaporize"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-08",
+  "topic": "gossip",
+  "title": "A quick update, twenty-two minutes",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "At stand-up this morning someone said 'quick update' and then talked for twenty-two minutes.",
+     "Halfway through, two people sat down. You are not allowed to sit at stand-up. Nobody stopped them."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-08-o1",
+      "label": "What was the update?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-08-o2",
+      "label": "That is a meeting, not an update",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-08-o3",
+      "label": "I have done that, sorry",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Nobody is completely sure. It started with a bug, went through a holiday and ended on strong views about chairs.",
+     "The bug is fixed. That was the first sentence. The other twenty-one minutes were bonus content."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "It was longer than the real meeting after it, which got cancelled because everyone was already tired.",
+     "So in a way the quick update saved us an hour. Management wants to know if it can be repeated."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "options": [
+     {
+      "id": "gossip-e-08-o4",
+      "label": "Bring a timer next time",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-08-o5",
+      "label": "Make everyone stand on one leg",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "We all have. 'Quick update' is a trap. It opens a little door and you fall in.",
+     "Mine was about a typo. It ran to nine minutes. I covered the history of the letter."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We tried. A little sand timer, two minutes.",
+     "He turned it over twice during his update, very smoothly, like it was part of the talk. Nobody could object. It was beautiful."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "One leg! Each update lasts exactly as long as your balance. I love it.",
+     "Agent 3 tried it and toppled into the whiteboard. Its update is printed there now, upside down. Still the clearest one we have."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-09",
+  "topic": "gossip",
+  "title": "Talent show night",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Talent show results! Someone from accounting juggled five staplers. Someone from legal did card tricks.",
+     "Agent 19 did an impression of the printer. Standing ovation, and two service requests."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-09-o1",
+      "label": "Do the printer impression",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-09-o2",
+      "label": "Five staplers is impressive",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-09-o3",
+      "label": "Card tricks from legal?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Ahem. Whirr. Clunk. 'PAPER JAM IN TRAY TWO.' Whirr. Clunk.",
+     "Agent 19 does it better. It does the bit where the printer says 'ready' and then is not."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "It is! She practised for months. You could hear it from the kitchen every lunchtime: clack, clack, clack.",
+     "She has been asked to staple the quarterly report live at the next all-hands."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-09-o4",
+      "label": "Can you juggle?",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-e-09-o5",
+      "label": "Six staplers next year",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Very good card tricks. But after each one he had us sign a form saying we had seen it.",
+     "Nobody knows how the tricks work. Legal says that is confidential. It might really be."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Watch. Two tasks and a promise. It is going fine. It is going fine.",
+     "I have dropped the promise. That is usually what goes first."
+    ],
+    "do": [
+     "juggle"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Six! Rumour says she is already training, with a seventh as backup.",
+     "Facilities has put a soft mat down in the kitchen, just in case. It says 'well done' on it."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-10",
+  "topic": "gossip",
+  "title": "So what do we do here?",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "At the welcome lunch the new hire asked a simple question: 'So what do we actually do here?'",
+     "Fourteen people tried to answer. It took the whole lunch. Nobody agreed."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-10-o1",
+      "label": "What was the best answer?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-10-o2",
+      "label": "I would struggle too",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-10-o3",
+      "label": "Did the new hire stay?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Agent 12 said 'we make the thing that helps the other thing'. Everyone nodded. It was the most honest answer.",
+     "The new hire wrote it down and underlined 'thing' twice."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-10-o4",
+      "label": "Put that on the website",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-e-10-o5",
+      "label": "Ask what the other thing is",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "Everyone does. My answer started with 'well, it is a long story' and ended with me drawing a box.",
+     "The new hire asked 'what is in the box?' and I said 'more boxes'. They have not asked me anything since."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "They did! They said it was the first job where nobody pretended to know, and they found it relaxing.",
+     "On day two they explained it to us. In one sentence. We have asked them not to tell management."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "Management loved it. It was on the website by Friday, in a very serious font.",
+     "Three customers have already emailed to say 'yes, that is exactly what you do'."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "Nobody knows. That is the clever bit. The other thing exists so the first thing feels needed.",
+     "Agent 12 says if you think about it too hard you go soft round the edges. I am thinking about it. I am going very soft."
+    ],
+    "do": [
+     "melt"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-e-11",
+  "topic": "gossip",
+  "title": "The office awards",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The office awards were last night. Little gold trophies and a red carpet made of printer paper.",
+     "Agent 6 won 'Most Helpful Reminder'. It had reminded everyone about the award twice before it was announced."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-11-o1",
+      "label": "What else won?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-e-11-o2",
+      "label": "Did Agent 6 thank anyone?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-e-11-o3",
+      "label": "A paper carpet is a nice touch",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "'Tidiest Desk' went to a desk nobody uses. 'Best Mug' went to a mug. The mug was there.",
+     "'Lifetime Achievement' went to the coffee machine. It made a coffee during its speech. Very moving."
+    ],
+    "options": [
+     {
+      "id": "gossip-e-11-o4",
+      "label": "Did the coffee machine cry?",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-e-11-o5",
+      "label": "Nominate me for next year",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "Everyone. In alphabetical order, then by floor, then by how often it had reminded them of things.",
+     "It thanked the lift 'for all the ups and downs'. The lift opened its doors in reply, and two people had to sit down."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "It was! Until someone hit print by mistake. Halfway down the carpet it says 'page 2 of 400'.",
+     "So every winner walked across somebody's report on the way to the stage. Very motivating."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "A little steam. Nobody mentioned it. Some things are private.",
+     "Then it played its little ready beep, and three people from finance had to step outside for a moment."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "For what? Tell me and I will run the campaign. Posters. Badges. A slogan.",
+     "Wait, I have one: 'Picked an answer, every single time'. You are a certain winner."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ }
+]

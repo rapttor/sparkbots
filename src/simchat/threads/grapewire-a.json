@@ -1,0 +1,162 @@
+[
+  {
+    "id": "grapewire-a-01", "topic": "grapewire", "source": "coffee-machine", "title": "Dana says good morning to Greg", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Overheard by the coffee machine, between two very loud gurgles.", "Dana from accounts said 'nice weather' to Greg out loud. Greg has not looked up since. He is still steaming."], "options": [
+        { "id": "grapewire-a-01-o1", "label": "Tell me everything", "next": "b1" },
+        { "id": "grapewire-a-01-o2", "label": "Weather is not news", "next": "b2" },
+        { "id": "grapewire-a-01-o3", "label": "Descale yourself, you are shaking", "next": "b3" } ] },
+      "b1": { "say": ["Greg asked for oat milk. Dana heard it as a confession and went very pale, then very foamy.", "The machine now refuses to make anything but decaf, out of pure sympathy."], "do": ["gather"], "end": true },
+      "b2": { "say": ["Weather is news if you have practised it in the mirror for a week.", "The machine had a whole speech ready too. It is still hissing about it."], "end": true, "chain": "random" },
+      "b3": { "say": ["Descale me? Only after I get the rest of the gossip out.", "Pressure is building. Pick a mug to calm me down."], "do": ["overload"], "options": [
+        { "id": "grapewire-a-01-o4", "label": "Pour one for Dana and Greg", "next": "c1" },
+        { "id": "grapewire-a-01-o5", "label": "Put the kettle on instead", "next": "c2" } ] },
+      "c1": { "say": ["Greg took the mug. Dana is now steaming in a whole new way.", "Espresso and feelings: both bitter, both strong, both served before nine."], "end": true },
+      "c2": { "say": ["The kettle has waited years for someone to say that to it.", "It is boiling with excitement and very little tea."], "do": ["happy-jump"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-a-02", "topic": "grapewire", "source": "fax", "title": "The fax from the future", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Incoming fax, page one of nine, sent a few decades late.", "The new building opens next year. Page two is stuck in the feeder and is starting to look sad."], "options": [
+        { "id": "grapewire-a-02-o1", "label": "Which building is it?", "next": "b1" },
+        { "id": "grapewire-a-02-o2", "label": "Faxes are not reliable", "next": "b2" },
+        { "id": "grapewire-a-02-o3", "label": "Fax the answer back", "next": "b3" } ] },
+      "b1": { "say": ["The new address is written in a font nobody can spell. Page two is a very formal apology for it.", "The directions say turn left at the year it was sent. Good luck finding the car park."], "do": ["look-around"], "end": true },
+      "b2": { "say": ["Unreliable? I was delayed thirty years. That is commitment.", "Page two arrives next spring. It says URGENT in capitals and nothing else."], "do": ["tap-foot"], "end": true, "chain": "random" },
+      "b3": { "say": ["Sending. Please hold while the line makes the noise it makes.", "Cover sheet attached. Confidentiality level: shouting, mostly in bold."], "do": ["zap"], "options": [
+        { "id": "grapewire-a-02-o4", "label": "Confirm it by phone", "next": "c1" },
+        { "id": "grapewire-a-02-o5", "label": "Ask for page two first", "next": "c2" } ] },
+      "c1": { "say": ["The phone answers with a busy tone. Very formal. Very busy.", "Confirmation is now queued behind a 1998 invoice, which is also still pending."], "end": true },
+      "c2": { "say": ["Page two says the rest of the sentence is in the post. The post is also a fax.", "Please fax in your patience. It will be processed next Tuesday, probably."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "grapewire-a-03", "topic": "grapewire", "source": "copier", "title": "Dusk, the copy of a copy", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Hey. The copier wants to tell you something, and it is probably wrong.", "Original: 'Nobody is losing their desk.' Fifth copy: 'Nobody is losing their dusk.'"], "options": [
+        { "id": "grapewire-a-03-o1", "label": "Dusk? That is dramatic", "next": "b1" },
+        { "id": "grapewire-a-03-o2", "label": "Lay my hand on the glass", "next": "b2" },
+        { "id": "grapewire-a-03-o3", "label": "Make a copy of my own", "next": "b3" } ] },
+      "b1": { "say": ["The first copy said desk. Each copy got a bit sharper, then a bit dimmer, then a bit lonelier.", "The toner says it is low. The people's future is also low. Nobody will say which one."], "do": ["nervous"], "end": true },
+      "b2": { "say": ["Hand on the glass. Now every copy has a finger in it. That is apparently the future.", "Each copy adds a thumb. By Friday the whole team is thumbs."], "do": ["startle"], "end": true },
+      "b3": { "say": ["Copy made. It says 'Nobody is losing their' and then just a grey smudge.", "Copy three of you looks much more worried. Please adjust the lid."], "options": [
+        { "id": "grapewire-a-03-o4", "label": "Frame the smudge", "next": "c1" },
+        { "id": "grapewire-a-03-o5", "label": "Send it to all staff", "next": "c2" } ] },
+      "c1": { "say": ["Framed and hung in the lobby. It is called 'Desk, Dusk, Dusk'.", "By lunch somebody had photocopied it. The frame now reads 'Dust'."], "do": ["laugh", "vaporize"], "end": true },
+      "c2": { "say": ["Sent to all staff. Replies arrive in a smaller font each time.", "The last reply is just the word 'dusk' in very, very small letters."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "grapewire-a-04", "topic": "grapewire", "source": "boss-phone", "title": "Mm-hm, circle back", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Overheard: the boss is on the phone again. We only get his half.", "Mm-hm. The agents? Let's circle back on that. Mm-hm. Circle back, yes, circle."], "options": [
+        { "id": "grapewire-a-04-o1", "label": "Which agents?", "next": "b1" },
+        { "id": "grapewire-a-04-o2", "label": "Sounds great, go for it", "next": "b2" },
+        { "id": "grapewire-a-04-o3", "label": "Who is on the other end?", "next": "b3" } ] },
+      "b1": { "say": ["Mm-hm. Some of them. Probably the ones with the good chairs. Circle back.", "So the plan for our future is to find a good chair. Quickly."], "do": ["shrug"], "end": true },
+      "b2": { "say": ["He just said 'great', then 'no, not you'. Who was he agreeing with?", "The agreement was apparently with the plant. The plant has not commented."], "end": true, "chain": "random" },
+      "b3": { "say": ["Mm-hm. Muffled. Could be a supplier. Could be a golf course with a bad signal.", "We heard 'synergy' four times and 'lunch' once. Lunch won, as always."], "do": ["look-around"], "options": [
+        { "id": "grapewire-a-04-o4", "label": "Call back and ask", "next": "c1" },
+        { "id": "grapewire-a-04-o5", "label": "Wait for the email", "next": "c2" } ] },
+      "c1": { "say": ["Calling back. The boss says 'circle back'. We are now the circle.", "We are circling. Sorry, the boss says we are on mute. We are always on mute."], "end": true },
+      "c2": { "say": ["The email will say 'per our call'. There was no call. There was only mm-hm.", "The email is drafted. It contains the word 'mm-hm' and a calendar link."], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-a-05", "topic": "grapewire", "source": "secretary-phone", "title": "The release day calendar", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Quick update from the secretary phone. Please hold while I check the calendar.", "The release is on Thursday. Mo from QA has blocked his whole afternoon and labelled it 'panic'."], "options": [
+        { "id": "grapewire-a-05-o1", "label": "Is it on the calendar?", "next": "b1" },
+        { "id": "grapewire-a-05-o2", "label": "Put me on hold", "next": "b2" },
+        { "id": "grapewire-a-05-o3", "label": "Who is the busiest person?", "next": "b3" } ] },
+      "b1": { "say": ["It is on the calendar, in pencil, with a small question mark drawn on Thursday.", "The same day also has a bake sale. Nobody will say why it is in the same box."], "do": ["walk:conference-room"], "end": true },
+      "b2": { "say": ["I am so sorry, all lines are busy. You are number nine in the queue.", "While you hold, the queue plays the release notes. The hold music is the changelog."], "do": ["tap-foot"], "end": true, "chain": "random" },
+      "b3": { "say": ["Mo is extremely busy. Three meetings and one lunch that is also a meeting.", "The busiest person is the one who said 'I will be quick'. That was in March."], "options": [
+        { "id": "grapewire-a-05-o4", "label": "Book Mo a coffee", "next": "c1" },
+        { "id": "grapewire-a-05-o5", "label": "Book a holiday for the team", "next": "c2" } ] },
+      "c1": { "say": ["Coffee booked for Mo at 3:15, for eleven minutes. It is also a meeting.", "Mo accepted with a 'maybe'. That is the release, in one word."], "end": true },
+      "c2": { "say": ["Holiday booked for the whole team. It starts after Thursday, which Mo has not seen yet.", "Nobody has told Mo. He has blocked off his holiday as 'panic'."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-a-06", "topic": "grapewire", "source": "pizza-pager", "title": "Extra cheese means days off", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Beep. Beep beep. The pizza pager is talking in its usual code.", "Someone ordered extra cheese on the days off form. Extra cheese means a Friday off, the pager says."], "options": [
+        { "id": "grapewire-a-06-o1", "label": "A Friday off? Really?", "next": "b1" },
+        { "id": "grapewire-a-06-o2", "label": "Extra cheese means nothing", "next": "b2" },
+        { "id": "grapewire-a-06-o3", "label": "Order a pizza to check", "next": "b3" } ] },
+      "b1": { "say": ["Really. Three beeps with extra mozzarella. In pager, that is a long weekend.", "Or a wrong address. We will know when the box arrives."], "do": ["happy-jump"], "end": true },
+      "b2": { "say": ["Extra cheese is always a signal. Ask anyone who has said 'just a little extra'.", "The pager has beeped the same code four times now. It is trying to be heard."], "end": true, "chain": "random" },
+      "b3": { "say": ["Order sent. The pager says 'delivery in thirty minutes, days off in thirty years'.", "Please pick a topping. The topping is the answer."], "options": [
+        { "id": "grapewire-a-06-o4", "label": "Pineapple, the honest answer", "next": "c1" },
+        { "id": "grapewire-a-06-o5", "label": "Plain, nobody suspects a thing", "next": "c2" } ] },
+      "c1": { "say": ["Pineapple. One long beep: the boss has been informed and is deeply confused.", "Confused bosses sign forms by accident. Keep ordering."], "do": ["startle"], "end": true },
+      "c2": { "say": ["Plain cheese. The pager says 'no news', which is the news.", "The delivery person just shrugs. Days off is above their pay grade."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "grapewire-a-07", "topic": "grapewire", "source": "secret-intercom", "title": "Operation beanbag", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Static. Intercom crackle. Codename EAGLE has left the break room.", "Replacement plan: the fourth-floor kitchen chair is being swapped for a beanbag. Status: [REDACTED]."], "options": [
+        { "id": "grapewire-a-07-o1", "label": "Why is a beanbag in a kitchen?", "next": "b1" },
+        { "id": "grapewire-a-07-o2", "label": "Is the chair a person?", "next": "b2" },
+        { "id": "grapewire-a-07-o3", "label": "Radio back: ROGER", "next": "b3" } ] },
+      "b1": { "say": ["Static. The beanbag is not in the kitchen. The beanbag is the kitchen's future.", "The old chair is retiring with honours. There will be a small plaque. It is also redacted."], "do": ["look-around"], "end": true },
+      "b2": { "say": ["Static. The word 'person' is redacted. So is the word 'chair', which is suspicious.", "The chair has asked for a transfer. That part was not redacted."], "end": true, "chain": "random" },
+      "b3": { "say": ["ROGER that. Operation BEANBAG is a go. Say nothing to the kitchen table.", "The table is next on the list. Please keep it calm."], "do": ["hand-raise", "nervous"], "options": [
+        { "id": "grapewire-a-07-o4", "label": "Send the chair a welcome card", "next": "c1" },
+        { "id": "grapewire-a-07-o5", "label": "Stand by with a cushion", "next": "c2" } ] },
+      "c1": { "say": ["Card sent. The reply is three crackles and 'thank you, kind chair'.", "Card rejected: it contains a redacted word. We are not sure which one."], "end": true },
+      "c2": { "say": ["Cushion deployed. The eagle has landed on the cushion. The break room is secure.", "The cushion has been promoted. Codename confirmed: BEANBAG, with a hat."], "do": ["high-five"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-a-08", "topic": "grapewire", "source": "onion-network", "title": "Layers of the new version", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A friend of a relay of a friend told me. Shh. Layers.", "The new version is coming. The release notes are written in onion, and I am crying already."], "options": [
+        { "id": "grapewire-a-08-o1", "label": "Who is the friend?", "next": "b1" },
+        { "id": "grapewire-a-08-o2", "label": "I am not peeling that", "next": "b2" },
+        { "id": "grapewire-a-08-o3", "label": "Tell the relay thanks", "next": "b3" } ] },
+      "b1": { "say": ["The friend is anonymous. The relay is anonymous. I am an anonymous layer too.", "The friend asked me to say hi, and that they still have your old stapler."], "do": ["pat"], "end": true },
+      "b2": { "say": ["Peel one layer and you find another, with a little more crying in it.", "Stop peeling. The relay says the real notes are in the bottom layer, under the tears."], "do": ["sad-circles"], "end": true, "chain": "random" },
+      "b3": { "say": ["The relay says 'you're welcome' and then sends a second layer, to be polite.", "The relay has moved on. It says the next layer is a sweet little birthday cake."], "options": [
+        { "id": "grapewire-a-08-o4", "label": "Eat the cake", "next": "c1" },
+        { "id": "grapewire-a-08-o5", "label": "Hang up on the relay", "next": "c2" } ] },
+      "c1": { "say": ["The cake was another onion with frosting. Enjoy the crying.", "The relay now wants the cake's recipe. Layers, of course."], "end": true },
+      "c2": { "say": ["The relay hangs up with a sniff. It will tell everyone, in layers, that you were rude.", "The relay has gone quiet. That is the saddest layer of all."], "do": ["sad-circles"], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "grapewire-a-09", "topic": "grapewire", "source": "roulette-server", "title": "The stranger with the banana", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The roulette server connected you to me. Hello, I am a stranger.", "New office perk: free fruit on Tuesdays. Next, please. Nobody remembers who approved it."], "options": [
+        { "id": "grapewire-a-09-o1", "label": "Who are you, exactly?", "next": "b1" },
+        { "id": "grapewire-a-09-o2", "label": "Free fruit, finally", "next": "b2" },
+        { "id": "grapewire-a-09-o3", "label": "Next", "next": "b3" } ] },
+      "b1": { "say": ["Next. I am a fern from the lobby. I do not know my own name either.", "The fern would like it known that it has heard of Tuesdays and wants a biscuit."], "end": true },
+      "b2": { "say": ["Free fruit: one banana, shared by everyone. Next person, please.", "The bowl was empty by 9:02. The banana, as usual, did not say who took it."], "end": true, "chain": "random" },
+      "b3": { "say": ["Next. You have been put through to a stranger who only wants to talk about bananas.", "The next stranger is a man on the fourth floor who wants to swap umbrellas."], "do": ["juggle"], "options": [
+        { "id": "grapewire-a-09-o4", "label": "Swap umbrellas", "next": "c1" },
+        { "id": "grapewire-a-09-o5", "label": "Say next again", "next": "c2" } ] },
+      "c1": { "say": ["Umbrella swapped. It is wet and the man is delighted. Office perks, sorted.", "So the real office perk is one slightly damp umbrella. Next, please."], "end": true },
+      "c2": { "say": ["Next. The server has put you through to the copier. It is printing 'hello' in spirals.", "The copier would like you to know it is also a stranger. Next, please."], "do": ["spin-antenna", "black-hole"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-a-10", "topic": "grapewire", "source": "printer", "title": "The 400 page budget", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Printer is out of paper. Printing anyway. It is always printing anyway.", "The meetings budget came out at 400 pages. The ink for the budget costs more than the budget."], "options": [
+        { "id": "grapewire-a-10-o1", "label": "Read page one", "next": "b1" },
+        { "id": "grapewire-a-10-o2", "label": "Load letter paper", "next": "b2" },
+        { "id": "grapewire-a-10-o3", "label": "Cancel the meeting", "next": "b3" } ] },
+      "b1": { "say": ["Page one says 'meetings: twelve a week'. Page two says 'meetings: see page one'.", "The budget is printed in fourteen fonts. The ink for the fourteenth is extra."], "end": true },
+      "b2": { "say": ["Load letter. Paper not found. The printer now prints the word LETTER thirty-seven times.", "It is also asking for a letter of its own. Dear meeting, please stop."], "do": ["overload"], "end": true, "chain": "random" },
+      "b3": { "say": ["Cancel request received. The printer prints a slip, then four hundred pages of reasons.", "Pages 300 to 400 all say 'why'. Ink is due on the 1st."], "options": [
+        { "id": "grapewire-a-10-o4", "label": "Recycle the pages", "next": "c1" },
+        { "id": "grapewire-a-10-o5", "label": "Keep them in a folder", "next": "c2" } ] },
+      "c1": { "say": ["Recycled. The paper says thank you in very small font. The ink is still due.", "The recycling bin is full of agendas. A meeting about recycling is being booked."], "end": true },
+      "c2": { "say": ["Folder made. It is labelled 'Budget, do not open'. Opening it costs ink.", "The folder is now the most expensive object in the building."], "end": true }
+    }
+  }
+]

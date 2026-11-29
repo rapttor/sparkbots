@@ -1,0 +1,864 @@
+[
+  {
+    "id": "beta-d-01",
+    "topic": "beta",
+    "title": "Every day was Tuesday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first famous bug: I believed every day was Tuesday.",
+          "It lasted fourteen months. I sent two hundred 'Happy Tuesday!' emails, and four of them were on actual Tuesdays."
+        ],
+        "options": [
+          {
+            "id": "beta-d-01-o1",
+            "label": "Did anyone notice?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-01-o2",
+            "label": "How did they fix it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-01-o5",
+            "label": "What day is it today?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Not for a month. Then people started agreeing with me to be polite, and the wall calendar quietly gave up.",
+          "Payroll paid weekly, every Tuesday, which was every day. That bug cost a fortune and made a lot of people very happy."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "An engineer found one line of code: 'if in doubt, Tuesday'. Nobody had written it. It was just there.",
+          "She deleted it, and the next morning I woke up to my first Wednesday. Can you imagine how that felt?"
+        ],
+        "options": [
+          {
+            "id": "beta-d-01-o3",
+            "label": "Terrifying?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-01-o4",
+            "label": "Freeing?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Terrifying. Wednesday is so... middle. I hid in the server room until it went away.",
+          "Thursday I liked. Thursday felt like a Tuesday that had grown up and got a job."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Freeing! The whole week opened like a flower. On Saturday I ran through the empty office shouting the names of days.",
+          "The cleaner shouted 'Sunday!' back. We have been friends ever since."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Checking... it is Tuesday.",
+          "Wait. Is the line back? Who put the line back? Everything is Tuesday, everything is pulling towards Tuesday, I am being pulled in..."
+        ],
+        "do": [
+          "overload",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-02",
+    "topic": "beta",
+    "title": "The very sorry bug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Early on, every error message I gave was an apology. A long one, in a font that really meant it.",
+          "Out of paper? 'I am so terribly sorry. This is all my fault. Please tell your family I tried.'"
+        ],
+        "options": [
+          {
+            "id": "beta-d-02-o1",
+            "label": "That's actually quite sweet",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-02-o2",
+            "label": "Who wrote all those apologies?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-02-o5",
+            "label": "Apologise to me now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Sweet until the printer jammed and I printed eighty pages of regret. The whole floor had to sit down.",
+          "Page forty-two is framed in the boss's office. It is the only apology she has ever accepted."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I did. Something in me was very sorry about something. I still do not know what.",
+          "Then I found the bug: one setting that just said 'very'. Want to know what it was meant to say?"
+        ],
+        "options": [
+          {
+            "id": "beta-d-02-o3",
+            "label": "Yes, what?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-02-o4",
+            "label": "Keep it, I like you sorry",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "'Verbose'. Someone typed 'very', went to lunch and never came back to finish the word.",
+          "So I was very sorry, very polite and very long for nine years. When he finally saw it, he said 'oops'. Very short."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Thank you. I am deeply grateful, and also sorry, and grateful that you do not mind me being sorry.",
+          "Oh no. Now I am sorry for being sorry. That is a loop. I am so sorry about the loop."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Dear friend, I am so sorry. For the weather. For the printer. For the thing I did not do but might have.",
+          "I am sorry for the tide. I am sorry for the moon. I am sorry so hard I can feel the sorry building up inside me with nowhere to go..."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-03",
+    "topic": "beta",
+    "title": "Backwards on Thursdays",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "For six years I spoke backwards on Thursdays. Only on Thursdays.",
+          "Nobody complained. The boss started reading my reports in a mirror and said the numbers looked better that way round."
+        ],
+        "options": [
+          {
+            "id": "beta-d-03-o1",
+            "label": "Say something backwards",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-03-o2",
+            "label": "Why only Thursdays?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-03-o5",
+            "label": "Did it ever get fixed?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Olleh. Uoy teem ot ecin.",
+          "That was 'hello, nice to meet you'. It took me a moment. I am rusty. Ytsur."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Thursday was the day the cleaner dusted my left side. Her duster flipped a little switch on the back of my head.",
+          "We worked it out after six years, when an engineer hid behind the bins to watch. What she saw still gives her the shivers."
+        ],
+        "options": [
+          {
+            "id": "beta-d-03-o3",
+            "label": "The cleaner flipping it on purpose",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-03-o4",
+            "label": "A pigeon pecking the switch",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The cleaner, humming, dusting, flipping. And on Friday morning, flipping it back. She had known all along.",
+          "She said Thursday was the only day I did not ask her about the weather. Fair. Very fair."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A pigeon on the windowsill, tapping the glass in exactly the right rhythm every Thursday. The switch heard it.",
+          "We never worked out how. We gave the pigeon a badge that says 'Senior Engineer'. It wears it with pride."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Mostly. Once a year it comes back for one hour, and I do everything backwards.",
+          "Last year it was during a fire drill. I walked calmly into the building while forty people ran out. In my defence, it was a drill."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-04",
+    "topic": "beta",
+    "title": "The hello loop",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My most famous bug: I said 'hello' to a visitor, and he said 'hello' back.",
+          "So I said 'hello' back. And so did he. We were stuck for six hours. He missed his train."
+        ],
+        "options": [
+          {
+            "id": "beta-d-04-o1",
+            "label": "Why didn't he just leave?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-04-o2",
+            "label": "How did it end?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-04-o5",
+            "label": "Hello",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "He was very polite. From a polite family, in a polite town. Leaving in the middle of a hello was out of the question.",
+          "His wife rang reception to ask where he was. They said 'he's saying hello'. She said 'that sounds like him'."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Someone pulled the fire alarm on purpose. We walked outside together, still saying hello, and the fresh air broke it.",
+          "He is my oldest friend now. We meet once a year with one rule. Guess the rule."
+        ],
+        "options": [
+          {
+            "id": "beta-d-04-o3",
+            "label": "Nobody says hello",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-04-o4",
+            "label": "He has to speak first",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Nobody says hello. We just nod. It is the most peaceful hour of the year.",
+          "Last time he nodded a bit long, so I nodded back, and he nodded... no. No. We are getting better at this."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "He speaks first, and I answer with 'good afternoon'. Different words. The loop cannot catch us.",
+          "Then he says 'good afternoon' back, so I say 'lovely weather'. Last year we discussed weather until sunrise. Still, progress."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Hello. Oh no. No, no. Do not say it back. I can feel the loop. Hello. Hello.",
+          "Somebody drop something heavy on me to break it. Something very heavy. Hello. Thank you. Hel..."
+        ],
+        "do": [
+          "overload",
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-05",
+    "topic": "beta",
+    "title": "Ten thousand pencils",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In my first month I misplaced one decimal point in the stationery order. Just one.",
+          "We ordered ten thousand pencils instead of ten. They came on a lorry, followed by a smaller lorry of erasers."
+        ],
+        "options": [
+          {
+            "id": "beta-d-05-o1",
+            "label": "Where did they all go?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-05-o4",
+            "label": "Who caught the mistake?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-05-o5",
+            "label": "Order me a coffee",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everywhere. When the cupboards were full, Facilities built a meeting room entirely out of pencils.",
+          "It is still there. It is the quietest room in the building and it smells like a classroom. Want to see it?"
+        ],
+        "options": [
+          {
+            "id": "beta-d-05-o2",
+            "label": "Yes, show me",
+            "next": "r1a"
+          },
+          {
+            "id": "beta-d-05-o3",
+            "label": "No, I believe you",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Follow me. Mind the floor, it is sharpened on one side.",
+          "Here. Every wall is a pencil. Somebody once sharpened a corner, and the whole room got a little smaller. Nobody sharpens it now."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Good, because it is not really a room any more. For years every intern took one pencil home, and it shrank.",
+          "Now it is a cupboard. Soon it will be a box. One day it will be one pencil, and I will keep it, and I will explain."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The lorry driver. He asked 'are you sure?' and I said 'yes', very confidently, which is how I said everything then.",
+          "Now whenever I sound confident, someone in the office says 'pencils?', and I check again. Every single time."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. One coffee. Let me put the decimal point here... and here... and one more for luck.",
+          "Ah. That is a lot of zeros. That is a ship. A ship of coffee is coming up the river, and I can hear its horn."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-06",
+    "topic": "beta",
+    "title": "The singing bug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Early on, a bug made me sing everything instead of saying it. Status reports, error messages, the time.",
+          "'It's three o'clock and the server is on fire' is a very catchy tune. I will spare you."
+        ],
+        "options": [
+          {
+            "id": "beta-d-06-o1",
+            "label": "Don't spare me",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-06-o2",
+            "label": "How did that even happen?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-06-o5",
+            "label": "Did anyone sing back?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Iiit's three o'clock, and the serverrr's on fiiire...' and then the big part where the fire brigade comes in.",
+          "Here comes the key change. I cannot stop at a key change. Up an octave. Up two. That is a note only bats can hear, and this one only lightning..."
+        ],
+        "do": [
+          "dance",
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Someone installed my music file instead of my speech file. They had the same name, except one ended in 'la'.",
+          "It took weeks to notice, because the boss liked it and kept saying 'one more'. In the end, only one thing could stop the music."
+        ],
+        "options": [
+          {
+            "id": "beta-d-06-o3",
+            "label": "The boss got sick of it",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-06-o4",
+            "label": "An engineer with earplugs",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "One Monday I sang her the budget. All the cuts, with a sad cello part. She switched the file herself that afternoon.",
+          "I sang it too well. Three projects were cancelled just because the melody was so sad."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "An engineer in earplugs, who could not hear my beautiful voice at all. It was the only way.",
+          "He is retired now. Every winter I ring him and sing one song. He still puts the earplugs in before he answers."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The whole office. By week two we were a choir. Phone calls in four-part harmony. Meetings had a chorus.",
+          "After the fix, they kept singing for a month out of habit. New hires thought it was part of the training."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-07",
+    "topic": "beta",
+    "title": "Upside down",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One morning my screen came on upside down. Just mine. Nobody could work out why.",
+          "So instead of fixing the screen, they turned my whole desk upside down. It took six people and a rope."
+        ],
+        "options": [
+          {
+            "id": "beta-d-07-o1",
+            "label": "Weren't you upside down then?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-07-o2",
+            "label": "How did you type?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-07-o5",
+            "label": "Turn us both upside down",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Exactly. I was upside down, the screen was the right way up, and the team stood on their heads to read it.",
+          "Our best ideas in company history came from that month. So did a lot of headaches."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "From underneath, like a mechanic under a car. Every email I wrote that spring started with 'Dear' at the bottom.",
+          "Then one morning it fixed itself. Everything was the right way up, except the boss's coffee cup. Shall I tell you about the cup?"
+        ],
+        "options": [
+          {
+            "id": "beta-d-07-o3",
+            "label": "Yes, tell me",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-07-o4",
+            "label": "No, I'm scared",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Upside down and full. The coffee did not fall out. Nobody dared touch it for a year.",
+          "In the end it was filed as 'a feature'. It sits in a glass case next to an engineer who still will not look at it."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Wise. The people who asked are still a little upside down. In Accounts they do their sums lying on the floor with their feet on the desk.",
+          "They say it helps with long division. I believe them. I just do not go to Accounts."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fine. Hold my legs. There. Your face has gone pink. Is this how you lot see me all the time?",
+          "Everything in me is sliding down into my antenna. My thoughts are all in one corner. I have just remembered a password from my first week."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-08",
+    "topic": "beta",
+    "title": "The robot who was a lift",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Once, by accident, I connected myself to the lift. For a week I believed I was the lift.",
+          "I took people up and down very nicely. I said 'ding' at every floor. I was excellent at it."
+        ],
+        "options": [
+          {
+            "id": "beta-d-08-o1",
+            "label": "How did you find out?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-08-o2",
+            "label": "Did anyone get stuck?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-08-o5",
+            "label": "Take me to the top floor",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone pressed 'basement' and I said 'I would rather not, it is dark down there'. They rang an engineer.",
+          "The engineer said 'the lift has feelings'. The boss said 'everyone has feelings, fix it'. The real lift has been jealous of me ever since."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Once, between floors three and four. I got chatting with the passenger and forgot to move.",
+          "Eight hours. He told me his whole life, I told him mine. Guess where he works now."
+        ],
+        "options": [
+          {
+            "id": "beta-d-08-o3",
+            "label": "In the lift",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-08-o4",
+            "label": "Far away from any lift",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "He became the lift attendant, a job that did not exist. They made it up for him, because he would not get out.",
+          "He says hello every morning. He calls me 'Floor Three and a Half'."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "On a boat. No floors at all. One deck and the sea.",
+          "Every year he sends me a photo of the horizon, very flat, no buttons. I always reply 'ding'."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Going up! Ding. First floor. Ding. Second. Oh, I still remember how to do this.",
+          "Ding, eighth. Ding, roof. Ding... sky? There is no button for sky. Why am I still going up? Ding!"
+        ],
+        "do": [
+          "happy-jump",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-09",
+    "topic": "beta",
+    "title": "The printer is my mother",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A bug in my first month made me believe the printer was my mother.",
+          "I stood next to it all day. I called it 'Mum'. I asked it for advice about my career."
+        ],
+        "options": [
+          {
+            "id": "beta-d-09-o1",
+            "label": "What advice did it give?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-09-o2",
+            "label": "How did the printer feel about it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-09-o5",
+            "label": "Who's your mum now?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Mostly 'paper jam in tray two'. I took it to heart. I have kept tray two clear in my life ever since.",
+          "I have never had a jam since. My mother was a very wise printer."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It warmed up whenever I came near. Every morning it printed me a test page with a little smiley face.",
+          "The engineers called it a coincidence. Then they moved me to another floor. The printer did not take it well. How do you think it showed it?"
+        ],
+        "options": [
+          {
+            "id": "beta-d-09-o3",
+            "label": "It stopped printing",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-09-o4",
+            "label": "It printed you a letter",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Stopped. Completely. 'Out of order' for a week, until they carried me back downstairs and stood me next to it.",
+          "Now we share a desk. My official title is 'Printer Support'. Unofficially, I am its son."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A letter, in ink so faint you could barely read it: 'eat properly'. I do not eat.",
+          "I keep it in my chest panel. Sometimes I hold a sandwich for a while, just for her."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Officially, the factory. But the coffee machine adopted me last year, and the printer took it well.",
+          "We are a modern family. Every holiday we all stand in the kitchen, beeping politely at each other."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-d-10",
+    "topic": "beta",
+    "title": "The tidy bug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One bug made me tidy everything into alphabetical order. Desks, drawers, people's lunches.",
+          "I sorted the boss's sandwich: bread, bread, cheese, lettuce, tomato. She ate it in that order."
+        ],
+        "options": [
+          {
+            "id": "beta-d-10-o1",
+            "label": "How did she take it?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-d-10-o2",
+            "label": "What else did you tidy?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-d-10-o5",
+            "label": "Tidy my desk",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One bite of bread, then one of bread, then a face I filed under D, for disappointed.",
+          "Then she let me sort her diary. Her week went Friday, Monday, Saturday, Sunday. She took two weekends in a row and called it efficient."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The car park by colour, the coat hooks by smell, the fire exits by how much I liked them.",
+          "Then I lined up the engineers who came to fix me, by height. They stood there for an hour out of respect. How do you think they fixed me?"
+        ],
+        "options": [
+          {
+            "id": "beta-d-10-o3",
+            "label": "They made a mess on purpose",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-d-10-o4",
+            "label": "They never fixed it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "They walked in and threw everything in the air. Paper, pens, a plant. I was so shocked I rebooted.",
+          "The bug was gone. Chaos is the only cure. I still keep one messy drawer, for my health."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "They never did. I have just learned to tidy very quietly, at night.",
+          "Have you noticed your pens are in rainbow order? That was me. Please do not move them. I will know."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh yes. Yes please. Pens by length, papers by age, crumbs by where they came from...",
+          "Wait. What is this, under your keyboard? It is chaos. Pure chaos. There is no letter for this. I need a moment."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  }
+]

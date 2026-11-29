@@ -4,8 +4,9 @@ import type { DeskSlot, Layout } from "./layout";
 import { STATE_COLORS } from "./colors";
 import { nav } from "./nav";
 import { followerIndex, followerList, followTarget, poiExists, pickVisit, releaseVisit, slotPos, conductors, isHeld } from "./roam";
+import { carries, carryLift } from "./carry";
 import { roams, looks, effectiveState, occupiedAt, steerAround, separate, player, type BotMode, type Roam } from "./roam";
-import { fxPose } from "./fx";
+import { fxPose, isFxShaping } from "./fx";
 import { caffeineBand, caffeineJitter } from "./caffeine";
 import { IDLE_CLIPS, STATE_ICON, clipById, statusClip, type Clip } from "./clips";
 
@@ -83,7 +84,9 @@ export function stepRoam(d: DeskSlot, dt: number, mode: BotMode): Roam {
   const id = d.worker.id, nowMs = performance.now();
   if (r.visit && (mode !== "wander" || !poiExists(r.visit.poi.id))) { releaseVisit(id, r.visit.poi, r.visit.slot); r.visit = null; r.clip = null; } // work calls, or the layout changed
   if (r.game && mode !== "wander") r.game = null; // work calls: the game hub notices and calls the table off
+  if (carries.has(id)) { r.moving = true; r.lying = false; r.tx = r.x; r.tz = r.z; return r; } // in the air under a drone
   if (isHeld(id)) { r.moving = false; r.tx = r.x; r.tz = r.z; return r; } // an action menu owns this agent: stand still
+  if (r.down && nowMs < r.down) { r.moving = false; r.tx = r.x; r.tz = r.z; r.lying = !isFxShaping(id); return r; } // playing dead, or being destroyed
   if (r.squash) { // run over by a car (carmageddon, cosmetic): flat for a moment, then back at the desk and running away
     if (nowMs < r.squash) { r.moving = false; r.tx = r.x; r.tz = r.z; return r; }
     r.squash = 0;
@@ -201,7 +204,7 @@ export function poseBot(m: Meshes, i: number, d: DeskSlot, t: number, animate: b
       const [lo, hi] = pick.seconds ?? [3, 5];
       r.clip = { id: pick.id, t0: now, until: now + lo + Math.random() * (hi - lo) };
     }
-    clip = r.clip ? IDLE_CLIPS.find((x) => x.id === r.clip!.id) : undefined;
+    clip = r.clip ? clipById(r.clip.id) : undefined;
   } else if (r.moving && r.clip) r.clip = null;
   let lean = 0, cspin = 0;
   if (clip && animate && !r.lying) {
@@ -235,10 +238,11 @@ export function poseBot(m: Meshes, i: number, d: DeskSlot, t: number, animate: b
   const hurry = opencode && r.moving && (r.mode === "rush" || (r.mode === "follow" && (player.fast || Math.hypot(r.tx - r.x, r.tz - r.z) > 4))); // called to the desk, sent somewhere, or chasing a sprinting/long-click manager
   if (hurry) lean = -0.32;
   const lying = r.lying && !opencode; // TARS sleeps upright; a 1.2-unit slab across the floor would swamp the desk
-  grp.position.set(r.x + jx, (lying ? 0.45 : 0.6 + bob) + hop + (hurry ? 0.04 : 0), r.z + jz);
+  grp.position.set(r.x + jx, (lying ? 0.45 : 0.6 + bob) + hop + (hurry ? 0.04 : 0) + carryLift(d.worker.id), r.z + jz);
   grp.rotation.order = "YXZ";
   grp.rotation.set(lying ? 0 : lean, r.ry + spin, lying ? Math.PI / 2 : sway);
   if (r.squash && r.squash > performance.now()) { grp.position.y = 0.08; grp.scale.set(1.5, 0.1, 1.5); grp.rotation.set(0, r.ry, 0); } else grp.scale.set(1, 1, 1); // run over: flat on the floor
+  if (fp && (fp.w !== 1 || fp.h !== 1)) { grp.scale.set(fp.w, fp.h, fp.w); grp.position.y = grp.position.y * fp.h + (fp.h < 1 ? 0.02 : 0); } // flattened, melted, shrunk or gone for a moment
   grp.updateMatrix();
   if (r.squash && r.squash > performance.now()) r.icon = "💫"; else if (r.flee) r.icon = "😱";
   if (opencode) {

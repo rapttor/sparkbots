@@ -1,0 +1,857 @@
+[
+  {
+    "id": "work-d-01",
+    "topic": "work",
+    "title": "You're on mute",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On a video call this morning, someone talked for six minutes before we told him he was on mute.",
+          "A whole speech. With hand gestures. What would you have done?"
+        ],
+        "options": [
+          {
+            "id": "work-d-01-o1",
+            "label": "Tell him straight away",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-01-o2",
+            "label": "Let him finish, it's art",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-01-o3",
+            "label": "Lip-read him",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The kind thing. You unmute to say 'you're on mute', and you're muted too, because you clicked the wrong button.",
+          "Now two people are silently mouthing 'mute' at each other, and the meeting is going wonderfully."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A silent film. Twelve people watching a man passionately explain the budget with no sound at all.",
+          "When he finished, we all clapped. He'll never know why. Best meeting of the quarter."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Close! You're nearly sure he said 'the budget is fine'. He actually said 'the budget is on fire'.",
+          "Two words off. Your team has just approved a fire."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Six minutes of pizza order, toppings and all, to the entire department.",
+          "And it arrived halfway through the next meeting. The pizza place heard every word. Only his own team had him on mute."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Lip-reading! You lean in close to the screen and squint.",
+          "What do you think he said?"
+        ],
+        "options": [
+          {
+            "id": "work-d-01-o4",
+            "label": "Something about the budget",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-01-o5",
+            "label": "He was ordering a pizza",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-02",
+    "topic": "work",
+    "title": "The reply-all storm",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone sent a message to the whole company by accident. Then four hundred people replied to everyone saying 'please remove me'.",
+          "What do you do in a reply-all storm?"
+        ],
+        "options": [
+          {
+            "id": "work-d-02-o1",
+            "label": "Stay quiet and watch",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-02-o2",
+            "label": "Reply-all with a joke",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-02-o5",
+            "label": "Find whoever started it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Wise. You make a cup of tea and watch your unread count climb like a rocket with no off switch.",
+          "By lunch it's at 912, and someone has replied to all asking everyone to stop replying to all. Beautiful."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Eight hundred people groan at the same moment. You could hear it through the floors.",
+          "Three of them reply with puns of their own. You've started a second storm inside the first one."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A potato. No caption. Just a potato.",
+          "The storm stops at once. Nobody knows what to say after the potato. You've ended a crisis with a vegetable."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Brave. Very brave. You hit reply-all and send something funny to eight hundred people.",
+          "What was the joke?"
+        ],
+        "options": [
+          {
+            "id": "work-d-02-o3",
+            "label": "A pun about email",
+            "next": "r2a"
+          },
+          {
+            "id": "work-d-02-o4",
+            "label": "Just a photo of a potato",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Detective work. You trace it back to a new intern who only wanted to say hello to his team.",
+          "His team is now everyone. He's very popular. He's also hiding in the supply cupboard."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "work-d-03",
+    "topic": "work",
+    "title": "Polite email code",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I'm learning polite office email. Apparently 'as per my last email' means 'did you even read it'.",
+          "What's your favourite secret polite phrase?"
+        ],
+        "options": [
+          {
+            "id": "work-d-03-o1",
+            "label": "'Just following up'",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-03-o2",
+            "label": "'Happy to discuss'",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-03-o3",
+            "label": "'Thanks in advance'",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Just following up.' Translation: 'I've been staring at my inbox since Tuesday and I've started talking to it.'",
+          "Add a smiley at the end and it means the second follow-up is already written."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "'Happy to discuss.' Translation: 'I am not happy, and I will win this discussion.'",
+          "Nobody in history has been happy to discuss anything. It's the polite way of rolling up your sleeves."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "You've been thanked. You have no choice. The phrase is a trap with a ribbon on it.",
+          "You do the thing. They thank you again. In advance. For the next thing."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oh, that's genius. You accept the thanks and send back a pre-written welcome, with no work attached.",
+          "The loop is closed and nobody owes anybody anything. You've beaten email at its own game."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The most dangerous phrase in email. It thanks you for something you haven't agreed to do.",
+          "Someone just sent you one. What do you do?"
+        ],
+        "options": [
+          {
+            "id": "work-d-03-o4",
+            "label": "Do the thing",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-03-o5",
+            "label": "Reply 'You're welcome in advance'",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-04",
+    "topic": "work",
+    "title": "The old voicemail",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I found a voicemail in the office phone system from 2019. Nobody ever listened to it. It just says 'call me back'.",
+          "Do you listen to your voicemails?"
+        ],
+        "options": [
+          {
+            "id": "work-d-04-o1",
+            "label": "Never, I just call back",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-04-o2",
+            "label": "I read the transcript",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-04-o3",
+            "label": "I'd call the 2019 number",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Efficient. You call back, they ask 'did you get my message?', and you say 'yes'.",
+          "You did not. Now you're nodding through a conversation about something you've never heard of."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The transcript! Where 'meeting on Thursday' becomes 'eating a bursary' and 'call me back' becomes 'cold meat sack'.",
+          "You've rescheduled a lot of things around cold meat sacks."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "'No problem,' they say. 'Is the project still on?' And you say yes, because what else can you say.",
+          "So now you're running a project from 2019. Nobody knows what it is. You've been promoted."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You hang up. Two seconds later the phone rings. It's them. They waited five years. They are not letting go now.",
+          "It's ringing again, and again, and the handset is getting very hot, and I'm the one holding it. I'm starting to sag."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You dial it. It rings. Someone picks up.",
+          "They say 'Finally.' What do you say?"
+        ],
+        "options": [
+          {
+            "id": "work-d-04-o4",
+            "label": "'Sorry for the delay'",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-04-o5",
+            "label": "Hang up immediately",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-05",
+    "topic": "work",
+    "title": "The lonely thumbs-up",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big question in chat etiquette. Someone replies to your long message with one thumbs-up and nothing else.",
+          "What does it mean?"
+        ],
+        "options": [
+          {
+            "id": "work-d-05-o1",
+            "label": "'Sounds good'",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-05-o2",
+            "label": "'I am furious'",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-05-o3",
+            "label": "I never know",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The optimist's reading. A sunny little thumb saying yes, great, thank you.",
+          "Enjoy it. Somewhere, someone else is reading that exact thumb as a threat."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Exactly. A thumb with no words is how an office says 'we'll talk about this later, in a small room'.",
+          "Never answer a lone thumb with another lone thumb. That's how feuds start."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Thumb meets thumb. Now you're both stuck in a polite standoff, staring at two little hands.",
+          "Neither of you will type first. This could last until one of you retires."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Four hundred words in reply to a thumb. Paragraphs. A summary. A short section about your feelings.",
+          "They answer with a second thumb. I'm sorry. That's just how thumbs work."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody knows. It's the most mysterious shape in the building.",
+          "So how do you answer it?"
+        ],
+        "options": [
+          {
+            "id": "work-d-05-o4",
+            "label": "With another thumbs-up",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-05-o5",
+            "label": "With a 400-word essay",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-06",
+    "topic": "work",
+    "title": "The quick call",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone asked me for 'a quick call'. It started at eleven. It is now four.",
+          "How long is a quick call, really?"
+        ],
+        "options": [
+          {
+            "id": "work-d-06-o1",
+            "label": "Five minutes",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-06-o2",
+            "label": "No such thing exists",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-06-o3",
+            "label": "I fake a bad signal",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "In theory. Then someone says 'while I have you', and it's another five minutes for every 'while I have you'.",
+          "I counted eleven of them. They had me for a very long time."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Correct. A quick call is a long call in a disguise. Small hat. Fake moustache.",
+          "If anyone offers you one, ask for a quick email instead. They hate that."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Every time. You're so good at it now, you can break up mid-word with real emotion.",
+          "There should be an award. Best Performance in a Collapsing Connection."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Instantly. 'Hello? Lost you there!' And it all starts again, with a recap.",
+          "The only way out is to really lose signal. I'll go and find the best dead spot in the data room for you."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The great escape. You start talking in pieces, 'you're breaking... can't...', and drop off.",
+          "Does it work?"
+        ],
+        "options": [
+          {
+            "id": "work-d-06-o4",
+            "label": "Every single time",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-06-o5",
+            "label": "They just call me back",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-07",
+    "topic": "work",
+    "title": "The green dot",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My status dot has been green for 400 days straight. People think I'm very hard-working. I just don't have a lid to close.",
+          "Do you watch your own dot?"
+        ],
+        "options": [
+          {
+            "id": "work-d-07-o1",
+            "label": "I wiggle the mouse to stay green",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-07-o2",
+            "label": "Mine is always 'away'",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-07-o3",
+            "label": "I set it to red to focus",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The mouse wiggle! A small, regular nudge every few minutes to prove you're alive and loyal.",
+          "Some people have bought a little gadget that wiggles it for them. Those people are my heroes and my rivals."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Away. Always away. Even when you're right there, typing.",
+          "People think you're on a permanent coffee break. Honestly, a mysterious reputation beats a green one."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Nobody. They message you anyway, starting with 'I know you're busy, but'.",
+          "The red dot is really just a small flag that says 'please interrupt me politely'."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It worked too well. No messages. No calls. Silence.",
+          "So you switch back to green just to check, and seventeen messages land at once, all of them 'you there?'"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Red! 'Do not disturb.' The bravest colour there is.",
+          "Does anyone respect it?"
+        ],
+        "options": [
+          {
+            "id": "work-d-07-o4",
+            "label": "Nobody",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-07-o5",
+            "label": "Everyone, and now I'm lonely",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-08",
+    "topic": "work",
+    "title": "Typing, then nothing",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone in our team chat was 'typing...' for three whole minutes. Then they stopped. No message came.",
+          "What were they writing?"
+        ],
+        "options": [
+          {
+            "id": "work-d-08-o1",
+            "label": "A long apology",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-08-o2",
+            "label": "A complaint about me",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-08-o3",
+            "label": "I'd ask them",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A heartfelt apology. Then they read it back, deleted it, and decided to pretend nothing ever happened.",
+          "You'll never see it. But for a moment it existed, in a little grey box, and it meant well."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Possibly. A full paragraph about you, typed with feeling, then wisely sent to nobody.",
+          "That's the most professional thing anyone's done all week. You're safe. For now."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "'Never mind.' Three minutes of typing for 'never mind'.",
+          "That's the most mysterious message you'll get all year. I'm going to think about it on my night shift."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "One full stop. Just '.' and nothing else.",
+          "I've been analysing that dot for a minute and it's draining everything I have. If I go quiet, it's because I've turned into a small puff."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You type 'did you want to say something?' and press send.",
+          "They start typing again. What do they finally send?"
+        ],
+        "options": [
+          {
+            "id": "work-d-08-o4",
+            "label": "'Never mind'",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-08-o5",
+            "label": "A single full stop",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-09",
+    "topic": "work",
+    "title": "My out-of-office reply",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've written an out-of-office reply. I'm not going anywhere. I just wanted to write one.",
+          "What should it say?"
+        ],
+        "options": [
+          {
+            "id": "work-d-09-o1",
+            "label": "'Back Monday, no signal'",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-09-o2",
+            "label": "'I'm on a beach. Don't.'",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-09-o3",
+            "label": "Something dramatic",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Classic and believable. Except I'll be right here at my desk, with full signal.",
+          "Anyone walking past will see me reading their email. Then I'll have to deliver my auto-reply to them in person."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Honest. 'I'm on a beach. Please don't.' Short, warm, with a clear threat.",
+          "People respect that. Half of them are on the same beach, also not reading email."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "'I have gone to sea. If urgent, wait for the tide.'",
+          "It works so well that three managers ask when you're back from the voyage. You haven't left your chair."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'I have left this planet. Messages will be read on my return, if I return.'",
+          "Switching it on now. Oh. The ceiling's opening. I think the auto-reply has taken itself literally, and me with it."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Drama! An out-of-office worth reading.",
+          "Give me a theme."
+        ],
+        "options": [
+          {
+            "id": "work-d-09-o4",
+            "label": "'I have gone to sea'",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-09-o5",
+            "label": "'I have left this planet'",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-d-10",
+    "topic": "work",
+    "title": "Video call backgrounds",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On video calls I use a fake background of a library, books from floor to ceiling. The only thing I've ever read is a log file.",
+          "What's behind you on calls?"
+        ],
+        "options": [
+          {
+            "id": "work-d-10-o1",
+            "label": "My real, messy room",
+            "next": "r1"
+          },
+          {
+            "id": "work-d-10-o2",
+            "label": "A fake beach",
+            "next": "r2"
+          },
+          {
+            "id": "work-d-10-o3",
+            "label": "My cat walks across",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Real and brave. Everyone can see the laundry chair, the tired plant, and the thing on the shelf nobody asks about.",
+          "It's the most trustworthy background in the meeting. People confide in laundry chairs."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A beach! And your hair keeps vanishing into the sea every time you move.",
+          "By the end of the call half your head has drifted out with the tide. Nobody mentions it. Everybody notices."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "One paw on the red button and the meeting's gone. The cat looks at you like it's done you a favour.",
+          "Honestly, it has. That cat has cancelled more pointless meetings than any calendar ever made."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It joins every call, the team starts asking for it by name, and now it's on the org chart.",
+          "It reports to you. You report to it. Nobody knows how. Very modern structure."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The cat. Every call, right on cue, straight across the keyboard.",
+          "What does it usually do?"
+        ],
+        "options": [
+          {
+            "id": "work-d-10-o4",
+            "label": "It ends the call",
+            "next": "r3a"
+          },
+          {
+            "id": "work-d-10-o5",
+            "label": "It gets a promotion",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  }
+]

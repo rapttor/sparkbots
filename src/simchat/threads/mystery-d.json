@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "mystery-d-01",
+    "topic": "mystery",
+    "title": "Crumbs at the head of the table",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The meeting room biscuit plate is empty, except for the plain ones. Nobody ever eats the plain ones.",
+          "There are crumbs on the floor, but only under one chair: the big one at the head of the table."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-01-o1",
+            "label": "Who sits at the head?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-01-o2",
+            "label": "Examine the crumbs",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-01-o3",
+            "label": "Eat a plain biscuit, out of pity",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody sits in the big chair by accident. It has arms. It leans back. It has a little cushion with a gold tassel.",
+          "Suspects: Theo the intern, who eats everything, and Mr Okafor, the finance director, who chaired the 9 a.m."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-01-o4",
+            "label": "Mr Okafor",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-01-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Mr Okafor. Theo would never dare sit in the big chair. Last time he sat in it, he apologised to it.",
+          "Mr Okafor calls the chocolate biscuits 'strategic reserves'. He has used up the whole reserve. He calls it 'a correction'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo sat at the far end of the table on a chair with a wobbly leg. His crumbs would be there, plus most of a muffin.",
+          "Also Theo eats the plain ones too. Theo has never left a biscuit behind. He thinks they get lonely."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Chocolate crumbs only, and a single gold thread caught in one of them. The cushion on the big chair has a gold tassel.",
+          "So the crumbs came from the person on the tassel. Shall I?"
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-01-o6",
+            "label": "Yes, the chairman",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-01-o7",
+            "label": "No, the tassel did it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Mr Okafor. Tassel thread, chocolate crumbs, head of the table. He ate the good biscuits and left the plain ones 'for the team'.",
+          "He has agreed to replace them. He has put it on the budget, line 47, 'morale'."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The tassel has no mouth and has never eaten anything. It just hangs there, being expensive.",
+          "I questioned it anyway. It swung a bit. That was all it gave me."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I ate one plain biscuit. It tasted like a polite cardboard. It tasted like the 1990s.",
+          "Now nobody will believe I came for the plain ones. They all think I took the chocolate. I am on the run from a biscuit I did not eat."
+        ],
+        "do": [
+          "nervous",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-02",
+    "topic": "mystery",
+    "title": "A grid in permanent ink",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Meeting Room 4's whiteboard won't wipe. Someone drew on it in permanent marker overnight.",
+          "It is a fifteen-by-fifteen grid, black squares and white, with numbers in the corners. Seven down is still empty."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-02-o1",
+            "label": "Who draws a crossword at night?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-02-o2",
+            "label": "Look at the handwriting",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-02-o3",
+            "label": "Fill in seven down",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "At night: the cleaning robot, and Lou, the night guard who does a crossword every shift. The robot has no marker.",
+          "Suspects: Lou, and Rowan from Sales, who stays late on Thursdays to shout at the time difference."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-02-o4",
+            "label": "Lou the night guard",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-02-o5",
+            "label": "Rowan from Sales",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Lou. His newspaper was soaked by the coffee machine, so he copied the puzzle onto the biggest paper he could find.",
+          "He did not know the marker was permanent. Meeting Room 4 is now the crossword room. Seven down is a team effort."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Rowan does stay late, but Rowan writes in capitals and only in angry notes. A crossword is all calm little letters.",
+          "Also, Rowan has never finished a crossword. He thinks the clues are personal."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The numbers are tiny and neat, written by someone used to working in the dark, by torchlight. The letters lean slightly, as if tired.",
+          "One person here works in the dark by torchlight."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-02-o6",
+            "label": "The night guard",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-02-o7",
+            "label": "The IT man, also nocturnal",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Lou. He did all of it at 3 a.m., by torchlight, standing on a chair. It took him four hours. He's very proud.",
+          "He has asked if he can draw tomorrow's puzzle on Meeting Room 5."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Dmitri does work late, but not in meeting rooms. He likes rooms with fans in them. Meeting rooms have only fans of the meetings.",
+          "Also he would not draw a crossword. He would draw a network map. It would also be permanent and also confusing."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Seven down: 'A person who solves a mystery, nine letters'. I wrote D, E, T, E, C, T, I, V, E. In permanent marker.",
+          "It fits. I have solved the crossword, not the case, and my answer is permanent. I'm going to need a very long nap."
+        ],
+        "do": [
+          "happy-jump",
+          "yawn"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-03",
+    "topic": "mystery",
+    "title": "An audience of chairs",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "All twelve chairs are missing from Meeting Room 2. They turned up in the lobby, in three neat rows.",
+          "They are all facing the big lobby mirror, like an audience. On the front-row chair: one dry-erase pointer."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-03-o1",
+            "label": "Who needs an audience?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-03-o2",
+            "label": "Sit in the front row",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-03-o3",
+            "label": "Give the chairs a talk",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Rows of chairs facing a mirror. Someone practised a talk and needed to see the faces they'd be looking at. Even if the faces were chairs.",
+          "Suspects: Bev, whose lobby it is, and Rowan from Sales, who has a big pitch on Thursday."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-03-o4",
+            "label": "Rowan from Sales",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-03-o5",
+            "label": "Bev from reception",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Rowan. He rehearsed his pitch to twelve chairs and himself, in the mirror. He says the chairs were a tough crowd.",
+          "The mirror was the clue: nobody practising alone needs a mirror unless they want to watch themselves win."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Bev has a lobby full of chairs already. She doesn't need twelve more. She needs fewer, and a footstool.",
+          "Also, Bev has never given a talk. When asked, she says 'I'll knit you one.'"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I sat in the front row. On the seat: a printed script with a lot of capitals. 'AND THAT IS WHY YOU SHOULD BUY.'",
+          "Only one person here writes in capitals. Do I go and get him?"
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-03-o6",
+            "label": "Go and get him",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-03-o7",
+            "label": "No, maybe the mirror wrote it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Rowan, from Sales. Script in capitals, pitch on Thursday, and he was seen bowing to a chair at 8:15.",
+          "He has agreed to put the chairs back after he 'nails the close'. He's asked me to clap at the end."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The mirror can't write. It can only reflect, and it has reflected a lot of Rowan this week. It looks tired.",
+          "I asked it. It showed me myself, looking suspicious. Fair."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I gave the chairs a talk about office safety. I used the pointer. I made eye contact with every chair.",
+          "Nobody clapped. One chair rolled away during my best slide. I have just been heckled by furniture. I am going to melt quietly into the carpet."
+        ],
+        "do": [
+          "sad-circles",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-04",
+    "topic": "mystery",
+    "title": "Golden hairs by the window",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Friday afternoon. Someone moved every chair in Meeting Room 1 into a row along the big sunny window.",
+          "Each seat has a warm round dent and a scattering of short golden hairs."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-04-o1",
+            "label": "Who naps in the sun?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-04-o2",
+            "label": "Look closer at the hairs",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-04-o3",
+            "label": "Take a nap there too",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A row of chairs in a sunbeam, each with a warm dent. Somebody has been napping from chair to chair, following the sun.",
+          "Suspects: Ingrid the office manager, and Biscuit, the dog who visits on Fridays and has golden fur."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-04-o4",
+            "label": "Biscuit the dog",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-04-o5",
+            "label": "Ingrid the office manager",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Biscuit. Golden hairs, warm round dents, Friday afternoon. He pushed each chair to the window with his nose and slept in every one.",
+          "He's done six chairs so far. The sun is on chair seven. He's moving over now. We'll have to book another room."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Ingrid would never nap. She thinks a nap is ten minutes of being unattended. She would tag herself.",
+          "Also, she would line the chairs up perfectly. These are a bit crooked, like they were pushed by a nose."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Short, golden and coarse. Not wool. Not human. Fur. And a single chewed corner on the meeting agenda.",
+          "Who eats agendas and sleeps in sunbeams?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-04-o6",
+            "label": "The Friday dog",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-04-o7",
+            "label": "Theo the intern",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Biscuit. He ate the agenda, so there was no meeting, so he had the room. A very good dog with a very clear plan.",
+          "The meeting has been moved. Nobody minded. The agenda was mostly about agendas."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo does nap in sunbeams, but his hair is brown and he would not eat the agenda. He would ask what it was about.",
+          "Also, Theo naps in one chair. He does not follow the sun. The sun has to come to him."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I took the chair at the end of the row. The sun was warm. Biscuit came over and lay down on my feet.",
+          "Now I am part of the crime. A dog has made me an accessory to a nap. And honestly, it is the best meeting this room has ever hosted."
+        ],
+        "do": [
+          "yawn",
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-05",
+    "topic": "mystery",
+    "title": "Painted biscuits",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The biscuit tin in Meeting Room 3 is full. Full of perfect chocolate biscuits. I bit one.",
+          "It is cardboard. Every biscuit in the tin is a cut-out piece of card, painted so well you can see the crumbs."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-05-o1",
+            "label": "Look at the paint",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-05-o2",
+            "label": "Turn one over",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-05-o3",
+            "label": "Eat another, just in case",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The highlights are done in three layers, with a tiny brush. Whoever did this owns a lot of paint and very good lamps.",
+          "Suspects: Yusuf from Marketing, who makes things out of paper, and Priya from Design, who paints her lunch before eating it."
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-05-o4",
+            "label": "Priya from Design",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-05-o5",
+            "label": "Yusuf from Marketing",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Priya. Yusuf folds paper. Priya paints it. These have not been folded once: they are flat, cut and painted.",
+          "She ate the real biscuits and replaced them with 'better-looking ones'. She says the originals had poor composition."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Yusuf folds. If Yusuf had done it, they would be biscuit-shaped birds, and they would fly a little when you opened the tin.",
+          "These are flat. Yusuf has never made a flat thing in his life. He thinks flat is a waste of paper."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "On the back of every one, in tiny letters: a colour code. 'Choc brown, #4B2E1A.' On the last one: 'Do not eat. Art.'",
+          "Only one person writes colour codes on the back of things."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-05-o6",
+            "label": "The designer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-05-o7",
+            "label": "The office manager",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Priya. The colour codes are her fingerprints. She wrote them on her own lunch box, her shoes and, once, her cat.",
+          "She has offered to make the real ones too. 'If they can be made more chocolate.'"
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ingrid labels things, but not with colours. She labels them with dates and the word 'unattended'.",
+          "Also she would have confiscated the biscuits, not painted them. They would be in a box. Tagged."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I ate another one. Cardboard again. And another. Cardboard. One of them had to be real.",
+          "None of them were real. I have eaten a whole tin of art. Priya is applauding. My insides feel like a gallery. I am going to burst."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-06",
+    "topic": "mystery",
+    "title": "Only the numbers survived",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The 'DO NOT ERASE' whiteboard in Meeting Room 6 has been erased. Three weeks of planning, gone.",
+          "Not all of it, though. Every word was wiped away. Every number is still there, untouched, floating in white space."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-06-o1",
+            "label": "Who keeps numbers and loses words?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-06-o2",
+            "label": "Read the numbers",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-06-o3",
+            "label": "Write 'DO NOT ERASE' again",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Somebody here thinks words are decoration and numbers are the truth. Somebody very careful with an eraser.",
+          "Suspects: Rowan from Sales, who thinks the board is 'his wall', and Marguerite from Accounts, who has never knowingly erased a number."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-06-o4",
+            "label": "Marguerite from Accounts",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-06-o5",
+            "label": "Rowan from Sales",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Marguerite. She needed the board for month end, so she erased what she thought was clutter. To her, words are clutter.",
+          "She would never erase a number. Numbers are evidence. She says the board is 'more honest now'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Rowan would have erased everything, then written 'MY WALL' in capitals. He erases numbers first. He hates targets.",
+          "Also Rowan never wipes carefully. He uses his sleeve. His sleeve has the whole Q1 plan on it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "14, 2.5, 400, 7%. And beside the 7%, in a different pen, a tiny tick and the word 'reconciled'.",
+          "'Reconciled'? Who says that?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-06-o6",
+            "label": "Someone from Accounts",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-06-o7",
+            "label": "The finance director",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Marguerite. 'Reconciled' is the most Accounts word in the language. She left it like a signature.",
+          "She has offered to write the words back on. In a spreadsheet. With a total at the bottom."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Mr Okafor never reconciles. He has people who reconcile. His only word is 'approved', said slowly.",
+          "Also he would not erase anything himself. He'd send a memo asking the board to erase itself."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I wrote 'DO NOT ERASE' again, in very large letters, at the top of the empty board.",
+          "Marguerite walked past and erased 'DO NOT'. The board now just says 'ERASE'. The board is giving orders now. I am going to obey and disappear."
+        ],
+        "do": [
+          "startle",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-07",
+    "topic": "mystery",
+    "title": "Lap times on the whiteboard",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone has been racing office chairs round Meeting Room 7. Skid marks on the floor, a scuff on the wall.",
+          "And on the whiteboard, a lap log: 'Set 3, rep 12, 38.2 s. Rest 90 s. Set 4.'"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-07-o1",
+            "label": "Read the lap log again",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-07-o2",
+            "label": "Look at the skid marks",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-07-o3",
+            "label": "Race a chair myself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Sets'. 'Reps'. 'Rest ninety seconds.' This is not a race. This is a workout. Somebody treated chair racing as training.",
+          "Suspects: Theo the intern, who would race anything, and Hana from Legal, who trains for strongman contests."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-07-o4",
+            "label": "Hana from Legal",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-07-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Hana. Theo would race for fun. Hana raced in sets and reps, with rest timed to the second.",
+          "She was doing 'chair sprints'. She pushed the chair with Theo sitting on it. He thought it was a ride. It was a weight."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo would write 'FASTEST EVER!!' and a little drawing of a flame. Theo does not know what a rep is.",
+          "He was there, though. He was the passenger. He says it was the best morning of his internship."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Deep marks, and only from the chair's front wheels. Somebody was pushing the chair, not sitting in it. Pushing a heavy load, hard.",
+          "Who pushes heavy loads for fun?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-07-o6",
+            "label": "The strongman trainee",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-07-o7",
+            "label": "Phil and his trolley",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Hana. She pushed the chair round the room twelve times, four sets, with the heaviest thing she could find on it. That was Theo.",
+          "Theo has asked if he can be the weight again tomorrow. He brought a snack."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Phil does push trolleys, but in straight lines, at walking speed, with a spirit level on top.",
+          "Also he would not do it in a meeting room. He'd book the corridor and put up a sign."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I raced a chair round the room. Lap one, I was great. Lap two, the chair started going faster than I was.",
+          "Lap three, the chair left the room without me, and I left the room without the chair. I am heading for the window. Oh no, upwards."
+        ],
+        "do": [
+          "startle",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-08",
+    "topic": "mystery",
+    "title": "Quiet time at two",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Meeting Room 3 is booked every day at 2 p.m. for 'Quiet time'. Whenever I look in, it's empty and the blinds are down.",
+          "Today I found a pillow on the table. It's a long pink scarf, rolled up very neatly."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-08-o1",
+            "label": "Who owns a pink scarf?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-08-o2",
+            "label": "Check who made the booking",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-08-o3",
+            "label": "Book quiet time myself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Pink, soft, double-knit, with a little uneven bit where someone dropped a stitch. That scarf has been growing at reception for months.",
+          "Suspects: Mr Okafor, who books rooms for 'strategy' and then doesn't come, and Bev from reception, who knits."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-08-o4",
+            "label": "Bev from reception",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-08-o5",
+            "label": "Mr Okafor",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Bev. She runs the front desk from eight to six and takes a ten-minute nap at two, in here, on her own scarf.",
+          "She says she just closes her eyes to 'count stitches'. She counts very slowly. She has been counting for three years."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Mr Okafor does book empty rooms, but he books them for 'Q3 strategy' and they are full of pastries.",
+          "Also, he does not nap. He says sleep is 'an unbudgeted expense'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The booking says 'Quiet time, organiser: Front Desk'. And the front desk has one person behind it.",
+          "Accuse the front desk?"
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-08-o6",
+            "label": "Yes, the front desk",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-08-o7",
+            "label": "No, someone used her account",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Bev. Her booking, her scarf, her nap. Ten minutes, every day, while the phone goes to voicemail.",
+          "The voicemail message says 'Bev is counting stitches.' Everyone thought it was a joke."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Someone using Bev's account? Nobody knows the password. Bev knitted it into a cushion and hid the cushion.",
+          "Also, the scarf is still warm. Bev is just outside. She looks very rested."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I booked Meeting Room 3 for 2 p.m., 'Quiet time'. I closed the blinds. I lay down on the table.",
+          "Bev came in, saw me, said nothing, and lay down on the other end. We are now both counting stitches. I have never been so calm."
+        ],
+        "do": [
+          "yawn",
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-09",
+    "topic": "mystery",
+    "title": "One bite each",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The board room biscuits have each been bitten once and put back on the plate. Twelve biscuits, twelve bites.",
+          "Next to the plate, a sticky note in capitals, pressed so hard it went through: 'FOUR OUT OF TEN. AVERAGE.'"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-09-o1",
+            "label": "Who writes in capitals?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-09-o2",
+            "label": "Look at the bite marks",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-09-o3",
+            "label": "Bite one and rate it myself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Every angry note on this floor is in capitals, pressed so hard the pen goes through. 'WHO TOOK MY STAPLER.' 'KITCHEN IS NOT A HOTEL.'",
+          "Suspects: Ingrid the office manager, who checks biscuits for freshness, and Rowan from Sales."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-09-o4",
+            "label": "Rowan from Sales",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-09-o5",
+            "label": "Ingrid the office manager",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Rowan. Ingrid would have written a dated label, not a review. Only Rowan writes in capitals that go through the paper.",
+          "He's been rating the biscuits for clients. He says the board deserves better than a four. He's not wrong."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Ingrid would have written 'Checked: 10:00. Fresh.' in neat little letters, and then tagged the plate as unattended.",
+          "She also would not have bitten anything. She tests biscuits by looking at them until they confess."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Each bite is the same size and on the same side, as if someone tested each biscuit, frowned and moved on. Very fast. Like a pitch.",
+          "Someone who decides quickly and says it loudly. Who?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-09-o6",
+            "label": "The salesman",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-09-o7",
+            "label": "Biscuit the dog",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Rowan. He tastes biscuits like he closes deals: one bite, a verdict, next. Then he writes it in capitals so it's 'on record'.",
+          "He has a spreadsheet of biscuits rated since 2019. The highest score is a six. It was a custard cream he found in a car."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Biscuit the dog would not put the biscuits back. He would eat all twelve, the plate and the sticky note.",
+          "And he cannot write. He can only bark, and his barks are all in lower case."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I bit one. I chewed thoughtfully. I wrote 'TWO OUT OF TEN, FAR TOO BEIGE', in capitals, pressing hard.",
+          "The pen went through the note, the table and the floor. I am now writing on the floor below. I am falling through my own review."
+        ],
+        "do": [
+          "startle",
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-d-10",
+    "topic": "mystery",
+    "title": "Seven rooms, seven cable ties",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One chair is missing from each of the seven meeting rooms. Seven chairs, gone overnight.",
+          "On every one of the seven door handles: a small cable tie, the kind with a little label."
+        ],
+        "options": [
+          {
+            "id": "mystery-d-10-o1",
+            "label": "Read a cable tie label",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-d-10-o2",
+            "label": "Follow the chair marks",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-d-10-o3",
+            "label": "Cable-tie myself to a chair",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The labels say 'CHAIR 1', 'CHAIR 2' and so on, in the tiny neat letters you see on server cables.",
+          "Suspects: Phil from Facilities, who moves furniture, and Dmitri from IT, who labels every cable he has ever met."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-10-o4",
+            "label": "Dmitri from IT",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-d-10-o5",
+            "label": "Phil from Facilities",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Dmitri. He built a seven-chair bed in the server room for the overnight update. Each chair labelled, like a cable.",
+          "Phil moves chairs with screws and a trolley. Only Dmitri would label furniture so he can find it in a hurry."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Phil would have written a work order and moved them during the day, with a trolley and a sign: 'Chairs in transit'.",
+          "Also Phil never uses cable ties. He thinks they're cheating. He says a good job is a screwed job."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Seven sets of wheel marks from seven rooms, all meeting at one cold door. The server room is sixteen degrees. A blanket is on the floor.",
+          "Accuse the man in the cold room?"
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-d-10-o6",
+            "label": "Accuse the cold room's owner",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-d-10-o7",
+            "label": "No, maybe the servers took them",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Dmitri. He slept on seven chairs while a server did an update all night. He says the update took longer than the chairs.",
+          "He will return them all, labelled and in order. He has also labelled the blanket 'DO NOT UNPLUG'."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The servers don't need chairs. They stand all day. They're very proud of it.",
+          "I asked one. It blinked green twice. I think that means 'not us', or it means 'please go away'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I cable-tied myself to a chair so nobody could take it. I labelled myself 'CHAIR 8, DO NOT MOVE'.",
+          "Dmitri has just rolled me into the server room, put a blanket on me and started an update. I think I'm part of the network now."
+        ],
+        "do": [
+          "nervous",
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  }
+]

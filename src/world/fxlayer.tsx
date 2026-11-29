@@ -1,7 +1,7 @@
 import { useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import type { Group, Mesh, MeshBasicMaterial } from "three";
-import { activeFx } from "./fx";
+import { DROP_AT, activeFx } from "./fx";
 import { roams } from "./roam";
 
 const SLOTS = 8;
@@ -18,6 +18,7 @@ function Slot({ slot }: { slot: number }) {
   const flash = useRef<Mesh>(null);
   const parts = useRef<(Mesh | null)[]>([]);
   const bolt = useRef<(Mesh | null)[]>([]);
+  const rock = useRef<Mesh>(null);
   const lastKind = useRef("");
   const idx = useMemo(() => Array.from({ length: PARTS }, (_, k) => k), []);
   const seg = useMemo(() => Array.from({ length: BOLT }, (_, k) => k), []);
@@ -36,6 +37,7 @@ function Slot({ slot }: { slot: number }) {
       const cols = kind.particles?.colors ?? ["#ffffff"];
       parts.current.forEach((m, k) => { if (m) (m.material as MeshBasicMaterial).color.set(cols[k % cols.length]!); });
       if (flash.current && kind.flash) (flash.current.material as MeshBasicMaterial).color.set(kind.flash.color);
+      if (rock.current && kind.drop) (rock.current.material as MeshBasicMaterial).color.set(kind.drop.color);
     }
     if (flash.current) {
       flash.current.visible = !!kind.flash;
@@ -43,6 +45,15 @@ function Slot({ slot }: { slot: number }) {
         flash.current.position.y = 1.1;
         flash.current.scale.setScalar(0.4 * kind.flash.size + Math.sin(age * Math.PI) * kind.flash.size + Math.random() * 0.1);
         (flash.current.material as MeshBasicMaterial).opacity = level * 0.8;
+      }
+    }
+    if (rock.current) { // falls fast, then rests on the flattened robot until the end
+      rock.current.visible = !!kind.drop && age < 0.85;
+      if (kind.drop) {
+        const fall = Math.min(1, age / DROP_AT);
+        rock.current.position.y = 8 * (1 - fall * fall) + kind.drop.size / 2 + 0.1;
+        rock.current.scale.setScalar(kind.drop.size);
+        rock.current.rotation.set(0, fall * 2, (1 - fall) * 3);
       }
     }
     const top = 4.2, bottom = 1.2, h = (top - bottom) / BOLT;
@@ -68,6 +79,10 @@ function Slot({ slot }: { slot: number }) {
 
   return (
     <group ref={g} visible={false}>
+      <mesh ref={rock}>
+        <boxGeometry args={[1, 1, 1]} />
+        <meshBasicMaterial color="#8b5a3c" toneMapped={false} />
+      </mesh>
       <mesh ref={flash}>
         <sphereGeometry args={[0.5, 14, 10]} />
         <meshBasicMaterial color="#ffffff" transparent opacity={0.8} toneMapped={false} depthWrite={false} />

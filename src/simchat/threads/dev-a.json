@@ -34,6 +34,7 @@
      "Dockerise the laptop! A tiny box with a tiny coffee stain.",
      "The coffee stain is a required dependency."
     ],
+    "do": ["laugh"],
     "end": true,
     "chain": "random"
    },
@@ -42,6 +43,7 @@
      "Cache cleared. Still broken.",
      "Now it is broken faster. Progress."
     ],
+    "do": ["sad-circles"],
     "end": true,
     "chain": "random"
    },
@@ -57,6 +59,7 @@
      "It is always the environment. Always. The environment is a very busy person.",
      "It is also the cache, DNS, and the full moon."
     ],
+    "do": ["look-around"],
     "options": [
      {
       "id": "dev-a-01-o3",
@@ -137,6 +140,7 @@
      "calculateTheTotalOfAllTheItemsInTheCartExcludingShippingAndTax. Poetry.",
      "Fits exactly nothing on the screen."
     ],
+    "do": ["read-book"],
     "options": [
      {
       "id": "dev-a-02-o3",
@@ -155,6 +159,7 @@
      "Rubber duck advice: 'it is called user, not u'.",
      "The duck does not judge. It also does not help."
     ],
+    "do": ["walk:data-room"],
     "end": true
    }
   }
@@ -194,6 +199,7 @@
      "The tests are a single 'expect(true).toBe(true)'. We are fine.",
      "Green checkmarks cure anxiety."
     ],
+    "do": ["happy-jump"],
     "end": true,
     "chain": "random"
    },
@@ -217,6 +223,7 @@
      "Strong stance. The author will reply 'fixed' and change nothing.",
      "Then one nit again."
     ],
+    "do": ["tap-foot"],
     "options": [
      {
       "id": "dev-a-03-o3",
@@ -274,6 +281,7 @@
      "It works! The dashboard is green! Nothing is on fire!",
      "...then Saturday morning. You know."
     ],
+    "do": ["happy-jump", "explode"],
     "end": true,
     "chain": "random"
    },
@@ -297,6 +305,7 @@
      "Wise. Friday deploys are a haunted house with a pager.",
      "Monday morning is a better ghost."
     ],
+    "do": ["nervous"],
     "options": [
      {
       "id": "dev-a-04-o3",
@@ -315,6 +324,7 @@
      "A feature flag: the polite way to say 'I am scared'.",
      "Ship it dark and pray in the light."
     ],
+    "do": ["hand-raise"],
     "end": true
    }
   }
@@ -354,6 +364,7 @@
      "Tabs: accessible, flexible, and somebody's strong opinion.",
      "Spaces people have left the chat."
     ],
+    "do": ["startle"],
     "end": true,
     "chain": "random"
    },
@@ -362,6 +373,7 @@
      "Auto-format on save. The only peace treaty ever signed.",
      "Everyone is equally unhappy. A fair outcome."
     ],
+    "do": ["high-five"],
     "end": true,
     "chain": "random"
    },
@@ -370,6 +382,7 @@
      "Rewrite from scratch. Day one: confidence. Day thirty: the same line.",
      "It is a circle."
     ],
+    "do": ["play-dead"],
     "end": true
    },
    "n1": {
@@ -434,6 +447,7 @@
      "A duck for every desk. Name them by sprint.",
      "HR will ask about the ducks."
     ],
+    "do": ["gather"],
     "end": true,
     "chain": "random"
    },
@@ -442,6 +456,7 @@
      "Cats are worse listeners and better judges.",
      "It stared at the screen. The bug fixed itself out of embarrassment."
     ],
+    "do": ["laugh"],
     "end": true
    },
    "n2_0": {

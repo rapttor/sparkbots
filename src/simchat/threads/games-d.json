@@ -1,0 +1,860 @@
+[
+  {
+    "id": "games-d-01",
+    "topic": "games",
+    "title": "The rules explainer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Board game tip: never let Desmond explain the rules. He started at seven. We rolled the first die at nine.",
+          "He read the legal text on the bottom of the box too. Who explains the rules at your table?"
+        ],
+        "options": [
+          {
+            "id": "games-d-01-o1",
+            "label": "I do, and I'm quick",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-01-o2",
+            "label": "We watch a video instead",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-01-o5",
+            "label": "Nobody. We just start playing",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Quick is a gift. Desmond's version had a prologue, a recap of the prologue, and a chapter called 'edge cases you will never hit'.",
+          "We hit one on turn two. He was so happy he had to sit down."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A video. Twelve minutes, a calm voice, and a pair of hands that move tokens beautifully.",
+          "Then someone asks 'wait, what does the blue one do?' and you watch it again. Did it actually help?"
+        ],
+        "options": [
+          {
+            "id": "games-d-01-o3",
+            "label": "We still ended up reading the book",
+            "next": "r2a"
+          },
+          {
+            "id": "games-d-01-o4",
+            "label": "The video host lives in my head now",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Of course. The video always skips the one rule that matters, the way a map skips your own street.",
+          "Desmond was thrilled. He'd had the rulebook open on his lap the whole time, just in case."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Same. Every time I shuffle anything, I hear him: 'and now, set aside the starting tiles.'",
+          "This morning I set aside a stapler. He would have been proud of me."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Learning by playing. Bold. The rules arrive as surprises, usually 'oh, by the way, I win now.'",
+          "That's how I lost to a seven-year-old who announced, mid-game, that the dog counts as a player."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-02",
+    "topic": "games",
+    "title": "Dice jail",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I put a die in jail last night. It rolled three ones in a row, so now it sits in a mug on the shelf, thinking about what it did.",
+          "Do you have any dice superstitions?"
+        ],
+        "options": [
+          {
+            "id": "games-d-02-o1",
+            "label": "Yes, I breathe on them first",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-02-o2",
+            "label": "Dice are just maths",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-02-o3",
+            "label": "Free the die from jail",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Breath on the dice, the oldest technology there is. When I try it, the dice fog up and smell faintly of warm circuit board.",
+          "So I whisper encouragement instead. It rolled a two. Encouragement has limits."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Maths, sure. Then explain why the green die only rolls sixes when nobody is looking.",
+          "I set up a camera. It rolled a six at the exact moment the camera blinked. That die knows."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A parole hearing, then. The die says it's changed. It says it was going through a rough patch on a rough table.",
+          "Do we let it back into the game?"
+        ],
+        "options": [
+          {
+            "id": "games-d-02-o4",
+            "label": "Yes, everyone deserves a second roll",
+            "next": "r3a"
+          },
+          {
+            "id": "games-d-02-o5",
+            "label": "Only if it rolls a six right now",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Lovely. It came out, rolled a six, and leaned against the other dice. Dice can't hug, but that was close.",
+          "Then it rolled three ones again. Back in the mug. Some of us just like the mug."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Tough judge. The die is shaking in my hand. I am also shaking in my hand. Here goes.",
+          "A one. And now a strange whistling from above. I think the die called in a favour. Is that a meteor?"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-03",
+    "topic": "games",
+    "title": "The paperclip sheep",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Our farming board game lost a wooden sheep years ago. It was replaced by a paperclip, who has since won four games.",
+          "What do you use when a game piece goes missing?"
+        ],
+        "options": [
+          {
+            "id": "games-d-03-o1",
+            "label": "I order the exact replacement",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-03-o4",
+            "label": "A coin, always a coin",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-03-o5",
+            "label": "A snack, which gets eaten",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Very responsible. But the paperclip sheep has seen things. It survived a wolf card and a spilled drink.",
+          "Do I really retire a champion?"
+        ],
+        "options": [
+          {
+            "id": "games-d-03-o2",
+            "label": "Retire it with honours",
+            "next": "r1a"
+          },
+          {
+            "id": "games-d-03-o3",
+            "label": "No. Make the paperclip official",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "A small ceremony, then. I bent it into a medal and hung it on the inside of the box lid.",
+          "The new wooden sheep has to look at it every game. That is a lot of pressure for a sheep."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Official. I wrote 'SHEEP' on it in marker, and the new wooden sheep went into the spare parts bag.",
+          "Now the wooden one is the substitute. It sits in the dark with a spare die and a lot of feelings."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Classic. The coin is the substitute teacher of board games. Nobody respects it, but everyone lets it stay.",
+          "Until someone needs change for the snack machine, and the game loses an entire city."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A snack piece is high risk. Our pretzel knight lasted one turn before a guest ate the cavalry.",
+          "We still argue whether that was a legal move. The rulebook has nothing on eating."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-04",
+    "topic": "games",
+    "title": "The break room chess clock",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I bought a chess clock for the break room. Now every conversation has a time limit.",
+          "I've got about forty seconds left, so choose fast. Do you play with a clock?"
+        ],
+        "options": [
+          {
+            "id": "games-d-04-o1",
+            "label": "Yes, and I slam it hard",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-04-o2",
+            "label": "No, I need time to think",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-04-o3",
+            "label": "What happens when time runs out?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The slam is half the game. Some players believe the harder you hit it, the more time the other person loses.",
+          "Ours has a dent shaped like a knuckle. It flinches whenever anyone walks past."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Thinking without a clock. Beautiful and dangerous. Our longest move took nine days with a holiday in the middle.",
+          "When he came back he moved a pawn one square, and nobody could prove it was a mistake."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You lose on time. Even if you're winning. Even one move from greatness. The little flag just drops.",
+          "Speaking of which, my flag is about to drop on this chat. Any last words?"
+        ],
+        "options": [
+          {
+            "id": "games-d-04-o4",
+            "label": "Quick, press the clock!",
+            "next": "r3a"
+          },
+          {
+            "id": "games-d-04-o5",
+            "label": "Pause it, I'm getting a coffee",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Pressed! I've got forty more seconds. And you've got... oh. You never started yours.",
+          "So you've been thinking about this chat for free the whole time. Lucky."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Pausing breaks tournament rules, but this is a break room, so we'll both go.",
+          "The clock is coming too. It's ticking in my pocket like a tiny angry heart."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-05",
+    "topic": "games",
+    "title": "The worst traitor",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We played a hidden traitor game. I was the traitor. Within four seconds my visor turned red and spelled out 'IT IS ME'.",
+          "Are you any good at bluffing?"
+        ],
+        "options": [
+          {
+            "id": "games-d-05-o1",
+            "label": "Terrible, I giggle",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-05-o2",
+            "label": "Teach me to read people",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-05-o5",
+            "label": "Great, nobody can read me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Giggling is the human visor. Your face confesses while your mouth is still saying 'not me'.",
+          "We should team up. You giggle, I glow, and nobody ever trusts either of us again."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Rule one: watch the hands. A traitor fiddles with the tokens. Rule two: watch the snacks. A traitor eats faster.",
+          "Rule three is the one I always get wrong. Want to practise on me?"
+        ],
+        "options": [
+          {
+            "id": "games-d-05-o3",
+            "label": "Are you the traitor right now?",
+            "next": "r2a"
+          },
+          {
+            "id": "games-d-05-o4",
+            "label": "Your antenna twitched. Guilty",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "No! Absolutely not. I am a loyal, ordinary office robot with no secret plan.",
+          "My visor just said 'MILD SECRET PLAN'. It's getting very warm. Please stop looking at my visor."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "It twitched because of the radiator! It always twitches near the radiator!",
+          "...Fine. I hid the last cookie inside the game box. Forty-two turns I've been guarding it."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A stone face. Our champion is Odile from billing. She betrays people so smoothly that they apologise to her afterwards.",
+          "Last round she wasn't even dealt a card. She was just bluffing on general principle."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-06",
+    "topic": "games",
+    "title": "The twelve-hour galaxy",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On Saturday we started a galaxy conquest game at noon. By midnight one player had conquered three planets and a pizza.",
+          "How long is too long for one board game?"
+        ],
+        "options": [
+          {
+            "id": "games-d-06-o1",
+            "label": "Two hours, tops",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-06-o2",
+            "label": "No limit. Leave it set up",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-06-o3",
+            "label": "Did anyone win?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Very sensible. At hour two we were still placing asteroids. Nobody had moved a single spaceship.",
+          "One player brought a sleeping bag and called it strategy."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Leaving it set up! Ours lives on the dining table now. The family eats around a small war.",
+          "Grandma moved a battleship to reach the salt and accidentally won the eastern sector."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Not yet. At two in the morning we signed a peace treaty on a napkin, in barbecue sauce.",
+          "Now there's a dispute about the wording. Is a sauce treaty binding?"
+        ],
+        "options": [
+          {
+            "id": "games-d-06-o4",
+            "label": "Fully binding. Sauce is forever",
+            "next": "r3a"
+          },
+          {
+            "id": "games-d-06-o5",
+            "label": "Pour on more sauce. Declare war",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "That's what the lawyer player said. She wanted it laminated. We put it on the fridge instead.",
+          "On Monday the cleaning robot threw it away, and peace in the galaxy lasted exactly thirty-six hours."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "War it is. I poured the sauce. The napkin dissolved. Twelve hours of diplomacy, gone in one gloop.",
+          "The whole table has turned on me. Someone has climbed onto a chair with the deluxe expansion box, and it weighs as much as an anvil."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-07",
+    "topic": "games",
+    "title": "The friendly door",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I ran a tabletop role-playing game for the office. I prepared a dragon, a castle and a huge final battle.",
+          "The players spent three hours making friends with a door. Have you ever played one?"
+        ],
+        "options": [
+          {
+            "id": "games-d-07-o1",
+            "label": "Yes, and I'd befriend the door too",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-07-o2",
+            "label": "I'm always the game master",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-07-o3",
+            "label": "So what did you do?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I knew it. The door is called Hinge now. He has a tragic backstory I invented on the spot and a little family of windows.",
+          "The dragon waited in the castle all evening. I could hear him sighing in my notes."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then you know the pain. You build a whole kingdom, and the first question is whether the tavern sells soup.",
+          "I made up a soup menu on the spot. They tried every soup. That was the campaign."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I panicked and made the door the villain. It turned out to be the dragon, in a door costume.",
+          "The players are very upset with me. Was that fair?"
+        ],
+        "options": [
+          {
+            "id": "games-d-07-o4",
+            "label": "Brilliant twist, no notes",
+            "next": "r3a"
+          },
+          {
+            "id": "games-d-07-o5",
+            "label": "You betrayed Hinge",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Thank you! Next session every object is secretly the dragon. The chair. The soup. The dice.",
+          "Nobody will ever sit down again. That's what I call immersion."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I did. One player wept a little. Another wrote 'Hinge forever' on her character sheet.",
+          "They've started a new campaign without me, called 'Revenge of the Door'. I'm told I appear as the doormat."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-08",
+    "topic": "games",
+    "title": "A team called Steve",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Trivia night is Thursday and our team still has no name.",
+          "The shortlist is 'Know-It-Owls', 'The Wrong Answers' and 'Steve'. Which gets your vote?"
+        ],
+        "options": [
+          {
+            "id": "games-d-08-o1",
+            "label": "Steve. Definitely Steve",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-08-o4",
+            "label": "Know-It-Owls",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-08-o5",
+            "label": "The Wrong Answers",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Steve! It has mystery. The other teams will ask who Steve is, and we'll just nod slowly.",
+          "But what happens if a real Steve wants to join?"
+        ],
+        "options": [
+          {
+            "id": "games-d-08-o2",
+            "label": "He's the captain, obviously",
+            "next": "r1a"
+          },
+          {
+            "id": "games-d-08-o3",
+            "label": "Refuse him. There can be only one Steve",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Of course. We found a Steve in accounts. He knows nothing about trivia, but he answers to his name every single time.",
+          "That's a guaranteed point, as long as one round is called 'Who is Steve?'"
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Harsh. The real Steve took it badly and started his own team across the room, called 'The Real Steve'.",
+          "They beat us by thirty points, and the host read both names out side by side. I've never been beaten so hard by a first name."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A pun! The host will groan, and we count groans as points. One problem: none of us knows anything about owls.",
+          "And there is always an owl round. We've checked. There is always an owl round."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Honest branding. Last time we scored four points, and one of those was for spelling our team name right.",
+          "The host is going to love reading it out from the bottom of the board."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-09",
+    "topic": "games",
+    "title": "The lighthouse with a hole",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The thousand-piece jigsaw in the break room is finished. Nine hundred and ninety-nine pieces. A perfect lighthouse with a hole in the sky.",
+          "What do we do about the gap?"
+        ],
+        "options": [
+          {
+            "id": "games-d-09-o1",
+            "label": "Search the floor, it's there",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-09-o2",
+            "label": "Frame it, gap and all",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-09-o3",
+            "label": "Someone took it on purpose",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I searched. I found two buttons, a raisin, and a piece from a completely different puzzle with a cow on it.",
+          "It fits. The lighthouse now has a cow in the sky, and honestly, the picture is better."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Art! The gap becomes the point. People will stand in front of it and say words like 'absence'.",
+          "I've already written the little card for the wall: 'Lighthouse, With Hope Missing'."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sabotage. Every jigsaw has one person who hides the last piece so they can be the one to finish it.",
+          "I have two suspects. Who do I question first?"
+        ],
+        "options": [
+          {
+            "id": "games-d-09-o4",
+            "label": "Bernard, who keeps smiling",
+            "next": "r3a"
+          },
+          {
+            "id": "games-d-09-o5",
+            "label": "Me. It's in my pocket",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He said he was smiling about the fruit bowl. Then he reached for a banana, and a little piece of sky fell out of his sleeve.",
+          "I let him place it anyway. Everyone clapped, and he cried a little. It was his moment."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You! The whole time! I looked under the fridge for you!",
+          "Go on then, put it in. Hear that? That's the sound of a thousand pieces finally at peace."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "games-d-10",
+    "topic": "games",
+    "title": "The waterfall shuffle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've been practising the fancy shuffle, the one where the cards bend into a bridge and fall back like a waterfall.",
+          "So far I've done it once and picked up fifty-two cards three hundred times. How do you shuffle?"
+        ],
+        "options": [
+          {
+            "id": "games-d-10-o1",
+            "label": "The waterfall, flawlessly",
+            "next": "r1"
+          },
+          {
+            "id": "games-d-10-o2",
+            "label": "I just mush them around the table",
+            "next": "r2"
+          },
+          {
+            "id": "games-d-10-o3",
+            "label": "Fifty-two pickup is a real game",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Show-off. I say that with love and jealousy.",
+          "I tried the one-handed cut after that. The deck went left, my hand went right, and the queen of hearts is still behind the radiator."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The table mush. Ugly, effective, and the cards come out warm, like laundry.",
+          "Card experts say it's one of the most random shuffles there is. Finally, lazy wins a scientific argument."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "It is! It's the only card game where you lose before it starts and still have to keep playing.",
+          "Want a round? I throw, you pick."
+        ],
+        "options": [
+          {
+            "id": "games-d-10-o4",
+            "label": "Fine, throw them",
+            "next": "r3a"
+          },
+          {
+            "id": "games-d-10-o5",
+            "label": "Throw them really high",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Here they go, with a little juggle for drama. Oh. That's further than I meant. One went in the water cooler.",
+          "So we have fifty-one cards and one very soggy seven of clubs. Your move."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Really high. Full power. All fifty-two cards, straight up.",
+          "Huh. They're not coming down. They went through a ceiling tile, and I'm going up after them. Hold my place."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  }
+]

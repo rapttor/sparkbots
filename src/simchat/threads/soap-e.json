@@ -1,0 +1,990 @@
+[
+  {
+    "id": "soap-e-01",
+    "topic": "soap",
+    "title": "Three times round the fern",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In the lobby, Dustin the cleaning robot goes round every plant pot once. Every pot except Fernanda the fern's. He goes round hers three times.",
+          "So Fernanda has started dropping leaves on purpose, to give him a reason to come back. She is now about forty percent bald and very happy."
+        ],
+        "options": [
+          {
+            "id": "soap-e-01-o1",
+            "label": "Dustin should just say something",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-01-o2",
+            "label": "Forty percent bald is a big sacrifice",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-01-o3",
+            "label": "Maybe he just likes leaves",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Dustin knows two sounds: a happy chirp, and the sad beep he makes when he is stuck under a sofa.",
+          "He tried the chirp. She thought it was the lift. He tried again and the sad beep came out. Now she thinks he is stuck under her. He is not. He is just stuck on her."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-e-02"
+      },
+      "b2": {
+        "say": [
+          "Wanda the watering can said the same: 'Darling, you are a fern, not a dandelion.' Fernanda said love is worth a few fronds.",
+          "Old Ferdinand the ficus, who has stood in the lobby since the building opened, rustled very loudly. What does he think?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "soap-e-01-o4",
+            "label": "He disapproves. Plants do not date wheels",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-01-o5",
+            "label": "He is secretly charmed",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "He likes her leaves. He keeps them in his dust bin instead of emptying it at the dock.",
+          "He has two hundred of her leaves in there. The repair team opened him last week and thought he was building a nest. In a way, he is."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-e-02"
+      },
+      "c1": {
+        "say": [
+          "'We are rooted people,' Ferdinand said. 'He lives on a charging dock. He has no soil.' Fernanda dropped three leaves in protest.",
+          "Ferdinand dropped one of his own, to show it meant nothing. Dustin came and picked that up too, very tenderly. Ferdinand has not recovered."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-e-02"
+      },
+      "c2": {
+        "say": [
+          "He rustled once, and Wanda swears she saw a flower bud on him for the first time in twenty years.",
+          "Then he said 'nonsense' and it closed. But it was there. Something old in the lobby is waking up."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true,
+        "chain": "soap-e-02"
+      }
+    }
+  },
+  {
+    "id": "soap-e-02",
+    "topic": "soap",
+    "title": "No soil, no future",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Old Ferdinand the ficus has stood in the lobby since the building opened. Today he made a rule: no plant in his lobby may love anything with wheels.",
+          "He was looking straight at Fernanda the fern. And at Dustin the cleaning robot, who was bumping gently into the reception desk out of nerves."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-e-02-o1",
+            "label": "Ferdinand is just jealous",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-02-o2",
+            "label": "Can Dustin take his wheels off?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-02-o3",
+            "label": "New rule: every plant gets wheels",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "'Jealous of what?' asked Ferdinand, and then stood very still for a while. Lobby plants always stand still, but he did it with meaning.",
+          "Cass the cactus said: 'You were in love with the floor polisher in 1998, and she rolled away. We all remember.' Ferdinand went a little yellow."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-e-03"
+      },
+      "b2": {
+        "say": [
+          "He tried. He reversed into a corner and tried to shake them off. He just spun on the spot for twenty minutes, very sincerely.",
+          "Fernanda said: 'He would give up his wheels for me.' Cass the cactus said: 'He is stuck in a corner.' Both are true. What does Fernanda do?"
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "soap-e-02-o4",
+            "label": "Tell Ferdinand to his face",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-02-o5",
+            "label": "Meet Dustin in secret, at night",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Wanda the watering can loved it and rang facilities at once. By the afternoon, Ferdinand was on a trolley.",
+          "Now he rolls across the lobby every time someone opens the front door. He has never been so fast. He has never been so angry. He is rolling straight at me, and he weighs a ton—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true,
+        "chain": "soap-e-03"
+      },
+      "c1": {
+        "say": [
+          "She leaned out of her pot as far as a fern can: 'I love a robot with wheels, and I would do it again.' The lobby froze.",
+          "Ferdinand dropped one leaf, the way you drop a glove before a duel. Dustin, who has never fought anyone, came over and tidied it away."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-e-03"
+      },
+      "c2": {
+        "say": [
+          "At night, when the lobby lights go down, Dustin does his last round. Tonight he stopped by her pot for a whole hour, battery ticking down.",
+          "Not one word. She brushed one frond over his sensor. He chirped. And in the dark by the lift, Polly the plastic plant was watching."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-e-03"
+      }
+    }
+  },
+  {
+    "id": "soap-e-03",
+    "topic": "soap",
+    "title": "Polly's rumour",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Polly the plastic plant has stood by the lobby lift for years. She never needs water, never drops a leaf, and never forgets a slight.",
+          "Today she told every pot in the lobby that Dustin the cleaning robot sucked up a seedling last spring. A little one. Called Tim."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-e-03-o1",
+            "label": "Did Dustin really suck up Tim?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-03-o2",
+            "label": "Why would Polly lie?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-03-o3",
+            "label": "Check Dustin's dust bin for Tim",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Dustin does not remember. He sucks up a lot of things: crumbs, paper clips, one earring, a very small business card.",
+          "The lobby is split. Lily the peace lily fainted, which for her means drooping until somebody waters her. Fernanda defended him, but her fronds were shaking."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-e-04"
+      },
+      "b2": {
+        "say": [
+          "Polly says she is not lying, she is 'making the lobby interesting'. She has been the exact same green for six years. She is bored out of her plastic.",
+          "But Cass the cactus noticed that whenever Fernanda and Dustin are together, Polly gets a little dusty. Why?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "soap-e-03-o4",
+            "label": "She is in love with Dustin",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-03-o5",
+            "label": "She is in love with Fernanda",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Dustin opened his bin in front of everyone. Out came two hundred fern leaves, a paper clip, and one small, very healthy seedling.",
+          "Tim! Alive, living on a bed of leaves inside a robot. Tim has decided to stay in there. Tim has decided he is a robot now. My circuits cannot hold this. They are glowing. They are flashing—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true,
+        "chain": "soap-e-04"
+      },
+      "c1": {
+        "say": [
+          "He is the only one who touches her. Every Tuesday he dusts her leaves, one by one. For years, that was enough.",
+          "Then he started circling Fernanda three times. So Polly got dustier every day, to keep him longer. Now she has a reputation, and he has a rumour."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-e-04"
+      },
+      "c2": {
+        "say": [
+          "Polly went shiny, which is how plastic blushes. The lobby gasped. Fernanda dropped a whole frond in shock, and Dustin rolled over to pick it up.",
+          "Polly watched him there, at Fernanda's pot again, and her plastic leaves curled. A love triangle in the lobby. Lily fainted just to be part of it."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-e-04"
+      }
+    }
+  },
+  {
+    "id": "soap-e-04",
+    "topic": "soap",
+    "title": "Two metres from the dock",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Dustin the cleaning robot stayed up too late again, beside Fernanda the fern's pot. His battery is now at one percent.",
+          "His charging dock is on the far side of the lobby. Fernanda cannot move, she is a fern. And Dustin has just stopped dead, two metres from home."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-e-04-o1",
+            "label": "Push him to the dock",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-04-o2",
+            "label": "Can the plants help?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-04-o3",
+            "label": "Drag the dock over to him",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "You pushed. He rolled. Then, one metre from the dock, he chirped and turned round on his own, with his very last percent.",
+          "He went back to Fernanda's pot. He wanted to switch off next to her. Either the most romantic thing the lobby has seen, or a bug in his maps."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-e-05"
+      },
+      "b2": {
+        "say": [
+          "The plants held a meeting, the way plants do, by leaning. Wanda the watering can said she would roll over. She cannot roll. She fell over and watered the carpet.",
+          "Cass the cactus offered to poke him awake. Lily the peace lily said that was cruel. Old Ferdinand said nothing. What do they try?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-e-04-o4",
+            "label": "Cass pokes him",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-04-o5",
+            "label": "Ferdinand helps, for once",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "The dock is screwed to the wall. You pulled anyway, and the socket came out with it, and every light in the lobby went off.",
+          "Total darkness. Dustin's tiny light blinked once and went out too. It is so dark I cannot tell where I end. I think I am folding in on myself—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true,
+        "chain": "soap-e-05"
+      },
+      "c1": {
+        "say": [
+          "Cass leaned over and gave him the tiniest prick, right on the power button. He woke with a start and shot off at full speed.",
+          "Straight into his dock, with half a percent to spare. He chirped at Cass all night. Nobody has ever thanked a cactus. She has gone pink."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "soap-e-05"
+      },
+      "c2": {
+        "say": [
+          "Ferdinand, who forbade the whole romance, slowly lowered one big branch across the floor like a ramp, all the way to the dock.",
+          "Dustin rolled down it and docked. 'I did it for the floor,' said Ferdinand. Nobody believes him. Fernanda dropped him a leaf. He kept it."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true,
+        "chain": "soap-e-05"
+      }
+    }
+  },
+  {
+    "id": "soap-e-05",
+    "topic": "soap",
+    "title": "The cactus has a heart",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Everybody in the lobby keeps away from Cass the cactus. You cannot hug her, you cannot pat her, and every winter somebody tries tinsel on her and regrets it.",
+          "But since she poked Dustin the cleaning robot back to life, he goes round her pot twice. Fernanda the fern has noticed. So has everyone."
+        ],
+        "options": [
+          {
+            "id": "soap-e-05-o1",
+            "label": "Twice is not three times. Relax",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-05-o2",
+            "label": "Cass deserves love too",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-05-o3",
+            "label": "Dustin is a lobby player",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "That is what Wanda the watering can told Fernanda: 'Three is more than two, darling.' Fernanda counted on her fronds and agreed, a little.",
+          "Then Dustin went round Cass a third time, by accident, because he got stuck on her pot. Fernanda saw. Fernanda dropped two hundred leaves in a day."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-e-06"
+      },
+      "b2": {
+        "say": [
+          "She does, and she told Dustin straight: 'I am not in love with you. I just like that you are not scared of me.'",
+          "He bumped her pot gently, which is how he hugs, and got three spines stuck in his bumper. He did not mind. What happens to the spines?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "soap-e-05-o4",
+            "label": "He keeps them as souvenirs",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-05-o5",
+            "label": "Fernanda pulls them out for him",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "You said it loud enough for every pot to hear. The lobby never had a word for it before. Now it does.",
+          "Lily fainted. Polly made a note. And Dustin, who has no idea what a player is, spun on the spot in confusion until a brush flew off, up to the ceiling. It is coming down. Fast. At me—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true,
+        "chain": "soap-e-06"
+      },
+      "c1": {
+        "say": [
+          "Three cactus spines in his bumper, like little badges. Now when he cleans he scratches the floor a bit. Nobody has told the receptionist.",
+          "Cass looks at them every morning when he passes. Nobody ever kept a piece of her before. She has started growing a flower. Small, pink, hidden."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-e-06"
+      },
+      "c2": {
+        "say": [
+          "Fernanda leaned out and pulled them out with her fronds, one by one. It took an hour. She was very gentle and very jealous.",
+          "Then she handed the spines back to Cass: 'Yours, I think.' Cass said: 'Keep them.' Now the fern and the cactus are friends. Nobody saw that coming. Least of all Dustin."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "soap-e-06"
+      }
+    }
+  },
+  {
+    "id": "soap-e-06",
+    "topic": "soap",
+    "title": "The green wall",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Wanda the watering can came down from upstairs with terrible news: the lobby plants are moving to a new 'green wall' beside the lift.",
+          "Each plant in a little pocket, side by side, up high. Old Ferdinand the ficus will never fit. And Dustin the cleaning robot only reaches the floor."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-e-06-o1",
+            "label": "A wall of plants sounds lovely",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-06-o2",
+            "label": "Dustin cannot reach up there",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-06-o3",
+            "label": "Ferdinand in a pocket. Picture it",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Fernanda the fern heard you. She would be two metres off the floor. Dustin cleans the floor. Do the maths.",
+          "She would rather drop every leaf than live in a pocket. She just dropped the first one, at you. It is an act of war, and a love letter to Dustin."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-e-07"
+      },
+      "b2": {
+        "say": [
+          "He tried climbing stairs once and got stuck on the first one, beeping, for a whole weekend.",
+          "He went to the bottom of the wall and beeped at the empty pockets, very small and very sad. What can he do?"
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "soap-e-06-o4",
+            "label": "Learn to climb",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-06-o5",
+            "label": "Get an upgrade with a long arm",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Picture it: a two-metre ficus with twenty years of opinions, folded into a pocket meant for a small herb.",
+          "Facilities tried. Ferdinand went in head first, upside down, and his pot fell off. And under the pot was something nobody expected: no roots at all."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-e-07"
+      },
+      "c1": {
+        "say": [
+          "He has been practising on the front step. Halfway up, roll back. Halfway up, roll back. Four hundred times today.",
+          "Cass the cactus calls it the most heroic thing she has ever seen. Lily the peace lily fainted. Lily faints at most things, but this time it fit."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true,
+        "chain": "soap-e-07"
+      },
+      "c2": {
+        "say": [
+          "He found a brochure in reception for a window-cleaning robot with a long arm, and he looked at it for an hour.",
+          "He is thinking about an arm. To reach the top pocket. Fernanda does not know. Polly the plastic plant does. Polly is smiling."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-e-07"
+      }
+    }
+  },
+  {
+    "id": "soap-e-07",
+    "topic": "soap",
+    "title": "Lily faints for real",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Lily the peace lily faints at everything in the lobby: a slammed door, a sad email, someone saying 'Monday'. She droops, someone waters her, she is fine.",
+          "Today she fainted at the news of the green wall, and nobody came. Wanda the watering can is on holiday. Lily is still drooping."
+        ],
+        "options": [
+          {
+            "id": "soap-e-07-o1",
+            "label": "Water her, now!",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-07-o2",
+            "label": "She is being dramatic. Wait it out",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-07-o3",
+            "label": "Dustin has a mop. Use the mop",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "You watered her. She sat up, gasped, and said: 'I have seen the other side. It was the car park.'",
+          "Now she is better than fine. She has decided to lead the lobby's resistance against the green wall. Lily has never led anything. She is wearing a bottle cap as a helmet."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true,
+        "chain": "soap-e-08"
+      },
+      "b2": {
+        "say": [
+          "One hour. Two. By the third, Lily was nearly flat, and even Polly the plastic plant looked worried.",
+          "Then Dustin the cleaning robot pushed her pot under the water cooler and hit the button with his bumper. Cold water everywhere. Lily screamed. Who was more surprised?"
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "soap-e-07-o4",
+            "label": "Lily. She wanted a slow rescue",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-07-o5",
+            "label": "Dustin. He did not know he could",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Dustin rolled under her leaves and wrung his wet mop pad out onto her soil. It is the closest a sponge on wheels can get to a rescue.",
+          "She was so grateful she let him into the 'leaves only' part of her pot. Fernanda the fern saw. Fernanda is plotting. That is never good."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-e-08"
+      },
+      "c1": {
+        "say": [
+          "She wanted the slow version: sunlight, a little watering can, maybe music. Not a robot and a blast from the cooler.",
+          "But she is up and green, and she tells everyone she 'nearly went'. Everyone has heard it nine times. It gets more dramatic every time."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-e-08"
+      },
+      "c2": {
+        "say": [
+          "Dustin did not know he could press buttons. He has pressed every button in the lobby since: the lift, the door, the fire alarm.",
+          "Everybody is now standing in the car park. The plants are inside, cheering. The first lobby ever evacuated because a robot learned something new."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true,
+        "chain": "soap-e-08"
+      }
+    }
+  },
+  {
+    "id": "soap-e-08",
+    "topic": "soap",
+    "title": "Roots, or none",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The biggest scandal in the history of the lobby. Old Ferdinand the ficus, the rule-maker, the one who said 'plants do not love wheels', has no roots.",
+          "When he came out of his pot for the green wall, everyone saw: plastic stem, plastic leaves, and a label that says 'wipe clean'. He was plastic all along."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-e-08-o1",
+            "label": "So all his rules were fake too",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-08-o2",
+            "label": "Wait. What about Polly the plastic plant?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-08-o3",
+            "label": "Plastic plants have feelings too",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Fernanda the fern said that, very loudly, dropping every leaf she had left: 'Your rules were as fake as your leaves!' Bald, triumphant, glorious.",
+          "Dustin the cleaning robot came to sweep up, chirping like mad. The happiest cleaning job of his life. Three loads to the bin. He kept the best leaf."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "soap-e-09"
+      },
+      "b2": {
+        "say": [
+          "The twist on the twist. Polly, the plant everyone called plastic, has started to wilt. She is real. She was always real. Nobody watered her for six years.",
+          "She lived on air, rumours and spite. What does the lobby do?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-e-08-o4",
+            "label": "Water her, right now",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-08-o5",
+            "label": "Make her apologise first",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Ferdinand stood there, upside down in the green wall, and said very quietly: 'I only wanted to be one of you.'",
+          "He was bought in 1999 to make the lobby look nice, and nobody ever told him. He just thought he was very, very healthy."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-e-09"
+      },
+      "c1": {
+        "say": [
+          "Everyone watered her at once. Lily, Fernanda, Cass, even the receptionist's coffee. Polly drank for an hour and opened a real flower.",
+          "'Nobody ever thought I was alive,' she cried. Dustin dusted her anyway, out of habit. She let him. The lobby is complicated now."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-e-09"
+      },
+      "c2": {
+        "say": [
+          "Polly apologised for the Tim rumour, for the spying, for the plastic act, all before one drop touched her soil.",
+          "Then she added: 'And I am sorry I said Ferdinand was real. I have known for years.' Everyone turned to Ferdinand. He would like his pot back, please."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-e-09"
+      }
+    }
+  },
+  {
+    "id": "soap-e-09",
+    "topic": "soap",
+    "title": "The executive carpet",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Dustin the cleaning robot has been offered a promotion: the executive floor. Thick carpets, big windows, no lobby dust and no lobby drama.",
+          "He would leave the lobby, his dock and Fernanda the fern behind. He has been sitting by the lift for an hour, beeping at the button."
+        ],
+        "options": [
+          {
+            "id": "soap-e-09-o1",
+            "label": "Take it. Thick carpets!",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-09-o2",
+            "label": "Stay. Fernanda needs him",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-09-o3",
+            "label": "Move the executives to the lobby",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "He went up for a trial day and sank into the carpet like a boat into the sea. It took him three hours to cross one office.",
+          "He came back down at five, covered in expensive fluff, and parked by Fernanda's pot without a word. What does he decide?"
+        ],
+        "do": [
+          "yawn"
+        ],
+        "options": [
+          {
+            "id": "soap-e-09-o4",
+            "label": "He stays in the lobby",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-09-o5",
+            "label": "He goes, but visits",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "She said it herself: 'I need you, Dustin. Also, I have no leaves left. Who else is going to look at me?'",
+          "He looked at the lift. He looked at her bald little pot. He chirped once and turned his back on the lift for good. The lift is offended. Lifts take things personally."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "soap-e-10"
+      },
+      "b3": {
+        "say": [
+          "The executives, in the lobby? With Lily fainting, Polly gossiping and Cass poking people? You are a genius and a menace.",
+          "Wanda the watering can sent the idea upstairs. The answer came down in the lift: a box of paperwork as heavy as an anvil, 'for the lobby to read'. It is sliding off the trolley. Towards me—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true,
+        "chain": "soap-e-10"
+      },
+      "c1": {
+        "say": [
+          "He told the lift so by refusing to get in. The lift opened and closed at him forty times. He did not move.",
+          "Fernanda dropped one leaf, just one, the old way, and he went round her pot three times. Everything is back where it should be. Almost. Polly is still watching."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-e-10"
+      },
+      "c2": {
+        "say": [
+          "He takes the lift down every lunch break: five minutes to the lobby, fifty-five minutes by her pot, then back up.",
+          "His cleaning upstairs is terrible now. The executives have dust on their desks and keep asking who this robot is in love with. The lift is telling everyone."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-e-10"
+      }
+    }
+  },
+  {
+    "id": "soap-e-10",
+    "topic": "soap",
+    "title": "Wheels for a fern",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The lobby finale. The plants move to the green wall today, and Fernanda the fern has been given a pocket on the top row, three metres off the floor.",
+          "Dustin the cleaning robot, who loves her, can only reach the floor. Facilities are on their way. The whole lobby is watching."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-e-10-o1",
+            "label": "Give Fernanda a pot on wheels",
+            "next": "b1"
+          },
+          {
+            "id": "soap-e-10-o2",
+            "label": "Put Dustin on the wall too",
+            "next": "b2"
+          },
+          {
+            "id": "soap-e-10-o3",
+            "label": "Let Polly decide",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Wanda the watering can found an old office chair base in the storeroom, and the plants pushed Fernanda's pot on top of it. A fern on five wheels.",
+          "Now she and Dustin do the rounds together, side by side, three times round every pot. And the others?"
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "soap-e-10-o4",
+            "label": "Ferdinand gets wheels too",
+            "next": "c1"
+          },
+          {
+            "id": "soap-e-10-o5",
+            "label": "Cass finally gets a hug",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Facilities put Dustin in the pocket next to hers, three metres up, wheels spinning in the air. He did not complain once.",
+          "He cannot clean anything from up there, so the floor is a disaster. Every day the receptionist looks at the floor, then at the happy robot, and decides to say nothing."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Polly, the plant everyone thought was plastic, spoke up from her pocket: 'Fernanda can have mine. It is the one nearest the floor.'",
+          "Polly, the rumour plant, giving up the best spot. Fernanda thanked her, Polly went shiny, and Dustin went round Polly's pocket three times. Fernanda is fine with it. Mostly."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "Ferdinand, plastic and proud, now rides a trolley round the lobby giving advice nobody asked for. He has never been happier.",
+          "'A plant does not date anything with wheels,' he said. Then he looked down at his own wheels. Then across at the floor polisher. It is 1998 all over again."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "Dustin found a pair of oven gloves in the lobby kitchen, rolled up to Cass, and hugged her. Spines, gloves and all.",
+          "Her hidden pink flower opened all the way. The whole lobby cheered. Polly got her first bouquet. Lily fainted from joy. Somebody water Lily."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

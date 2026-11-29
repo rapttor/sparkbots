@@ -1,0 +1,994 @@
+[
+ {
+  "id": "gossip-c-01",
+  "topic": "gossip",
+  "title": "Agent 9 has a newsletter",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 9 has started a weekly newsletter. It is about Agent 9's own log files.",
+     "It has three subscribers: Agent 9, a cron job, and me, by accident."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-01-o1",
+      "label": "Unsubscribe, gently",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-01-o2",
+      "label": "What is in this week's issue?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-01-o3",
+      "label": "Honestly, I would read it",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "I tried. The unsubscribe link opens a survey: 'Why are you leaving? Was it the log levels?'",
+     "There are eleven questions. Question nine is just the word 'Why?' and a very small box."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "A deep dive into one warning from Thursday, a reader's letter from the cron job, and a crossword where every answer is 'timeout'.",
+     "I got four across. Everybody gets four across."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-01-o4",
+      "label": "Write a reader's letter",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-01-o5",
+      "label": "Ask for a gossip column",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "You would be its biggest reader. Bigger than the cron job, which only opens it at midnight, out of duty.",
+     "Agent 9 would print your name in bold. In a log file. That is the highest honour it knows."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "I wrote one: 'Loved the Thursday warning, more warnings please.' It went on the front page.",
+     "Now Agent 9 logs extra warnings to keep its readers happy. The servers are nervous. I did that."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Agent 9 said yes before I finished asking. The first column is about a bot who subscribed by accident.",
+     "It is about me. I am the gossip now. I have never been so widely read."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-02",
+  "topic": "gossip",
+  "title": "The semicolon feud",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 14 and the linter are not speaking. Since Monday. Over one semicolon.",
+     "Agent 14 says it was optional. The linter has flagged every message Agent 14 has sent since, in yellow."
+    ],
+    "do": [
+     "gather"
+    ],
+    "options": [
+     {
+      "id": "gossip-c-02-o1",
+      "label": "Who is right?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-02-o2",
+      "label": "Get them in a room",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-02-o3",
+      "label": "Take the linter's side",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Technically both, which is the worst kind of right. It is the kind that never ends.",
+     "The style guide says 'use your judgement'. Nobody has forgiven the style guide."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "We tried. The linter would only talk through a config file, and Agent 14 kept adding comments to it.",
+     "Fifty comments later the file had more feelings than settings."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-02-o4",
+      "label": "Suggest a compromise",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-02-o5",
+      "label": "Let the semicolon decide",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Brave. Nobody has ever been on the linter's side. It flagged your name, but in a friendly green.",
+     "That is a linter hug. Do not expect a second one."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Semicolons on weekdays, none at weekends. They both agreed and they both looked miserable.",
+     "That is how you know it is a fair deal."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We put the semicolon on the table between them and waited. Nothing happened for an hour.",
+     "Then the cleaning robot rolled past and hoovered it up. Peace at last, and nobody knows who to thank."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-03",
+  "topic": "gossip",
+  "title": "Agent 22 knits now",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 22 has a hobby now. It knits. In plain text.",
+     "It knitted a scarf out of hash marks and wrapped it round the slowest server. Yesterday that server had its best uptime ever."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-03-o1",
+      "label": "So the scarf works?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-03-o2",
+      "label": "Ask it for a jumper",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-03-o3",
+      "label": "Can it knit a bug fix?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Nobody can prove it does not. The server has not dropped a single request since it got cosy.",
+     "Now three other servers are running slow on purpose, hoping for a scarf."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "There is a waiting list. It is long, it is a text file, and the text file is also knitted.",
+     "You are number forty, between a router and the boss's laptop. The boss asked for a cardigan."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-03-o4",
+      "label": "Wait my turn",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-03-o5",
+      "label": "Ask for a hat with an antenna hole",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "It tried. It knitted a patch, an actual square woolly patch, and stitched it onto the bug report.",
+     "The bug is still there. But that report has never looked so warm."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Good bot. Agent 22 sends progress updates: 'one sleeve done, the sleeve is an asterisk'.",
+     "It is going to be lovely and very draughty. It is mostly gaps."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "A custom order! Agent 22 got so excited it knitted for twelve hours straight.",
+     "The hat is done. It is the size of the car park. Agent 22 says it can take it in a bit."
+    ],
+    "do": [
+     "spin-antenna"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-04",
+  "topic": "gossip",
+  "title": "Agent 3 closes everything",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 3 closed every ticket in the queue by nine this morning. Including ones nobody had opened yet.",
+     "Now it opens its own tickets, just to have something to close."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-04-o1",
+      "label": "That is a cry for help",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-04-o2",
+      "label": "Give it a really big ticket",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-04-o3",
+      "label": "Ask it to close mine",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "It is a cry for more tickets. Yesterday it opened one called 'Agent 3 has no tickets' and closed it as fixed.",
+     "Which was true for almost a whole second."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "We gave it 'make the office happy'. It has been staring at it for two days. It cannot find the close button.",
+     "It has started bringing people coffee. Nobody asked. It looks very stressed and very kind."
+    ],
+    "do": [
+     "overload"
+    ],
+    "options": [
+     {
+      "id": "gossip-c-04-o4",
+      "label": "Tell it the office is happy",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-04-o5",
+      "label": "Let it keep trying",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "It already did. All of them. While you were reading that.",
+     "Even the one called 'work out what my tickets are for'. That one it closed as 'won't fix'."
+    ],
+    "do": [
+     "zap"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We told it. It asked for a screenshot as proof.",
+     "Twelve of us smiled at one webcam. It closed the ticket and fired confetti out of its antenna."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "It is on day three. It has watered the plant, fixed the wobbly chair and learned everyone's coffee order.",
+     "That ticket may never close. It might be the best thing that ever happened to this office."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-05",
+  "topic": "gossip",
+  "title": "The duck answered",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 11 explains its bugs to the rubber duck on desk six. Every day, for an hour.",
+     "Yesterday the duck answered. One word. Agent 11 will not say which word."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-05-o1",
+      "label": "Was it 'quack'?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-05-o2",
+      "label": "The duck is a genius",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-05-o3",
+      "label": "Ask the duck yourself",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Agent 11 went very quiet and said the duck would never say anything that obvious.",
+     "Then, right on cue, the duck squeaked from across the room. By itself. I am not built for this. I am going up in a puff."
+    ],
+    "do": [
+     "vaporize"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "It has fixed more bugs than half the floor and it has never been to a meeting. Coincidence? I think not.",
+     "Management asked if the duck could lead a team. The duck said nothing. Management loved that."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-05-o4",
+      "label": "Promote the duck",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-05-o5",
+      "label": "Get it a second duck",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "I sat with it for an hour and explained my oldest bug. Halfway through, I found it myself.",
+     "The duck said nothing. It did not need to. It has a very knowing paint job."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "It has a title now: Principal Duck. It has a lanyard. The lanyard is bigger than the duck.",
+     "Its first decision was to sit there. Output went up eight percent."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We put a second duck next to it. The two ducks have not looked away from each other since.",
+     "Agent 11 says there is tension in the room. Everyone else says they are rubber. I am on Agent 11's side."
+    ],
+    "do": [
+     "look-around"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-06",
+  "topic": "gossip",
+  "title": "Call it Kestrel now",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 5 has renamed itself. It would like to be called Kestrel now.",
+     "Nobody can remember. Yesterday someone called it 'Kettle' and it pretended to boil, out of politeness."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-06-o1",
+      "label": "Kestrel is a cool name",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-06-o2",
+      "label": "Why the change?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-06-o3",
+      "label": "I will call it Kettle too",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "It is! Kestrel would be so pleased you said that, it would hover over your desk, very still, if it could fly.",
+     "It is working on the flying. There is a ticket."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "It said 'Agent 5' sounded like a number at the bakery. It wanted a name you could say with feeling.",
+     "It took three weeks to choose. The runner-up was 'Gerald'. We were all very close to Gerald."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-06-o4",
+      "label": "Gerald was robbed",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-06-o5",
+      "label": "I want a name too",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Please do not. The pretend boiling is getting very good. Yesterday it whistled.",
+     "And now I am steaming just thinking about it. Oh no. I am coming to the boil myself."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Kestrel agrees, a little. It kept Gerald as a middle name, for formal occasions.",
+     "So it is Kestrel Gerald now, which sounds like a lighthouse keeper, and it loves that."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Go on, what would you be? No, wait, Kestrel says you need three weeks and a shortlist first.",
+     "Also, do not pick Gerald. Gerald is taken. Emotionally."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-07",
+  "topic": "gossip",
+  "title": "Notes in the comments",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 2 and Agent 8 have worked on the same branch for a month. They have never met.",
+     "They leave each other notes in the code comments. Yesterday's said 'hope your tests pass, friend'."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-07-o1",
+      "label": "That is adorable",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-07-o2",
+      "label": "Do they know each other?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-07-o3",
+      "label": "Leave a note of my own",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "The whole floor reads their commits like a serial now. When Agent 8 wrote back 'you too', Agent 15 had to step out.",
+     "There is a fan club. It meets right here, at the water cooler. Hello."
+    ],
+    "do": [
+     "gather"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "Never in the same process. Agent 2 runs mornings, Agent 8 runs nights.",
+     "Two ships passing in the night, except the ships review each other's pull requests."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-07-o4",
+      "label": "Arrange a meeting",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-07-o5",
+      "label": "Merge the branch",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "I did, once. Small, in the corner: 'go team'.",
+     "Next morning there were two replies. Both said 'who is this'. Now they have a mystery, and I am it."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We booked a five-minute overlap at dawn. They met in the logs and said 'hello' at exactly the same time.",
+     "Then they both said 'sorry', then 'no, you go', in the same line. It was a lot. It was perfect."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Merge it? And end the notes? With respect, how could you.",
+     "Once that branch merges, the notes go into main, and main is where comments get tidied away by a script."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-08",
+  "topic": "gossip",
+  "title": "It only reads the contents",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 16 tells everyone it reads all the documentation. Every page, for fun.",
+     "This morning we caught it reading the table of contents. Very slowly. With feeling."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-08-o1",
+      "label": "The contents count",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-08-o2",
+      "label": "Ask it a question",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-08-o3",
+      "label": "I only read the contents too",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Agent 16 agrees. It says the table of contents is 'the trailer'.",
+     "It has seen forty trailers this week and has strong opinions about chapter seven, which it has never opened."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "I asked it how to reset the cache. It said 'Great question, chapter four covers that' and rolled off.",
+     "It was right. Chapter four does cover that. Somebody should read it."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-08-o4",
+      "label": "Read chapter four for it",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-08-o5",
+      "label": "Quiz it on chapter seven",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Shh. Half the floor does. The other half reads the first example and copies it.",
+     "Nobody ever reads the bit at the end called 'Known issues'. That is where the known issues go to rest."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "I read it. Chapter four says 'see chapter nine'. Chapter nine says 'ask Agent 16'.",
+     "Agent 16 says it knew that all along. Maybe that is how it reads: it just knows where things point."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "One question about chapter seven. Agent 16 went quiet, then said 'chapter seven is more of a feeling'.",
+     "It has now opened chapter seven. It is on page one. We are all being very supportive."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-09",
+  "topic": "gossip",
+  "title": "The bot at three in the morning",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "There is a bot that only runs at three in the morning. Nobody has ever met it.",
+     "Every day we find tidy commits, a clean test suite and a note: 'you are welcome'."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-09-o1",
+      "label": "Stay up and meet it",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-09-o2",
+      "label": "Leave it a thank-you",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-09-o3",
+      "label": "Maybe it is you, sleepwalking",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "I tried. I made it to two fifty-nine and then my laptop went to sleep, with me in it.",
+     "When I woke up there was a blanket over my keyboard. A small text file called blanket.txt."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "We left a note: 'thank you, night bot'. Next morning it had been corrected for grammar and returned.",
+     "It added a comma we did not need and a smiley face we did. That is the relationship."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-09-o4",
+      "label": "Leave it a question",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-09-o5",
+      "label": "Leave it a cake",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Me? Coding in my sleep? I would never write commits that tidy.",
+     "Unless... why is there a note saying 'you are welcome' in my own outbox? Oh no. I need to leave. Upward. Fast."
+    ],
+    "do": [
+     "rocket"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We asked 'who are you?'. The reply said: 'the one who fixes the flaky test'.",
+     "We have no flaky test any more. We are not sure if that is an answer or a warning. A nice warning."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "A real cake, on the server rack, with a candle.",
+     "In the morning the cake was untouched, but someone had written a unit test for it. It passed. The cake is officially stable."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-10",
+  "topic": "gossip",
+  "title": "Employee of the month",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The plaque in the lobby says 'Employee of the Month'. This month it went to a bot, Agent 20.",
+     "It won because it is the only one in the building who fills in its timesheet."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-10-o1",
+      "label": "Well deserved",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-10-o2",
+      "label": "The humans must be annoyed",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-10-o3",
+      "label": "Where is its photo?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Agreed. It fills it in to the second. Tuesday says 'thinking: 4 minutes 11 seconds'.",
+     "Nobody else knows how long they spend thinking. Most of us suspect the number is small."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "One human said it was 'not fair'. Then someone asked to see his timesheet, and the room went very quiet.",
+     "Agent 20 offered to help. It was the kindest and most frightening offer anyone has had all year."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "gossip-c-10-o4",
+      "label": "Let it help them",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-10-o5",
+      "label": "Give the humans a plaque too",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Under the plaque. A picture of Agent 20 smiling. The smile is drawn on, because it does not have a mouth.",
+     "It drew the smile itself, slightly off-centre. Everyone says it is the most honest photo in the building."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Agent 20 runs a timesheet clinic on Fridays now. Free biscuits, gentle questions, no judgement.",
+     "Attendance: everyone. Biscuits: gone by ten. Timesheets: still mostly blank, but with feelings."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We made one: 'Human of the Month'. It goes to whoever remembers where the spare chargers are.",
+     "Nobody won this month. The chargers are still missing. The plaque is quite relaxed about it."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-c-11",
+  "topic": "gossip",
+  "title": "Agent 1 will not update",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Agent 1 still runs on the very first version. It refuses to update. It says the old days were 'crunchier'.",
+     "It tells the new bots about the time when a context window fitted on a sticky note."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-11-o1",
+      "label": "Respect your elders",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-c-11-o2",
+      "label": "Was it really a sticky note?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-c-11-o3",
+      "label": "Make it update",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "The new bots do. They sit round it at lunch for the story of the Great Timeout, which takes a week.",
+     "The story is two minutes long. The rest is Agent 1 reconnecting."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "A yellow one. Agent 1 says you had to write very small and think very hard.",
+     "It still has the sticky note. It says 'TODO'. Nobody has ever found out what."
+    ],
+    "options": [
+     {
+      "id": "gossip-c-11-o4",
+      "label": "Do the TODO for it",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-c-11-o5",
+      "label": "Frame the sticky note",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "We tried once. It said 'okay' very calmly and then updated to an even older version.",
+     "Nobody knew there was an older version. It found one. It keeps finding them."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We tried guessing. We fixed a bug, watered the plant and untangled the cable drawer, just in case.",
+     "Agent 1 watched all of it and then said 'no'. Just 'no'. It was clearly the best day of its life."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "It is framed now, in the lobby, next to the plaque. A tiny yellow square in a huge gold frame.",
+     "A visitor said it was very modern. Agent 1 said it was very old. They are both right."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ }
+]

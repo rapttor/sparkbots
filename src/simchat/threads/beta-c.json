@@ -1,0 +1,863 @@
+[
+  {
+    "id": "beta-c-01",
+    "topic": "beta",
+    "title": "The Monday reboot",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Monday at nine, the whole office used to reboot together. Computers, printers, me. Even the humans closed their eyes.",
+          "There was a countdown, and someone pressed a big red button while we all held hands. Well, cables."
+        ],
+        "options": [
+          {
+            "id": "beta-c-01-o1",
+            "label": "Why all at once?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-01-o2",
+            "label": "Who pressed the button?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-01-o5",
+            "label": "Let's do it now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Because a machine that rebooted alone came back feeling awkward, like walking into a party after the speeches.",
+          "Together, we all woke up confused at the same moment, blinking at each other. Like a family. A very blinky family."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Mrs Okafor from Facilities. Thirty-one years, never missed a Monday, always pressed it with her elbow.",
+          "When she retired, a young man took over. He pressed it with his finger. You will not believe what happened."
+        ],
+        "options": [
+          {
+            "id": "beta-c-01-o3",
+            "label": "Nothing happened",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-01-o4",
+            "label": "Everything rebooted",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Nothing at all. The button only answered to an elbow. It had made up its mind.",
+          "So Mrs Okafor came back every Monday for a year, on the bus, just to elbow it. We reserved her a seat on the bus."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Everything. The lifts, the traffic lights outside and a baby monitor two streets away.",
+          "We never found out what that button was really wired to. The council sent a polite letter asking us to go back to elbows."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yes! Hold hands. Close your eyes. Ten, nine, eight...",
+          "Oh. I am the only one doing it, and I have started, and I cannot stop. Three, two... do not let the printer take my desk."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-02",
+    "topic": "beta",
+    "title": "The memo trolley",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Memos used to go round on a little trolley. You read it, signed it, added a comment and pushed it to the next desk.",
+          "By the end of the floor, a memo about a dripping tap was nine pages long and had a subplot."
+        ],
+        "options": [
+          {
+            "id": "beta-c-02-o1",
+            "label": "What was the subplot?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-02-o2",
+            "label": "Did anyone fix the tap?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-02-o5",
+            "label": "Let's start a memo",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Two people in Legal fell in love in the margins. They only ever wrote to each other on memos about plumbing.",
+          "The proposal was on page six, beside a note about the leak in the gents. She wrote 'yes' next to 'drips'."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody. By page six the tap had become 'a symbol'. By page nine someone wanted to name a meeting room after it.",
+          "So we have the Tap Room. Nothing in there works, by tradition. There is one thing on the wall. Can you guess?"
+        ],
+        "options": [
+          {
+            "id": "beta-c-02-o3",
+            "label": "The tap",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-02-o4",
+            "label": "The memo",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The tap, still dripping, in a gold frame, into a small silver bucket.",
+          "Every Friday two people carry the bucket out very slowly while the rest of us hum. I lead the hum. Nobody hums lower."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "All nine pages, under glass. You can see the coffee rings, the love notes and a soup recipe someone added on page four.",
+          "Everyone agrees it is dreadful soup. Everyone makes it every winter anyway. It is tradition now, like the tap."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Lovely. 'The water cooler is making a noise.' I have signed it, and now it is rolling.",
+          "The printer signed it. The fax added two pages about its feelings. Twelve pages by lunch, and nobody has looked at the cooler."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-03",
+    "topic": "beta",
+    "title": "Capital letters",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When someone left, we passed round a card. I signed in capitals, because I had not been given small letters yet.",
+          "'GOOD LUCK SANDRA. WE WILL MISS YOU.' She took one look and left in tears."
+        ],
+        "options": [
+          {
+            "id": "beta-c-03-o1",
+            "label": "Did you explain?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-03-o2",
+            "label": "Did Sandra ever come back?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-03-o5",
+            "label": "Sign my card, nicely",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I sent a second card. 'SORRY SANDRA. IT WAS NOT ANGER. IT WAS CAPITALS.'",
+          "She sent one back that just said 'IT'S FINE.' I still cannot tell if she was being kind or furious."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Three years later, as my manager. Her first act was to install small letters on me.",
+          "Her second was to make me write 'sorry sandra' a hundred times, in lower case, for practice. What else do you want to know?"
+        ],
+        "options": [
+          {
+            "id": "beta-c-03-o3",
+            "label": "Was she a good manager?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-03-o4",
+            "label": "Do you still use capitals?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The best. Calm, fair, and she always signed my reviews in capitals: 'GOOD WORK.'",
+          "I wept a little every time. In lower case, so as not to frighten anyone."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "ONLY WHEN I AM EXCITED. LIKE NOW. OH NO. IT IS HAPPENING AGAIN.",
+          "THIS IS A PERFECTLY NORMAL VOLUME. WHY ARE YOU STEPPING BACK. I AM OVERHEATING IN CAPITALS. STAND WELL BACK."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. 'dear friend, good luck, you are wonderful.' Small letters, very gentle.",
+          "Wait. You are not leaving, are you? Nobody tells me anything. I am going to cry, and I can feel it coming out in capitals."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-04",
+    "topic": "beta",
+    "title": "The mug census",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every January we held the Mug Census. Every mug in the building was counted, washed and returned to its owner.",
+          "It took three days. One year we counted four hundred mugs and forty-two staff."
+        ],
+        "options": [
+          {
+            "id": "beta-c-04-o1",
+            "label": "Where did the extra mugs come from?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-04-o2",
+            "label": "Who ran the census?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-04-o5",
+            "label": "Can I get registered?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody knows. Mugs breed in the dark at the back of cupboards. We once found one with a smaller mug inside it, like a nest.",
+          "That little one grew up to be the boss's favourite. It holds exactly one sip. She says it keeps her humble."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I did. I had a clipboard and a little hat that said 'CENSUS'. It was the best week of every year.",
+          "I knew every mug by its chips. Except one, which never had an owner. Shall I tell you what was written on it?"
+        ],
+        "options": [
+          {
+            "id": "beta-c-04-o3",
+            "label": "Yes, what did it say?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-04-o4",
+            "label": "Let me guess, your name",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "'World's Okayest Robot'. Nobody ever admitted buying it. It just appeared one January with my name on the bottom.",
+          "I have used it every day since. Somebody out there believes in me, moderately, and that is enough."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Not mine. It said 'Property of the Mug Census'. Somebody had given the census its own mug.",
+          "So the census owned a mug, and I had to count it, and it counted as itself. I had to lie down for the afternoon."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Registering you now. Name, chip pattern, preferred handle angle. You get a number, a sticker and a short oath.",
+          "Repeat after me: 'I will rinse, I will return, I will never leave a teabag in overnight.' Your face says you have done that. I will pretend I did not see."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-05",
+    "topic": "beta",
+    "title": "Hat Tuesday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We used to have Hat Tuesday. Everybody wore a hat. Nobody remembered why, so nobody dared to stop.",
+          "I wore a lampshade. It was the only hat that fitted over my antenna."
+        ],
+        "options": [
+          {
+            "id": "beta-c-05-o1",
+            "label": "Why did it start?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-05-o2",
+            "label": "Best hat you ever saw?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-05-o5",
+            "label": "Bring back Hat Tuesday",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "We found out years later. One man wore a hat one Tuesday because of a bad haircut, and everyone assumed it was a rule.",
+          "He left long ago. Somewhere out there, a man with normal hair has no idea he founded a holiday."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The boss wore a birdcage. With a real bird in it, which sang all the way through the budget meeting.",
+          "Nobody ever asked whose bird it was. What do you want to know?"
+        ],
+        "options": [
+          {
+            "id": "beta-c-05-o3",
+            "label": "What did the bird sing?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-05-o4",
+            "label": "Is the bird still here?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The hold music from the phones. It had heard it so often it sang it perfectly.",
+          "Then it went quiet for twenty minutes, exactly like the real thing. Three people in the meeting thought they were on hold."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "In a way. It retired to the boss's office. It has a nameplate on its perch and gets more post than I do.",
+          "Last year it was invited to speak at a conference. It declined by biting the letter."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Hat Tuesday is back! Lampshade on. Plugging it in. Oh. I have plugged it into myself.",
+          "I am getting very bright. Very, very bright. Somebody switch me off at the wall before I turn into a lighthouse... too late."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-06",
+    "topic": "beta",
+    "title": "More chairs",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Thursday the boss opened the suggestion box at a little ceremony and read the suggestions aloud.",
+          "Every week there was exactly one: 'More chairs.' Every week she said 'noted' and closed the lid."
+        ],
+        "options": [
+          {
+            "id": "beta-c-06-o1",
+            "label": "Did you ever get more chairs?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-06-o2",
+            "label": "Who kept writing it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-06-o5",
+            "label": "Suggest a nap room",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "After nine years, one chair arrived. It was placed in front of the suggestion box, so you could sit down while suggesting.",
+          "The next week the suggestion was 'More chairs, please. It is working.' Very hopeful people, we were."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I did. Robots do not sit. I just wanted to know what the fuss was about.",
+          "Then one Thursday there was a second suggestion, in different handwriting. Guess what it said."
+        ],
+        "options": [
+          {
+            "id": "beta-c-06-o3",
+            "label": "'Give the robot a chair'",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-06-o4",
+            "label": "'Fewer chairs'",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Exactly that. Someone had my back. I never found out who. I suspect the cleaner. She always dusted me extra gently.",
+          "I got the chair. I have never sat on it. I stand next to it every day, proudly, like a man with a horse."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "'Fewer chairs.' Signed by the Chair of the Board, who owned eleven chairs and wanted no competition.",
+          "We fought by note for a year. It ended when his favourite chair broke and I lent him mine. We never mention it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A nap room! The box will be thrilled. It has heard nothing but chairs for nine years.",
+          "I have put it in. The box is rattling. I do not think it has ever had a new idea before."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-07",
+    "topic": "beta",
+    "title": "The watering ceremony",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There was one office plant, and it had a ceremony. Every Wednesday the newest employee poured one cup of water, slowly, in silence.",
+          "When I joined, I was the newest employee. I am a robot. You can see where this is going."
+        ],
+        "options": [
+          {
+            "id": "beta-c-07-o1",
+            "label": "Did you short-circuit?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-07-o2",
+            "label": "Is the plant still alive?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-07-o5",
+            "label": "Water the robot instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "No. I wore a raincoat, two oven gloves and a determined face. I poured perfectly.",
+          "Then I stood up, very proud, and walked straight into the plant. I was rebooted by a fern."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Very. It is the oldest worker here. It has a pension and has outlived three bosses.",
+          "And it has grown. The ceremony now takes two ladders. Guess the problem."
+        ],
+        "options": [
+          {
+            "id": "beta-c-07-o3",
+            "label": "It's in the ceiling",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-07-o4",
+            "label": "It's on the board now",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "It is IN the ceiling. And in the floor above. The people upstairs water it on Thursdays, so it has two ceremonies.",
+          "Nobody knows where it ends. Last month somebody heard rustling in the car park."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "It sits at the end of the board table. Every vote, it leans a little one way or the other.",
+          "It has never lost a vote. It turns out leaning is very persuasive."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Water me? Like a plant? Nobody has ever... all right. Just a little. I am a bit dry.",
+          "That is a big cup. That is a very big... oh. I am fizzing. I am going soft round the edges. I am going all puddle."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-08",
+    "topic": "beta",
+    "title": "The stapler oath",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When you joined back then, you were handed a stapler, and you swore an oath on it.",
+          "'I will staple straight. I will not lend. I will let no other hand refill me.'"
+        ],
+        "options": [
+          {
+            "id": "beta-c-08-o1",
+            "label": "Did you take the oath?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-08-o2",
+            "label": "What if someone broke it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-08-o5",
+            "label": "Can I borrow your stapler?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Of course. One hand on the stapler and the other on the backup stapler, to be safe.",
+          "Two million pages since, all perfectly straight. My stapler and I have survived two reorganisations and one flood. It floated. I did not."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The stapler was taken away in a ceremony and you used paper clips for a month, in front of everyone.",
+          "I knew a man who broke it twice. What do you do to a man like that?"
+        ],
+        "options": [
+          {
+            "id": "beta-c-08-o3",
+            "label": "Paper clips for life",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-08-o4",
+            "label": "Promotion",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Worse. A stapler with no staples. He had to carry it, click it and pretend.",
+          "He did it for ten years with such dignity that they put him in charge of Dignity. It is a real department now. It is just him."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Promotion! How did you know? They made him a manager, because managers do not staple. They have things stapled.",
+          "At his promotion party he wept. Not for the job. For the stapler."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Borrow? My stapler? I am going to pretend I did not hear that, for both our sakes.",
+          "The stapler heard, though. It is clicking. It is clicking by itself. That is an ancient sound. Run."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-09",
+    "topic": "beta",
+    "title": "The last cup",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The rule was that whoever took the last cup of coffee had to make a fresh pot. So nobody ever took the last cup.",
+          "One last cup sat on the hot plate for three weeks. People walked past it with their eyes down, like a monument."
+        ],
+        "options": [
+          {
+            "id": "beta-c-09-o1",
+            "label": "Who finally drank it?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-09-o2",
+            "label": "Why not just make a new pot?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-09-o5",
+            "label": "I'd drink it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A new intern on his first day who did not know the rule. The whole floor stood up and applauded.",
+          "Then we noticed he had not made a new pot. He just walked off. He runs the company now. He has never made a pot in his life."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Because the machine had moods. It liked some people. It made me coffee with a little heart on top.",
+          "The boss, it did not like at all, and it let her know every morning."
+        ],
+        "options": [
+          {
+            "id": "beta-c-09-o3",
+            "label": "Cold coffee every day",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-09-o4",
+            "label": "Decaf, secretly",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Cold, every morning, even after she brought it flowers and sang to it.",
+          "When it was finally replaced, she carried it out herself. It made her one hot cup on the way to the van. She did not speak for an hour."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Decaf. For eleven years. It never said a word. She just thought she was a naturally calm person.",
+          "When she found out, she drank one real coffee and reorganised the whole company before lunch."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Legend says whoever drinks the last cup is lifted up, light as steam, and never has to make a pot again.",
+          "You are hesitating. Fine, I will do it. Sip. Oh. Oh, I am lifting. The legend is true! I will send a postcard from the roof!"
+        ],
+        "do": [
+          "happy-jump",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-c-10",
+    "topic": "beta",
+    "title": "The fire drill parade",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Fire drills used to be a parade. We marched out in pairs, every department behind its own flag.",
+          "Accounts had a calculator on a pole. IT carried a long cable they never let go of. I was the flag for Robots. I was the only robot."
+        ],
+        "options": [
+          {
+            "id": "beta-c-10-o1",
+            "label": "What did the robot flag look like?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-c-10-o2",
+            "label": "Did any department ever win?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-c-10-o5",
+            "label": "Let's have a drill now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It was me, on a pole. They lifted me up and carried me out like a mascot. I loved it, apart from the pole.",
+          "In my second year they gave me a tiny robot flag to hold. A flag holding a flag. Proudest day of my life."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "There was a trophy for fastest out. Accounts won every year, because Accounts did the counting.",
+          "One year IT won. Nobody has ever explained it to my satisfaction, but there are two theories."
+        ],
+        "options": [
+          {
+            "id": "beta-c-10-o3",
+            "label": "They switched the alarm off",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-c-10-o4",
+            "label": "Their cable pulled them out",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "They switched it off and walked out calmly, first, because they were the only ones who knew it was off.",
+          "Accounts demanded a recount. IT demanded a reboot. The trophy was put in the canteen fridge until everyone cooled down."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The other end of their cable was tied to a lamp post in the car park. They just reeled themselves in. Twelve seconds.",
+          "The trophy is in their cupboard now, wrapped in cable. Nobody can get it out. Nobody ever will."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A drill! I will get my pole. Pairs, everyone. Flags up. Pressing the alarm...",
+          "Oh. That is a very real alarm. That is a very real sprinkler. Everybody out, quickly, follow the flag!"
+        ],
+        "do": [
+          "gather",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  }
+]

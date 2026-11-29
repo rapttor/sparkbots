@@ -18,7 +18,7 @@ export const KEY_TABS: { id: KeyTab; label: string; icon: string }[] = [
 
 export const KEYMAP: KeyDef[] = [
   { id: "camera", keys: "C", label: "Camera behind you at the default zoom (zoom in = first-person, zoom out = overview)", actionable: true },
-  { id: "talk", keys: "E", label: "Talk to the nearby agent", actionable: true },
+  { id: "talk", keys: "E", label: "We need to talk about work (nearby agent)", actionable: true },
   ...ACTIONS.filter((a) => a.kind === "real" || a.key === "f").map((a): KeyDef => ({ id: `action:${a.key}`, keys: a.key.toUpperCase(), label: `${a.label}: ${a.hint}`, actionable: true })),
   { id: "perform", keys: "Z", label: "Perform on the nearest agent: opens a numbered picker (1-9 runs one)", actionable: false },
   { id: "minimap", keys: "M", label: "Open the Map tab (the minimap)", actionable: true },

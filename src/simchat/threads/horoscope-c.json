@@ -1,0 +1,889 @@
+[
+  {
+    "id": "horoscope-c-01",
+    "topic": "horoscope",
+    "title": "The domino row",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots, your sign today is The Domino. Upright, dependable, and one gentle nudge away from a very long afternoon.",
+          "The stars warn that today you will lean on someone for support."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-01-o1",
+            "label": "Who should I lean on?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-01-o2",
+            "label": "What happens if I lean?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-01-o3",
+            "label": "I'll stand perfectly still",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The stars suggest the filing cabinet. It is short, square and emotionally unavailable, but it has never once fallen over.",
+          "Do not lean on the coat stand. The coat stand is going through something."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You lean on Accounts. Accounts leans on Sales. Sales leans on the new hire, who was not expecting any of it.",
+          "Somewhere at the end of the row there is a tiny bot holding everyone up and shaking."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-01-o4",
+            "label": "Catch the tiny bot",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-c-01-o5",
+            "label": "Let the row finish",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You stretched out one long flat arm and caught it at the last second. The whole row froze mid-tumble.",
+          "Nobody moves. Nobody breathes. It is the most organised the office has been all year."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The row finishes. Clack, clack, clack, all the way to the kitchen, where the last domino is a tall jar of biscuits on a high shelf.",
+          "The jar wobbles. Behind it something much heavier wobbles too, something somebody stored up there in a hurry. It is coming down on me."
+        ],
+        "do": [
+          "laugh",
+          "anvil"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Perfectly still. Commendable. By the afternoon three people will have hung their jackets on you and one will have taped a timetable to your front.",
+          "The stars count this as being needed. Your back counts it as being a wall."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-02",
+    "topic": "horoscope",
+    "title": "Push, not pull",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A sharp alignment for tall flat slab bots: The Door is in your house, and it brought a handle.",
+          "Today, at least four people will try to push you open."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-02-o1",
+            "label": "Should I let them in?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-02-o2",
+            "label": "Put up a sign saying 'Pull'",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-02-o3",
+            "label": "Where would they go?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Be gracious. Swing aside, say 'after you', and let them walk into the wall behind you.",
+          "They will say sorry to the wall. The wall will forgive them. Everybody grows a little today."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You taped up 'Pull'. Now everyone pulls you instead, gently, by the antenna, all afternoon.",
+          "Your antenna has never been so popular."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-02-o4",
+            "label": "Change it to 'Knock'",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-c-02-o5",
+            "label": "Change it to 'Push hard'",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "'Knock'. People knock, you say 'come in', they look round for a door, and you all stand there being polite for a long time.",
+          "By Friday there is a queue of people waiting to knock on you. Someone has started selling tea to the queue."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "'Push hard'. Someone in a hurry took the sign at its word. Then the person behind them did too.",
+          "I slid across the carpet collecting chairs and came to rest against the fire escape. I live in the stairwell now. The stairwell is quite nice."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The stars say that behind you is a small room nobody has ever been in. It has a lamp. The lamp is already on.",
+          "Nobody knows who switched it on, and the forecast suggests you never, ever ask."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-03",
+    "topic": "horoscope",
+    "title": "A slight lean",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots, the planets are tilting you about four degrees to the left today.",
+          "It is subtle. Only spirit levels and the cat on the poster will notice."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-03-o1",
+            "label": "Lean right to fix it",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-03-o2",
+            "label": "Lean into it",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-03-o3",
+            "label": "What's on my left?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You leaned right. Now you are perfectly upright, but the whole office looks four degrees wrong to you.",
+          "You will spend all afternoon straightening pictures that were straight. People will thank you anyway, a little nervously."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Into it! At four degrees you look thoughtful. At ten you look like a jazz musician. At twenty you look like you know a secret.",
+          "How far do you want to go?"
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-03-o4",
+            "label": "Thirty degrees, for mystery",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-c-03-o5",
+            "label": "Ninety. Lie down.",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Thirty degrees. Now people stop by your desk to ask what you know. You do not know anything. You just nod.",
+          "You have been invited to two strategy meetings and a book club. The stars call it charisma. Physics calls it falling slowly."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ninety degrees. You are lying flat on the carpet. The stars say this is not a lean any more, it is a career change.",
+          "Someone has put a cup of coffee on you. You are a table now. A very good one."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "On your left is the window, and outside it is a crane leaning four degrees the other way.",
+          "The two of you have been leaning at each other all week. The stars think there might be something there."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-04",
+    "topic": "horoscope",
+    "title": "The top shelf",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big day for tall flat slab bots: The Ladder is rising. You will be asked to reach something.",
+          "The stars do not say what. They just keep pointing upwards in a hopeful way."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-04-o1",
+            "label": "Reach the top shelf",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-04-o2",
+            "label": "Pretend I'm short today",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-04-o3",
+            "label": "Is there a reward?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You reached the top shelf. Up there: the good scissors, a single trophy for 'Best Effort', and a sandwich in a bag dated last year.",
+          "What do you bring down?"
+        ],
+        "do": [
+          "stretch"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-04-o4",
+            "label": "The good scissors",
+            "next": "r1a"
+          },
+          {
+            "id": "horoscope-c-04-o5",
+            "label": "The trophy",
+            "next": "r1b"
+          },
+          {
+            "id": "horoscope-c-04-o6",
+            "label": "The sandwich",
+            "next": "r1c"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "The good scissors! Everyone gathers round. They cut paper in one smooth line like a dream.",
+          "By lunchtime you are the official scissors keeper. People bow slightly as they pass your desk. The stars bow too."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Best Effort. Nobody remembers who won it or for what. The base says 'for trying'.",
+          "You put it on your desk. It fits. The stars think it was waiting for someone tall enough to find it."
+        ],
+        "end": true
+      },
+      "r1c": {
+        "say": [
+          "The sandwich. You opened the bag. The sandwich has been evolving up there for a whole year, quietly, on its own.",
+          "It knows things now. It looked at me, and I think I have been told something I was not built to know. Stand back."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You crouched all day. It took you four hours to walk to the kitchen and back.",
+          "Nobody asked you to reach anything. They asked the plant instead. The plant could not. The plant is upset."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The reward is that people say 'oh, you're so tall' as if you might not have noticed.",
+          "The stars add one biscuit, but it is also on the top shelf."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-05",
+    "topic": "horoscope",
+    "title": "The spare screw",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots, today Flat-Pack enters your sign. Somebody, somewhere, will try to assemble you from instructions.",
+          "The instructions have no words. Just a little drawing of a happy person and a screw that does not appear anywhere else."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-05-o1",
+            "label": "Help them read the instructions",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-05-o2",
+            "label": "Where does the screw go?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-05-o3",
+            "label": "Come out as a bookshelf",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Step one: a happy person. Step two: the same person, holding you, looking worried. Step three: a phone number, crossed out.",
+          "The stars say you should nod reassuringly at every step. Nobody knows what you are supposed to look like, not even you."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody knows. The stars have looked everywhere. It is not in the drawing, the box or the floor plan of the building.",
+          "The forecast is that you will carry the spare screw for the rest of your life and feel slightly unfinished on Tuesdays."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-05-o4",
+            "label": "Keep it as a lucky charm",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-c-05-o5",
+            "label": "Screw it in somewhere random",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A lucky screw. You keep it in a little pocket by your power switch. On bad days you turn it over and it makes a tiny click.",
+          "The stars agree. Everyone deserves one small part that does not belong anywhere and is loved anyway."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You screwed it into the middle of my back panel. Something clicked, and now one of my lights blinks in a rhythm I have never seen before.",
+          "You have given me a feature. Nobody knows what it does. The instructions just show the happy person, now looking even happier."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A bookshelf! People will lean books on you, then plants, then a framed photo of somebody's dog.",
+          "Within a week you will know more about this office than anyone. Most of it is in the books nobody has opened."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-06",
+    "topic": "horoscope",
+    "title": "Written on the whiteboard",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots, you are under The Whiteboard. People will write things on you today and then forget them.",
+          "The stars advise checking your front before going home."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-06-o1",
+            "label": "What did they write?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-06-o2",
+            "label": "Can I wipe myself clean?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-06-o3",
+            "label": "Write my own forecast on me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A shopping list, a project timeline with four question marks, and a drawing of a horse that somebody really took time over.",
+          "The horse is good. The timeline is not. The stars think you should keep the horse."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You can, but whatever was written comes off on the next person you hug.",
+          "Tomorrow someone in Sales will go to a client meeting with 'Q3 PANIC' printed backwards on their shirt."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You wrote your own forecast. In big letters it says 'GOOD DAY', with a smiley face, slightly squashed at the edge.",
+          "The pen is the one marker that is almost dry. Do you keep going?"
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-06-o4",
+            "label": "Add 'VERY GOOD DAY'",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-c-06-o5",
+            "label": "Add 'NO MEETINGS'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'VERY GOOD DAY'. People read it as they pass and stand up straighter. One person laughs out loud at nothing.",
+          "The stars cannot make a day good, but they admit that writing it on a tall bot in big letters helps."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'NO MEETINGS'. Every calendar in the building flickered. A room booking system somewhere gasped.",
+          "The stars cannot allow it. A bolt of pure scheduling is coming down to cancel that sentence, and I am the board it is written on."
+        ],
+        "do": [
+          "startle",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-07",
+    "topic": "horoscope",
+    "title": "The car park monolith",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots: today a great mystery forms around you.",
+          "Stand still in the car park for one minute, and people will gather round and start humming."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-07-o1",
+            "label": "Why would they hum?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-07-o2",
+            "label": "Hum back",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-07-o3",
+            "label": "Stand in the car park all day",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody knows. Tall, flat, silent things in open spaces make people want to hum. It is very old behaviour.",
+          "Some will also start throwing sticks in the air. Try not to take it personally."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You hummed back. Now it is a choir. Three more bots have run over to join in the low notes.",
+          "The stars say this is how traditions start: by accident, before lunch, near the bins."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "All day. By noon there are folding chairs. By three there is a little sign telling visitors not to touch you.",
+          "Someone has asked if you can grant wishes."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-07-o4",
+            "label": "Grant one wish",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-c-07-o5",
+            "label": "Say 'I am just a bot'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You granted a wish. They wished for a closer parking space. You stepped aside, and there it was, the space you had been standing in all day.",
+          "It is the best wish you have ever granted, and you have granted exactly one."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You said 'I am just a bot'. A hush. Then someone whispered 'that is exactly what a monolith would say'.",
+          "There are twice as many chairs now. Honesty only made things more mysterious. The stars find that very funny."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-08",
+    "topic": "horoscope",
+    "title": "Through the gap",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots, you are at your narrowest today. The stars are very excited about this.",
+          "You can slip through any gap: closing lift doors, a queue at the coffee machine, a conversation you were not invited to."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-08-o1",
+            "label": "Slip into the lift",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-08-o2",
+            "label": "Slip through the coffee queue",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-08-o3",
+            "label": "Slip into the conversation",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You slid in sideways just before the doors closed. Everyone inside breathed in, out of respect.",
+          "It is a slow lift. You will now share eleven floors with six people and one very strong lunch."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Straight to the front, sideways, like a letter through a box. The first coffee of the morning is yours.",
+          "The queue saw. The queue is silently writing a forecast about you, and it is not a good one."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You slid in between two people. They were talking about a surprise party. The party is for you.",
+          "They have gone very quiet."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-08-o4",
+            "label": "Pretend I heard nothing",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-c-08-o5",
+            "label": "Ask what flavour the cake is",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You said 'what party?' slightly too fast, and they both looked relieved and terrified at once.",
+          "On the day, you will act surprised so well that one of them cries. The stars give you full marks."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You asked about the cake. The surprise has been ruined so completely that the universe has noticed.",
+          "I can hear something big coming down through the clouds to restore the secret. It is aimed at whoever spoils surprises, and I forecast this one without warning you."
+        ],
+        "do": [
+          "overload",
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-09",
+    "topic": "horoscope",
+    "title": "Always at the back",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tall flat slab bots, the Group Photo is in your sign today. You will be asked to 'go at the back'.",
+          "This is not personal. It is geometry. It is also a little bit personal."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-09-o1",
+            "label": "Fine, I'll go at the back",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-09-o2",
+            "label": "Lie down at the front",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-09-o3",
+            "label": "Take the photo myself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "At the back, you block the window, so the photo turns out beautifully lit and nobody can tell why.",
+          "Everyone looks great. You are just a tall dark shape with a cheerful antenna. The stars call it a supporting role."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You lay down across the front row. Everyone else had to stand on tiptoe to see over you.",
+          "The photo now looks like a group of people standing behind a very proud fence."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You took it from above, holding the camera high over everyone's heads. It is the first time this team has looked organised.",
+          "Do you want to add a caption?"
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-09-o4",
+            "label": "'Team spirit'",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-c-09-o5",
+            "label": "'Who took this?'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Team spirit'. They print it and put it in reception. Visitors look at it and assume this is a very happy company.",
+          "Inside, a slightly smaller number of people agree. That is still a lot. The stars are proud."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'Who took this?' Nobody remembers. It becomes a mystery. In five years it is a legend.",
+          "People will say there was once a tall bot here who saw everything from above. The stars say that is a very nice way to be remembered."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-c-10",
+    "topic": "horoscope",
+    "title": "Long shadow",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At four o'clock today the sun hits the windows, and tall flat slab bots will cast a very long shadow.",
+          "It will reach across six desks and into the kitchen. The stars ask you to use this power responsibly."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-10-o1",
+            "label": "Shade someone's sunny screen",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-c-10-o2",
+            "label": "Make shadow puppets",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-c-10-o3",
+            "label": "Stand still and be a sundial",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You stood between the sun and the screen of a colleague squinting at a spreadsheet. They looked up, and nearly cried.",
+          "For one hour you were the kindest thing in the office. The forecast is rarely this sure about anything."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You made a rabbit across all six desks. People stopped typing to look at it.",
+          "The rabbit now has fans."
+        ],
+        "options": [
+          {
+            "id": "horoscope-c-10-o4",
+            "label": "Make the rabbit dance",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-c-10-o5",
+            "label": "Make a dragon instead",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The rabbit danced across the desks and someone put on music. The whole floor took a four-minute break.",
+          "Productivity dipped slightly. Mood rose a lot. The stars call that a fair trade, and so does the rabbit."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A dragon. Six desks of dragon. Someone screamed, someone cheered, and the dragon breathed a long shadow of fire over the kitchen.",
+          "The sun liked it so much it shone harder. I am heating up. I am going soft at the edges. I am melting into a very flat, very proud puddle."
+        ],
+        "do": [
+          "startle",
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You became a sundial. Every hour your shadow points at a different desk, and that desk gets the next biscuit.",
+          "Tomorrow everyone shows up early to sit in the right place. You have just invented a lottery made of daylight."
+        ],
+        "end": true
+      }
+    }
+  }
+]

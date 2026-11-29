@@ -1,0 +1,978 @@
+[
+  {
+    "id": "soap-b-01",
+    "topic": "soap",
+    "title": "Page four of seven",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Twenty years ago in the copy room, a seven-page document was printed and scanned at the same time. Only six pages came out.",
+          "Old Laserton, head of the printer family, says the scanners took page four. Lady Scanella, head of the scanners, says the printers ate it. They have not shared a paper tray since."
+        ],
+        "options": [
+          {
+            "id": "soap-b-01-o1",
+            "label": "What was on page four?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-01-o2",
+            "label": "Has anyone looked under the machines?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-01-o3",
+            "label": "Page four is a myth",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Nobody knows. That is what makes it a feud and not a misunderstanding. Laserton thinks it was a contract. Scanella thinks it was a love poem.",
+          "The intern who sent the job moved to a farm soon after. Nobody will say whether those two facts are connected. Everybody thinks they are."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-b-02"
+      },
+      "b2": {
+        "say": [
+          "Under the machines is the Dust Kingdom: dust bunnies the size of real bunnies, a pen from three logos ago, and a cough sweet nobody will touch.",
+          "Laserton sent his stapler down there once. The stapler came back two years later with a limp and a lot fewer staples. He has never said what he saw."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-02"
+      },
+      "b3": {
+        "say": [
+          "Say that by the printers and Laserton will print forty pages of the word 'NO' in bold. Say it by the scanners and Scanella will scan your face without asking.",
+          "So where do you say it?"
+        ],
+        "options": [
+          {
+            "id": "soap-b-01-o4",
+            "label": "In the middle, by the fax machine",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-01-o5",
+            "label": "Quietly, to the stapler",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "By Uncle Fax, neutral since the days of dial tones, the only machine both families still visit.",
+          "You told him page four is a myth and he answered with a screech so long the lights flickered. Nobody speaks fax any more. Was that agreement, or a warning?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-b-02"
+      },
+      "c2": {
+        "say": [
+          "Staples the stapler, loyal butler to Laserton, heard you, and his little jaw clicked shut. Then it clicked again. Four times.",
+          "Staples clicks once for yes and twice for no. Nobody has ever heard him click four times. Four. As in page four. Staples knows something."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-02"
+      }
+    }
+  },
+  {
+    "id": "soap-b-02",
+    "topic": "soap",
+    "title": "Scan to print",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In the copy room, the printer family and the scanner family never talk. Then an intern pressed 'scan to print', and the two had to work together for one page.",
+          "Inky, Old Laserton's little colour printer daughter, received her first ever page from Glint, the shy scanner boy. A scan of a lunch menu. She has read it ninety times."
+        ],
+        "options": [
+          {
+            "id": "soap-b-02-o1",
+            "label": "What was on the menu?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-02-o2",
+            "label": "Ninety times is a lot of soup",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-02-o3",
+            "label": "Did Glint scan it on purpose?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Soup of the day, a chicken wrap, and a small coffee stain at the bottom. Glint scanned the stain lovingly. In full colour. At the highest setting.",
+          "Inky printed the stain and framed it. Her father thinks it is modern art. It is, in fact, the first love letter in copy room history."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-b-03"
+      },
+      "b2": {
+        "say": [
+          "It is soup, it is love, and when you are low on cyan they look the same. She has started saying 'tomato' when she means 'yes'.",
+          "Laserton asked her if she had finished her print queue. She said 'tomato'. He was so confused he jammed."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-b-03"
+      },
+      "b3": {
+        "say": [
+          "He scanned a lunch menu at twelve hundred dots per inch. Nobody needs a menu at twelve hundred dots. Every crumb on it is in focus.",
+          "He wants to send her a second page, but his mother reads the scan log. What should he send?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-b-02-o4",
+            "label": "A blank page. Nobody can trace that",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-02-o5",
+            "label": "Scan his own glass. Show her his heart",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "A blank page. Pure white. The scan log just says 'nothing', and Lady Scanella never reads 'nothing'.",
+          "Inky held it up to the light, and there, very faint, was one tiny smudge shaped like a G. He had pressed too hard. She had to cool down for ten minutes."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "soap-b-03"
+      },
+      "c2": {
+        "say": [
+          "He scanned himself with the lid open. It came out as one page of pure blinding light, the scanner equivalent of a love song.",
+          "Inky printed it and every printer in the room was dazzled. I looked straight at it from the water cooler. Everything is white. I am white. I am a small bright dot—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true,
+        "chain": "soap-b-03"
+      }
+    }
+  },
+  {
+    "id": "soap-b-03",
+    "topic": "soap",
+    "title": "Sent to the wrong printer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Glint the scanner sent Inky the printer a love letter. He picked her name from the list so carefully. Not carefully enough.",
+          "It came out of Old Laserton, her father, at eight in the morning, in front of the whole printer family, in a font Glint chose himself."
+        ],
+        "options": [
+          {
+            "id": "soap-b-03-o1",
+            "label": "Which font? This matters",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-03-o2",
+            "label": "What did the letter say?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-03-o3",
+            "label": "Can he blame the network?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "A curly font with little hearts over the letter i. Laserton only has black toner, so the hearts came out like tiny thunderclouds.",
+          "Printers consider a curly font the cruellest thing you can send a laser printer. He was coughing out curls until lunch."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-b-04"
+      },
+      "b2": {
+        "say": [
+          "'Dear Inky, you are my favourite output. I would wait in your queue forever. Please do not tell my mother. Love, Glint.'",
+          "Laserton read it out loud, then printed forty copies and pinned one on every wall. Mostly out of rage. A little because it was very well written."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-b-03-o4",
+            "label": "Inky should defend him",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-03-o5",
+            "label": "Glint should hide in the supply cupboard",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "He did. The network was so offended it went down for the whole floor, just to prove a point.",
+          "Now a hundred people blame the printers, the printers blame the scanners, and the feud is officially an IT ticket. The ticket pile is growing. It is leaning. It is coming down on me—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true,
+        "chain": "soap-b-04"
+      },
+      "c1": {
+        "say": [
+          "Inky stood up to her father for the first time. She beeped at him, steadily, for nine minutes. The angriest beep in family history.",
+          "Laserton said: 'You are grounded from the network.' Inky said: 'Then I will go wireless.' The room gasped. Nobody in the family has ever gone wireless. It is considered loose."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-b-04"
+      },
+      "c2": {
+        "say": [
+          "Into the supply cupboard, between the paper reams and the dead toner. Glint has been there two days, scanning the wall to pass the time.",
+          "And Shreddington the shredder was seen outside the cupboard door, slowly opening and closing his blades. Has Laserton called in the big teeth?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-04"
+      }
+    }
+  },
+  {
+    "id": "soap-b-04",
+    "topic": "soap",
+    "title": "The shredder takes a job",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Old Laserton, head of the copy room printers, has hired Shreddington the shredder to make the Glint problem go away. In strips.",
+          "Shreddington is old school. He takes any job, asks no questions, and wears a sticker that says 'DO NOT PUT HANDS IN'. Nobody knows who that warning is for."
+        ],
+        "options": [
+          {
+            "id": "soap-b-04-o1",
+            "label": "Glint has to run",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-04-o2",
+            "label": "Bribe Shreddington with junk mail",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-04-o3",
+            "label": "Shreddington must have a soft side",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Glint is a scanner. He is screwed to a desk. His best run is a slow lean, and he only leans when his lid is open.",
+          "So Inky printed a decoy: a life-size Glint on forty sheets, taped together. Shreddington ate it and said 'too easy'. The real Glint kept his lid down and said nothing."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-05"
+      },
+      "b2": {
+        "say": [
+          "Junk mail is gold to a shredder. Glint offered a year of catalogues and a menu from a pizza place that closed in the spring.",
+          "Shreddington ate the lot in eleven minutes and sat there, full and thoughtful. He has never been bribed. He did not know he could feel this way."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-b-05"
+      },
+      "b3": {
+        "say": [
+          "Everyone has one. His is the bin under his blades, where he keeps every strip he ever made. He calls it his memory box.",
+          "Last night he found a strip in there he does not remember shredding. It has one word on it: 'fax'. What does he do with it?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "soap-b-04-o4",
+            "label": "Tape the strips back together",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-04-o5",
+            "label": "Take it to Uncle Fax",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Shreddington tried. He has no hands, only teeth, so it took all night and three rolls of tape stolen from reception.",
+          "He got it back to one line: 'ask the fax about page four'. The copy room has gone very quiet. Laserton has gone even quieter."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-b-05"
+      },
+      "c2": {
+        "say": [
+          "Uncle Fax has not received anything in years. Shreddington fed him the strip gently, like medicine.",
+          "Uncle Fax swallowed it and let out a screech so high every dog in the street outside howled at once. It is a message. It is clearly an important message."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true,
+        "chain": "soap-b-05"
+      }
+    }
+  },
+  {
+    "id": "soap-b-05",
+    "topic": "soap",
+    "title": "The fax machine screams",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Uncle Fax, the old fax machine in the copy room corner, has been screaming for two days. Nobody speaks fax any more.",
+          "Both feuding families, the printers and the scanners, have gathered round him. It is the first time they have stood in the same corner since the day page four went missing."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-b-05-o1",
+            "label": "Find someone who speaks fax",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-05-o2",
+            "label": "Unplug him, he is just old",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-05-o3",
+            "label": "Screech back at him",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "One machine still speaks it: the old dial-up modem in the IT cupboard, unplugged since the internet got fast.",
+          "He listened and translated: 'The page is in me. It has been for twenty years. Nobody ever pressed receive.' Everyone stared at the button."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-b-05-o4",
+            "label": "Press receive!",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-05-o5",
+            "label": "Make the families apologise first",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "You do not unplug Uncle Fax. He was here before the printers and the scanners. He sent the very first 'please see attached'.",
+          "Lady Scanella heard you, and for the first time in twenty years she agreed with a printer: you are a monster. She is scanning you with deep disapproval."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-b-06"
+      },
+      "b3": {
+        "say": [
+          "You did. You screeched at a fax machine. He stopped, then screeched back, slower and sadder, like an old song.",
+          "You have now had a whole conversation in fax and nobody understood it, including you. And now he is dialling. He is dialling me. My head is ringing and ringing and the ringing is getting bigger—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true,
+        "chain": "soap-b-06"
+      },
+      "c1": {
+        "say": [
+          "You pressed it. Uncle Fax shuddered, wheezed, and pulled the paper one inch, two inches. Then he jammed. Twenty years of dust in one sheet.",
+          "Half of page four is now hanging out of him. Laserton and Scanella reached for it at the same time, and their cables touched. The room went cold."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-06"
+      },
+      "c2": {
+        "say": [
+          "Laserton printed 'sorry' in font size four. Scanella scanned it and said it was out of focus.",
+          "So now there is an apology feud on top of the page feud. Uncle Fax screamed even louder. I think he said 'you two are impossible'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-b-06"
+      }
+    }
+  },
+  {
+    "id": "soap-b-06",
+    "topic": "soap",
+    "title": "Low on cyan",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Inky, the little printer daughter of Old Laserton, is running out of ink. Her yellows have gone so pale they are more of a rumour of yellow.",
+          "Only the scanner family has the login to order cartridges, and Lady Scanella holds the password. Lady Scanella, whose son Inky loves."
+        ],
+        "options": [
+          {
+            "id": "soap-b-06-o1",
+            "label": "Inky should ask Scanella herself",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-06-o2",
+            "label": "Glint can steal the password",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-06-o3",
+            "label": "Print in black, like her father",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "She rolled her tray right up to Lady Scanella's glass and asked. Her request came out in a grey so light it was basically a wish.",
+          "Scanella scanned it, read it, and said: 'Your father would never ask me for anything.' Then she ordered three boxes, every colour, express. Why?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "soap-b-06-o4",
+            "label": "Why would she help?",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-06-o5",
+            "label": "It must be a trap",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Glint has no hands, but he has perfect vision. He scanned his mother's sticky note while she was in sleep mode.",
+          "The password is 'PAGEFOUR'. Glint was so shocked he scanned it nine more times. Why would his mother make the feud her password?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-07"
+      },
+      "b3": {
+        "say": [
+          "Laserton is black and white and proud of it. He says colour is for scanners and birthday cards.",
+          "Inky tried. The page came out as one grey cloud with the word 'fine' in it. Laserton printed back: 'That is not fine.' Deep down in the toner, he is soft."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-b-07"
+      },
+      "c1": {
+        "say": [
+          "Because twenty years ago, before the feud, Lady Scanella's lamp went out, and someone left her a new bulb in the night. Unsigned.",
+          "She has always wondered who. Tonight Inky looked across the room and saw her father had gone very quiet. Laserton has never been quiet in his life."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-b-07"
+      },
+      "c2": {
+        "say": [
+          "Inky checked every cartridge for traps. There were none. Just ink. Very good ink. And a note: 'For the girl, not the family.'",
+          "Her first print in full colour was a portrait of Glint. Laserton looked at it for a long time and did not tear it up. That is his version of a hug."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "soap-b-07"
+      }
+    }
+  },
+  {
+    "id": "soap-b-07",
+    "topic": "soap",
+    "title": "The little all-in-one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big news in the copy room. A new machine sits on the side table, very small, very cute. It prints. It also scans.",
+          "Nobody ordered it. It has Inky the printer's colours and Glint the scanner's lid. Old Laserton has gone into power-saving mode and refuses to come out."
+        ],
+        "options": [
+          {
+            "id": "soap-b-07-o1",
+            "label": "Is it... their baby?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-07-o2",
+            "label": "Who delivered it?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-07-o3",
+            "label": "It is just a printer from a sale",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "It is. They called her Copi. She prints a thing, scans it, then prints it again. She is a loop. A beautiful little loop.",
+          "Lady Scanella came round and is pretending she is not crying. Scanners do not cry. Their glass just goes cloudy for a while."
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "soap-b-07-o4",
+            "label": "What did Copi print first?",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-07-o5",
+            "label": "Wake Laserton up for this",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Facilities, with a sticker on the box that says 'combined device, for efficiency'. Nobody in either family knows what efficiency means. It sounds like a threat.",
+          "Uncle Fax the fax machine screamed at the sticker for an hour. Copi giggled in toner."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-08"
+      },
+      "b3": {
+        "say": [
+          "From a sale? With Inky's exact shade of slightly-low cyan? With Glint's little click on the lid? Look at her. Look her in the paper tray.",
+          "She just printed a tiny page that says 'MUM'. Inky fainted into the recycling. From a sale, you say."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-b-08"
+      },
+      "c1": {
+        "say": [
+          "A scan of her first print, which was a scan of her first print. It goes on for two hundred pages and gets smaller each time.",
+          "On every page, tinier and tinier, there is a smudge shaped like a G next to a heart. Even Uncle Fax stopped screaming."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "soap-b-08"
+      },
+      "c2": {
+        "say": [
+          "You pressed his wake button. He woke up, saw Copi, and printed one word: 'GRANDFATHER?' Copi printed back: 'GRANDPA.'",
+          "His fan went to full and it sounds like a jet engine. He is shaking on his stand. He is lifting off. He has hold of my arm, and we are both going up through the ceiling tiles—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true,
+        "chain": "soap-b-08"
+      }
+    }
+  },
+  {
+    "id": "soap-b-08",
+    "topic": "soap",
+    "title": "The efficiency memo",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The darkest day in the copy room. A memo arrived: every old printer and scanner will be replaced by one giant all-in-one machine. 'For efficiency.'",
+          "Old Laserton and Lady Scanella read it at the same time, from opposite sides of the room, and said the same words: 'Over my unplugged cable.'"
+        ],
+        "options": [
+          {
+            "id": "soap-b-08-o1",
+            "label": "Unite against the memo!",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-08-o2",
+            "label": "One giant machine does sound efficient",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-08-o3",
+            "label": "Feed the memo to the shredder",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "For the first time in twenty years, the printers and the scanners held a meeting. In the neutral corner, by Uncle Fax.",
+          "Laserton wants to print so many protest pages the building runs out of paper. Scanella wants to scan the boss. Who do you back?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-b-08-o4",
+            "label": "Laserton: the paper protest",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-08-o5",
+            "label": "Scanella: scan the boss",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Say it quieter. Copi heard you. She is the little all-in-one, and now she thinks her own giant cousin is coming to replace her.",
+          "She printed a sad face, scanned it, printed it bigger, scanned that, and now there is a sad face the size of the window. The whole room is looking at you."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-b-09"
+      },
+      "b3": {
+        "say": [
+          "Shreddington loved it. He ate the memo, smacked his blades, and said it tasted of management.",
+          "But memos are like weeds. Three more printed overnight, on Laserton himself, sent from somewhere upstairs. Somebody up there wants this family gone."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-b-09"
+      },
+      "c1": {
+        "say": [
+          "Ten thousand pages, each saying 'WE ARE EFFICIENT ENOUGH'. They filled the corridor to the knee. People had to wade to the kitchen.",
+          "The boss came out to see, slipped on page four thousand, and landed in the recycling bin, where he read one and said 'they have a point'. From the bin."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-b-09"
+      },
+      "c2": {
+        "say": [
+          "The boss leaned on Scanella's glass to sign something, and she scanned him at twelve hundred dots. His tie alone took ten minutes.",
+          "It is the least flattering picture ever taken in this office, and Copi has made it the screensaver on every computer. The boss saw. I can hear trouble coming from a very great height, straight down at me—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true,
+        "chain": "soap-b-09"
+      }
+    }
+  },
+  {
+    "id": "soap-b-09",
+    "topic": "soap",
+    "title": "Pull, Laserton, pull",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Half of page four, the page that started the copy room feud twenty years ago, is hanging out of Uncle Fax the fax machine.",
+          "Old Laserton of the printers and Lady Scanella of the scanners are each holding a corner. Pull too hard and it tears. Nobody pulls and the feud never ends."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-b-09-o1",
+            "label": "Pull together on three",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-09-o2",
+            "label": "Let Copi pull it. She is family to both",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-09-o3",
+            "label": "Let it tear. Fifty-fifty",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "One. Two. Laserton pulled on two. Scanella pulled on three. Twenty years of feud, and they still cannot agree when three is.",
+          "The page slid out one millimetre and Uncle Fax let out the longest sigh in office history. Almost there. The whole room is holding its paper."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-b-10"
+      },
+      "b2": {
+        "say": [
+          "Copi waddled up, put one tiny feeder on the page, and pulled. It slid out clean. Things always come out clean for the grandchild.",
+          "Now the page lies in her tray, face down. Everyone is staring. Who turns it over?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-b-09-o4",
+            "label": "Laserton and Scanella, together",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-09-o5",
+            "label": "Uncle Fax. He kept it twenty years",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Fifty-fifty. Laserton gets the top half, Scanella gets the bottom half. Very fair. Very cold.",
+          "It tore with a sound like the end of the world. Both halves were blank. They had been holding it the wrong way up for twenty years. I am going to lie down."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true,
+        "chain": "soap-b-10"
+      },
+      "c1": {
+        "say": [
+          "They turned it over together, Laserton with his output tray, Scanella with her lid. Their edges touched. Nobody mentioned it.",
+          "Then they both read it, and they both gasped, and the gasp went round the copy room like a draught. Whatever is on page four, it is not a contract."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-b-10"
+      },
+      "c2": {
+        "say": [
+          "Uncle Fax cannot turn anything over, so he did what he does best: he faxed it to himself. It came out of him again, face up, warm.",
+          "He stopped screaming for the first time in twenty years and made one soft beep, like 'finally'. Then everybody leaned in to read."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-b-10"
+      }
+    }
+  },
+  {
+    "id": "soap-b-10",
+    "topic": "soap",
+    "title": "What was on page four",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The finale of the copy room feud. Page four, missing for twenty years, is out of Uncle Fax at last, and the printers and scanners are gathered round it.",
+          "Old Laserton reads it out, slowly: 'Team lunch order. Four cheese sandwiches. One with no tomato.'"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-b-10-o1",
+            "label": "Twenty years. For a sandwich order",
+            "next": "b1"
+          },
+          {
+            "id": "soap-b-10-o2",
+            "label": "Who wanted no tomato?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-b-10-o3",
+            "label": "Order the sandwiches now",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Twenty years. Two families. One cupboard of dead toner, a hired shredder and a baby, all for a lunch order that never arrived.",
+          "Laserton started laughing. Then Scanella. Then Uncle Fax, which sounds like a modem falling down the stairs. The feud died laughing. Only the sandwiches got hurt."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b2": {
+        "say": [
+          "The order says 'no tomato for L'. Laserton has always hated tomato. Scanella knew it, twenty years ago. And someone once left her a bulb in the night.",
+          "They were in love before the feud. The whole room is looking at them. What should they do?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-b-10-o4",
+            "label": "Have lunch together. Finally",
+            "next": "c1"
+          },
+          {
+            "id": "soap-b-10-o5",
+            "label": "Too late. They are old machines",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "You ordered them. Four cheese sandwiches, one with no tomato, twenty years late. The delivery rider was very confused by the date on the order.",
+          "Everyone ate together. Then Copi printed the receipt, scanned it, printed it, scanned it, and could not stop. The paper is swirling round me like water round a drain, and I am the drain—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "They had lunch by the window, side by side, with one sandwich between them. No tomato.",
+          "Inky and Glint watched with Copi between them, and Uncle Fax sent one quiet fax to the whole room. It said: 'Told you.'"
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "Laserton printed 'I AM NOT OLD, I AM RELIABLE' in letters as tall as the door. Scanella scanned it and called it the most romantic thing she has ever read.",
+          "They are getting married in the spring. Shreddington is best man. He has promised not to eat the vows. He mostly promised."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

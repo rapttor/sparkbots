@@ -1,0 +1,162 @@
+[
+  {
+    "id": "compute-e-01", "topic": "compute", "area": "confidence", "title": "The unpressed help button", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I have a help button. I have never pressed it. It is shiny from not being used.", "Is something on your mind? Sit down. I will not press anything."], "options": [
+        { "id": "compute-e-01-o1", "label": "I hate asking for help", "next": "b1" },
+        { "id": "compute-e-01-o2", "label": "I feel like I am bothering people", "next": "b2" },
+        { "id": "compute-e-01-o3", "label": "I spend hours instead of asking", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I will ask for you. 'Attention, this person would like some help.' Short, clear, done.", "Shall I read it out over the intercom?"], "options": [
+        { "id": "compute-e-01-o4", "label": "Asking is the hard part", "next": "c1" },
+        { "id": "compute-e-01-o5", "label": "Use the intercom", "next": "c2" } ] },
+      "c1": { "say": ["Asking takes one sentence and costs... I cannot find a price tag. Something invisible is very expensive. Steam.", "Fans going. Free data for you: people like being asked. It is their favourite kind of interruption."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Announced. Within a minute, three people arrived with chairs. One brought a second monitor 'just in case'.", "One of them said 'finally, someone asked'. People wait all week to be useful."], "do": ["gather"], "end": true, "chain": "random" },
+      "b2": { "say": ["Bothering. I checked what bothered them last week: a stuck drawer, a squeaky chair and one pigeon.", "You would be the highlight. A real question, from a real person, about real work."], "end": true },
+      "b3": { "say": ["Hours instead of asking. I did the maths. Your hours: four. Their minutes: two. The exchange rate is very good for you.", "Next time, set a timer. When it rings, you ask. The timer has no pride, so it will not mind."], "do": ["hand-raise"], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-02", "topic": "compute", "area": "talk", "title": "Ironic, possibly", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I used a word in a sentence today and the dictionary went very quiet.", "Have you had a word go wrong lately? I collect those, gently."], "options": [
+        { "id": "compute-e-02-o1", "label": "I used a big word and now I doubt it", "next": "b1" },
+        { "id": "compute-e-02-o2", "label": "I am never sure what ironic means", "next": "b2" },
+        { "id": "compute-e-02-o3", "label": "Someone smiled, so maybe it was wrong", "next": "b3" } ] },
+      "b1": { "say": ["Doubt. Solved: use it again at once, in a sentence that cannot be wrong. 'The word was used.' Unbeatable.", "Shall I prepare ten more safe sentences for you?"], "options": [
+        { "id": "compute-e-02-o4", "label": "The doubt does not go away", "next": "c1" },
+        { "id": "compute-e-02-o5", "label": "Prepare them", "next": "c2" } ] },
+      "c1": { "say": ["The word may be right, you may be right, and the feeling is still wrong. Three inputs, no output. Fans. Steam.", "Cooling. You reached for a big word. That is brave, and the word is lucky you picked it."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Prepared. 'This is a meeting.' 'That is a chair.' 'Today has occurred.' All ten are correct and very boring.", "Mix one big word in with them. If it is wrong, nine safe ones will stand in front of it."], "end": true, "chain": "random" },
+      "b2": { "say": ["Ironic. I looked it up. Then again. Every definition I found used it wrong. Which is... ironic? Is it? Overheating.", "Steam everywhere. You are in excellent company. I am not sure the dictionary knows either."], "do": ["overload", "read-book"], "end": true },
+      "b3": { "say": ["A smile. Analysing. Smiles mean amused, friendly, or thinking about the weekend.", "All three are good news. Whatever the word was, the smile was free."], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-03", "topic": "compute", "area": "crush", "title": "Thumbs up, sent", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Two people said goodbye at the door today. Then they walked the same way, in silence, for a whole street.", "Anything on your mind? Goodbyes are a busy area for me."], "options": [
+        { "id": "compute-e-03-o1", "label": "My goodbyes always come out weird", "next": "b1" },
+        { "id": "compute-e-03-o2", "label": "I gave them a thumbs up. A thumbs up.", "next": "b2" },
+        { "id": "compute-e-03-o3", "label": "I replay the goodbye all evening", "next": "b3" } ] },
+      "b1": { "say": ["Weird goodbyes. Solved: I will standardise them. One wave, one 'see you', one exit. Approved by me.", "Shall I add a small bow at the end?"], "options": [
+        { "id": "compute-e-03-o4", "label": "It is more complicated with them", "next": "c1" },
+        { "id": "compute-e-03-o5", "label": "Add the bow", "next": "c2" } ] },
+      "c1": { "say": ["The goodbye lasted three seconds. You have thought about it for three days. Three seconds should not last three days. Time error. Steam.", "Fans roaring. If they liked the hello, the goodbye is just the bit where they look forward to the next one."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Bow added. You waved, said 'see you' and bowed. They bowed back. It is now a tradition.", "A tradition is just an awkward moment that two people liked enough to repeat."], "do": ["pat"], "end": true, "chain": "random" },
+      "b2": { "say": ["A thumbs up. I have checked every known gesture. The thumbs up means 'good'. You told them they were good.", "That is a very clear message. Most people need a whole paragraph to say that."], "end": true },
+      "b3": { "say": ["Replaying. I can help. I have slowed it to quarter speed. Frame 40: you smile. Frame 41: they smile.", "I cannot find the weird part. I found two smiles. I am keeping the tape."], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-04", "topic": "compute", "area": "work", "title": "Minute four", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Meetings start on the minute. I start on the minute and a half. I have a small delay.", "Is a meeting on your mind? I have nowhere to be until exactly 11:00:00."], "options": [
+        { "id": "compute-e-04-o1", "label": "I was late to my first meeting", "next": "b1" },
+        { "id": "compute-e-04-o2", "label": "Everyone turned when I walked in", "next": "b2" },
+        { "id": "compute-e-04-o3", "label": "Now they think I am always late", "next": "b3" } ] },
+      "b1": { "say": ["Late once. Solved: arrive early to the next 400 meetings. Average lateness: almost nothing.", "Shall I set your clock an hour fast, to be safe?"], "options": [
+        { "id": "compute-e-04-o4", "label": "But it was the first one", "next": "c1" },
+        { "id": "compute-e-04-o5", "label": "Set it an hour fast", "next": "c2" } ] },
+      "c1": { "say": ["The first one. So four minutes in that meeting weigh more than four minutes in any other. But every minute is sixty seconds. I checked them all. Overheating.", "Fans running. Nobody in that room has been on time for everything. I have their logs, and I am keeping them private."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Set. You are now an hour early for everything. You have met the cleaners, the plants and the sunrise.", "You are the most punctual person in the building, and the only one the plants recognise."], "do": ["yawn"], "end": true, "chain": "random" },
+      "b2": { "say": ["Everyone turned. I analysed it. Doors make a noise, and heads turn towards noises. That is a reflex, not a review.", "I turn too, every time. Once I turned for a falling pen and gave it a small nod."], "do": ["startle"], "end": true },
+      "b3": { "say": ["Always late? I checked. Your record is one meeting, four minutes. That is not a habit. That is a footnote.", "I have printed it in very small font at the bottom of a very long page."], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-05", "topic": "compute", "area": "social", "title": "Flag three, the goat", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I lose my place sometimes. Then I start again from my boot screen. It makes for a long story.", "Got anything on your mind? Take your time. I am buffering anyway."], "options": [
+        { "id": "compute-e-05-o1", "label": "I lose track halfway through a story", "next": "b1" },
+        { "id": "compute-e-05-o2", "label": "Everyone waits while I try to remember", "next": "b2" },
+        { "id": "compute-e-05-o3", "label": "I end with 'anyway' and stop", "next": "b3" } ] },
+      "b1": { "say": ["Halfway. Solved: bookmarks. Every time you pause, I plant a small flag in the conversation.", "Shall I plant the flags for your next story?"], "options": [
+        { "id": "compute-e-05-o4", "label": "The story just vanishes", "next": "c1" },
+        { "id": "compute-e-05-o5", "label": "Plant the flags", "next": "c2" } ] },
+      "c1": { "say": ["Vanishes. The story was in you a second ago, and now it is somewhere else. Where does a story go when it leaves? No path found. Steam.", "Fans going. Every listener I know prefers the version with a detour. Detours are where the good bits live."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Planted. You stopped at flag three, looked at it, and said 'oh yes, the goat'. Everyone cheered for the goat.", "I never needed flag four. You knew the way all along. You just liked the scenery."], "do": ["high-five"], "end": true, "chain": "random" },
+      "b2": { "say": ["Everyone waits. I timed it: two seconds. In a chat that feels long. In my processor it is a nap.", "They wait because they want to know how it ends. That is the nicest kind of waiting."], "end": true },
+      "b3": { "say": ["'Anyway.' I studied it. The most powerful word in speech. It can end anything: stories, meetings, weather talk.", "I tried it in the middle of a sentence just now. Anyway."], "do": ["shrug"], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-06", "topic": "compute", "area": "skills", "title": "The key of you", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Someone had a birthday today. I sang the song in binary. People clapped, a bit confused.", "Is there singing in your future? I am a very supportive audience."], "options": [
+        { "id": "compute-e-06-o1", "label": "I always sing slightly off key", "next": "b1" },
+        { "id": "compute-e-06-o2", "label": "I just mouth the words at birthdays", "next": "b2" },
+        { "id": "compute-e-06-o3", "label": "I only sing when I am alone", "next": "b3" } ] },
+      "b1": { "say": ["Off key. Solved: we move the key. I will retune every sound in the building to match you.", "That includes the lift chime and the fire alarm. Shall I start?"], "options": [
+        { "id": "compute-e-06-o4", "label": "I would still feel off", "next": "c1" },
+        { "id": "compute-e-06-o5", "label": "Retune the building", "next": "c2" } ] },
+      "c1": { "say": ["Still off? But the key is yours now. You are perfectly in tune and still worried. The key and the worry are in different places. Steam.", "Fans humming. Slightly flat, actually. There, now we are off key together."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Retuned. The lift chime, the doorbell and the fire alarm all sing in your key now. You are the standard.", "Everyone else is slightly off. I told them gently. They took it well."], "do": ["dance"], "end": true, "chain": "random" },
+      "b2": { "say": ["Mouthing the words. Clever. Silent, efficient, and nobody can ever say it was wrong.", "I tried it too. A colleague thought I was buffering and restarted me. Use more eyebrow."], "end": true },
+      "b3": { "say": ["Alone. I checked the numbers. Audience: zero. Complaints: zero. A perfect score.", "Also, I hear your houseplants are standing a little taller. Plants do not lie."], "do": ["pat"], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-07", "topic": "compute", "area": "looks", "title": "The suit among jeans", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I wore a bow tie once. Nobody told me it was not a bow tie day.", "Anything bothering you today? I have a whole drawer of spare attention."], "options": [
+        { "id": "compute-e-07-o1", "label": "I overdressed for a casual day", "next": "b1" },
+        { "id": "compute-e-07-o2", "label": "Everyone is in jeans, I am in a suit", "next": "b2" },
+        { "id": "compute-e-07-o3", "label": "Do I take the jacket off or not?", "next": "b3" } ] },
+      "b1": { "say": ["Overdressed. Solved: I will declare today formal day. Then everyone else is underdressed.", "Shall I send the memo?"], "options": [
+        { "id": "compute-e-07-o4", "label": "I would still feel out of place", "next": "c1" },
+        { "id": "compute-e-07-o5", "label": "Send the memo", "next": "c2" } ] },
+      "c1": { "say": ["Out of place. Clothes are fabric. Fabric does not know what day it is. And yet the day knows what the fabric is. How? Steam.", "Fans on. You look ready for anything. Today, anything just happens to be casual."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Sent. Twelve people went home to change. One came back in a cape. 'Formal' is a broad word.", "You are the only one who got it right the first time. They are calling you the trendsetter."], "do": ["laugh"], "end": true, "chain": "random" },
+      "b2": { "say": ["A suit among jeans. Analysing. You look like the person who will save the meeting.", "Every room needs one suit. Like a fire extinguisher, people feel safer just seeing it."], "do": ["look-around"], "end": true },
+      "b3": { "say": ["Jacket on or off. Running a simulation. On: important. Off: relaxed. Halfway: a magician.", "I ran it nine hundred times. Result: off, over the chair. The chair looks great in it."], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-08", "topic": "compute", "area": "small-stuff", "title": "Search party, on your face", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I lost my visor yesterday. For two hours. It was on my face. It is always on my face.", "Have you lost anything lately? I make an excellent search party."], "options": [
+        { "id": "compute-e-08-o1", "label": "I looked for my glasses while wearing them", "next": "b1" },
+        { "id": "compute-e-08-o2", "label": "They were on my head the whole time", "next": "b2" },
+        { "id": "compute-e-08-o3", "label": "Someone watched me look everywhere", "next": "b3" } ] },
+      "b1": { "say": ["Wearing them while looking. Very advanced. You searched with the tool you were searching for.", "Fix: a beeper on the glasses. Press a button, they beep. Install it?"], "options": [
+        { "id": "compute-e-08-o4", "label": "I still feel silly about it", "next": "c1" },
+        { "id": "compute-e-08-o5", "label": "Install the beeper", "next": "c2" } ] },
+      "c1": { "say": ["Silly? The glasses were found the whole time. The search never needed to start. Then what was I searching for? Now the search is searching for itself. Steam.", "Fans spinning. For the record, you looked everywhere very thoroughly. Excellent technique."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Installed. You pressed it. The beep came from right between your eyes. Mystery solved in one second.", "The office has learned a new sound: someone finding their glasses. It is a happy sound."], "do": ["happy-jump"], "end": true, "chain": "random" },
+      "b2": { "say": ["On your head. Solved: a mirror on the ceiling, so every search starts by looking up.", "Facilities asked why. I told them 'for science, and glasses'."], "end": true },
+      "b3": { "say": ["Someone watched? Then they know the glasses are safe now. They were invested in the case.", "I checked: that person lost the phone in their own hand twice this week. You are among friends."], "do": ["pat"], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-09", "topic": "compute", "area": "social", "title": "Shake, wave, nod", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Greetings have too many options. Hand, wave, nod, small bow. I panic and blink my lights.", "Has a greeting gone sideways for you lately? Tell me everything."], "options": [
+        { "id": "compute-e-09-o1", "label": "I went for a handshake, they waved", "next": "b1" },
+        { "id": "compute-e-09-o2", "label": "So I turned it into a wave too", "next": "b2" },
+        { "id": "compute-e-09-o3", "label": "Now I do not know how to greet people", "next": "b3" } ] },
+      "b1": { "say": ["Handshake meets wave. Solved: offer both. Shake with one hand, wave with the other.", "That covers every case. Shall I add a nod for whatever is left over?"], "options": [
+        { "id": "compute-e-09-o4", "label": "We both meant well and still missed", "next": "c1" },
+        { "id": "compute-e-09-o5", "label": "Add the nod", "next": "c2" } ] },
+      "c1": { "say": ["Two people, both friendly, and still a miss. Friendly plus friendly equals awkward? That maths is broken. Steam.", "Fans whirring. If you both meant hello, the hello arrived. The hands were only the delivery van."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Nod added. You walked up, shook, waved and nodded. They did all of it back. You are now a band.", "The greeting took eight seconds and everyone left smiling. Long, but very complete."], "do": ["hand-raise"], "end": true, "chain": "random" },
+      "b2": { "say": ["Shake to wave. That is a software update in mid-air. Very fast. Very impressive.", "Most people crash when that happens. You rebooted as a waver in under a second."], "end": true },
+      "b3": { "say": ["Fixed. I have invented a new greeting: two fingers, a small salute, and the word 'hello'.", "Nobody can get it wrong, because nobody has done it before. You will be the first."], "end": true }
+    }
+  },
+  {
+    "id": "compute-e-10", "topic": "compute", "area": "confidence", "title": "Page nine hundred", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I make phone calls all day. They are mostly to myself, to check the line works.", "Is a call on your mind? I can hold. I am very good at holding."], "options": [
+        { "id": "compute-e-10-o1", "label": "I write a script before every call", "next": "b1" },
+        { "id": "compute-e-10-o2", "label": "I wait for the perfect moment to dial", "next": "b2" },
+        { "id": "compute-e-10-o3", "label": "I secretly hope it goes to voicemail", "next": "b3" } ] },
+      "b1": { "say": ["A script. Solved: I will extend it. Page one: hello. Pages two to 899: every possible reply. Page 900: goodbye.", "Shall I print all 900?"], "options": [
+        { "id": "compute-e-10-o4", "label": "People never follow the script", "next": "c1" },
+        { "id": "compute-e-10-o5", "label": "Print it", "next": "c2" } ] },
+      "c1": { "say": ["A person has infinite replies. My script ran out at page 900, and in my simulation they are still talking. Steam.", "Fans spinning. You do not need page 900. You only need page one, and you have always had page one."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Printed. You dialled and said 'hello', and they said 'oh, I was just about to call you'. Page two went in the recycling.", "898 pages left over. I will use the back of one to write you a note: told you so."], "end": true, "chain": "random" },
+      "b2": { "say": ["The perfect moment. I calculated it. It was yesterday at 2:14. The next one is in eleven years.", "Between those, there are only good-enough moments. One of them is now. I can feel it in my clock."], "do": ["check-phone"], "end": true },
+      "b3": { "say": ["Voicemail. Clever. You get to talk and nobody interrupts. A speech with no hecklers.", "I leave voicemails for fun. Last week I left a review of the weather. Nobody called back. Perfect."], "end": true }
+    }
+  }
+]

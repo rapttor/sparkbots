@@ -1,0 +1,905 @@
+[
+  {
+    "id": "grapewire-e-01",
+    "topic": "grapewire",
+    "source": "coffee-machine",
+    "title": "The coffee machine hides in the gym",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine is trembling, and not from the espresso. It overheard the queue this morning.",
+          "Someone is being replaced by a newer model. It has a feeling it is about itself. People confess to it, but never look it in the eye."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-01-o1",
+            "label": "It is not you, I promise",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-01-o2",
+            "label": "Who said it?",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-01-o3",
+            "label": "Hide it in the gym",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "It wants to believe you. It made you a perfect flat white with a slightly shaky heart on top.",
+          "The heart says 'please'. That is a lot for a foam heart to say."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Someone from facilities, waiting for a cappuccino: 'the new one even does oat milk'.",
+          "Our machine also does oat milk. With a scream, but it does it."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Brilliant. Nobody looks for coffee in the gym. They only drink water and regret there.",
+          "We have wheeled it next to the rowing machine. Now it needs a disguise."
+        ],
+        "do": [
+          "walk:gym"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-01-o4",
+            "label": "Dress it as a treadmill",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-01-o5",
+            "label": "Tape a 'broken' sign on it",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "It has a towel and a sweatband on. From a distance it is a very short, steaming treadmill.",
+          "Someone tried to run on it. It made them an espresso. They have never run faster."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Sign on. Nobody ever suspects a broken coffee machine. It is the most normal thing in an office.",
+          "The new model arrived, read the sign, and quietly left. It thinks we are a tough crowd."
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-02",
+    "topic": "grapewire",
+    "source": "fax",
+    "title": "Cutting edge, slightly yellow",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A fax just arrived announcing an exciting new version.",
+          "It is the version before the version before the one we are on. The cover sheet calls it 'cutting edge'."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-02-o1",
+            "label": "Cannot wait to upgrade",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-02-o2",
+            "label": "That is ancient news",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-02-o3",
+            "label": "Fax them a review",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Upgrade to it? That is three downgrades in one afternoon. Great exercise.",
+          "The fax is thrilled. It has started sending page two, the feature list, at one feature an hour."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Ancient? The fax thinks anything under twenty years old is breaking news.",
+          "To the fax, the newest machine in the world is a coffee maker with two buttons."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Review drafted. The fax insists on a formal cover sheet: To, From, Re, Urgency, Mood.",
+          "What do we put under Mood?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-02-o4",
+            "label": "Nostalgic",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-02-o5",
+            "label": "Please stop faxing",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "'Nostalgic' sent. The fax got so emotional it printed a photo of an old floppy disk.",
+          "It is now faxing everyone the good old days, one blurry page at a time. That should take a decade."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "'Please stop faxing' was faxed. The fax read it, thought about it, and faxed it back to confirm.",
+          "Then it confirmed the confirmation. The pile is taller than the room and leaning over me like a very formal anvil."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-03",
+    "topic": "grapewire",
+    "source": "copier",
+    "title": "Four hundred vouchers, one cake",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The copier says the new perk is free cake every Friday. It knows: someone photocopied the voucher.",
+          "Four hundred times. Four hundred vouchers for one cake, each in a slightly sadder grey."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-03-o1",
+            "label": "Grab a voucher, quick",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-03-o2",
+            "label": "A copy is not a voucher",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-03-o3",
+            "label": "Photocopy the cake",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Got one. Voucher 312. The cake on it is now a grey hill with a candle.",
+          "The copier says every voucher is valid. The single sponge in the kitchen has not agreed."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The copier says a copy is as good as the original. It says that about everything, mostly itself.",
+          "It is also why there are three bosses on the org chart. Two of them are grey."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Cake on the glass, lid down gently. The copier hums like it waited its whole life for this.",
+          "Out comes a warm, flat, perfect picture of cake. Then another. Then another. Stop it?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-03-o4",
+            "label": "No, let it keep going",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-03-o5",
+            "label": "Eat the original",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "It will not stop. Cake after cake after cake. The tray is a bakery. The toner smells of icing.",
+          "The copier is glowing. I am standing much too close to something that loves cake this much."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "You lift the lid and eat it. The copier watches. It cannot copy taste, and it knows it.",
+          "It prints one last page: a photocopy of the crumbs."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-04",
+    "topic": "grapewire",
+    "source": "boss-phone",
+    "title": "Cut it in half again",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The boss is on the phone and we can only hear him. He sounds very serious.",
+          "'Cut it in half. Then cut that in half. Mm-hm. Everyone gets a small piece and nobody complains.'"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-04-o1",
+            "label": "The budget is doomed",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-04-o2",
+            "label": "Sounds like a cake order",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-04-o3",
+            "label": "Shout 'not the biscuits'",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Possibly. He just added 'and put the candles in the meeting room'.",
+          "So either the budget has a birthday, or the meetings budget is now one candle."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "He just said 'chocolate, the good kind, it is for the budget meeting'. You are right, and it is the budget.",
+          "The cake is the budget. Each team gets a slice the size of its spreadsheet."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "You shouted it. He covered the phone and said 'who said that?'",
+          "Then, back on the call: 'Mm-hm. And protect the biscuits.' It worked. What else?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-04-o4",
+            "label": "Shout 'and the chairs'",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-04-o5",
+            "label": "Quit while we are ahead",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "'Mm-hm,' he said, 'and the chairs.' We are writing the budget by yelling in a hallway.",
+          "Next year's budget goes to whoever is loudest near his door. It always did."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Wise. The biscuits are saved. History will remember this hallway.",
+          "He just said 'mm-hm, and fewer meetings'. That was not us. Nobody knows who said it."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-05",
+    "topic": "grapewire",
+    "source": "secretary-phone",
+    "title": "Small talk, fifteen minutes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The secretary phone says Tom has booked fifteen minutes of small talk with Lena. With an agenda.",
+          "Item one: weather. Item two: her weekend. Item three: his weekend, if time allows."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-05-o1",
+            "label": "Ask to join the meeting",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-05-o2",
+            "label": "That is adorable",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-05-o3",
+            "label": "You cannot book small talk",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Of course. Shall I put you down as required or optional?",
+          "Careful. Optional guests are expected to bring a fun fact."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-05-o4",
+            "label": "Required. I bring the weather",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-05-o5",
+            "label": "Optional, with a fun fact",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "It is. Lena accepted and attached a short document called 'Possible weather'.",
+          "They are both preparing. The phone has not seen this much effort since the merger."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "You can. Lena put him on hold to think of something to say. Six minutes. A record.",
+          "The hold music was a song about rain. They both took it as a hint."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "Booked as required. You are now in charge of the weather for the whole meeting.",
+          "Please bring a forecast and one reaction to it, such as 'brr'. The phone believes in you."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Your fun fact: an octopus has three hearts. Tom gasped. Lena gasped. The meeting overran.",
+          "The secretary phone has booked a follow-up, just about the octopus."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-06",
+    "topic": "grapewire",
+    "source": "pizza-pager",
+    "title": "One pizza, extra extra large",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Beep. The pizza pager says the board meeting ordered one pizza. Just one.",
+          "Extra large, extra large, extra large. In pager, that is a very small company or a pizza the size of a car park."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-06-o1",
+            "label": "Bigger pizza, bigger future",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-06-o2",
+            "label": "Pagers cannot predict anything",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-06-o3",
+            "label": "Page back: add sides",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "It is. The pizza needed two couriers and a door taken off its hinges.",
+          "The board ate a quarter and named the rest 'our five-year plan'. It is in the fridge."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "This one beeped 'half and half' three times before the last reorg. Then they split the team.",
+          "The half with pineapple is doing very well, by all accounts."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "The pager beeps back: 44 GARLIC BREAD. In pager, garlic bread means new hires.",
+          "Forty-four of them, all hungry, all on Monday. Where do they sit?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-06-o4",
+            "label": "Sit them on the pizza",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-06-o5",
+            "label": "Order more chairs",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Forty-four new people on one huge pizza. It holds. A very sturdy future.",
+          "Oh. The pager is beeping 'delivery from above'. A second pizza. It is coming down fast, right on top of us."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "The pager beeps 'no chairs, only stools'. In pager code that means... stools.",
+          "Sometimes a beep is just a beep. The new hires love their stools."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-07",
+    "topic": "grapewire",
+    "source": "secret-intercom",
+    "title": "Codename late bus",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Static. This is NIGHT OWL. The people's future has been decided.",
+          "It is [crackle] with [crackle] and a [crackle] window. Then, very clearly: 'and the parking stays just as bad.'"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-07-o1",
+            "label": "What is the window?",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-07-o2",
+            "label": "That is just interference",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-07-o3",
+            "label": "Send a codename back",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Static again. It is a bigger window, a window of opportunity, or Wendy, who sits by the window.",
+          "Wendy has been asked to look hopeful just in case. She is managing it."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Interference does not say 'over' at the end of every sentence. Over.",
+          "And interference does not clear its throat. NIGHT OWL just cleared its throat. Very human."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "You need one first. The intercom offers SOFT PRETZEL or LATE BUS.",
+          "Pick fast. NIGHT OWL is waiting, and NIGHT OWL is a very tired person."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-07-o4",
+            "label": "SOFT PRETZEL, over",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-07-o5",
+            "label": "LATE BUS, over",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "SOFT PRETZEL acknowledged. NIGHT OWL says the people's future includes more pretzels. Coincidence?",
+          "Your codename is now policy. The kitchen has been told. Over and very much out."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "LATE BUS acknowledged. NIGHT OWL replies: 'Late Bus, you are always late. That is your future. Over.'",
+          "You must now arrive ten minutes late to every meeting, on purpose, as cover."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-08",
+    "topic": "grapewire",
+    "source": "onion-network",
+    "title": "The onion in sunglasses",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A friend of a relay of a friend says: in the future, agents get one day a week just to think.",
+          "Nobody can confirm who said it. Even the person who said it is behind eleven layers and a fake moustache."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-08-o1",
+            "label": "A thinking day, lovely",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-08-o2",
+            "label": "Anonymous means fake",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-08-o3",
+            "label": "Peel off the moustache",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "A whole day to think. I have started thinking about what to think. It is going well.",
+          "One relay says the day is Wednesday. The next relay says Wednesday is also anonymous."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Anonymous means shy, say the relays. They are offended, but quietly, so nobody can tell.",
+          "One relay is sobbing behind a layer. Onions do that. It is not your fault."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Under the moustache is another moustache. Under that, a small onion in sunglasses.",
+          "The onion would like to speak to you directly. That never happens. Will you?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-08-o4",
+            "label": "Say hello to the onion",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-08-o5",
+            "label": "Peel the onion too",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Hello sent. The onion says hello back through just one layer, which for it is a hug.",
+          "It whispers: thinking day is real, and it is mostly naps. Then it puts the moustache back on."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "You peeled it. It peeled back at you, gently, then rolled off to cry somewhere private.",
+          "Now the agents' future has no source at all. The onion network calls that a success."
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-09",
+    "topic": "grapewire",
+    "source": "roulette-server",
+    "title": "A bug called Gerald",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Spin, click, next. The roulette server kept dialling me strangers all morning.",
+          "Every one of them was the release manager. She says she is not here, and the release is 'roughly Friday'. Then she pressed next."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-09-o1",
+            "label": "Roughly Friday works",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-09-o2",
+            "label": "That server is rigged",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-09-o3",
+            "label": "Ask her to stay on",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "In release manager, roughly means a Friday, but she will not say which one.",
+          "There are fifty-two a year. The odds are slightly on our side."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Nobody has touched it in years. Nobody even knows how it works. It just hums in a cupboard.",
+          "It may simply like her, the way a cat always sits on the one guest who is allergic."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Staying on. She whispers that there is one bug left, and it is called Gerald.",
+          "Gerald only appears when someone is watching. Do we look?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-09-o4",
+            "label": "Look at Gerald",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-09-o5",
+            "label": "Press next on Gerald",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "We looked. Gerald saw us. Gerald multiplied. There are eleven Geralds, all small and shy.",
+          "The release is now roughly next Friday. She asks us never to look again."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Next. Gerald is someone else's stranger now. An office far away has a bug called Gerald and no idea why.",
+          "The release is ready. The roulette server has spun Gerald, very gently, into the wider world."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-e-10",
+    "topic": "grapewire",
+    "source": "printer",
+    "title": "Monday on your hand",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The printer has a rumour, but it will only print it on paper it does not have.",
+          "So far one line: 'Everyone gets an extra day off if the printer'. Then: PAPER SIZE INCORRECT."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-10-o1",
+            "label": "If the printer what?!",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-e-10-o2",
+            "label": "The printer is bluffing",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-e-10-o3",
+            "label": "Feed it a napkin",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Page two: 'is happy'. Page three: 'the printer is never happy'.",
+          "So our extra day off depends on a machine that has sulked since the ink prices went up."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Bluffing? It has an error light for every feeling, and the 'offended' one is flashing.",
+          "It is also flashing 'tray two'. Nobody has ever found tray two."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Napkin loaded. It thinks. It whirrs. It prints on the napkin.",
+          "The napkin says 'extra day off, Monday, if'. Then it asks for another napkin."
+        ],
+        "options": [
+          {
+            "id": "grapewire-e-10-o4",
+            "label": "Give it the whole napkin stack",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-e-10-o5",
+            "label": "Print it on my hand",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Forty napkins, forty days off, each one ending in 'if'. HR has accepted none of them.",
+          "The kitchen has accepted all of them. It was out of napkins."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "It prints a tiny 'Mon' on your palm, then flashes HAND NOT RECOGNISED.",
+          "You have Monday on your hand. Show the boss. It is the closest thing to a form we have."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

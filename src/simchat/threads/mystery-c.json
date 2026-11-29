@@ -1,0 +1,1251 @@
+[
+  {
+    "id": "mystery-c-01",
+    "topic": "mystery",
+    "title": "Fish at three fourteen",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone microwaved fish. The whole kitchen smells like a harbour that has given up.",
+          "The microwave timer was left on 3:14. Not three minutes. Not three and a half. Three, one, four."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-01-o1",
+            "label": "Why 3:14?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-01-o2",
+            "label": "Follow the smell",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-01-o3",
+            "label": "Open a window and forget it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Three point one four. Pi. Somebody does not pick round numbers. Somebody picks the roundest number there is.",
+          "Suspects: Theo the intern, who presses the big 'popcorn' button for everything, and Dmitri from IT, whose desk alarm goes off at 3:14 every afternoon."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-01-o4",
+            "label": "Dmitri from IT",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-01-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Dmitri. His PIN is 3141, his alarm is 3:14, and his birthday cake had 3.14 candles. Nobody knows how he lit the point one four.",
+          "He did not even like the fish. He bought it because it was on offer for 3.14."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo has never typed a time into a microwave. He presses 'popcorn' for soup, tea and once, terrifyingly, a sock.",
+          "If Theo had done it, the timer would say 'POPCORN' and the fish would be a sort of fish popcorn."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The smell goes down the corridor, past Sales, and stops at a cold door with a sign: 'Server room. Keep closed. Pi day every day.'",
+          "Do I knock?"
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-01-o6",
+            "label": "Knock and accuse",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-01-o7",
+            "label": "No, blame Sales on the way",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Dmitri opened the door holding a fork and a fish. He said 'It is not what it looks like.' It was exactly what it looked like.",
+          "The timer was his signature. He cannot set a timer to anything else. He has tried. His hands will not do it."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Sales smells of coffee and panic, not fish. They eat sandwiches standing up while shouting at a phone.",
+          "Rowan said 'I would never microwave fish, I respect my clients.' Then he said it again, louder, in capitals."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I opened a window. The fish smell went outside, met a pigeon, and came back with friends.",
+          "The smell is in the walls now. It is in the curtains. It is in me. I am a fish smell now. Please address me as 'the harbour'."
+        ],
+        "do": [
+          "overload",
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-02",
+    "topic": "mystery",
+    "title": "Smoke at ten sharp",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The smoke alarm went off at 10:00 exactly, the very minute the all-hands meeting was due to start. Everyone went out. The meeting was cancelled.",
+          "In the toaster: one slice of bread, very black, and next to it a phone with a timer still running."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-02-o1",
+            "label": "Who wanted the meeting cancelled?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-02-o2",
+            "label": "Look at the phone",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-02-o3",
+            "label": "Restart the all-hands outside",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody burns toast at 10:00 sharp by accident. Somebody timed it to the minute.",
+          "Suspects: Bev from reception, who runs the all-hands sign-in desk, and Theo the intern, who was going to give his first ever presentation."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-02-o4",
+            "label": "Theo the intern",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-02-o5",
+            "label": "Bev from reception",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Theo. Slide one of his talk was called 'Hello I am Theo'. Slide two was also called that. He panicked and toasted the problem.",
+          "We had a word. He will present next week. I will hold the toaster, so it can't save him."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Bev loves the all-hands. She gets to tick names off a list. She knitted a cushion for the sign-in chair.",
+          "If Bev had wanted it cancelled, she would just tell people it was cancelled. People believe Bev."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The phone's lock screen is a photo of a bike helmet on a desk. The timer is called 'escape plan'.",
+          "One person here wears a bike helmet indoors. Accuse him?"
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-02-o6",
+            "label": "Yes, the helmet wearer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-02-o7",
+            "label": "No, it's a decoy phone",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Theo. His own phone, his own helmet, and his own presentation at ten. He set the timer and hid behind the kettle.",
+          "He says the smoke was 'a technical issue'. He is learning. That is how real presenters say it."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A decoy phone? Nobody here has two phones except Mr Okafor, and both of his only ring about money.",
+          "Also, the timer is named 'escape plan', with a crying face. That is not a decoy. That is a cry for help."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I restarted the all-hands in the car park. Everyone was cold, the slides were on my face, and Theo was presenting.",
+          "Slide one: 'Hello I am Theo.' The smoke alarm went off again, out here, somehow, in the open air. I am going up with it."
+        ],
+        "do": [
+          "startle",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-03",
+    "topic": "mystery",
+    "title": "The 5:55 kettle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every morning the kettle is warm when the first person arrives. It switched off at 5:55, the log says. One cup's worth of water used.",
+          "In the bin: a wrung-out teabag, folded inside a corner torn off a newspaper puzzle page."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-03-o1",
+            "label": "Who is here before six?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-03-o2",
+            "label": "Unfold the puzzle page",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-03-o3",
+            "label": "Drink the evidence",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Before six there are two people. Lou, the night guard, who finishes at six. And Hana from Legal, who arrives straight from the gym.",
+          "But Hana's gym opens at six. She is never in the office before half past."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-03-o4",
+            "label": "Lou the night guard",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-03-o5",
+            "label": "Hana from Legal",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Lou. One last cup of tea at 5:55 before he clocks off, to finish the crossword. The puzzle page was his.",
+          "He keeps his teabag wrapped in the hard clues so he can think about them on the bus. Twelve across has kept him up for a week."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Hana arrives at 6:30 and drinks one thing: a protein shake so thick it has to be cut.",
+          "She has never boiled a kettle. She has, however, once carried it, full, by the base, and said it was 'light'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A crossword corner, filled in with a short chewed pencil. Seven down is blank. Someone wrote 'ASK DAY SHIFT' next to it.",
+          "Day shift. So it was someone who is not day shift. Who?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-03-o6",
+            "label": "The night guard",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-03-o7",
+            "label": "The cleaning robot",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Lou. Tea at 5:55, then home, and seven down left as homework for the rest of us.",
+          "I have solved seven down for him. It was 'kettle'. He is going to be furious."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The cleaning robot has never made tea. It once tried to clean the kettle cable and has been nervous of it ever since.",
+          "Also it does not do crosswords. It once tried to clean one and ate twelve across."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I drank the teabag. Cold. Wrung out. With a small piece of newspaper attached.",
+          "I now know the answer to twelve across and I have no idea how. I also taste like Tuesday. I am going to go and lie down."
+        ],
+        "do": [
+          "overload",
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-04",
+    "topic": "mystery",
+    "title": "Strength one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every morning, someone sets the coffee machine to strength one. The weakest. Basically warm brown water.",
+          "And every morning there's a thread of soft pink wool caught in the button panel."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-04-o1",
+            "label": "Pull the wool",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-04-o2",
+            "label": "Who drinks weak coffee?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-04-o3",
+            "label": "Set it to strength eleven",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Soft pink wool, double-knit, the same pink as the scarf that has been growing at reception since spring.",
+          "Suspects: Mr Okafor, who drinks it so strong it has a credit rating, and Bev, who knits all day and drinks coffee all day too."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-04-o4",
+            "label": "Bev from reception",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-04-o5",
+            "label": "Mr Okafor",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Bev. Strong coffee makes her knit too tight. Last time she had a double, she knitted a jumper so tight it stood up on its own.",
+          "Strength one keeps her stitches even. The wool in the panel was her signature. The scarf is now twelve metres long."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Mr Okafor would never set it to one. He thinks strength one is a loss. He looks at it the way he looks at Q2.",
+          "Also he does not wear pink wool. He wears a tie the colour of a balance sheet."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody admits it. But at reception there's a mug of very weak coffee next to a ball of pink wool and a pair of needles.",
+          "Is that enough?"
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-04-o6",
+            "label": "Yes, it's the knitter",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-04-o7",
+            "label": "No, someone planted the mug",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Bev. Weak coffee, pink wool, and a scarf that has been growing at a calm, even rate since spring.",
+          "She says the machine is for everyone. Everyone has now been drinking warm brown water for six months to protect a scarf."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Planted? Nobody here plants a mug. They barely wash one. Ingrid has a list of who doesn't.",
+          "Also you cannot plant a scarf. It's twelve metres long. It was at reception, attached to Bev."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Strength eleven. The machine does not go to eleven. I made it go to eleven. It is now making a sound like a small train.",
+          "It is not coffee any more. It is a thick black theory. The machine is shaking and so am I. One of us is going to explode."
+        ],
+        "do": [
+          "zap",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-05",
+    "topic": "mystery",
+    "title": "A tower of cups",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The water cooler was empty by nine. Twenty litres, gone. That alone is a mystery.",
+          "But the cups. All hundred and twenty paper cups are stacked into a tower reaching the ceiling, and the top cup is perfectly level."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-05-o1",
+            "label": "Who can reach the ceiling?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-05-o2",
+            "label": "Who drinks twenty litres?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-05-o3",
+            "label": "Take one cup from the bottom",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "To stack the top cup you need a ladder. And to make it perfectly level you need something else.",
+          "Suspects: Hana from Legal, who drinks more water than anyone alive, and Phil from Facilities, who carries a ladder and a spirit level everywhere."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-05-o4",
+            "label": "Phil from Facilities",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-05-o5",
+            "label": "Hana from Legal",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Phil. Hana drinks the water. Phil built the tower. Then he checked it with his level. The bubble is dead centre.",
+          "He says he was 'testing the ceiling height'. The ceiling is fine. He just likes a level thing."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Hana drinks a lot of water, yes. She drinks it from a bucket she brought from home, with handles.",
+          "She would never use a hundred and twenty cups. She thinks paper cups are for people who are not committed."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Twenty litres means someone had a thirsty morning, but the tower means someone had a bored one. Two different crimes.",
+          "I can only arrest one. The one with the ladder?"
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-05-o6",
+            "label": "Yes, the man with the ladder",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-05-o7",
+            "label": "No, the thirstiest person",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Phil. He emptied the cooler into a bucket to fix the tap, then had a hundred and twenty spare cups and a ladder. You know the rest.",
+          "The water is in the bucket. The bucket belongs to Hana. So she was a victim too, which she found very funny."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Hana was thirsty, yes. But she drinks from her bucket. The bucket is full, actually. Someone filled it from the cooler.",
+          "She is not the thief. She is a very happy accident."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I took one cup from the bottom. Gently. Very gently. The tower trembled.",
+          "It is falling. A hundred and twenty paper cups are coming for me like slow, empty snow. I accept my fate."
+        ],
+        "do": [
+          "startle",
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-06",
+    "topic": "mystery",
+    "title": "The green tape",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Somebody used the blender at eight and left a green smoothie half inside it.",
+          "The lid is taped down with masking tape in the exact same green as the smoothie. Not close. Exactly the same green."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-06-o1",
+            "label": "Why match the tape?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-06-o2",
+            "label": "Taste the smoothie",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-06-o3",
+            "label": "Turn the blender on again",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The tape was cut, tested on the lid, and compared. Someone wanted the colour right before they wanted the lid shut.",
+          "Suspects: Theo the intern, who makes smoothies with crisps in them, and Priya from Design, who has 140 colours of tape in her drawer."
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-06-o4",
+            "label": "Priya from Design",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-06-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Priya. She would rather leave a smoothie half-drunk than use the wrong tape on it.",
+          "She said, 'The yellow tape would have clashed.' She said it like it was a matter of life and death, and in her world it is."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo uses whatever tape is nearest. Last week he taped his sandwich shut with sticky notes. It did not go well.",
+          "Also, if Theo had made it, there would be crisps floating in it. This smoothie is crisp-free. It looks expensive."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Spinach, kiwi and a tiny bit of mint. It tastes like a very healthy lawn.",
+          "Somebody chose the ingredients by colour, not flavour. Shall I name them?"
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-06-o6",
+            "label": "The one who chooses by colour",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-06-o7",
+            "label": "The strongman trainee",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Priya. She only drinks green on Mondays. She told me once. I thought it was a joke.",
+          "It is not a joke. On Tuesdays she drinks orange. On Fridays, she drinks 'a sort of dusty pink'."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Hana's smoothies are brown. They have eggs in them. They have, on one occasion, had a whole chicken.",
+          "This one is green and light. Hana looked at it and called it 'a salad that gave up'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I turned it on. The tape held. The smoothie did not. It is on the ceiling now, in the exact same green.",
+          "The ceiling is green. I am green. Priya is here, and she is upset, but not because of the mess. Because of the shade. I am melting from shame."
+        ],
+        "do": [
+          "startle",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-07",
+    "topic": "mystery",
+    "title": "A dent at forehead height",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A chocolate bar got stuck in the vending machine yesterday. This morning it is gone, and the machine has a small round dent on the glass.",
+          "The dent is at forehead height, and it has a pattern of little holes in it, like air vents."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-07-o1",
+            "label": "What leaves air vents in glass?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-07-o2",
+            "label": "Measure the dent",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-07-o3",
+            "label": "Headbutt it myself, to test",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Little vents in a curved pattern. That is not a fist. That is a bike helmet, worn on a head, used as a hammer.",
+          "Suspects: Hana from Legal, who could tip the whole machine over, and Theo the intern, who wears his bike helmet indoors all day."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-07-o4",
+            "label": "Theo the intern",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-07-o5",
+            "label": "Hana from Legal",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Theo. He headbutted the glass gently, wearing his helmet, and the bar fell. The vents left a little map of his idea on the glass.",
+          "He says, 'I've been wearing the helmet for safety.' He is the safest person ever to commit a crime."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Hana would not dent the glass. She would lift the machine, shake it once, put it back and tidy the chocolate.",
+          "Also she wears no helmet. She says her head is the helmet. I have seen it. She is right."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The dent is at the height of a person of average height wearing a helmet about two centimetres thick.",
+          "One person here is average height and two centimetres thicker on top."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-07-o6",
+            "label": "The intern in the helmet",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-07-o7",
+            "label": "The night guard",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Theo. Average height, helmet on, chocolate in his pocket. He did not even take the helmet off to eat it.",
+          "He has offered to fix the dent. He said 'I'll just put my head on the other side and push.' I have stopped him."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Lou does not wear a helmet. He wears a cap that says 'Security' in letters that have faded to 'Secur'.",
+          "Also Lou only eats crackers, plain ones, from a tin he has had since before the vending machine."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I tested it. I put my face against the glass and pushed. Nothing. I pushed harder. A biscuit moved.",
+          "The biscuit fell. I won. Then the whole machine fell, gently, onto me. I have been crushed by a snack machine. It was worth it."
+        ],
+        "do": [
+          "startle",
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-08",
+    "topic": "mystery",
+    "title": "The collar on the toastie",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The sandwich toaster is warm, but there's no sandwich in it. There never was.",
+          "Instead, burned into the plate: a perfect collar-shaped mark and a faint smell of starch. The board meets at ten."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-08-o1",
+            "label": "Who irons a shirt in a sandwich toaster?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-08-o2",
+            "label": "Who is in the board meeting?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-08-o3",
+            "label": "Make a sandwich in it anyway",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone who had to look sharp by ten, had no iron, and saw a hot flat thing and thought 'that will do'.",
+          "Suspects: Rowan from Sales, whose shirts are always creased, and Mr Okafor, the finance director, who is presenting to the board at ten."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-08-o4",
+            "label": "Mr Okafor",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-08-o5",
+            "label": "Rowan from Sales",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Mr Okafor. Rowan is always creased, so the board meeting is the one that matters. Only the man presenting at ten needed that collar.",
+          "He walked in looking perfect. His collar smelled faintly of cheese toastie. The board said it was his best quarter."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Rowan has been creased since the day he started. It is his brand. He says 'a pressed shirt can't close a deal'.",
+          "Also Rowan has never been to a board meeting. They do not let him in, because of the capital letters."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The board came in at nine, already pressed. Then Mr Okafor arrived at 9:58, very crisp, and a plate of biscuits nobody may eat.",
+          "Do I accuse the crisp latecomer?"
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-08-o6",
+            "label": "Accuse the crisp latecomer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-08-o7",
+            "label": "Accuse the biscuits",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Mr Okafor. His collar is sharp, the sandwich toaster has its outline, and there is a slight grill-line pattern on his cuff.",
+          "He has asked that the sandwich toaster be added to the company assets. As 'office equipment, dual purpose'."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The biscuits are innocent. They are also stale. They have been at every board meeting since the building opened.",
+          "I asked one. It crumbled. That is not a confession. That is just age."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I made a cheese toastie in it. It came out with a perfect collar printed on top, and it smells of starch.",
+          "I have eaten a shirt sandwich. I feel very smart and slightly ironed. I would like a board meeting now, please."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-09",
+    "topic": "mystery",
+    "title": "The wet trail",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "All the ice in the freezer is gone. Six trays, empty, put back neatly.",
+          "A trail of drips goes out of the kitchen, down the corridor, past the cold server room, and into the gym changing room."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-09-o1",
+            "label": "Follow the trail",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-09-o2",
+            "label": "Who needs that much ice?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-09-o3",
+            "label": "Lick the trail",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Past the server room without stopping. Into the gym. A big plastic tub in the corner, full of cold water and floating ice.",
+          "Suspects: Dmitri from IT, who loves the cold more than anyone, and Hana from Legal, who trains for strongman contests."
+        ],
+        "do": [
+          "walk:gym"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-09-o4",
+            "label": "Hana from Legal",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-09-o5",
+            "label": "Dmitri from IT",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Hana. Ice bath after training. The trail went past Dmitri's cold room and straight to the gym, and that was the clue.",
+          "She offered me a turn in it. I said no. She said 'your loss' and got in with a sandwich."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Dmitri does love the cold, but he loves it in a room. The trail went right past his door. He didn't even notice.",
+          "Also Dmitri does not go to the gym. He once looked at it through a window and had to sit down."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Someone with sore muscles, a tub and a big plan. Not a drink. A bath.",
+          "One person here does deadlifts with filing cabinets. Do I say her name?"
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-09-o6",
+            "label": "Say it",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-09-o7",
+            "label": "Accuse the freezer",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Hana. She lifted a filing cabinet over her head yesterday, then sat in six trays of ice to apologise to her knees.",
+          "She did refill the trays. All six, carefully. She is a thief with excellent manners."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The freezer is innocent. It just sits there, humming. It has been robbed and it still holds the door open for people.",
+          "I asked it how it felt. It said 'brr'. I think that is all it can say."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I licked the trail. It tastes like ice, floor and a hint of gym. I followed it with my tongue all the way down the corridor.",
+          "People are staring. Bev has taken a photo. Ingrid is filling in a form. I am going to follow the trail the other way, very fast."
+        ],
+        "do": [
+          "nervous",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-c-10",
+    "topic": "mystery",
+    "title": "The microwave lost its clock",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The microwave clock is blinking 12:00. Somebody unplugged it overnight and put the plug back in this morning.",
+          "The socket is at floor level, and around it there's a perfect circle of super-clean carpet, like something sat there for hours."
+        ],
+        "options": [
+          {
+            "id": "mystery-c-10-o1",
+            "label": "What sits by a floor socket for hours?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-c-10-o2",
+            "label": "Check the plug",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-c-10-o3",
+            "label": "Leave it blinking 12:00 forever",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Something that needs a charge, cannot reach a desk socket and cleans whatever it sits on. A clean circle means it spun while it waited.",
+          "Suspects: Ingrid the office manager, who unplugs anything left on for ten minutes, and the cleaning robot."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-10-o4",
+            "label": "The cleaning robot",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-c-10-o5",
+            "label": "Ingrid the office manager",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "The cleaning robot. Its own charger is broken, so it nudged the microwave plug out, plugged itself in and spun happily all night.",
+          "It plugged the microwave back in at six, because it is kind. It just could not set the clock. It has no fingers. It only has hope."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Ingrid would have tagged it. 'Microwave unplugged at 10 min 00 s. Collect from Ingrid.' There is no tag.",
+          "Also, Ingrid does not leave clean circles. She leaves forms."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The plug has little scuff marks on it, low down, and round ones, as if it was pushed out by something without hands.",
+          "Who pushes plugs without hands?"
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "mystery-c-10-o6",
+            "label": "The round thing that cleans",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-c-10-o7",
+            "label": "Biscuit the dog",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The cleaning robot. It bumped the plug loose, plugged itself in, and did forty slow, happy circles until dawn.",
+          "Facilities has fixed its charger. It has just bumped into my leg to say thank you. At least I think that was thanks."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Biscuit is only in on Fridays and it is Tuesday. Also he does not need electricity. He runs on cheese.",
+          "Also he cannot plug anything back in. He can barely put down a ball."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fine. In this kitchen it is now always noon. Lunch never ends.",
+          "I have had lunch eleven times and it is still noon. My appetite has folded into a single tiny point, and I am being pulled in after it."
+        ],
+        "do": [
+          "overload",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  }
+]

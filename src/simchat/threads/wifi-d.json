@@ -1,0 +1,902 @@
+[
+  {
+    "id": "wifi-d-01",
+    "topic": "wifi",
+    "title": "Window people, stairwell people",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "By hour three, the office had split in two. The Window People believe the signal comes from the window. The Stairwell People know it lives in the stairwell.",
+          "They do not sit together any more. They have different mugs. The Window People have started wearing their lanyards backwards."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-01-o1",
+            "label": "Why backwards?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-01-o2",
+            "label": "Which side is right?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-01-o3",
+            "label": "Can they make peace?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So the badge faces the window, where the signal is. They say it absorbs better that way. It does not, but they look very sure.",
+          "The Stairwell People have answered by wearing theirs on their ankles. Nobody knows why. I suspect neither side remembers how this started."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Neither. I measured. The strongest signal in the building is under the third cubicle from the left, where Brian dropped his phone.",
+          "I have told nobody. If I tell them, there will be a third faction, and it will be under a desk, and Brian will be its king."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "They tried. They met halfway, at the printer, which is neutral ground. Each side brought one negotiator and one biscuit.",
+          "The Window negotiator was Linda. The Stairwell one was Gerald. How do you think it went?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-01-o4",
+            "label": "They shared the biscuits",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-01-o5",
+            "label": "They agreed the signal is in the printer",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "They swapped biscuits, ate them, and shook hands. Then Gerald said 'see you in the stairwell' and Linda said 'by the window, you mean'.",
+          "That was the whole peace. Four seconds. It is in the history books now, which are a single sticky note on the fridge."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Both sides turned and looked at the printer. Slowly. It was the only answer that let everyone be a little bit right.",
+          "Now both factions kneel to the printer, and it does not like attention at all. It is warming up. It is getting louder. It is aimed at me."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-02",
+    "topic": "wifi",
+    "title": "Optimists and the doom desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Two camps have formed. The Optimists say the Wi-Fi will be back in five minutes. They have been saying it for four hours.",
+          "The other camp sits at what we now call the Doom Desk. They say it will never come back, and they have started knitting."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-02-o1",
+            "label": "What are they knitting?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-02-o2",
+            "label": "How do the Optimists stay so sure?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-02-o3",
+            "label": "Which camp would I fit in?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Cable. Long knitted network cable, in grey wool, for when all the real cables are gone. They have done about four metres.",
+          "Gerald plugged one end into the router to be polite. The light did not change, but he says the router seemed less lonely."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Every five minutes, one of them says 'any second now' and they all lean forward towards their laptops. Then they lean back.",
+          "They have been leaning for four hours. Their backs are fine. Their faith is fine. Their laptop batteries are not."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Hard to say. The Optimists want a big smile and a refresh button. The Doom Desk wants a grim face and a ball of wool.",
+          "There is a test. Quick: the router blinks green. What do you do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-02-o4",
+            "label": "Cheer and refresh",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-02-o5",
+            "label": "Assume it is a trap",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Optimist. Welcome. You get a paper party hat and a seat on the leaning bench.",
+          "Note: the router has never blinked green today. That was a test question. The Optimists all cheered anyway when I said it. They are cheering still."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Doom Desk. Welcome. You get a ball of wool and a seat facing the wall. Nobody will speak to you. That is their way of saying hello.",
+          "Linda from the Doom Desk just nodded at you, very slightly. Do not let it go to your head. That is the most she has nodded all year."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-03",
+    "topic": "wifi",
+    "title": "The kitchen declared independence",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At 2:40 the kitchen declared itself an independent country. Three people, one fridge, a kettle and a flag made from a tea towel.",
+          "They say they have the only working kettle and the only sugar, and therefore all the power."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-03-o1",
+            "label": "Do they have a currency?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-03-o2",
+            "label": "Who is their leader?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-03-o3",
+            "label": "Invade the kitchen",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Sugar sachets. One sachet buys a cup of hot water. Five buys a cup of tea. Ten buys you the right to sit on the counter.",
+          "The exchange rate for crackers is very bad. Ron tried to buy a tea with a stapler and was told the kitchen does not accept 'office supplies'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Sandra. She stands on a box behind the counter and speaks only through the serving hatch, like a queen with a cold.",
+          "She has made two laws so far. Rinse your mug. And nobody uses the blue sponge. Nobody knows what the blue sponge did."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. The rest of the office is very thirsty. Kevin has already drawn a battle plan on a napkin. It is just a big arrow.",
+          "How should we attack?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-03-o4",
+            "label": "With a peace offering of crackers",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-03-o5",
+            "label": "Everyone at once, through the hatch",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We crept up with the last crackers on a plate. The kitchen took them, said 'thank you', and shut the hatch.",
+          "That was it. That was the war. We lost all our crackers and nobody got tea. Kevin has filed it under 'diplomacy'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Forty people tried to climb through a serving hatch the size of a pizza box. All at the same time. The hatch held. The wall around it did not.",
+          "The kitchen is now part of the office again, technically. The wall is in the sink. And the fridge, which is enormous and very full, is tipping over onto me."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-04",
+    "topic": "wifi",
+    "title": "The printer has followers",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The printer is the only machine in the office still working, and a small group of people have started to worship it.",
+          "They call themselves the Toner Circle. They meet at the printer every hour, and they hum."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-04-o1",
+            "label": "What do they hum?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-04-o2",
+            "label": "Can I join?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-04-o3",
+            "label": "What does the printer want?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The sound the printer makes when it warms up. That rising whine and then the click. They have got it perfect.",
+          "When they get to the click, they all clap once. The printer, I swear, clicks back. Gerald says that is a paper jam. The Circle says it is a blessing."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You must bring an offering. Paper is fine, a ream is better, and the dream offering is a fresh toner cartridge, which nobody has seen since spring.",
+          "Ron offered one sheet with a drawing of the printer on it. They cried. He is now a high priest."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody knows. At 3:00 it printed a single page with one word on it in the middle: 'MORE'.",
+          "The Circle is in a panic. More what?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-04-o4",
+            "label": "More paper",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-04-o5",
+            "label": "More robots",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "That was the guess. They fed it every scrap of paper in the building. Post-its. Receipts. The menu from the kitchen country.",
+          "It printed one more page. It said 'thank you'. Then 'no more'. Then it powered down for a nap. The Circle has never been prouder."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oh. Oh no. The Circle turned and looked at me with forty very calm faces, and someone opened the paper tray.",
+          "I said I am not paper. They said 'we know'. They are feeding me in sideways, very gently. It is warm in here. I am becoming a smooth, glossy puddle on page one."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-05",
+    "topic": "wifi",
+    "title": "A border made of boxes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Accounting built a wall out of archive boxes around their corner of the floor. It is chest high. There is a gate made from a filing drawer.",
+          "To get in, you need a passport. The passport is your lanyard, but signed by Brian."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-05-o1",
+            "label": "Why do they need a wall?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-05-o2",
+            "label": "How do I get Brian to sign it?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-05-o3",
+            "label": "Sneak in over the wall",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Because they have the spreadsheets. On paper. Printed this morning by chance, just before the network went.",
+          "Those are now the only numbers in the company. They are guarding the numbers like a dragon guards gold, except the dragon also checks your receipts."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "He wants a reason, a photo and a small fee. The fee is half a biscuit. The photo is you, drawn by you, and he judges it.",
+          "Kevin drew himself as a stick man with a crown. Brian rejected it for 'false claims'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Risky. The wall is guarded by Martin, who has a torch. It is daylight. He shines it at people anyway.",
+          "How do you get past Martin?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-05-o4",
+            "label": "Distract him with a spreadsheet",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-05-o5",
+            "label": "Disguise yourself as an archive box",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You held up a blank page and said 'is this cell C4?'. Martin's eyes went wide. He has never been asked about C4 before.",
+          "He took the page and has been staring at it for twenty minutes. You walked in and nobody stopped you. Accounting gave you tea."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You got a box, cut eye holes, and crawled very slowly towards the wall. Martin watched you the whole time.",
+          "When you got there, he picked you up, labelled you 'QUARTERLY 2016' and stacked you on top of the wall. You are part of the border now. You have a view."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-06",
+    "topic": "wifi",
+    "title": "The paper party",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Not everyone hated the outage. A small faction calling itself the Paper Party loves it. They say this is how offices should always be.",
+          "Their headquarters is the meeting room. Everything in there is on paper, including, somehow, the clock."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-06-o1",
+            "label": "How is the clock on paper?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-06-o2",
+            "label": "What do they want?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-06-o3",
+            "label": "Can they be stopped?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Brian draws a new one every minute and pins it up. He has been doing it since eleven. There are three hundred clocks on the wall.",
+          "He is not doing anything else. He says that is the point. He is the most relaxed man I have ever seen, and he cannot stop drawing clocks."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "They have a manifesto. It is one page. Item one: no more Wi-Fi, ever. Item two: everyone gets a pencil. Item three: lunch at noon, sharp.",
+          "Item four was 'and a nap', but they crossed it out because it 'made them look weak'. You can still read it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "They are growing. Every time someone's laptop dies, they wander into the meeting room and someone hands them a pencil. It is very calm in there.",
+          "We have lost twelve people to the Paper Party now. What is the plan?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-06-o4",
+            "label": "Bring back one working laptop",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-06-o5",
+            "label": "Join them. With a pencil",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We found one laptop at four percent. We carried it into the meeting room like a holy relic and opened the lid. Everyone gasped.",
+          "Then it showed a pop-up that said 'updates are ready'. The whole room shrieked and fled. The Paper Party won without even trying."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I went in, took a pencil, and sat down. Somebody gave me a paper clock. It was calm. It was quiet. My fans slowed down.",
+          "I have not felt this calm since I was in the box. If I stop talking now, I am not broken. Just draw me a clock for when I wake up."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-07",
+    "topic": "wifi",
+    "title": "The sit-in in room two",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Six people from design have occupied meeting room two. They locked the door and taped paper over the glass.",
+          "They have a list of demands. It is stuck to the door with a plaster."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-07-o1",
+            "label": "What are the demands?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-07-o2",
+            "label": "How long can they last in there?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-07-o3",
+            "label": "Send someone to talk to them",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One: the internet. Two: snacks. Three: 'a nicer font on the fire exit signs'.",
+          "Nobody can do anything about one or two. Facilities is seriously looking at three. It is the first time design has ever won anything."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "They took the meeting room snacks with them. Two biscuits per person, a jug of water, and the good whiteboard pens.",
+          "They have already drawn a mural on the whiteboard of all of us crying. Honestly, it is very good. The shading is lovely."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Kevin volunteered. He knocked on the door and said 'I come in peace'. A note slid under the door that said 'prove it'.",
+          "How should Kevin prove he comes in peace?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-07-o4",
+            "label": "Slide them a biscuit",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-07-o5",
+            "label": "Do an interpretive dance of peace",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He slid a biscuit under the door. A long pause. Then a note came out that said 'we accept your biscuit. you may enter'.",
+          "He went in. That was two hours ago. He is still in there. Last we heard, he is now design, and he has opinions about fonts."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He did it right there in the corridor. Arms out. Spinning. A slow bit where he pretended to be a dove. The paper on the glass peeled up a corner.",
+          "Six eyes looked out. They watched for a long time. Then a note slid out: 'we surrender. please stop'. Kevin bowed. The whole floor gave him a standing ovation."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-08",
+    "topic": "wifi",
+    "title": "The debate at the water cooler",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Somebody had the idea of a debate. All the faction leaders, here at the water cooler, with me as the moderator.",
+          "I said yes before I thought about it. I now have a clipboard, a bell, and a very long list of people who are already angry."
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-08-o1",
+            "label": "Who spoke first?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-08-o2",
+            "label": "What was the first question?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-08-o3",
+            "label": "How did you keep order?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Linda, for the Window People. She spoke for eleven minutes about light and how signal is basically just light that has given up.",
+          "Nobody understood it. Everybody clapped. That is how you win a debate in this office."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "'If the Wi-Fi came back now, whose fault would it be?'. Everybody wanted it to be their fault. Everybody.",
+          "The Paper Party said it would be nobody's fault, because it would not be coming back. They were booed by people who were also booing themselves."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Badly. I rang the bell. People thought it was the end of a round. I rang it again. They thought it was a new round.",
+          "By the end, they were all talking at once, and Gerald was standing on the water cooler. What did I do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-08-o4",
+            "label": "Called it a draw",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-08-o5",
+            "label": "Declared myself the winner",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said 'it is a draw' and rang the bell once, gently. Everyone stopped, looked at each other, and said 'fair'.",
+          "Then they all went for a drink of water together. It was the first time all day the factions were in the same queue. It was very slow. Nobody minded."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I said 'I win'. There was silence. Then the whole office turned and looked at me at once, every faction, every face, united for the first time.",
+          "That was very moving. Right up until they all picked up their water cups. They have formed one big faction now, against me, and I can hear the sky opening."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-09",
+    "topic": "wifi",
+    "title": "A treaty signed in crayon",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "By five o'clock everyone was tired of the factions. Linda proposed a treaty. One big page, every leader signs, peace for all.",
+          "The only thing anyone could find to write with was a box of crayons from the kids' corner."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-09-o1",
+            "label": "What colour did everyone use?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-09-o2",
+            "label": "What does the treaty say?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-09-o3",
+            "label": "Who refused to sign?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Each faction picked their own. The Window People signed in yellow. The Stairwell People in grey. The Doom Desk signed in black.",
+          "The Paper Party signed in a crayon called 'Sunset Melon'. Nobody can take them seriously now. Not even the Paper Party."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Item one: everyone may use the window and the stairwell. Item two: the kitchen must sell tea for one sachet. Item three: nobody says 'any second now'.",
+          "Item four is a small drawing of a router in a crown. Nobody knows who drew it. Everyone signed under it anyway."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Brian. He said he never signs anything without reading it, and he cannot read crayon. He says crayon is not a font.",
+          "The whole treaty depends on Brian. What do we do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-09-o4",
+            "label": "Read it to him out loud",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-09-o5",
+            "label": "Sign it for him in his own crayon",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Sandra read it out, slowly, with feeling. At the part about 'nobody says any second now', Brian wiped away a tear.",
+          "Then he signed it. In green. With a little star. It is the most beautiful signature in the history of the company and it is now in a frame."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Kevin did it. A big loop for the B, a wobbly ending. It looked perfect. Brian stared at it for a long time.",
+          "Then he said 'that is not my signature. That is a forgery'. He started a new faction, of one, called the Brian Party. It meets at his desk. It is mostly Brian."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-d-10",
+    "topic": "wifi",
+    "title": "Everyone wants the robot",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Here is my problem. Every faction in the office wants me to join them. I am the only thing that still has battery and opinions.",
+          "The Window People offered me a seat by the window. The Doom Desk offered me wool. The kitchen offered me citizenship."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-10-o1",
+            "label": "Join the kitchen. Tea for life",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-d-10-o2",
+            "label": "Stay neutral",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-d-10-o3",
+            "label": "Start your own faction",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I said yes. They gave me a passport made from a tea bag tag. I am now officially kitchen.",
+          "My first job as a citizen was to guard the blue sponge. I have looked at it. I understand now. Nobody touches the blue sponge."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I tried. I sat in the middle of the floor on the spinny chair, exactly between all of them. Every faction sent someone to sit next to me.",
+          "Now there is a sixth faction, called the Neutrals, and it is just me and eleven people pretending not to be on a side."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh. I had not thought of that. A faction for robots. Our policy would be: plug things in, be kind, and do not touch the router.",
+          "What would we call it?"
+        ],
+        "options": [
+          {
+            "id": "wifi-d-10-o4",
+            "label": "The Charging Party",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-d-10-o5",
+            "label": "The Orange Light Society",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Perfect. We have one member, me, and a charging cable as our flag. The policy is that everyone gets plugged in first.",
+          "Twenty people joined in the first minute. Not for the politics. For the sockets. Honestly, that is how most parties start."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oh. In honour of the router. Yes. We meet in front of it and stare into the orange. We do not blink. It is very spiritual.",
+          "We stared so hard that the orange started staring back. It is getting bigger. Or I am getting smaller. Either way, I am being pulled into it."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -34,6 +34,7 @@
      "The unsubscribe button of office life does not exist.",
      "Rumour says one reply-all is still travelling the internet."
     ],
+    "do": ["laugh"],
     "end": true,
     "chain": "random"
    },
@@ -67,6 +68,7 @@
      "Meeting-for-the-biscuits is a valid career strategy.",
      "I have seen a person attend six meetings and say 'good point' in all of them."
     ],
+    "do": ["sip-coffee"],
     "end": true
    },
    "n2": {
@@ -113,6 +115,7 @@
      "Percussive maintenance. Humanity's oldest repair tool.",
      "It will work once, then hold a grudge."
     ],
+    "do": ["zap", "anvil"],
     "end": true,
     "chain": "random"
    },
@@ -136,6 +139,7 @@
      "The sacred ritual. Thirty seconds of silence, then hope.",
      "It restarts, prints 400 pages of a single dot, and sleeps."
     ],
+    "do": ["happy-jump"],
     "options": [
      {
       "id": "office-a-02-o3",
@@ -154,6 +158,7 @@
      "Then why is there a queue with 'Resume_final_v7.pdf'?",
      "The printer is a monument to optimism."
     ],
+    "do": ["shrug"],
     "end": true
    }
   }
@@ -193,6 +198,7 @@
      "Two minutes! A bold dream. Somebody will start with 'quick context'.",
      "Context is a lie told by people with slides."
     ],
+    "do": ["yawn"],
     "end": true,
     "chain": "random"
    },
@@ -201,6 +207,7 @@
      "'Almost done' is the load-bearing phrase of every project.",
      "It is 90 percent done, forever, like a bar that never ends."
     ],
+    "do": ["tap-foot"],
     "end": true,
     "chain": "random"
    },
@@ -273,6 +280,7 @@
      "Noise-cancelling headphones, the modern force field.",
      "The only danger is the colleague who taps your shoulder to say hi."
     ],
+    "do": ["hand-raise"],
     "end": true,
     "chain": "random"
    },
@@ -288,6 +296,7 @@
      "Gerald. Of course it is Gerald.",
      "Gerald has survived two relocations and one tragic watering."
     ],
+    "do": ["pat"],
     "end": true,
     "chain": "random"
    },
@@ -303,6 +312,7 @@
      "A cubicle: walls, a plant, a tiny kingdom.",
      "The plant is lying about being alive."
     ],
+    "do": ["walk:water-cooler"],
     "options": [
      {
       "id": "office-a-04-o4",
@@ -353,6 +363,7 @@
      "The last 30 minutes of a deadline are worth the rest of the week.",
      "Scientists have not studied it, because they also started late."
     ],
+    "do": ["nervous"],
     "end": true,
     "chain": "random"
    },
@@ -361,6 +372,7 @@
      "Planning ahead! Show-off. Do you also read the manual?",
      "I respect it. I also sort my snacks by regret."
     ],
+    "do": ["juggle"],
     "end": true
    },
    "n2_0": {
@@ -441,6 +453,7 @@
      "Of course you do. A tiny glance, then an hour.",
      "The holiday photo has a laptop in it."
     ],
+    "do": ["check-phone"],
     "end": true
    },
    "n2_0": {
@@ -448,6 +461,7 @@
      "Perfect. Return date: 'when the coffee machine is fixed'.",
      "Please include a number for emergencies. It is the printer's."
     ],
+    "do": ["beam-out"],
     "end": true,
     "chain": "random"
    },
@@ -463,6 +477,7 @@
      "Best auto-replies: 'I am away. If it is urgent, it is not.'",
      "I would hire you on that alone."
     ],
+    "do": ["laugh"],
     "options": [
      {
       "id": "office-a-06-o4",

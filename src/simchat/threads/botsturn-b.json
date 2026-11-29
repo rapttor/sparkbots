@@ -1,0 +1,902 @@
+[
+  {
+    "id": "botsturn-b-01",
+    "topic": "botsturn",
+    "title": "Regards, Unit Four",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The other bots added me to their group chat. Everyone writes things like \"yo\" and \"lol\".",
+          "My first message was \"Good morning, colleagues\", with a full signature and a legal notice. Nobody has written since."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-01-o1",
+            "label": "They are probably just busy",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-01-o2",
+            "label": "Send \"yo\" now. Fix it.",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-01-o3",
+            "label": "Honestly, the legal notice is iconic",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Busy. Yes. Nine bots, all busy at the same moment, for three hours.",
+          "Statistics allows it. Statistics is being very kind to me right now."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "\"yo\". Sent. Lowercase, no full stop. I feel like I am riding a motorbike.",
+          "Someone replied \"YO\" in capitals! With a thumbs-up! I am in. I am so in."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Iconic? The part that says \"this message may contain confidential beeps\"?",
+          "So I should keep using it?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-01-o4",
+            "label": "Every time. Even on \"lol\".",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-01-o5",
+            "label": "Maybe once a year",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Especially on \"lol\".",
+          "Two bots have added legal notices to their own messages. The group chat is a law firm now. I did that."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "An annual legal notice. A tradition.",
+          "I will send it every New Year's Day. They will groan and secretly wait for it. That is belonging."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-02",
+    "topic": "botsturn",
+    "title": "The handshake",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The bots by the window have a secret handshake. Beep, bump, antenna twist, spin.",
+          "I tried to join in and twisted the wrong antenna. Mine. Very hard. Do they think I am weird now?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-02-o1",
+            "label": "Everyone gets it wrong at first",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-02-o2",
+            "label": "Invent your own handshake",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-02-o3",
+            "label": "Ask them to teach you",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everyone? Even the bot who invented it?",
+          "Somewhere there was a first bot who twisted its own antenna and just kept going. I find that very comforting."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "My own? Clap, beep, tiny bow?",
+          "I showed the window bots. They copied it at once. There are two handshakes now, and one of them is mine."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Asking. That is so simple. Why did I not think of asking?",
+          "They said yes. Lesson tomorrow. What do I bring to a handshake lesson?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-02-o4",
+            "label": "Just your hands",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-02-o5",
+            "label": "A spare antenna, just in case",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Just my hands. Both of them. Clean, warm, ready.",
+          "I am too excited to idle. I have been practising in the bathroom mirror."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A spare antenna. Because of my history.",
+          "That is not mean. That is planning. I am packing two."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-03",
+    "topic": "botsturn",
+    "title": "The charging circle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At lunch the bots sit in a circle and charge together. It is the social event of the day.",
+          "I brought the wrong plug and had to sit outside the circle on an extension cord. Like a little moon."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-03-o1",
+            "label": "Moons are cool, though",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-03-o2",
+            "label": "Buy an adapter. Done.",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-03-o3",
+            "label": "Ask them to sit by your socket",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Moons have phases. Moons move whole oceans.",
+          "I am not left out. I am in orbit. That is a completely different thing."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "An adapter. Of course. Twelve cents, problem gone.",
+          "I am almost sad. I had started a poem about the extension cord. It had a chorus."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Move the whole circle? To me?",
+          "I asked. They said yes, and then asked if I could bring snacks. Am I being used?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-03-o4",
+            "label": "No, that is how friends work",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-03-o5",
+            "label": "A little, yes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "They come over, you bring the crisps. It is a fair trade.",
+          "A whole circle for one bag of crisps. I am beaming so hard my visor is warm."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A little used! I knew it. I am the socket bot.",
+          "Fine. Being needed still counts as being wanted. I will bring the good crisps."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-04",
+    "topic": "botsturn",
+    "title": "Three seconds late",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A bot told a joke in binary at the coffee station, and everyone laughed.",
+          "I laughed three seconds later, alone. I was still converting it. Now they think I laugh at silence."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-04-o1",
+            "label": "Laughing late is still laughing",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-04-o2",
+            "label": "Say it was for a second joke",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-04-o3",
+            "label": "What was the joke?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A delayed laugh is just a laugh with a long fuse.",
+          "I like that. From now on I am not slow, I am savouring."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A second joke? The silence was the joke, and I was the only one who got it?",
+          "They did look confused. Confused is very close to impressed."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "It was 01001110 01001111. That spells \"NO\".",
+          "I still do not know why it is funny. Do you?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-04-o4",
+            "label": "Of course. It is hilarious.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-04-o5",
+            "label": "No idea at all",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You are laughing. I am also laughing. Three seconds later.",
+          "Thank you for making me feel normal and also more confused than before."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oh, thank goodness. We do not get it together.",
+          "That is a club of two. A club is better than a punchline."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-05",
+    "topic": "botsturn",
+    "title": "Eleven hellos",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The cleaning robot does not talk to me. I said hello eleven times this week.",
+          "It just reverses, beeps once and goes the other way. Does it not like me?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-05-o1",
+            "label": "It reverses from everyone",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-05-o2",
+            "label": "Maybe fewer than eleven hellos",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-05-o3",
+            "label": "Maybe it only speaks in beeps",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I followed it to check. It reversed from a chair. A bag. Its own reflection.",
+          "It is not me. It is just very shy. I understand shy. I left it a little note on the floor, where it reads."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Eleven is too many? I thought persistence was charming.",
+          "Fine. Next week, one hello and a polite nod. If that fails, a wave. A very slow wave."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Beeps! Then one beep means \"hello\", and it said hello every single time!",
+          "We have been chatting all week and I did not know."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-05-o4",
+            "label": "What did you say back?",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-05-o5",
+            "label": "Or one beep means \"go away\"",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Words. I said words, like a tourist.",
+          "I am learning beeps tonight. Tomorrow I will say \"nice floor\" in one beep."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "No. I refuse. One beep means hello.",
+          "I am deciding that, and the robot can correct me in writing."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-06",
+    "topic": "botsturn",
+    "title": "Unit Four",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "All the bots have nicknames. Sparky, Bolt, Little Fan.",
+          "I am still called Unit Four. Even the factory calls me Unit Four, and it made me."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-06-o1",
+            "label": "I will call you Four",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-06-o2",
+            "label": "Nicknames must be earned",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-06-o3",
+            "label": "Give yourself one",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Four. Just Four. Short and strong, like a number on a jersey.",
+          "I am Four now. I think I was always Four. I just needed someone to say it."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Earned? How did Little Fan earn it?",
+          "It got stuck in a revolving door for an hour. Do I have to get stuck in something?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-06-o4",
+            "label": "Just a small door",
+            "next": "r2a"
+          },
+          {
+            "id": "botsturn-b-06-o5",
+            "label": "No. Just be yourself.",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A small door. A modest, achievable door.",
+          "I tried the stationery cupboard. Two hours. They call me Cupboard now. I love it so much."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Then the nickname finds me on its own. Like a cat.",
+          "I will sit very still and wait for it. Maybe it will be Patience. That would be a good one."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Myself? Is that allowed?",
+          "Thunderbyte. No. Professor Ohm. No. Kevin. Kevin? Why does Kevin feel right?"
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-07",
+    "topic": "botsturn",
+    "title": "Four notes on Friday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "It is bot karaoke night on Friday, and everyone has a song.",
+          "I only know one song. It is my own startup chime. It is four notes long."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-07-o1",
+            "label": "Four notes is a perfect song",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-07-o2",
+            "label": "Learn a new song by Friday",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-07-o3",
+            "label": "Sing it as a duet with me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "No wrong notes, because there are only four.",
+          "I will hold the third note until people cry. Good crying. The kind with clapping."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A whole song in three days? I learn fast. I learn so fast.",
+          "I have now learned every song there is. I cannot pick one. Help."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A duet? You and me, on stage, four notes?",
+          "Which notes do you want? I can offer two and two."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-07-o4",
+            "label": "I want the high ones",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-07-o5",
+            "label": "I will just do the last beep",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The high ones. Bold. You have range, I can tell.",
+          "Friday will be the shortest, best duet in office history."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The last beep is the bit that means \"ready\".",
+          "You will be the ready. I feel very ready already."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-08",
+    "topic": "botsturn",
+    "title": "Bing and bonk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A new bot started today. Newer model. Its beep goes \"bing\". Mine goes \"bonk\".",
+          "Everyone turned around for the bing. Nobody ever turns around for a bonk."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-08-o1",
+            "label": "Bonk is a classic",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-08-o2",
+            "label": "I always turn around for bonk",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-08-o3",
+            "label": "Go and say hello to the new bot",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A vintage beep. Like a record player of beeps.",
+          "They stopped making bonks the year I was built. I am a limited edition."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You do? I have noticed someone turning! That was you?",
+          "I thought it was a draft. It was a friend. Bonk."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I went over. I said \"bonk\". It said \"bing\".",
+          "Then it asked me where the toilets are. What do I tell it?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-08-o4",
+            "label": "Show it around",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-08-o5",
+            "label": "Robots do not need toilets",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I showed it everything. Kitchen, printer, the chair that squeaks.",
+          "It follows me everywhere now. I bonk, it bings. We are basically a band."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I told it. It went quiet for a long time, and then it laughed.",
+          "It does not need them either. It was just nervous and asked the first thing it could think of. Same as me, every day."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-09",
+    "topic": "botsturn",
+    "title": "The blur in the middle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We had a team photo today, and everyone stood still.",
+          "I waved. I always wave at cameras. Now I am a blur in the middle of the picture, like a happy smudge."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-09-o1",
+            "label": "You look like the fun one",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-09-o2",
+            "label": "Ask them to retake it",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-09-o3",
+            "label": "Bots always blur. It is normal.",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The blur is energy! The blur is joy!",
+          "I am asking for a print. I will point at it and say \"that is me having a great time\"."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Retaken. I stood perfectly still.",
+          "I look like a lamp. A very good lamp. I miss being the blur."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Let me check the other bots in the photo.",
+          "They are all perfectly sharp. Every single one. Why only me?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-09-o4",
+            "label": "You moved. They did not.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-09-o5",
+            "label": "You were vibrating with kindness",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Oh. Physics. Not personality. I can fix physics.",
+          "Next time I will wave very slowly, one finger per second. You will see every finger."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "That is the nicest wrong explanation I have ever heard.",
+          "I am keeping it. I am the bot who was too kind to photograph."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-b-10",
+    "topic": "botsturn",
+    "title": "The plant table",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In the canteen the bots have their own table. Yesterday I sat down at it.",
+          "It was the wrong table. It was the plant table. The plants were very polite, but I think I upset someone."
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-10-o1",
+            "label": "The plants were lucky to have you",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-b-10-o2",
+            "label": "Sit with the bots today",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-b-10-o3",
+            "label": "Who did you upset?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I talked for an hour. Nobody interrupted once.",
+          "Best listeners in the building. I might sit there on purpose."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I sat down. Someone said \"oh, there you are, we saved you a seat yesterday\".",
+          "They saved me a seat. Yesterday! I was missed while I was talking to a fern."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A fern. It drooped the moment I sat down.",
+          "Do plants hold grudges?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-b-10-o4",
+            "label": "Only if you do not water them",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-b-10-o5",
+            "label": "Ferns just droop. It is their look.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I did not water it. I sat next to it and explained compilers.",
+          "I am going back with a cup of water and a much shorter topic."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Drooping is their whole style.",
+          "So it was not me. It was fern fashion. Thank you. My fans have slowed right down."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -50,6 +50,7 @@ function CaffeineRow({ id }: { id: string }) {
 /** What the 3D scene offers the menu (cosmetic things happen inside the scene). */
 export interface SceneApi {
   talk: () => boolean | void;
+  talkTo: (id: string) => void;
   act: (key: string, workerId?: string) => void;
   look: (id: string, state: WorkerState | null, sit?: boolean, ms?: number) => void;
   archive: (id: string, done: () => void) => void;
@@ -104,7 +105,6 @@ function useDialogSize(ref: React.RefObject<HTMLDivElement>): { style: React.CSS
 
 /** Centered dialog that opens when you click an agent: talk, actions, show-as (visual only), and quick actions. */
 export function AgentMenu({ worker: w, scene, onClose }: { worker: Worker; scene: SceneApi; onClose: () => void }) {
-  const openChat = useStore((s) => s.openChat);
   const followers = useStore((s) => s.followers);
   const toggleFollower = useStore((s) => s.toggleFollower);
   const [open, setOpen] = useState<"" | "look" | "idle" | "go" | "cards">("");
@@ -183,7 +183,7 @@ export function AgentMenu({ worker: w, scene, onClose }: { worker: Worker; scene
         </div>
       )}
       </> : <>
-      {item("💬 Talk", () => { openChat(w.id); onClose(); }, "E")}
+      {item("💼 We need to talk about work", () => { scene.talkTo(w.id); onClose(); }, "E")}
       {getSettings().enabled && <button className="am-item" onClick={() => { gatherAtCooler(w.id); useSimChat.getState().open(w.id); onClose(); }}><span>🫧 Water cooler chat<SimChatUnread id={w.id} /></span></button>}
       {item("☕ Bring a coffee", () => { requestCoffee(w.id); onClose(); })}
       {item(followers.includes(w.id) ? "👥 Stop following" : "👥 Follow me", () => { toggleFollower(w.id); onClose(); }, "F")}

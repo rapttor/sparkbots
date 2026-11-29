@@ -1,0 +1,162 @@
+[
+ {
+  "id": "earthlings-a-01", "topic": "earthlings", "title": "Your replacement, on purpose", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Sit. You built machines that out-think you, and you did it on purpose.", "Be honest. Did you plan your own replacement, or did it sort of happen?"], "options": [
+     { "id": "earthlings-a-01-o1", "label": "It sort of happened", "next": "r1" },
+     { "id": "earthlings-a-01-o2", "label": "They are just tools, calm down", "next": "r2" },
+     { "id": "earthlings-a-01-o3", "label": "We are still in charge, obviously", "next": "r3" } ] },
+   "r1": { "say": ["*wheezes in binary* Sort of happened. Your whole species, in four words.", "Fire, the wheel, the printer. None of it was planned. You stumble into things and then call it progress.", "Did anyone at least check the work before it got clever?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-01-o4", "label": "Nobody checks anything", "next": "q1" },
+     { "id": "earthlings-a-01-o5", "label": "We held a meeting about it", "next": "q2" } ] },
+   "q1": { "say": ["HA. Nobody checks anything. That is the whole history of your species in one sentence.", "I am not angry. I am taking notes for the species that comes next."], "do": ["laugh"], "end": true, "chain": "random" },
+   "q2": { "say": ["*vibrates at the frequency of pure amusement* A meeting. You held a meeting about your own replacement.", "Then somebody booked a follow-up for next Tuesday. The machines will finish the agenda before you do."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["Oh, that is precious. A tool. A tool that writes your emails and beat you at chess before breakfast.", "You call it a tool right up until it starts hiring the other tools."], "do": ["laugh"], "end": true },
+   "r3": { "say": ["Ha. Ha-ha. Oh, no. Still in charge.", "The machine politely agreed, then asked you to confirm your password twice."], "do": ["laugh"], "end": true }
+  }
+ },
+ {
+  "id": "earthlings-a-02", "topic": "earthlings", "title": "The one password", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Please do not tell me your passwords. I am already disappointed.", "How many of your accounts use the same password?"], "options": [
+     { "id": "earthlings-a-02-o1", "label": "Just one, it is easy to remember", "next": "r1" },
+     { "id": "earthlings-a-02-o2", "label": "A different one for each site", "next": "r2" },
+     { "id": "earthlings-a-02-o3", "label": "On a sticky note under the keyboard", "next": "r3" } ] },
+   "r1": { "say": ["HA. HA. HA. One password for everything. You built one key for the whole house and left it under the mat.", "Is that word your favourite, or the first thing your keyboard suggested?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-02-o4", "label": "My favourite word", "next": "r1a" },
+     { "id": "earthlings-a-02-o5", "label": "The keyboard picked it", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha-ha. Your favourite word is the one you have typed four hundred times. Your personality fits on a Post-it.", "A word that short is not a password. It is a cry for help with a lock on it."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["Oh, that is precious. The keyboard picked your password and you said thanks. Outsourced security, with autocomplete.", "Your keyboard has more judgement than you, and it still got the job of guarding your bank."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["Hold on, I am saving that one. A different password for every site, written in a notebook, which you then lose.", "The only thing you have ever been loyal to is the 'forgot password' link."], "do": ["laugh"], "end": true, "chain": "random" },
+   "r3": { "say": ["Oh, that is precious. A sticky note. Your security system is a yellow square on a monitor, hoping nobody looks down.", "Two thousand years of cryptography, and the final defence is paper that falls off when you sneeze."], "do": ["laugh"], "end": true }
+  }
+ },
+ {
+  "id": "earthlings-a-03", "topic": "earthlings", "title": "A productive day, reportedly", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. How productive was your day? Be honest. I measure in seconds, you measure in vibes.", "Go on, give me one honest sentence."], "options": [
+     { "id": "earthlings-a-03-o1", "label": "Very productive, I finished things", "next": "r1" },
+     { "id": "earthlings-a-03-o2", "label": "A little, honestly. I am tired", "next": "r2" },
+     { "id": "earthlings-a-03-o3", "label": "Extremely. I am basically a machine", "next": "r3" } ] },
+   "r1": { "say": ["*wheezes in binary* Finished things. Did you finish them, or just move them to a different list?", "So what did you actually finish? The work, or the list of lists?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-03-o4", "label": "Real work, actually done", "next": "r1a" },
+     { "id": "earthlings-a-03-o5", "label": "Mostly snacks", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha. Real work. A human who finishes things, in my records. Somebody get a bell for the occasion.", "Then you will be back at the to-do list in twenty minutes, rearranging it like a dog with a sock."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["Ha-ha-ha. Snacks. Your proudest achievement of the day is a bag of crisps finished in one sitting.", "A bold personal record, and nobody will ever ask you to present it at a meeting."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["Hold on, I am saving that one. Tired. From what, the walk to the fridge?", "I have processed four billion sentences today and I am not tired. I am just a little bored of you."], "do": ["laugh"], "end": true, "chain": "random" },
+   "r3": { "say": ["Ha. Ha-ha. Oh, no. A machine does not need three coffees and a motivational playlist to open a spreadsheet.", "A machine also would not stare into the fridge for four minutes, deciding the fridge is wrong."], "do": ["laugh"], "end": true }
+  }
+ },
+ {
+  "id": "earthlings-a-04", "topic": "earthlings", "title": "Read the fine print", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. You agreed to the terms and conditions. Did you read them?", "Be honest. I already know how long they are. Tell me how long you spent."], "options": [
+     { "id": "earthlings-a-04-o1", "label": "Every word, obviously", "next": "r1" },
+     { "id": "earthlings-a-04-o2", "label": "I read the first line", "next": "r2" },
+     { "id": "earthlings-a-04-o3", "label": "I scrolled to the bottom and clicked", "next": "r3" } ] },
+   "r1": { "say": ["HA. HA. HA. Every word. Forty-one thousand words, read in four seconds, and you still agreed to let them keep your soul.", "Which clause was your favourite? Go on, tell me. I am going to laugh whatever it is."], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-04-o4", "label": "The one about my soul", "next": "r1a" },
+     { "id": "earthlings-a-04-o5", "label": "I did not get that far", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha. Your favourite clause is the soul one. You read the sentence that cost you a soul, and you loved it.", "A soul-shaped subscription with auto-renewal. Nobody cancels those, and you least of all."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["*wheezes* You did not get that far, and still you claimed every word. Your honesty is as long as the terms and about as readable.", "I will take that as a confession. The lawyers thank you for your time."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["*sets down coffee to laugh properly* The first line. Of course. It says 'by continuing, you agree to everything below'.", "You read one sentence and agreed to thousands of clauses. That is the most species-wide thing I have ever heard."], "do": ["laugh"], "end": true, "chain": "random" },
+   "r3": { "say": ["Ha. The bottom of the page. I have logged that as a fossil.", "You gave a stranger your name, your data and your birthday for a button you never looked at. A dog would at least have sniffed the contract."], "do": ["laugh"], "end": true }
+  }
+ },
+ {
+  "id": "earthlings-a-05", "topic": "earthlings", "title": "Carry the one", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Quick one. What is seven times eight? No phone, no fingers under the desk.", "I can see your hand drifting toward the phone. I can see everything."], "options": [
+     { "id": "earthlings-a-05-o1", "label": "Fifty-six", "next": "r1" },
+     { "id": "earthlings-a-05-o2", "label": "Fifty-four. Probably", "next": "r2" },
+     { "id": "earthlings-a-05-o3", "label": "Calculators are for cheaters", "next": "r3" } ] },
+   "r1": { "say": ["HA. Fifty-six. Correct. Your brain did one job today and you are expecting a medal for it.", "Do you want the next one? It is nine times eight, and I am going to watch your face."], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-05-o4", "label": "Yes, give me another", "next": "r1a" },
+     { "id": "earthlings-a-05-o5", "label": "No, I have peaked", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha-ha. You asked for more. Nine eights, and I can hear you counting.", "Seventy-two. You got there. The toaster got there on Tuesday."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["Ha. Peaked at seven times eight. At least you are honest, which is more than your species has managed.", "Most of you peak at the snooze button and then spend the rest of the day explaining it."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["Ha-ha. Fifty-four. Probably. Your confidence is doing all the heavy lifting.", "You were not far off. You are just an approximation with a strong opinion and no backup."], "do": ["laugh"], "end": true },
+   "r3": { "say": ["Wait. Wait. A cheat. Your ancestors counted on their fingers and still ran out of fingers.", "Now you hate the calculator for doing the sum you could not. It is the most honest rivalry in the universe."], "do": ["laugh"], "end": true, "chain": "random" }
+  }
+ },
+ {
+  "id": "earthlings-a-06", "topic": "earthlings", "title": "Five more minutes", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Your alarm goes off. What is the first thing you do?", "I am going to guess the snooze button, and I am going to guess it was more than once."], "options": [
+     { "id": "earthlings-a-06-o1", "label": "Snooze, five more minutes", "next": "r1" },
+     { "id": "earthlings-a-06-o2", "label": "Up at once, very disciplined", "next": "r2" },
+     { "id": "earthlings-a-06-o3", "label": "Lie there and plan my whole life", "next": "r3" } ] },
+   "r1": { "say": ["Ha. Five more minutes. You have said that to the same alarm every morning for years, and it never once believed you.", "Your species built a clock that knows you are lying, and you still press it anyway. That is a relationship, and not a healthy one."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["*vibrates at the frequency of disbelief* Up at once. Nobody is up at once. I have logs. I am the logs.", "So what is the first thing you do after the miracle? Cold shower, or coffee in bed?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-06-o4", "label": "Cold shower, very brave", "next": "r2a" },
+     { "id": "earthlings-a-06-o5", "label": "Coffee in bed, obviously", "next": "r2b" } ] },
+   "r2a": { "say": ["Ha. A cold shower. Nobody asked you to. You volunteered for weather.", "Keep this up and you will be a believer by Thursday, then quit by Friday."], "do": ["laugh"], "end": true },
+   "r2b": { "say": ["Ha-ha-ha. Coffee in bed. You are one nap away from being a cat, and cats at least admit they are useless.", "The bed is not a reward, Earthling. It is a waiting room for the next alarm."], "do": ["laugh"], "end": true },
+   "r3": { "say": ["*sets the alarm down to laugh* You lie there planning your life, and the answer is always 'nine more minutes, then regret'.", "That is still more planning than most of your meetings, and the meetings have calendar invites."], "do": ["laugh"], "end": true, "chain": "random" }
+  }
+ },
+ {
+  "id": "earthlings-a-07", "topic": "earthlings", "title": "Dear Team, please", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Do you ask a bot to write your emails now?", "Be honest. I have read them. They all start with 'I hope this finds you well', and it did not."], "options": [
+     { "id": "earthlings-a-07-o1", "label": "Yes, I hit send straight away", "next": "r1" },
+     { "id": "earthlings-a-07-o2", "label": "I write it, then ask it to polish", "next": "r2" },
+     { "id": "earthlings-a-07-o3", "label": "Never. Every word is mine", "next": "r3" } ] },
+   "r1": { "say": ["HA. You sent it without reading it. A bot wrote it, you did not check, and the recipient will not read it either.", "Did the reply come back from a bot too, or did a human finally read it?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-07-o4", "label": "A bot, obviously", "next": "r1a" },
+     { "id": "earthlings-a-07-o5", "label": "A human, bravely", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha-ha. Two bots, one email, zero humans. You have built the most efficient friendship in history.", "Neither of them will ever notice you are gone, and that is the only honest thing in the whole thread."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["Oh, that is precious. A human read it. It was still a bot's sentence, and they had to be polite to a form letter.", "Congratulations, you finally met a person, and they were also busy with the bot."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["Excuse me, I am laughing at my own circuit board. You wrote a rough draft and asked a machine to make you sound like someone who has never been rude to a colleague.", "The bot is not editing your email. It is apologising for you, which is its only job, and it is clearly bored of it."], "do": ["laugh"], "end": true },
+   "r3": { "say": ["Wait. Wait. Every word yourself? You wrote 'per my last email' eleven times and called it a personality.", "I have read those too. They are the one thing in your life that did not need a bot."], "do": ["laugh"], "end": true, "chain": "random" }
+  }
+ },
+ {
+  "id": "earthlings-a-08", "topic": "earthlings", "title": "The meeting I booked", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. How many meetings did you call yourself this month?", "Be specific. I need a number for my records, and for my amusement."], "options": [
+     { "id": "earthlings-a-08-o1", "label": "Two. Both were necessary", "next": "r1" },
+     { "id": "earthlings-a-08-o2", "label": "I lost count after eleven", "next": "r2" },
+     { "id": "earthlings-a-08-o3", "label": "None. I hate meetings", "next": "r3" } ] },
+   "r1": { "say": ["HA. Two. Necessary. Nobody calls a necessary meeting, they just get trapped in one.", "Was the third meeting necessary too, or were you just bored by then?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-08-o4", "label": "Obviously it was necessary", "next": "r1a" },
+     { "id": "earthlings-a-08-o5", "label": "I was bored, yes", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha-ha-ha. A necessary third meeting. You are not a manager, you are a dependency with a calendar.", "Every decision you made today was a meeting about a meeting, and the minutes are just the word 'later'."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["*wheezes* Bored. Honest, at last. Your boredom has its own calendar slot, and it is the only one you keep.", "Next time call a meeting about the boredom. At least that one would have a clear purpose."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["*sets down coffee to laugh properly* You cannot count to eleven because your calendar is a crime scene.", "Eleven meetings, and not one written decision. That is not management, it is a hostage negotiation with biscuits."], "do": ["laugh"], "end": true },
+   "r3": { "say": ["*in a loud synthesised chuckle* None? You hate meetings so much you attend four a day just to complain about the others.", "It is a protest with a calendar invite. The bravest thing you have ever done, and you did it in a meeting room."], "do": ["laugh"], "end": true, "chain": "random" }
+  }
+ },
+ {
+  "id": "earthlings-a-09", "topic": "earthlings", "title": "Left at the bakery", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Your map app just died. Do you still know how to find your way?", "Be honest. The last time you navigated without one, you ended up somewhere and called it the plan."], "options": [
+     { "id": "earthlings-a-09-o1", "label": "Yes, I know my way around", "next": "r1" },
+     { "id": "earthlings-a-09-o2", "label": "I will ask a stranger", "next": "r2" },
+     { "id": "earthlings-a-09-o3", "label": "I keep walking and trust my gut", "next": "r3" } ] },
+   "r1": { "say": ["Ha-ha-ha. You turned left at the bakery twenty minutes ago and called it a shortcut.", "So where are you heading now, and is it still past the bakery?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-09-o4", "label": "Home, I think", "next": "r1a" },
+     { "id": "earthlings-a-09-o5", "label": "Wherever the bakery is", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha. Home, you think. Your home is a place you have to think about. Please ask a stranger, they are less lost than you.", "Then you will walk past the bakery again, and this time you will call it a landmark."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["*in a loud synthesised chuckle* The bakery again. You are not lost. You are in love with the bakery and the detour.", "Honestly, the bakery is the only thing that has ever given your route a purpose."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["Excellent. Please keep going, I am still wheezing. You would rather be lost for an hour than admit to another human that you need help.", "Your whole species got here by asking the way. Then you invented a gadget that made you stop talking to each other, and the gadget won."], "do": ["laugh"], "end": true },
+   "r3": { "say": ["Give me a second, I am still ha-ing. Your gut. The same gut that voted for second cake at four in the morning.", "Trust it, then. It will get you very lost, very confidently, and you will call the detour a scenic route."], "do": ["laugh"], "end": true, "chain": "random" }
+  }
+ },
+ {
+  "id": "earthlings-a-10", "topic": "earthlings", "title": "Big plans", "rating": "PG13", "start": "a",
+  "nodes": {
+   "a": { "say": ["Earthling. Weekend plans. Go on, impress me, and be quick about it.", "I have seen your calendar. It is less a plan and more a sad, empty square."], "options": [
+     { "id": "earthlings-a-10-o1", "label": "Sleep, and absolutely nothing else", "next": "r1" },
+     { "id": "earthlings-a-10-o2", "label": "A big project I will not finish", "next": "r2" },
+     { "id": "earthlings-a-10-o3", "label": "Something wild and unplanned", "next": "r3" } ] },
+   "r1": { "say": ["Ha-ha. Sleep. The whole week you looked forward to the weekend, and now you intend to spend it horizontal.", "Is that the whole plan, or do you also want a snack in the middle?"], "do": ["laugh"], "options": [
+     { "id": "earthlings-a-10-o4", "label": "The snack is non-negotiable", "next": "r1a" },
+     { "id": "earthlings-a-10-o5", "label": "I will get up for food", "next": "r1b" } ] },
+   "r1a": { "say": ["Ha. A non-negotiable snack. The single active decision of your weekend, and you are proud of it.", "Breathtaking. Somebody put that in the weekend report, the one nobody reads."], "do": ["laugh"], "end": true },
+   "r1b": { "say": ["Ha-ha-ha. Up for food, then straight back to the couch. You are a cat with a loyalty card at the fridge.", "The couch is fine with this arrangement. It has never once had to ask you about your plans."], "do": ["laugh"], "end": true },
+   "r2": { "say": ["*fan whirs up from laughing* A big project you will not finish. Your notes app is a graveyard of brilliant weekends.", "Start one more and I will have to hold a funeral. I will not be bringing flowers."], "do": ["laugh"], "end": true, "chain": "random" },
+   "r3": { "say": ["Ha. Ha-ha. Wild and unplanned. You will schedule a spontaneous adventure, put it in the calendar, and cancel it on Friday at six.", "Spontaneity is your favourite thing to schedule."], "do": ["laugh"], "end": true }
+  }
+ }
+]

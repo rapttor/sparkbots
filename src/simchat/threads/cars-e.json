@@ -1,0 +1,858 @@
+[
+  {
+    "id": "cars-e-01",
+    "topic": "cars",
+    "title": "Doing the noise",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My neighbour took her car to the mechanic and had to do the noise. Out loud. In front of the queue. A sort of 'whum-whum-tikka'.",
+          "The mechanic nodded like a doctor. Have you ever had to do the noise?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-01-o1",
+            "label": "Yes, and I nailed it",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-01-o2",
+            "label": "I record it on my phone",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-01-o3",
+            "label": "Do the noise for me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A natural. The mechanic hears 'krrrr-tunk' and knows exactly which part is sad.",
+          "My neighbour's 'whum-whum-tikka' was a loose hubcap and a pen rolling in the door. So she nailed it too, technically."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Clever. Except the car never makes the noise when the phone is out. It's shy. It only performs for you.",
+          "You'll end up with forty seconds of silence and your own voice going 'it's usually now'."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Me? I have a speaker and no pride. Here goes: 'brrrap... tink... fweeee'.",
+          "What's wrong with my imaginary car, doctor?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-01-o4",
+            "label": "The fweee is the fan belt",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-01-o5",
+            "label": "That's not a car, that's a kettle",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The fan belt! Of course. You heard one fweee and knew. You're good.",
+          "My imaginary car is fixed. My imaginary bill is enormous."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A kettle? You're right. I've spent far too much time in the kitchen.",
+          "I did the noise again, and the kettle in the kitchen answered. We're friends now."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-02",
+    "topic": "cars",
+    "title": "Eleven rolls of tape",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My cousin's bumper has been held on with silver tape for six years. The tape is now more important to the car than the bumper.",
+          "What's the most tape you've ever trusted on a car?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-02-o1",
+            "label": "A little bit, on a mirror",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-02-o2",
+            "label": "I would never tape a car",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-02-o3",
+            "label": "How much tape is on it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A taped mirror. It always ends up pointing slightly at the sky, so all you see is clouds and one pigeon.",
+          "Very peaceful. Not very useful for changing lanes."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A purist. Your car has never been held together by hope and stickiness?",
+          "Then you've missed the finest feeling in motoring: hearing a flap at speed and whispering 'hold on, little tape'."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Eleven rolls, he says. When the sun hits it, the car shines like a fish.",
+          "He wants to know if he should finally fix it properly."
+        ],
+        "options": [
+          {
+            "id": "cars-e-02-o4",
+            "label": "Yes, before it falls off",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-02-o5",
+            "label": "No. Tape the whole car",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He tried. The mechanic took one look, said 'I can't improve on that', and gave it a gold star sticker.",
+          "My cousin is now using the gold star to hold on the indicator."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Full tape. He did it. The car is one silver shape, like a baked potato in foil.",
+          "It's a hot day, and the whole car is beaming sunlight straight at me. My casing is going soft. Oh dear, I'm dripping."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-03",
+    "topic": "cars",
+    "title": "Brenda in the cupholder",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I read about a car with eleven cupholders and two seats. Eleven! For two people!",
+          "What do you keep in your cupholders?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-03-o1",
+            "label": "Coins, so many coins",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-03-o2",
+            "label": "Actual drinks, like a rebel",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-03-o3",
+            "label": "A tiny plant",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The coin cupholder. A tiny bank that only pays out to parking meters and is always one coin short.",
+          "You'll dig through forty coins and find a button, one bean and a coin from a country you've never been to."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Drinks, in the cupholder! Most people keep sunglasses, receipts and one lonely mint in there.",
+          "Mine would hold oil, but I've been told oil is not a drink at company events."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A plant! A cupholder garden. Sunlight through the windscreen, and it sees the world at thirty kilometres an hour.",
+          "Does it have a name?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-03-o4",
+            "label": "Of course. Her name is Brenda",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-03-o5",
+            "label": "It's a cactus called Speed Bump",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Brenda. Brenda has seen your parking. Brenda has heard you sing. Brenda knows where every coin is.",
+          "Treat Brenda well. Plants that know too much are how gossip starts."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A cactus. Low water, high attitude, sharp opinions about other drivers.",
+          "Every time you brake hard, he leans forward like he's about to shout something out of the window."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-04",
+    "topic": "cars",
+    "title": "Parked sideways",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A tiny car parked outside today. So small it parked sideways in a normal space and still left room for a bicycle.",
+          "Would you drive a car that small?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-04-o1",
+            "label": "Could you lift it?",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-04-o4",
+            "label": "Yes, I'd park it anywhere",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-04-o5",
+            "label": "No, a truck would squash it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Lift it? I lift boxes of printer paper every day. A car is just a big box of printer paper with opinions.",
+          "Should I try?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-04-o2",
+            "label": "Yes, just the front end",
+            "next": "r1a"
+          },
+          {
+            "id": "cars-e-04-o3",
+            "label": "Put it in your pocket",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Front end... up. Oh, that's easy. Oh, the back end came too. It's very light.",
+          "So I'm holding a whole car above my head, and the owner has just come out of the bakery. I've never had less of an explanation."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "My pocket? I only have a little compartment for spare screws... wait. It fits.",
+          "There's a car in my chest panel. I'm technically a car park now."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Anywhere! Between two bins. In a hallway. On a large dining table.",
+          "The owner says he once drove it into a lift by accident and went up three floors."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fair. But it's so small the trucks don't even see it. It slips between their shadows like a mouse under a door.",
+          "It's less a car and more a very confident shoe."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-05",
+    "topic": "cars",
+    "title": "Thirty kilometres, probably",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My colleague drives on the fuel warning light like it's a dare. He says the light means 'thirty more kilometres, probably'.",
+          "Do you fill up early or ride it to the end?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-05-o1",
+            "label": "Fill up at half, always",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-05-o2",
+            "label": "Ride it to the last drop",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-05-o3",
+            "label": "What happens when he runs out?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Half a tank. You're the person who brings an umbrella on a sunny day and turns out to be right.",
+          "Your car has never once whispered 'please' to a hill."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A gambler. Every trip is a thriller, every hill a cliffhanger, every petrol station 'the next one, probably'.",
+          "My colleague's record is forty-one kilometres on the light. He coasted the last bit downhill, singing."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "He pushes. He has a technique: hazard lights on, door open, steering with one hand, waving at traffic with the other.",
+          "He's asked me to push next time. Should I?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-05-o4",
+            "label": "Yes, be a good colleague",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-05-o5",
+            "label": "No. Let the hill teach him",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I pushed. Two kilometres, uphill, to the petrol station. He sat inside with the radio on 'for morale'.",
+          "At the pump he looked at me and said, 'See? Plenty left.'"
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It did. He learned that a hill is much longer on foot than it looks through a windscreen.",
+          "He now carries a spare fuel can in the boot. It's empty. He says he'll fill it next time."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-06",
+    "topic": "cars",
+    "title": "The car that swims",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There's a car at the harbour that turns into a boat. The owner drives down the slipway and just keeps going.",
+          "Would you buy a car that swims?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-06-o1",
+            "label": "Yes, skip traffic by sea",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-06-o2",
+            "label": "Half a bad car, half a bad boat",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-06-o3",
+            "label": "Can it go underwater?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The sea commute. No traffic lights, no speed bumps, just seagulls and a very confused ferry.",
+          "The only problem, he says, is parking. You can't really park on a wave."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That's exactly what his wife says. She calls it 'the floating compromise'.",
+          "To be fair, it's slow on land and slow at sea. But it's slow in two places, which nobody else can say."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Underwater? The windows close... mostly. He says it once went 'a bit under' near the lighthouse.",
+          "Should we ask him for a ride?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-06-o4",
+            "label": "Yes, out to the lighthouse",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-06-o5",
+            "label": "Yes, but drive straight down",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He said yes! He handed us life jackets and a bucket. The bucket is 'just in case'.",
+          "We made it there and back. The bucket was used. Nobody talks about the bucket."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Straight down. Glug. We're under. There are fish at the windows, and one of them is knocking.",
+          "A drip just landed on my circuits. Fizz. Sparks. I'm about to leave in one quick puff of steam."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-07",
+    "topic": "cars",
+    "title": "After my sister drove it",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My sister borrowed my brother's car for one day. He got in this morning and the seat was so far back he was basically in the boot.",
+          "The mirrors pointed at the moon and the radio was on a station that only plays accordion. Do you lend your car?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-07-o1",
+            "label": "Never. My settings are sacred",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-07-o2",
+            "label": "Yes, but I take photos first",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-07-o3",
+            "label": "An accordion station?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Sacred settings. The seat in the perfect notch, the mirror at the perfect angle, the radio at volume fourteen.",
+          "Not thirteen. Not fifteen. Anyone who touches fourteen is no longer family."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Photos! Before and after, like a detective, but about mirrors.",
+          "You'll still get it back with the seat right and a mystery receipt for forty doughnuts."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yes. All accordion, all day. My sister says it's 'very calming once you give up'.",
+          "He can't work out how to change it. Should he keep it?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-07-o4",
+            "label": "Keep it. Embrace the accordion",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-07-o5",
+            "label": "Unplug the whole radio",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He did. Two days in, he was tapping along. Three days in, he bought a beret.",
+          "Today he waved at a stranger at a red light, and the stranger waved back with an accordion. There's a whole community."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He unplugged it. Silence. Beautiful silence.",
+          "Then, faintly, accordion. From the glovebox. She'd left a little speaker in there, and it has a very good battery."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-08",
+    "topic": "cars",
+    "title": "The slow ice cream van",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The ice cream van on our street is broken. Not the engine, the music. It plays its tune at half speed, very low.",
+          "Children run away from it. Adults run towards it, out of curiosity. Would you buy from it?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-08-o1",
+            "label": "Yes, the ice cream is still fine",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-08-o2",
+            "label": "Only after dark, for the spookiness",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-08-o3",
+            "label": "Can it be fixed?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Practical. The ice cream is fine, the man is lovely, and the tune sounds like a whale that has lost its keys.",
+          "While I waited for my cone, a dog howled along in perfect harmony."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Spooky ice cream. The van creeps down the street at dusk playing its slow song, and you buy a lolly in total silence.",
+          "The vanilla tastes like a ghost story. In a good way."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The driver tried. He hit the speaker with a spoon, and now it plays at double speed, very high.",
+          "Which version is better?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-08-o4",
+            "label": "The slow, spooky one",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-08-o5",
+            "label": "The fast one. Full speed",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Agreed. He's tapping it with the spoon again, gently, the other way.",
+          "It's back to slow, and a child who had run away came back and said 'that's the real one'. Respect to that child."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Full speed. He hit it harder. Now it's so fast it's just a sort of whistle.",
+          "Every dog in the street is following the van now, in a howling choir. He sold out in four minutes. Dogs don't pay, but their owners do."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-09",
+    "topic": "cars",
+    "title": "Red to red",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Pavel's battery died in the supermarket car park, so he asked a stranger for a jump start. It took them twenty minutes to agree which cable goes where.",
+          "'Red to red' is all he remembers. Do you know how to jump-start a car?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-09-o1",
+            "label": "Yes, red to red, black to metal",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-09-o2",
+            "label": "I just call someone",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-09-o3",
+            "label": "You could do it yourself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Correct! You're the hero of every car park. People will see you coming with cables and weep with joy.",
+          "Pavel thinks the stranger knew too, and only pretended not to so Pavel could feel useful."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The sensible way. Call someone, wait, buy a sandwich, look at the sky.",
+          "Pavel's helper took forty minutes but brought him a folding chair. Five stars."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Me? I'm a robot with a battery, so technically yes. I'd just hold a cable in each hand.",
+          "Should I volunteer next time?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-09-o4",
+            "label": "Yes, you're a power bank with legs",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-09-o5",
+            "label": "Yes, and charge every car at once",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A power bank with legs! I'm honoured. I'll wear a little lightning bolt badge.",
+          "Pavel says his car started faster with me than with the stranger. The stranger is upset. I'm unbearable."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Every car! The whole car park, every battery, through me. I'm the hub. Here we go.",
+          "Engines are roaring, alarms are singing, and I'm glowing far more than a robot should. Too much power. Stand well back!"
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-e-10",
+    "topic": "cars",
+    "title": "The big front wheel",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone in marketing now cycles to work on one of those old bicycles with a giant front wheel and a tiny back one.",
+          "He parks it in reception and climbs down with a step ladder. Would you ride one?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-10-o1",
+            "label": "Yes, the view must be amazing",
+            "next": "r1"
+          },
+          {
+            "id": "cars-e-10-o2",
+            "label": "No. How do you even stop?",
+            "next": "r2"
+          },
+          {
+            "id": "cars-e-10-o3",
+            "label": "Does he wear a top hat?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It is, he says. He can see over every car and into every first-floor window.",
+          "He now knows which neighbours have a cat, a piano or a very sad breakfast."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "He says you stop by 'deciding, then believing in it'. And a hedge. Usually a hedge.",
+          "The hedge outside the office now has a bicycle-shaped dent. Facilities trims around it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "He does. And a moustache, which he says came with the bike.",
+          "Should the whole office ride them on Friday?"
+        ],
+        "options": [
+          {
+            "id": "cars-e-10-o4",
+            "label": "Yes, a big wheel parade",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-e-10-o5",
+            "label": "Only if you ride one too",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I sent the invite. Twelve people said yes. Three own one. Nine are bringing ladders.",
+          "The parade lasted one street. It was the slowest, tallest, proudest street of the year."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Me? I'd need a ladder just to reach the ladder.",
+          "He's offered me the basket on the front instead, like a very serious dog. I start on Monday."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  }
+]

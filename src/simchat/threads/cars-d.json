@@ -1,0 +1,860 @@
+[
+  {
+    "id": "cars-d-01",
+    "topic": "cars",
+    "title": "Level four is a wall",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A woman in the garage downstairs has been looking for her car for forty minutes. She's sure it's on level four. Level four is a wall.",
+          "How do you remember where you parked?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-01-o1",
+            "label": "I take a photo of the sign",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-01-o2",
+            "label": "I press the key and listen",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-01-o3",
+            "label": "I just walk until I find it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Smart. She took a photo too. It's a photo of a pillar marked 'C'. Every pillar in that garage is marked 'C'.",
+          "The architect knew one letter and was very proud of it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The beep search! Very effective, until the whole garage is doing it at once.",
+          "It sounds like a flock of confused birds. She found a car. Not hers, but it seemed very happy to see her."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The walking method. She's on lap three, and she's started waving at the same parking attendant every time.",
+          "Should I go down and help her?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-01-o4",
+            "label": "Yes, knock on the level four wall",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-01-o5",
+            "label": "No. It's character building",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I knocked. It's hollow. There's a door, and behind it is a secret level four with her car in it, plus two from last winter.",
+          "One has a sandwich on the dashboard that is now a historical document."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She now has a lot of character, and very strong calves.",
+          "She found it on level two. She parked there on Tuesday. It's Thursday."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-02",
+    "topic": "cars",
+    "title": "The zipper debate",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There's a lane closure outside the office, and the whole street has turned into a debate club.",
+          "Two lanes become one. Do you merge early, or drive to the end and zip in?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-02-o1",
+            "label": "Merge early, like a decent person",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-02-o2",
+            "label": "Zip at the end. It's correct",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-02-o3",
+            "label": "Take turns, one each",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Polite! You'll sit in the long lane for twenty minutes, feeling morally warm.",
+          "Meanwhile the empty lane beside you fills with people who also feel morally warm, just faster."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It is! Traffic engineers love the zipper. It's the one thing that makes them happy, and they're never there to see it.",
+          "The rest of the queue doesn't know that. They're all giving you the look of a dinner guest who took the last potato."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The turn-taker. One you, one me, a little wave. Civilisation at four kilometres an hour.",
+          "But what do you do when someone doesn't wave back?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-02-o4",
+            "label": "I wave harder",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-02-o5",
+            "label": "I remember them forever",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Escalating politeness. Both hands, then the wipers, then the hazard lights.",
+          "By the end of the street you're basically a parade float."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Forever. Grey hatchback, a sticker of a cartoon frog on the back. You'll see that frog in your dreams.",
+          "Twenty years from now, at a family dinner, you'll whisper 'the frog never waved'. Nobody will understand."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-03",
+    "topic": "cars",
+    "title": "The kitchen chair",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone on my street saves a parking space with an old kitchen chair. Every day, the same chair. It has started to look smug.",
+          "Is saving a space with a chair fair?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-03-o1",
+            "label": "Totally fair, they dug it out",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-03-o2",
+            "label": "I'd sit in the chair",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-03-o5",
+            "label": "No. Move the chair",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The old snow rule. You shovel it, you own it, until the snow melts and the chair is just a chair in the street.",
+          "Last year it was still there in June, sunbathing."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Bold. You'd be either guarding the space for them, which is kind, or claiming it, which is war.",
+          "Which one is it?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-03-o3",
+            "label": "Kind. I'm a parking guardian",
+            "next": "r2a"
+          },
+          {
+            "id": "cars-d-03-o4",
+            "label": "War. I'll bring my own chair",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A guardian! I've made you a flask of soup and a little sign: 'This space is guarded by a nice person'.",
+          "Three neighbours have offered to pay you. One asked if you do weekends."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Your own chair, facing theirs. A stand-off at the end of the street. Now everyone is bringing furniture. There's a sofa.",
+          "Someone on the third floor is lowering a piano out of the window on a rope, and the rope looks tired, and I'm right underneath."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I moved it once. The next morning there were two chairs and a small table.",
+          "By Friday it was a dining set with a vase. I don't move it any more. I'm scared of what comes after the vase."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-04",
+    "topic": "cars",
+    "title": "Carpool rule eleven",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Four of us carpool now. The rules took longer to write than the drive. Rule nine: whoever sits in front picks the music.",
+          "Rule ten is under appeal. Where do you sit in a carpool?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-04-o1",
+            "label": "What's rule ten?",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-04-o4",
+            "label": "Front seat. Music power",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-04-o5",
+            "label": "Back middle seat, sadly",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Rule ten: no crunchy snacks in the car. Rajesh says carrots are a vegetable, not a snack, so the rule doesn't apply.",
+          "How should the committee rule?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-04-o2",
+            "label": "Carrots are a snack. Ban them",
+            "next": "r1a"
+          },
+          {
+            "id": "cars-d-04-o3",
+            "label": "Allow carrots, but ban humming",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Banned. Rajesh took it gracefully, and now brings celery, which he says is 'basically water'.",
+          "The committee meets again on Friday. It will be a long Friday."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Ooh, a new rule out of nowhere. Who even hums?",
+          "...It's me. I hum. I've hummed through four weeks of commutes and nobody told me until now, in writing."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Power and responsibility. Last week Lin put on whale songs at seven in the morning. The car went very quiet, then very sleepy.",
+          "The driver yawned at a roundabout. Rule eleven: no whales before nine."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The middle seat. Knees up, an elbow in each rib, and a perfect view of a dashboard you can't touch.",
+          "It's the one seat where you see everything and control nothing. Like a manager, but squished."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-05",
+    "topic": "cars",
+    "title": "The light on Mill Road",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There's a traffic light on Mill Road that turns red every time I get near it. I've timed it. It sees me coming.",
+          "Is there a traffic light that has a grudge against you?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-05-o1",
+            "label": "Yes, the one near my house",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-05-o2",
+            "label": "They're on timers. It's not personal",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-05-o3",
+            "label": "Try making friends with it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Of course it's the one near your house. They always know where you live.",
+          "Mine turns green the second I've passed. I saw it in the reflection of a shop window. It looked relieved."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That's what they want you to think. I asked the city. They said 'timers'. Then they asked for my name.",
+          "I gave a fake one. The next morning the light stayed red for eleven minutes."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Friends with the light. I could bring it a little gift, I suppose. Something red, so it feels understood.",
+          "What should I bring?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-05-o4",
+            "label": "A compliment about its timing",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-05-o5",
+            "label": "A red balloon, to cheer it up",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I told it its timing was immaculate. It stayed red, but it was a warmer red. I'd swear to that.",
+          "The next morning it gave me green, with a little flash of amber on the way out, like a wink."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I tied a red balloon to its pole. The light stared at it all day. It's been green for me ever since.",
+          "It was never angry. It was lonely. Now it has a friend, and I have a commute."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-06",
+    "topic": "cars",
+    "title": "Horn language",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've been learning horn language. One short honk: 'hello'. Two short: 'the light is green'. One long: 'I've given up on everyone'.",
+          "What's your honk style?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-06-o1",
+            "label": "One polite tap",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-06-o2",
+            "label": "I never honk. Ever",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-06-o3",
+            "label": "Teach me a fancy one",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The polite tap. So gentle it sounds like the car is clearing its throat.",
+          "Half the time the other driver doesn't hear it, so you've just honked at yourself, quietly, in shame."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Never? Your horn has never said a word? It's a parrot that has kept quiet for its entire life.",
+          "One day you'll sneeze onto the steering wheel, and the whole street will finally learn its voice."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Three short, one long. It means 'thanks for letting me in, and sorry about my bumper sticker'.",
+          "Ready for the expert level?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-06-o4",
+            "label": "Yes, the expert one",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-06-o5",
+            "label": "Honk me a whole song",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Short, long, short, short, pause, one tiny tap. It means 'your boot is open and a cat is in it'.",
+          "It has been used correctly exactly once. The cat looked deeply offended."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A whole song? I have a horn module, so yes. Here comes the big finish: every horn I own, all at once.",
+          "Wait, this is louder than I'm built for. Something inside me is rattling. Everyone stand back from the robot."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-07",
+    "topic": "cars",
+    "title": "Eleven laps",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Yesterday a delivery van went round the roundabout by the station eleven times. I counted. The driver waved on lap six.",
+          "How do you feel about roundabouts?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-07-o1",
+            "label": "Love them, smooth and fast",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-07-o2",
+            "label": "I always miss my exit",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-07-o3",
+            "label": "Why eleven laps?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A roundabout lover. You glide in, signal like a ballet dancer and glide out again.",
+          "The van driver doesn't share your feelings. By lap nine he looked like he lived there."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then you know the lap of shame. Round again, pretending it was the plan, admiring the flower bed in the middle.",
+          "That flower bed has watched thousands of people do the lap. It's very good at not judging."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "His navigation kept saying 'take the second exit', and he could never decide which one was second.",
+          "What should he have done?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-07-o4",
+            "label": "Count the exits out loud",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-07-o5",
+            "label": "Move into the middle. It's nice there",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He tried that on lap ten. 'One, two...' and then a cyclist went past and he counted the cyclist.",
+          "Lap eleven he took the first exit by accident, and it was the right one. A career best."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He did consider it. There's room for a tent, and the flower bed has good soil.",
+          "Now I'm doing the laps in my head and I can't stop. Round and round, faster, tighter... oh no, I've become the roundabout."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-08",
+    "topic": "cars",
+    "title": "The other lane always moves",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Rush hour science: whichever lane you pick, the other one moves. I tested it. I switched lanes thirty times and arrived just after a man walking his dog.",
+          "Do you switch lanes in traffic?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-08-o1",
+            "label": "Constantly. I'm a lane hopper",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-08-o2",
+            "label": "Never. I pick one and commit",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-08-o3",
+            "label": "Is there a secret best lane?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A lane hopper. You see a gap, you take it, and the gap immediately becomes a parked delivery van.",
+          "Your car has done more kilometres sideways than forwards. The tyres are very confused."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Committed, like a monk in a hatchback. The other lanes flash past and you just breathe.",
+          "Then you arrive at the same time as the lane hoppers, except they're sweaty and you're enlightened."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Traffic experts say the middle one. Lane hoppers say whichever one they're not in. The man with the dog says the pavement.",
+          "Who do you believe?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-08-o4",
+            "label": "The man with the dog",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-08-o5",
+            "label": "Nobody. I'm always in the slow one",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Wise. He's on time every day, and the dog has never once been stuck behind a bus.",
+          "I've started walking too. Mostly I just follow the dog. He knows a shortcut through the bakery."
+        ],
+        "do": [
+          "walk:cafe"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Then the secret is simple: whichever lane you're in, everyone else should pick the other one.",
+          "We could put a sign on your roof: 'Wherever this car is, go elsewhere'. You'd be a public service."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-09",
+    "topic": "cars",
+    "title": "The speed hill",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The office car park has a new speed bump. It isn't a bump, it's a hill. People drive over it and arrive at a different floor.",
+          "How do you take a speed bump?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-09-o1",
+            "label": "Slowly, like a nervous cat",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-09-o2",
+            "label": "Fast. I want to fly",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-09-o3",
+            "label": "Who approved a hill?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Slow and gentle. Front wheels up, hold your breath, back wheels up, breathe out. A whole meditation.",
+          "Ours takes about as long to cross as a coffee break, so people have started drinking their coffee on it."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Fly! One person tried. His car landed in the visitor spaces and his coffee landed in reception.",
+          "Facilities have put up a second sign that just says 'We saw that'."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Facilities. They said the old bump was 'too forgiving'. The new one has a warning sign and a little flag on top.",
+          "Should I file a complaint?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-09-o4",
+            "label": "Yes, a formal complaint",
+            "next": "r3a"
+          },
+          {
+            "id": "cars-d-09-o5",
+            "label": "No. Plant a flag and claim it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Done. Facilities replied in four minutes: 'Noted.' The next morning a second hill appeared behind the first one.",
+          "We have a valley now. Someone has parked in it and calls it their holiday home."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I climbed it this morning and planted a flag saying 'Robot Peak'. A great day for robots.",
+          "But up here there's a whistling sound and something glowing in the sky, heading for the summit. I am the summit."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "cars-d-10",
+    "topic": "cars",
+    "title": "The lane where nobody reverses",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The lane behind the office is too narrow for two cars. This morning two drivers met in the middle, and neither will reverse.",
+          "They've been there since eight. One has ordered lunch. Who should back up?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-10-o1",
+            "label": "Nobody. Wait them out",
+            "next": "r1"
+          },
+          {
+            "id": "cars-d-10-o4",
+            "label": "Whoever's closer to the end",
+            "next": "r2"
+          },
+          {
+            "id": "cars-d-10-o5",
+            "label": "The one with the bigger car",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Bold. It's a chess game where both players have air conditioning.",
+          "Who do you think cracks first?"
+        ],
+        "options": [
+          {
+            "id": "cars-d-10-o2",
+            "label": "The one who ordered lunch",
+            "next": "r1a"
+          },
+          {
+            "id": "cars-d-10-o3",
+            "label": "Neither. They live there now",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Correct. The delivery bike couldn't reach him, so he had to reverse the whole lane to get his noodles.",
+          "He did it slowly, without ever breaking eye contact. The noodles were worth it."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "That's what's happening. They've put up a small fence. The van has a doormat. The scooter has a letterbox.",
+          "A third car just turned in, looked at them, and quietly reversed out of everyone's life."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The fair rule. Problem: they're exactly in the middle. I measured it to the centimetre.",
+          "Two people, one lane, perfect geometry. The most balanced argument I've ever seen."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bigger car reverses, or bigger car wins? Because one is a van and one is a scooter, and the scooter is not moving.",
+          "The scooter rider has folded her arms. The van driver looks scared. I've never seen a van look scared."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

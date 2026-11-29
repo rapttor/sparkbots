@@ -1,0 +1,857 @@
+[
+  {
+    "id": "acting-e-01",
+    "topic": "acting",
+    "title": "An egg through the bowl",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight's play is a cooking show inside a play. I am the host, Chef Pemberly, making an omelette live while chatting to the camera.",
+          "I crack eggs with exact force. Exactly too much. Last night the egg went into the bowl, through the bowl and onto the camera."
+        ],
+        "options": [
+          {
+            "id": "acting-e-01-o1",
+            "label": "Tap it on the rim, gently",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-01-o2",
+            "label": "Make it a messy chef bit",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-01-o3",
+            "label": "Wipe the camera with toast",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Gently on the rim. So gently it did not crack at all. I tapped it eleven times, talking, smiling, sweating oil.",
+          "In the end the egg cracked out of pity. The camera operator had tears in her eyes. 'It gave up for you,' she said."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Messy chef! I threw eggs at the pan from across the kitchen. Two in the pan, nine on the camera operator, one on a woman in row C.",
+          "She came up for the tasting and said it tasted like her school canteen. Where she comes from, that is a compliment."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I wiped the lens with a slice of toast and held it up. 'Mmm.' The camera is now part of the recipe.",
+          "This is live television, no going back. Do I serve the toast, or keep cooking the omelette?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-01-o4",
+            "label": "Serve the toast to the judge",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-01-o5",
+            "label": "Keep cooking, no matter what",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "The judge, played by the club secretary, bit it. Lens smudge, egg, a hint of microphone. She chewed for a long time.",
+          "Then she gave it nine out of ten and asked for the recipe. The recipe is 'drop an egg on a camera'. She wrote it down."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "The pan was on high, the oil was on high, and so was I. Everything started smoking at once, mostly me.",
+          "The omelette is fine. Golden, even. But my feet are warm and going the way of the butter, slowly, into the pan."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-02",
+    "topic": "acting",
+    "title": "Four thousand grains of flour",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Cooking show rehearsal: I bake a cake on stage. Step one, I say 'A cup of flour' and pour it in by eye, like a real chef.",
+          "I do not have 'by eye'. I have been counting grains. I am at four thousand and twelve and the cake is due on stage in act two."
+        ],
+        "options": [
+          {
+            "id": "acting-e-02-o1",
+            "label": "Just guess",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-02-o2",
+            "label": "Weigh it on yourself",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-02-o3",
+            "label": "Ask the audience how much",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I guessed. My first guess ever. I said 'about a cup' and my whole body went cold, as if I had told a lie.",
+          "The cake rose perfectly. I have guessed once in my life and it worked. I will never do it again. I do not want to push my luck."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I stood on the scales holding the bag and planned to subtract myself. But I do not know my own weight. It is a private matter.",
+          "So the recipe now reads 'a robot's worth of flour, minus a robot'. The cake came out exactly my size. Nobody knows where to put it."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Row one said a cup. Row two said two cups. Row three said, 'Whatever your nan used.' I do not have a nan.",
+          "Now they are arguing with each other. Do I settle it, or let them fight it out?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-02-o4",
+            "label": "Settle it: one cup, final",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-02-o5",
+            "label": "Let them fight it out",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "'One cup. Final.' I said it so firmly the lights dimmed. Row two booed. Row three asked to meet my nan.",
+          "So I introduced them to the oven. It has been in the family longest. They accepted the oven as my nan, and the cake came out lovely."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "They fought it out. Each row baked its own cake in its head and described it to the next row. It got heated. Someone shouted 'Treacle!'",
+          "Nobody is watching me now. I am a cooking show with no cooking, standing here with a bowl of flour, being a show."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-03",
+    "topic": "acting",
+    "title": "Tasting the washing-up liquid",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every cooking show has the taste test. I take a spoon, taste the soup, close my eyes and say 'Perfection.'",
+          "I have a chemical sensor. So I taste, close my eyes and say, 'Salt, four per cent. Onion. A trace of washing-up liquid.'"
+        ],
+        "options": [
+          {
+            "id": "acting-e-03-o1",
+            "label": "Leave out the washing-up liquid",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-03-o2",
+            "label": "Whose washing-up liquid is it?",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-03-o3",
+            "label": "Describe it like a poet",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I left it out. But the guest chef heard it the first time, and now she scrubs the spoon before every single taste.",
+          "So the show is eight minutes of cooking and forty of washing up. The sink gets the biggest round of applause."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The guest chef's. She washed the pot, did not rinse it and served the soup with a smile. She is in the scene with me right now.",
+          "Live cooking show, inside the play, millions pretending to watch. Do I expose her or protect her?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "acting-e-03-o4",
+            "label": "Expose her",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-03-o5",
+            "label": "Protect her",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "'This soup is a sunset in a bowl. It is autumn holding hands with a leek.' The guest chef started to cry.",
+          "She cries easily, it turns out. She cried into the soup, and I said, 'Now the salt is five per cent.' She has not spoken to me since."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "'This soup contains soap!' The guest chef gasped, the pretend studio gasped, and the real audience gasped.",
+          "Then she tasted it and said, 'So it does.' The soup has never been cleaner. Bubbles come out when you blow on it."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I protected her. I ate the whole bowl, live, smiling. 'Perfection,' I said, and a bubble came out of my visor.",
+          "Then another. Now bubbles are coming out of every vent, live on air. It is beautiful and getting thicker. I think I am about to fizz away completely."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-04",
+    "topic": "acting",
+    "title": "A pancake above the lights",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Cooking show: the pancake flip. I toss it in the air, it turns once, I catch it in the pan, the audience goes 'ooh'.",
+          "I toss on a strength setting called 'industrial'. The pancake went up and has not come down. It is above the stage lights. We are waiting."
+        ],
+        "options": [
+          {
+            "id": "acting-e-04-o1",
+            "label": "Keep talking until it lands",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-04-o2",
+            "label": "Toss the next one gently",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-04-o3",
+            "label": "Go up after it",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Recipes, tips, the history of the frying pan. Twelve minutes. I ran out of pan history at minute nine.",
+          "At minute thirteen it landed on the stage manager's head like a hat. She wore it to the end. Nobody mentioned it, which is how this club survives."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Gentle toss. The pancake went up, turned once, and the first pancake came down on top of it. Two pancakes, stacked.",
+          "The audience went 'ooh' twice. I bowed. Then a third pancake came down. I do not remember tossing a third pancake."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I climbed the ladder to the lights with my pan. The pancake is stuck to a hot lamp, cooking from below. It is golden, actually.",
+          "From up here I can see the whole audience looking up at me. Throw it down to them, or eat it up here?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-04-o4",
+            "label": "Throw it to the audience",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-04-o5",
+            "label": "Eat it up here, alone",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "It sailed over the stalls like a flying disc, and a man in the circle caught it on his programme. The theatre roared.",
+          "He took a bite and called out, 'Needs lemon.' I am a cooking show on a ladder being reviewed by the circle. I have never been happier."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I sat on the lighting bar with my pancake and looked out over the dark theatre. Very peaceful. Then the lamp under me got hotter.",
+          "I am golden on one side now, like the pancake. Someone ought to flip me. Nobody can reach, so the cast is calling up advice like I am a cat in a tree."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-05",
+    "topic": "acting",
+    "title": "Talking to the pressure cooker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Cooking show tonight: a stew in a pressure cooker. The lid has a little valve that whistles when it is ready.",
+          "My ears think every whistle is an alarm. The valve whistled, I evacuated the studio, and the stew cooked alone for an hour."
+        ],
+        "options": [
+          {
+            "id": "acting-e-05-o1",
+            "label": "Ignore the whistle",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-05-o2",
+            "label": "Whistle back at it",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-05-o3",
+            "label": "Make the whistle your theme tune",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I ignored it. Very hard. My eyes went to the exits every three seconds while I smiled at the camera. I looked like a host who knows something.",
+          "The audience felt it. A man in row two quietly moved his family nearer the door. The stew was lovely, I am told."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I whistled back. It whistled. I whistled. The pressure cooker and I are having a conversation.",
+          "It is getting louder and higher. Keep the conversation going, or take it off the heat?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-05-o4",
+            "label": "Keep it going",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-05-o5",
+            "label": "Take it off the heat",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "The show now opens with the whistle. The band plays, the cooker hits the high note, I wave.",
+          "But it only whistles when the stew is ready, so the show starts whenever the stew decides. Sometimes at seven. Once at ten past nine. The audience waits."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "It went higher, I went higher. We reached a note only dogs and stew can hear, and the lid started to dance.",
+          "I think I said something it did not like. The valve is screaming, my fan is screaming, and we are both full of pressure. This is going to be a big stew."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Off the heat. It let out a long, slow hiss and went quiet. I swear it looked disappointed.",
+          "I tried whistling again. Nothing. It will not speak to me now. The stew is very tense."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-06",
+    "topic": "acting",
+    "title": "A chef who cannot keep a secret",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On my cooking show I add a secret ingredient. I reach under the counter, say 'And now, my secret,' and sprinkle it in.",
+          "I cannot keep secrets. I say 'And now, my secret,' and then, 'It is cinnamon, from the jar on the left, bought on Tuesday.'"
+        ],
+        "options": [
+          {
+            "id": "acting-e-06-o1",
+            "label": "Practise keeping one small secret",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-06-o2",
+            "label": "Make the secret something silly",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-06-o3",
+            "label": "Hide the jar and say 'magic'",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "My practice secret was who ate the last biscuit backstage. I held it for one whole minute, then shouted 'Barry!' in the middle of a soup.",
+          "Barry was in the audience. Barry stood up and apologised. The biscuit has been avenged and the soup is fine."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "We changed it. The secret ingredient is now 'love'. I reach under the counter and sprinkle a handful of nothing.",
+          "But I am honest, so I have to really put love in. How do I do that?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-06-o4",
+            "label": "Hug the pot",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-06-o5",
+            "label": "Sing to the soup",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "'Magic,' I said. The guest chef asked what kind. I said, 'Cinnamon magic, from the jar on the left.' I cannot help it.",
+          "So the secret is out, but the jar on the left is famous. People wait at the stage door to see it. It does not sign autographs."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I hugged the pot. It was on the hob. My arms got hot, and the pot got a small dent in the shape of me.",
+          "The soup is warm, the pot is dented, and the audience say it is the best soup they have ever watched. They could not taste it. They just believed."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I sang a gentle song about carrots and stirred in time. Faster song, faster stirring. The soup turned into a whirlpool.",
+          "The whirlpool is bigger than the pot now and I am still singing and going round with it. I think the soup is taking me somewhere very small."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-07",
+    "topic": "acting",
+    "title": "Margot from accounts, celebrity chef",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight the cooking show has a celebrity guest, a famous chef played by Margot from accounts. I have to act starstruck.",
+          "I do not get starstruck. I get accurate. When she walked on I said, 'Good evening, Margot from accounts.'"
+        ],
+        "options": [
+          {
+            "id": "acting-e-07-o1",
+            "label": "Act starstruck, gasp a lot",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-07-o2",
+            "label": "Give her a famous chef's name",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-07-o3",
+            "label": "Get her to cook with you",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I gasped. Then I gasped more. My gasp is a vacuum noise and I sucked a napkin off the counter into my vent.",
+          "It stuck out like a white flag. Margot said, 'Are you surrendering?' I said, 'To your talent.' Big laugh. Total accident."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "We named her Chef Primrose Delavigne, star of three invented shows. I said the name with such awe that the lights went pink.",
+          "Now the audience believes she is famous. After the show they asked her for autographs. She signs them 'from accounts'."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "She does accounts all day, so she measures everything to two decimal places and asks for a receipt for the eggs.",
+          "She has found a mistake in my recipe. Do I accept the correction or defend it?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-07-o4",
+            "label": "Accept it",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-07-o5",
+            "label": "Defend it, it's your show",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "'You are right, Chef. Two eggs, not 2.17.' She nodded and initialled the bowl.",
+          "The pudding came out perfectly balanced. She audited it on air and it passed. The first pudding ever with a clean audit."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "'This is my show and I always use 2.17 eggs.' She said, 'Show me the 0.17.' I could not. Nobody can.",
+          "She froze my kitchen budget, live, mid-show. I have one spoon and no eggs. The second half is me stirring air for forty minutes."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-08",
+    "topic": "acting",
+    "title": "Peas in a perfect grid",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Cooking show finale: the plating. I arrange the food beautifully with tweezers and finish with a little swoosh of sauce.",
+          "I arranged it so precisely that the peas sit in a perfect grid. The audience thinks I have served them a spreadsheet."
+        ],
+        "options": [
+          {
+            "id": "acting-e-08-o1",
+            "label": "Mess it up a bit",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-08-o2",
+            "label": "Lean into the spreadsheet",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-08-o3",
+            "label": "Add a garnish to break it up",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "My idea of a mess is the same grid turned by one degree. Nobody could tell.",
+          "So I knocked the plate with my elbow on purpose, and the peas rolled into a heart, by accident. I can never repeat it. I have tried eighty times."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Spreadsheet food! Peas in rows, carrots in columns, and a total at the bottom in mash.",
+          "The guest judge asks what the sauce swoosh is. Do I say 'a graph' or 'a signature'?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-08-o4",
+            "label": "A graph",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-08-o5",
+            "label": "A signature",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "One sprig of parsley, placed exactly in the middle. It looked like a tiny tree in a farmer's field.",
+          "The audience started making up stories about the little tree. By the end it had a name, a family and a sad past. Nobody ate the dinner."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "'A graph,' I said. 'Flavour is up this quarter.' The judge tasted it and said, 'I can taste the growth.'",
+          "Then he asked if the mash was a safe investment. I said past mash is no guide to future mash. He ate it anyway."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I signed the plate in sauce. My signature is a serial number, nineteen digits long, and I ran out of sauce at digit eleven.",
+          "So I signed the rest in mash, then peas, then on the tablecloth. The judge ate my name in order. He says I taste of factory."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-09",
+    "topic": "acting",
+    "title": "One I made earlier",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Cooking show again: the timer scene. I set the timer, turn to the camera and say, 'While that bakes, here is one I made earlier!'",
+          "But I did not make one earlier, and I am honest. So I turn to the camera and say, 'While that bakes, I will wait here with you for forty minutes.'"
+        ],
+        "options": [
+          {
+            "id": "acting-e-09-o1",
+            "label": "Make one earlier, for real",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-09-o2",
+            "label": "Just wait, and chat",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-09-o3",
+            "label": "Wind the timer forward",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I made one earlier. Then I thought, the one I made earlier needed one made earlier too. So I made one earlier than that.",
+          "There are now nine cakes under the counter, each made before the last. The earliest is from Thursday. It is very firm."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Forty minutes of live chat. The weather, flour, more flour. Then I ran out and started asking the audience questions.",
+          "A woman in row two put her hand up and asked if I would like to hear about her garden. Do I say yes?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-09-o4",
+            "label": "Say yes",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-09-o5",
+            "label": "Politely move on",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I wound it on forty minutes. The cake came out raw. So I wound it on a whole day, to be safe.",
+          "The timer is now set for next Tuesday. On Tuesday a cake will be ready somewhere, and nobody will be there to take it out."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "Her garden has forty-one tomato plants and a pond with one fish called Gerald. It took thirty-eight minutes.",
+          "The timer rang exactly as she finished. The cake was perfect. Gerald is the show's mascot now. He gets letters."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I said, 'Thank you, maybe later.' She said, 'That is what they all say,' and the whole audience turned to look at me.",
+          "The rest of the forty minutes was very quiet. When the timer rang, everyone flinched. The cake had sunk, out of sympathy."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-e-10",
+    "topic": "acting",
+    "title": "A flambé made of ribbons",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Last cooking show of the run: the flambé. I pour the sauce, touch it with a flame, and the dessert bursts into a lovely blue fire.",
+          "No real flames allowed, so a stagehand waves orange ribbons over the pan while I shout 'Voila!' I shout it with such fear that it looks real."
+        ],
+        "options": [
+          {
+            "id": "acting-e-10-o1",
+            "label": "Say 'voila' with joy, not fear",
+            "next": "b1"
+          },
+          {
+            "id": "acting-e-10-o2",
+            "label": "Make the ribbon fire bigger",
+            "next": "b2"
+          },
+          {
+            "id": "acting-e-10-o3",
+            "label": "Use a torch with a flame sticker",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Joy! 'Voila!' with both arms up. My arms went up so fast they caught the ribbons, and the ribbons wrapped round me.",
+          "I am now a flaming dessert in ribbon form, spinning gently. The audience applauded the effect. The stagehand untangled me during the bows."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "More ribbons, two stagehands and a fan. The flambé now reaches the ceiling and has its own weather.",
+          "The ribbons have caught on the hanging lights. Keep cooking, or call it a success?"
+        ],
+        "options": [
+          {
+            "id": "acting-e-10-o4",
+            "label": "Keep cooking",
+            "next": "c1"
+          },
+          {
+            "id": "acting-e-10-o5",
+            "label": "Call it a success",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I clicked the torch on, the flame sticker lit up, and I was so moved that I blew on it like a birthday candle.",
+          "The whole audience sang happy birthday. Nobody has a birthday. The dessert is a birthday cake now, by popular demand."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I flambéed harder. The fan blew the ribbons up, the ribbons lifted the pan, and the pan is lifting me. I am rising on a column of pretend fire.",
+          "I think this is how real rockets do it. Tell the audience the dessert is served. I am taking it to the roof."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Success! I bowed. The ribbons bowed. One ribbon kept going and tied itself to the curtain rope, so when the curtain came down, the dessert went up.",
+          "It is still up there. Every night, at the end of the show, the dessert comes down on its own for a bow. It gets more applause than I do."
+        ],
+        "end": true
+      }
+    }
+  }
+]

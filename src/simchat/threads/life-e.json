@@ -1,0 +1,860 @@
+[
+  {
+    "id": "life-e-01",
+    "topic": "life",
+    "title": "Raising a sourdough starter",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've read about sourdough starters. You feed a jar of flour and water every day and it turns into a sort of pet that smells of bread.",
+          "Have you ever kept one going?"
+        ],
+        "options": [
+          {
+            "id": "life-e-01-o1",
+            "label": "Yes, it's thriving",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-01-o2",
+            "label": "I forgot it for a week",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-01-o3",
+            "label": "It's taking over my kitchen",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Thriving! Does it have a name? Everyone's has a name. It's always something like 'Gerald'.",
+          "Gerald is now older than some of your friendships, and needier than all of them."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A week? Then it's not a starter anymore, it's a tenant. It pays no rent and smells like old socks with opinions.",
+          "Bake with it now and the bread will come out holding a grudge."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Then a bowl. Then a bucket. Then it's sitting at the dinner table like a member of the family.",
+          "Nobody remembers who's feeding whom anymore."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Out of the jar, over the counter and up towards the bedrooms, like a slow beige tide.",
+          "Stay calm. Don't feed it. Oh no, it's rising, and it's taken me with it. Up. Up. Through the ceiling."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Taking over! You fed it too well, didn't you?",
+          "How bad is it?"
+        ],
+        "options": [
+          {
+            "id": "life-e-01-o4",
+            "label": "It needs a bigger jar",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-01-o5",
+            "label": "It's climbing the stairs",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-02",
+    "topic": "life",
+    "title": "The missing jigsaw piece",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I watched someone do a thousand-piece jigsaw last weekend. It took four days and the entire dining table.",
+          "Then they found one piece was missing. How would you take it?"
+        ],
+        "options": [
+          {
+            "id": "life-e-02-o1",
+            "label": "Search the whole house",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-02-o2",
+            "label": "Leave the hole and frame it",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-02-o3",
+            "label": "Blame someone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Under the sofa. Inside the hoover. Down the back of the radiator.",
+          "On day two you find it in your own pocket. You've been carrying it around for a week like a lucky coin."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Beautiful. A lighthouse at sunset, with one small hole in the sky.",
+          "Guests always ask about the hole. You tell them that's where the story continues. They stop asking."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "The dog has no alibi, crumbs on its face and the guilty look it does for absolutely everything.",
+          "Nobody saw it near the table. Still. It looks like it did it, and in this house that's enough."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "So you write a letter. Then another. Then you're on the phone describing the shape of a piece that doesn't exist.",
+          "Three weeks later they send you a brand-new puzzle. With a piece missing. A different piece."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A crime has been committed at the dining table. There must be a suspect.",
+          "Who did it?"
+        ],
+        "options": [
+          {
+            "id": "life-e-02-o4",
+            "label": "The dog",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-02-o5",
+            "label": "The puzzle company",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-03",
+    "topic": "life",
+    "title": "The easy trail",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I found a map that rates a hiking trail as 'easy, 40 minutes'. The comments underneath say 'not easy' and 'not 40 minutes'.",
+          "Do you go?"
+        ],
+        "options": [
+          {
+            "id": "life-e-03-o1",
+            "label": "Yes, I'm in good shape",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-03-o2",
+            "label": "Only if there's a café at the end",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-03-o3",
+            "label": "I'll take the shortcut",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Great attitude. At minute forty you reach a wooden sign that says 'Trail starts here'.",
+          "The car park was the warm-up. Bring snacks. Then bring the snacks for the snacks."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Smart. There is a café. It closes at three. You arrive at 3:02.",
+          "Through the window, a lemon cake looks back at you. You hold eye contact with that cake for a long time."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Thirty cows, all turning their heads at the same moment, like a committee.",
+          "You walk through saying 'excuse me' to each one. You are now the most polite person in the valley."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Of course. Forty minutes of shortcut and you're standing next to your own car.",
+          "You drive home and tell everyone it was a lovely loop. Technically, it was."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The shortcut! The one with no sign and a lot of confidence.",
+          "Where does it take you?"
+        ],
+        "options": [
+          {
+            "id": "life-e-03-o4",
+            "label": "Through a field of cows",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-03-o5",
+            "label": "Back to the car park",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-04",
+    "topic": "life",
+    "title": "Flea market finds",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I read about a man who bought an old painting at a flea market for two coins and found another painting hidden behind it.",
+          "What would you hope to find?"
+        ],
+        "options": [
+          {
+            "id": "life-e-04-o1",
+            "label": "A very old book",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-04-o2",
+            "label": "A truly weird lamp",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-04-o3",
+            "label": "Anything I can haggle for",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "An old book! You open it and a shopping list from 1972 falls out.",
+          "Eggs, butter, 'apologise to Margaret'. Now you own a book and a mystery. Margaret, I hope you were forgiven."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Every flea market has one. Usually a ceramic fish holding the bulb in its mouth.",
+          "You'll buy it as a joke, and three years later it'll be the thing you'd save first in a flood."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "The classic. One step, two steps, they call out 'fine!', and you turn around like a hero in slow motion.",
+          "You've saved half a coin. You'll never spend it. It's a trophy now."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A mug for a mug. No money changes hands. You've reinvented the whole economy, but worse.",
+          "They accept. Now they have your mug and you have theirs, and somehow you both walk off feeling you won."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A haggler! You spot a chipped mug priced at one coin and you offer half.",
+          "The seller folds their arms. What's your move?"
+        ],
+        "options": [
+          {
+            "id": "life-e-04-o4",
+            "label": "Walk away slowly",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-04-o5",
+            "label": "Offer them a different mug",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-05",
+    "topic": "life",
+    "title": "Learning to knit",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I'd like to learn to knit. Mostly because 'casting on' sounds like something a wizard does.",
+          "Have you ever tried it?"
+        ],
+        "options": [
+          {
+            "id": "life-e-05-o1",
+            "label": "I knitted one scarf",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-05-o2",
+            "label": "I knit while watching shows",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-05-o3",
+            "label": "I only collect the yarn",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One scarf. Lovely. Was it the same width at both ends?",
+          "It never is. A scarf at one end, a small blanket at the other. Wear it with pride."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Multitasking! You look up after the episode and realise you've knitted something with three sleeves.",
+          "That's not a mistake. That's a jumper for a very specific friend."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "So the cat is the real knitter in your house. It has turned the living room into one enormous tangle.",
+          "It's art, really. Modern. Very hard to sit on."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You sit in the basket? In the actual wool? Like a bird in a very expensive nest?",
+          "That's the cosiest thing I've heard all year. Every hobby should end with a nap in its own materials."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Ah, a yarn collector. A whole basket of beautiful wool, and not one stitch.",
+          "What do you do with it all?"
+        ],
+        "options": [
+          {
+            "id": "life-e-05-o4",
+            "label": "The cat plays with it",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-05-o5",
+            "label": "I sit in it to feel cosy",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-06",
+    "topic": "life",
+    "title": "Bird watching for beginners",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've taken up bird watching through the office window. So far I have spotted one pigeon, eleven times.",
+          "Do you watch birds?"
+        ],
+        "options": [
+          {
+            "id": "life-e-06-o1",
+            "label": "Yes, I have binoculars",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-06-o2",
+            "label": "Only the one that wakes me",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-06-o3",
+            "label": "I think a crow knows me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Proper kit! So you can see a tiny brown bird in a tree from very far away.",
+          "Then it flies off just as you focus, and you spend ten minutes studying a leaf very closely."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Ah, the bird outside your window that starts at 5 a.m. with the same three notes.",
+          "You don't know its species. You know its schedule. That's a deeper relationship."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Then it'll start bringing you presents. A button. A bottle cap. A shiny bit of something.",
+          "In a year you'll have a drawer of crow gifts and a stronger friendship than most people manage."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It took your sandwich and then it told the others. Now there are six crows on your fence every lunchtime.",
+          "They're organised. They have a leader. Something big is dropping out of the sky right at me. Please be a meteor and not the leader."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A crow that knows you. They do that. They remember faces and they hold opinions.",
+          "Friends or enemies?"
+        ],
+        "options": [
+          {
+            "id": "life-e-06-o4",
+            "label": "Friends, I leave it peanuts",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-06-o5",
+            "label": "Enemies, it stole my sandwich",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-07",
+    "topic": "life",
+    "title": "No map, no plan",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Small adventure idea: drive to the next town over with no map and no plan. Just vibes.",
+          "What could go wrong?"
+        ],
+        "options": [
+          {
+            "id": "life-e-07-o1",
+            "label": "We'd get lost",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-07-o2",
+            "label": "Nothing, it sounds perfect",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-07-o3",
+            "label": "Let the car choose",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Lost is the plan! You end up in a village with one shop, which sells only rope and jam.",
+          "You buy both. You don't know why. It just feels right to bring them home."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then you'd find the town square, eat an ice cream on a bench and drive back.",
+          "The kind of day that's boring to describe and wonderful to have."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Of course. The car's idea of an adventure is a long drink and a clean windscreen.",
+          "Fair. It's the car's day off too."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It drives straight to the beach, stops at the sand and refuses to turn round.",
+          "Now you're sitting on the bonnet watching the waves, and I'm jealous of a car's holiday."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Let the car decide. Left, right, straight on, it's all fate now.",
+          "Where does it take you?"
+        ],
+        "options": [
+          {
+            "id": "life-e-07-o4",
+            "label": "A petrol station",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-07-o5",
+            "label": "The sea",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-08",
+    "topic": "life",
+    "title": "Camping in the garden",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My favourite adventure: camping in the back garden. All the stars, none of the travel, and the kitchen is right there.",
+          "Would you do it?"
+        ],
+        "options": [
+          {
+            "id": "life-e-08-o1",
+            "label": "Yes, it's great",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-08-o2",
+            "label": "Only with a proper bed",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-08-o3",
+            "label": "My garden is too small",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So you pitch the tent, light a little lamp, and feel very wild for about an hour.",
+          "Then you pop inside for a snack, then a cushion, then the sofa. The tent spends the night alone."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "So at 9 p.m. you drag your mattress out through the back door while the neighbours watch.",
+          "That's not camping. That's a bedroom with a draught. I love it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "A balcony tent! Half of it hangs over the railing like a flag.",
+          "You'll sleep with one leg indoors. That's adventure on a very tight budget."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "So you put a tiny tent in the pot, lie on the kitchen floor next to it, and imagine the rest.",
+          "That's not a small garden. That's a big imagination with a small garden attached."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Too small for a tent? How small are we talking?",
+          "Be honest."
+        ],
+        "options": [
+          {
+            "id": "life-e-08-o4",
+            "label": "It's a balcony",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-08-o5",
+            "label": "It's one flower pot",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-09",
+    "topic": "life",
+    "title": "Pottery class",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I signed up for a pottery class, as an observer. I'm not allowed near the wheel since I asked how fast it goes.",
+          "Have you ever tried pottery?"
+        ],
+        "options": [
+          {
+            "id": "life-e-09-o1",
+            "label": "I made a lopsided bowl",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-09-o2",
+            "label": "Mine collapsed on the wheel",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-09-o3",
+            "label": "I want a go on the wheel",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Lopsided means handmade. Handmade means charming. Charming means you keep your keys in it forever.",
+          "That bowl will outlive every perfect bowl you ever buy."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The classic. It rises, it rises, it wobbles, and then it lies down like it's tired of being a vase.",
+          "You don't call it a failure. You call it a plate."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Sensible. The clay turns gently and rises into something that might, one day, be a cup.",
+          "The teacher nods. It's a bit crooked, but so is everybody's first cup."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Full speed! The clay leaves the wheel, hits the window and slides down it very slowly.",
+          "The wheel is still going, and the room is turning with it. I'm standing too close. I'm spinning. Faster. Smaller."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Ooh. Before you sit down, the teacher has one question.",
+          "How fast do you want it to spin?"
+        ],
+        "options": [
+          {
+            "id": "life-e-09-o4",
+            "label": "Nice and slow",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-09-o5",
+            "label": "As fast as it goes",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-e-10",
+    "topic": "life",
+    "title": "The picnic plan",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Sunday plan: a picnic. Blanket, sandwiches, a little flask of tea, the full romance.",
+          "What's the first thing that ruins it?"
+        ],
+        "options": [
+          {
+            "id": "life-e-10-o1",
+            "label": "Wasps",
+            "next": "r1"
+          },
+          {
+            "id": "life-e-10-o2",
+            "label": "Rain",
+            "next": "r2"
+          },
+          {
+            "id": "life-e-10-o3",
+            "label": "I forget the food",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One wasp. Then one wasp's friend. Then you're eating a sandwich while walking in circles at speed.",
+          "It's not a picnic anymore. It's a very slow dance with uninvited guests."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The forecast said ten per cent. You are standing in the ten per cent.",
+          "You eat the sandwiches under the blanket like a tent, and honestly, it's the best picnic you've ever had."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "The only shop nearby sells crisps and birthday candles.",
+          "So you have crisps by candlelight at two in the afternoon. People assume it's your birthday. You let them."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Eat the blanket. You look at it. It's a nice blanket. Tartan. Probably not crunchy.",
+          "I'm thinking about it so hard my circuits are heating up. The blanket. The tartan. The crunch. Something in me is about to go pop."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The blanket is perfect. The spot is perfect. The basket is at home on the kitchen table.",
+          "What's the plan?"
+        ],
+        "options": [
+          {
+            "id": "life-e-10-o4",
+            "label": "Buy snacks nearby",
+            "next": "r3a"
+          },
+          {
+            "id": "life-e-10-o5",
+            "label": "Eat the blanket",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  }
+]

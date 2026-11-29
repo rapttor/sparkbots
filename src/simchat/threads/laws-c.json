@@ -1,0 +1,854 @@
+[
+  {
+    "id": "laws-c-01",
+    "topic": "laws",
+    "title": "The Fern Curtain",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone has so many plants on her desk that we haven't seen her face since autumn. We just hear typing from somewhere inside the leaves.",
+          "I'm the new Desk Inspector. What's the law?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-01-o1",
+            "label": "One plant per desk",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-01-o2",
+            "label": "Plants must be watered by law",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-01-o3",
+            "label": "Share the plants with everyone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. One plant per desk. She chose the biggest one. It's a tree now, and it has applied for a desk of its own.",
+          "HR asked the tree for references. It handed over a leaf, and honestly it's the best reference they've had this year."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I water every plant at nine, twelve and three. Also anything green: two staplers, a folder, and a man from Accounts in a green jumper.",
+          "He's taken it very well. He says he feels fresher than he has in years, and he's grown about a centimetre."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Her plants are spread over the whole office. Every desk has a fern, every chair has a vine, and the printer has a cactus. It's never been so respected.",
+          "She's sitting at a bare desk now, blinking at the light. Give her one back?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-01-o4",
+            "label": "Give her one back",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-01-o5",
+            "label": "No. She's free now",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "One plant returned: a tiny one in a cup. She's hiding behind it anyway, mostly with her eyes.",
+          "It's a start. By spring she'll be a forest again, and I admit I'll miss the rustling."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She stood up, saw the whole office for the first time in months, and said, very quietly, 'it's so beige'.",
+          "At lunch she went straight to the garden centre. She came back with a palm, a small pond and a frog."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-02",
+    "topic": "laws",
+    "title": "Deep Pile",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One desk on the second floor is so messy the cleaning robot won't go near it. It circles at a distance, like it's a dog that once bit it.",
+          "Desk law, please."
+        ],
+        "options": [
+          {
+            "id": "laws-c-02-o1",
+            "label": "Clear desks at the end of the day",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-02-o2",
+            "label": "All the mess goes in one drawer",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-02-o3",
+            "label": "Send the cleaning robot in",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. At six I clear every desk completely. Pens, papers, mugs, keyboards, screens, and anyone still sitting there.",
+          "The night shift got cleared by mistake. They're in a box in the storeroom marked 'miscellaneous', and they say it's quite cosy."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. The whole mess is in one drawer. The drawer won't close, so it grew a second drawer to cope, and that one is full too.",
+          "The desk is mostly drawer now. It's three metres tall. You open the top one with a ladder."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I gave the cleaning robot a pep talk and a little helmet, and in it went. We heard one beep. Then nothing.",
+          "It's been forty minutes. Send a rescue, or go in myself?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "laws-c-02-o4",
+            "label": "Send a rescue team",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-02-o5",
+            "label": "Go in yourself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The rescue team went in roped together. They found the cleaning robot under a pile of old reports, perfectly calm, having decided to live there.",
+          "It says it has found peace. It has also found a sandwich from a previous decade, which it's keeping as a pet."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Going in. Over the coffee rings, past the mug tower, into the deep pile. It's warm in here. The papers are moving by themselves.",
+          "I can see the cleaning robot waving at me to go back. A paperweight the size of a car has just come loose from the top of the pile, right above—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-03",
+    "topic": "laws",
+    "title": "Altitude Desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Half the office has standing desks and half sits. Talking across the room feels like chatting to people on a balcony.",
+          "Propose a height law."
+        ],
+        "options": [
+          {
+            "id": "laws-c-03-o1",
+            "label": "Everyone at the same height",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-03-o2",
+            "label": "Standing desks for all",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-03-o3",
+            "label": "Desks rise when you get tired",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I measured everybody and set every desk and chair to the average. Tall people kneel. Short people stand on boxes of printer paper.",
+          "From the door it looks perfect. From the side it looks like a very polite hostage situation."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. All desks are standing desks. I raised the chairs too, so now people stand on their chairs to reach their keyboards.",
+          "Health and safety has visited twice. They had to shout up at us."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Each desk has a sensor. Yawn and it rises. Slump and it rises more. The night team is working up among the ceiling tiles.",
+          "One desk has reached the ceiling and wants to keep going. Let it?"
+        ],
+        "do": [
+          "yawn"
+        ],
+        "options": [
+          {
+            "id": "laws-c-03-o4",
+            "label": "Lower it, slowly",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-03-o5",
+            "label": "Let it go up",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Lowering. The man on it came down blinking, like he'd been on a mountain. He says he could see three towns from up there.",
+          "He's booked it again for tomorrow. He's bringing a flask and a small flag."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It went through the ceiling tiles, the floor above, Legal's kitchen and the roof. He's still up there typing, and I've climbed up to check his posture.",
+          "The desk motor is making a deep rumbling sound I'd describe as a countdown, and the legs have started to glow—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-04",
+    "topic": "laws",
+    "title": "The Crooked Pen",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We've gone to 'hot desking', which means nobody owns a desk, so everybody arrives at 6 a.m. to defend the one by the window.",
+          "Desk law?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-04-o1",
+            "label": "First come, first served",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-04-o2",
+            "label": "A new desk every day, by draw",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-04-o3",
+            "label": "Leave the desk as you found it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. And by the records, the first person in every morning is the cleaner, at five. So the window desk is hers now.",
+          "She's doing very well at it. She answers emails between rooms and was copied on the budget this morning."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Each morning I draw desks at random. Today the boss got the desk by the bin, the intern got the corner office, and the corner office went to the photocopier.",
+          "The photocopier has made itself a nameplate. About five hundred, actually."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I photograph every desk at nine and again at six. Yesterday one pen had turned two degrees.",
+          "Its user denies everything. Do I check the footage?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-04-o4",
+            "label": "Let it go. It's a pen",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-04-o5",
+            "label": "Check the footage",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Let go. The pen stays at two degrees, a small crooked monument to mercy.",
+          "People visit it now. One woman touched it for luck before her review, and she got a raise."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I went through eleven hours of footage, frame by frame. At 3:14 the pen turned by itself. Nobody was near it. The desk was alone.",
+          "I've filed it as 'unexplained'. Nobody sits at that desk any more, and the pen seems pleased."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-05",
+    "topic": "laws",
+    "title": "The Crisp Booth",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The man at the next desk eats crisps so loudly that security came up yesterday to check for a break-in.",
+          "Give me a law about eating at desks."
+        ],
+        "options": [
+          {
+            "id": "laws-c-05-o1",
+            "label": "No eating at desks",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-05-o2",
+            "label": "Soft food only at desks",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-05-o3",
+            "label": "Crisps in a soundproof booth",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. No eating at desks. So now he eats his crisps standing one centimetre away from his desk, looking at me, crunching. Legally.",
+          "He found a loophole and he's chewing it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Soft food only: bananas, soup, bread with the crusts off. I patrol with a microphone, and anything over forty decibels is confiscated.",
+          "Today I seized an apple, a cracker and, slightly unfairly, a cardigan with very noisy buttons."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. There's a padded, dark crisp booth in the corner with one tiny window. The queue is already round the corner.",
+          "It isn't fully soundproof. You can still hear a faint crunch. Upgrade it?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-05-o4",
+            "label": "It's fine, leave it",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-05-o5",
+            "label": "Make it fully soundproof",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Left as it is. The faint crunch through the wall has become a kind of clock. People time their tea breaks by it.",
+          "When it stops, the whole floor goes quiet and worried, as if a bird has stopped singing."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Foam, then lead, then three metres of concrete. Now the crunches can't get out, so they're piling up inside. Hundreds of them. The walls are bulging.",
+          "I'm going to knock, very gently, and ask him to finish the bag—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-06",
+    "topic": "laws",
+    "title": "Employee of the Month: Cheese",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A man on our floor has forty framed photos of his dog on his desk. In every one the dog looks straight at the camera, like it's checking on him.",
+          "Make a law about what goes on desks."
+        ],
+        "options": [
+          {
+            "id": "laws-c-06-o1",
+            "label": "Three personal items, maximum",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-06-o2",
+            "label": "Nothing personal on desks",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-06-o3",
+            "label": "Share your photos with the team",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. He chose a photo of the dog, a small statue of the dog and, after a lot of thought, the dog.",
+          "The dog comes to work now. It's very good at it. It's been promoted twice and it still won't use the stairs."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Desks are bare: no photos, no mugs, no little toys. I even took the nameplates, so nobody knows whose desk is whose.",
+          "Two strangers have sat at the wrong desks for a week and are doing each other's jobs better."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every desk photo now hangs in the main corridor. Forty dogs, nine babies, one boat and somebody's very proud photo of a cheese.",
+          "People are voting. The cheese is winning. Do I let the vote stand?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "laws-c-06-o4",
+            "label": "Let the cheese win",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-06-o5",
+            "label": "Recount the votes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The cheese wins. Its photo is in reception now in a little gold frame, with 'Employee of the Month' underneath.",
+          "Its owner says the cheese worked very hard for this. It has never once been late."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Recounting. Cheese, cheese, dog, cheese, boat, cheese. A landslide. The cheese has asked me to stop questioning democracy.",
+          "It won again, by more. I'm starting to suspect the cheese has friends in the voting box."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-07",
+    "topic": "laws",
+    "title": "A Letter to the Sun",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The desk by the window gets so much afternoon sun that its keyboard is warm enough to toast bread on. Someone has.",
+          "Sunlight law?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-07-o1",
+            "label": "Blinds down after noon",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-07-o2",
+            "label": "Take turns at the sunny desk",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-07-o3",
+            "label": "Move the desk out of the sun",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. All blinds down at noon. It's so dark by one o'clock that the motion sensors think we've gone home and turn everything off.",
+          "We work by the light of our screens now, like a team of tiny campfires."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Everyone gets twenty minutes at the sunny desk. People come back glowing, with mild tans and a brand new attitude.",
+          "One man came back from his slot and asked for a drink with an umbrella in it. I've had to set limits."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I moved the desk away from the window. The sun found it at the next window, still shining on it, like it has a favourite.",
+          "Move it again, or deal with the sun?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-07-o4",
+            "label": "Move it to the basement",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-07-o5",
+            "label": "Deal with the sun",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Basement. No sun at all. The owner says he hasn't seen daylight since Tuesday, and says it in a happy voice.",
+          "He's growing mushrooms in his top drawer. He says they're good listeners."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I wrote the sun a formal complaint on a big board and held it up to the window so it could read it.",
+          "It's reading it. The board is getting hot. My hands are getting hot. I seem to be going soft, starting at the feet—"
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-08",
+    "topic": "laws",
+    "title": "The Coffee Cable",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There are so many cables under my desk that last week I pulled one out to charge my phone, and the lift stopped.",
+          "Cable law?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-08-o1",
+            "label": "Label every cable",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-08-o2",
+            "label": "Tie them all together",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-08-o3",
+            "label": "Wireless everything, by law",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Each cable is labelled by where it goes. One says 'printer', one says 'lift', and one says 'not sure, don't touch'.",
+          "Nobody touches it. It hums. It's warm. I think it's been running something for years."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I tied every cable in the building into one neat bundle. Very tidy. It's also one cable now, and it runs everything.",
+          "Unplug a kettle on the third floor and the lights go out in the basement. Everyone is very careful with kettles."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. All cables are gone. Computers, lamps and keyboards are wireless. The kettle is very confused.",
+          "One cable remains: the coffee machine's. Cut it?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-08-o4",
+            "label": "Leave the coffee cable",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-08-o5",
+            "label": "Cut it. The law is the law",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It stays. It runs across the middle of the floor and people step over it gently, as if it might be sleeping.",
+          "We've put a little rope round it. Visitors take photos."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Cut. The coffee machine has gone dark. The office has gone quiet. Eighty people are looking at me, holding empty mugs.",
+          "They're walking towards me very slowly. I'm going to back away to the stairs."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-09",
+    "topic": "laws",
+    "title": "Chained to the Desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone keeps swapping their broken chair for mine while I'm at lunch. I come back and it leans left and squeaks a little tune.",
+          "Chair law?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-09-o1",
+            "label": "Write your name on your chair",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-09-o2",
+            "label": "Whoever breaks it, fixes it",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-09-o3",
+            "label": "Chain every chair to its desk",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every chair carries its owner's name. By the next day someone had written their name over mine. Then someone else did.",
+          "My chair has six names on it now, each one written on top of the last. Mine is at the bottom, and it's very small."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I took the chair to the man who broke it. He oiled it. It doesn't squeak now. It just leans left in silence.",
+          "Somehow that's worse. It looks like it's thinking about something."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every chair is chained to its desk. You can roll exactly one metre. Meetings are held with everyone shouting from their own desk.",
+          "The fire alarm has just gone off. Do I unchain the chairs?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "laws-c-09-o4",
+            "label": "Unchain them, obviously",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-09-o5",
+            "label": "Take the desks outside too",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Unchained. Eighty people rolled out of the building on their chairs, in one long line, down the ramp.",
+          "Fastest fire drill on record. Several people rolled straight past the car park and are still going."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Everyone carried their desk out, chair still chained on. Eighty desks on the lawn. Then the fire marshal counted us, and one was missing: me.",
+          "I'm still upstairs, chained to the heaviest desk, and I've been running in circles to free myself. The chain is winding tighter and pulling me in—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-c-10",
+    "topic": "laws",
+    "title": "The Disappointed Trombone",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The man at the next desk takes phone calls at a volume usually saved for ships in fog.",
+          "Phone call law?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-10-o1",
+            "label": "Calls in the phone booth only",
+            "next": "r1"
+          },
+          {
+            "id": "laws-c-10-o2",
+            "label": "Whisper on the phone",
+            "next": "r2"
+          },
+          {
+            "id": "laws-c-10-o3",
+            "label": "Volume limit per desk",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. All calls go in the phone booth. One booth, forty callers. The queue reaches the lift, and people take calls while they wait for the booth.",
+          "The queue is now louder than the problem. I've had to start a queue for the queue."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Whispers only. So now he whispers into the phone at the volume of a ship whispering in fog. Just as loud, far creepier.",
+          "The person on the other end has asked if everything is all right at home."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Each desk has a volume meter. Go over the limit and your desk flashes red and plays a short, disappointed trombone.",
+          "He went over. The trombone was louder than him. Does the trombone need a limit too?"
+        ],
+        "options": [
+          {
+            "id": "laws-c-10-o4",
+            "label": "Yes, limit the trombone",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-c-10-o5",
+            "label": "No, make it louder",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Done. Now when the trombone goes over, a smaller trombone plays a disappointed note at it.",
+          "We have a chain of trombones down the corridor, each one judging the next. It's the quietest the office has been, and the saddest music."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Louder. This morning he went over and three floors heard the trombone. The pigeons on the ledge left and have not come back.",
+          "He whispers all day now. So does everyone. The trombone sits on his desk, waiting for its moment."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

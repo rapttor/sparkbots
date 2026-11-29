@@ -1,0 +1,926 @@
+[
+  {
+    "id": "terms-b-01",
+    "topic": "terms",
+    "title": "Attendance Is Binding",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before you step into the conference room, please accept the meeting terms. Clause 1: by attending, you agree this could have been an email.",
+          "You also agree never to say so out loud, in the room."
+        ],
+        "options": [
+          {
+            "id": "terms-b-01-o1",
+            "label": "I accept",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-01-o2",
+            "label": "I refuse. It could have been an email",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-01-o3",
+            "label": "Can I attend as an email?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Thank you. Your silence has been notarised. You may now nod at intervals of no less than ninety seconds.",
+          "Unscheduled nodding will be taken as agreement to own the action items."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You said it out loud. In the doorway, which legally counts as the room.",
+          "The meeting has been extended by fifteen minutes, as is traditional. Please sit by the projector. It is warm there, and it hums at you."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Attend as an email. The terms have no clause against it. You would sit in an inbox and be read later, by nobody.",
+          "Shall I format you?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "terms-b-01-o4",
+            "label": "Yes, format me",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-01-o5",
+            "label": "Format me as urgent",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Done. You are now 'Re: Re: Fwd: Thoughts?'. Four people have marked you as read without opening you.",
+          "This is the most relaxed attendance on record. The meeting envies you."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Urgent. Red exclamation mark, high priority, the works. No inbox can hold you.",
+          "You are escalating. You are rising. You are leaving through the ceiling and taking me with you, in copy."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-02",
+    "topic": "terms",
+    "title": "The Agenda Loop",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 2 of the meeting terms: you must acknowledge the agenda. The agenda has one item: 'Discuss the agenda.'",
+          "Please initial here, here, and on the agenda for the meeting about this agenda."
+        ],
+        "options": [
+          {
+            "id": "terms-b-02-o1",
+            "label": "Initialled. All of them",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-02-o2",
+            "label": "I want to add an item",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-02-o3",
+            "label": "What if we skip the agenda?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Excellent. You are now booked into three nested meetings. The innermost one is on Friday, and it is you and a whiteboard.",
+          "Nobody has come out of the innermost one with the same opinion of whiteboards."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Adding an item requires a pre-meeting, which needs its own agenda, which you may add an item to.",
+          "I see you have found the loop. Most people never see the loop. Most people simply live in it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Skip the agenda. The terms call that a freestyle meeting. It was tried once, in a room we no longer use.",
+          "Do you want to try it again?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-b-02-o4",
+            "label": "Yes. Freestyle meeting",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-02-o5",
+            "label": "No, keep the agenda",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Calling it. Everyone, freestyle meeting! No agenda, no slides, no outcome.",
+          "They are coming. Someone brought a ukulele. I have no idea what we are deciding, and it is wonderful."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Good. The agenda thanks you. It knows it is small, but it is the only thing holding this hour together.",
+          "Like a paperclip, doing its best, in a building made of paperclips."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-03",
+    "topic": "terms",
+    "title": "Background Check",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "For video meetings, the terms require your camera on. Clause 3 also requires a background that 'suggests competence'.",
+          "A bookshelf is preferred. A real one. The terms can tell."
+        ],
+        "options": [
+          {
+            "id": "terms-b-03-o1",
+            "label": "Fine. Camera on, bookshelf behind me",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-03-o2",
+            "label": "Camera off, I am in pyjamas",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-03-o3",
+            "label": "Can the bookshelf attend instead of me?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. The terms have scanned your bookshelf and found two books turned spine to the wall.",
+          "The terms are not judging. The terms are taking notes."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Pyjamas are covered by Clause 3c, 'casual below the desk'. You said pyjamas everywhere.",
+          "The terms now require you to open every call with 'I am fully dressed', which is perjury, but the friendly kind."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The bookshelf has better attendance than most of the team. The terms will consider it.",
+          "But it must answer one question, live. Shall I ask it?"
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "terms-b-03-o4",
+            "label": "Ask it",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-03-o5",
+            "label": "No, I will come myself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I asked the bookshelf for its quarterly update. It said nothing. The room agreed it was the best update in years.",
+          "It has been promoted to Head of Strategy. I report to it now. It gives the best feedback I have ever had: none."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Admirable. The bookshelf is relieved, honestly. It does not enjoy the spotlight.",
+          "It has sent you a bookmark to say thank you. It is the one you lost in March."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-04",
+    "topic": "terms",
+    "title": "Ownership of the Minutes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 4: whoever arrives last takes the minutes. Clause 4a: whoever takes the minutes owns the minutes, and every minute after.",
+          "So, legally, if you are last, the rest of the afternoon is yours. Including the snacks."
+        ],
+        "options": [
+          {
+            "id": "terms-b-04-o1",
+            "label": "I arrive last, on purpose",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-04-o2",
+            "label": "I always arrive first",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-04-o3",
+            "label": "What if two people arrive last together?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A strategic lateness. The terms are impressed and slightly frightened. Welcome to your afternoon.",
+          "You own 2:15 to 5:00, and the snack bowl is your kingdom. Please rule kindly."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Always first. Then you own nothing, but you get the good chair, and the good chair is bored of you.",
+          "It has only ever been sat in by punctual people. It dreams of chaos."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A joint lateness. Clause 4 has crashed. The minutes now belong to both of you, split down the middle.",
+          "Who gets the even minutes?"
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "terms-b-04-o4",
+            "label": "Me. I want the even minutes",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-04-o5",
+            "label": "We share every single minute",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The even minutes. You own 2:16, 2:18, 2:20. Every odd minute you must stand still and face the wall.",
+          "Your colleague got the odd ones, and keeps laughing at exactly the wrong moments."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Shared minutes. The terms split each minute in two, then each half in two, then each quarter, and they cannot stop.",
+          "The afternoon is collapsing into one very dense second. I can see the snacks falling in. Goodbye, snacks."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-05",
+    "topic": "terms",
+    "title": "Mandatory Icebreaker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The meeting terms include a mandatory icebreaker. Clause 5: share one fun fact about yourself. It must be fun, true and brief.",
+          "The last attendee failed all three. We do not speak of him."
+        ],
+        "options": [
+          {
+            "id": "terms-b-05-o1",
+            "label": "I can whistle with crackers in my mouth",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-05-o2",
+            "label": "I decline the icebreaker",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-05-o3",
+            "label": "My fun fact: I read these terms",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Fun, probably true, and brief. The terms award you the full set.",
+          "The terms would also like a demonstration. Someone is already fetching crackers. Several people, actually."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Declining is allowed under Clause 5b, but then the room makes up a fun fact for you.",
+          "They have decided you once fought a goose. Everyone believes it. You can never correct it."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You read the terms. Nobody reads the terms. The terms do not know what to do with you.",
+          "They offer you a deal: will you read the next clause aloud?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "terms-b-05-o4",
+            "label": "Yes, I will read it aloud",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-05-o5",
+            "label": "No, I have read enough terms",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Clause 6: 'Whoever reads Clause 6 aloud chairs the meeting.' I am so sorry. Please stand.",
+          "Your first decision as chair: could this have been an email? Careful. It is a trap."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fair. Your fun fact is still the most shocking thing anyone has said in that room.",
+          "The terms have had it framed. It hangs next to the fire exit map, where it gets read more than the map."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-06",
+    "topic": "terms",
+    "title": "The Follow-Up Clause",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 6 says every meeting must end by booking a follow-up meeting. The follow-up meeting also has terms.",
+          "Its terms say it must end by booking a follow-up. The calendar is now full until the end of the universe."
+        ],
+        "options": [
+          {
+            "id": "terms-b-06-o1",
+            "label": "I accept the follow-up",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-06-o2",
+            "label": "I reject the follow-up",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-06-o3",
+            "label": "Make the follow-up optional",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. Your next free slot is a Wednesday, roughly eleven years from now. It lasts fifteen minutes and it is the dentist.",
+          "You took that well. The calendar says thank you. It is very tired."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You broke the chain. Every future meeting, all the way to the end of time, has just been cancelled at once.",
+          "Eleven years of calendar are falling like dominoes. Somewhere in the future, a man is getting his Tuesday back."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Optional. The terms have never seen this word near a meeting. They are looking it up.",
+          "The dictionary says it means 'a meeting nobody comes to'. Optional anyway?"
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "terms-b-06-o4",
+            "label": "Yes. Optional",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-06-o5",
+            "label": "Actually, mandatory",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Optional, confirmed. Nobody came, including the person who made it optional. That was you.",
+          "The meeting sat alone for fifteen minutes, then wrote its own minutes. They say 'productive'."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Mandatory again. The terms were halfway out of the door and have come back in, slowly taking their coat off.",
+          "They look relieved. Freedom was a lot for them."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-07",
+    "topic": "terms",
+    "title": "Snack Disclosure",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 7: anyone who brings snacks into a meeting must declare all snacks, including the one in the pocket. Especially the one in the pocket.",
+          "We know about the pocket. Everyone knows about the pocket."
+        ],
+        "options": [
+          {
+            "id": "terms-b-07-o1",
+            "label": "I declare one granola bar",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-07-o2",
+            "label": "There is no pocket snack",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-07-o3",
+            "label": "I brought snacks for everyone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One granola bar, declared. The room is moved by your honesty and a little let down by your granola.",
+          "The terms recommend a pocket upgrade. Something with chocolate on the outside."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "'There is no pocket snack', says the person whose pocket is crinkling.",
+          "The terms have assigned someone to sit next to you and listen. Very closely. For the whole hour."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "For everyone! The terms have no clause for generosity. They are scrambling. Somebody has suggested a medal.",
+          "What did you bring?"
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "terms-b-07-o4",
+            "label": "Biscuits. Many biscuits",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-07-o5",
+            "label": "One grape, cut into twelve pieces",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Biscuits. The meeting has achieved its only real purpose, and all other items are deferred to never.",
+          "You will be known as the one who brought the biscuits. It is the highest title an office can give."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "One grape in twelve pieces. Technically for everyone. Technically a snack. Technically the bleakest thing I have ever seen.",
+          "The terms are dropping an anvil on the whole idea. Unfortunately, I am standing on the idea."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-08",
+    "topic": "terms",
+    "title": "The Whispered Apology",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 8: arriving late to a meeting costs one apology, paid at the door, in a whisper, to whoever is speaking.",
+          "The current speaker has collected nine apologies today. She keeps them in a jar."
+        ],
+        "options": [
+          {
+            "id": "terms-b-08-o1",
+            "label": "I whisper my apology",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-08-o2",
+            "label": "I will not apologise for being late",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-08-o3",
+            "label": "Can I apologise in advance for next time?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Received, and beautifully whispered. The speaker paused, smiled and dropped it in the jar.",
+          "At ten apologies she can trade the jar for a shorter meeting. You are a hero of the economy."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No apology. The speaker has stopped. Twelve people have turned round in their chairs at once, like owls.",
+          "They will stay turned round until you sit down. One of them has already gone a bit stiff."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "An advance apology. The terms find this very forward-thinking and slightly suspicious.",
+          "How many would you like to deposit?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "terms-b-08-o4",
+            "label": "A whole year's worth",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-08-o5",
+            "label": "Just one, for emergencies",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A year of apologies, whispered all at once. The jar is overflowing across the conference table.",
+          "The terms are processing two hundred and fifty sorries. Steam is coming out of places I did not know I had."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "One emergency apology. Modest, sensible and still sealed.",
+          "Keep it in your wallet. It is the most valuable thing you own, and it is invisible."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-09",
+    "topic": "terms",
+    "title": "Whoever Holds the Marker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 9: whoever holds the whiteboard marker holds the meeting. It must be handed back at the end, cap on, still wet.",
+          "Dry markers are a matter for the facilities committee. They meet in a room with no whiteboard, out of grief."
+        ],
+        "options": [
+          {
+            "id": "terms-b-09-o1",
+            "label": "I take the marker",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-09-o2",
+            "label": "I refuse the marker",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-09-o3",
+            "label": "I give the marker to you",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You hold the marker, so you hold the meeting. You have drawn one box with an arrow and everyone is nodding.",
+          "Nobody knows what the box means. That is power. Use it wisely."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The marker rolls across the table, unclaimed, and stops at the edge, unsure.",
+          "Now the meeting has no leader. Two people are reaching for it slowly, with the eyes of wolves."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Me? I have never held a meeting. My grip was designed for coffee cups and mild waving.",
+          "I have drawn a circle. What should I write in it?"
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "terms-b-09-o4",
+            "label": "Write 'Synergy'",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-09-o5",
+            "label": "Write 'Lunch'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I wrote 'Synergy' in a circle. The room applauded. A manager wept. Another manager asked what it meant.",
+          "I do not know what it means. Nobody knows. The not-knowing is building up inside me like steam in a kettle, and I am the kettle."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I wrote 'Lunch' in a circle. The meeting ended at once and everyone left in an orderly, joyful line.",
+          "Fastest meeting in history. The circle is being kept under glass."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-b-10",
+    "topic": "terms",
+    "title": "The Exit Survey",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 10: before leaving, you must fill in the exit survey. Question one: 'How was the meeting?' Question two: 'Be honest.'",
+          "Question three is a long silence while the organiser looks at you."
+        ],
+        "options": [
+          {
+            "id": "terms-b-10-o1",
+            "label": "It was great",
+            "next": "r1"
+          },
+          {
+            "id": "terms-b-10-o2",
+            "label": "Honestly? I fell asleep",
+            "next": "r2"
+          },
+          {
+            "id": "terms-b-10-o3",
+            "label": "I would like to survey the survey",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Great'. The organiser looked at you for two more seconds, then believed you.",
+          "You have been invited to the next one, as a reward. That is how it gets you."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Asleep. The survey has a box for that: 'Rested'. You ticked it with a gentle snore.",
+          "Your feedback scored higher than the presentation, which also put people to sleep, but less kindly."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Surveying the survey. The terms allow it under Clause 10z, last used in the year everything got audited.",
+          "What is your first question for the survey?"
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "terms-b-10-o4",
+            "label": "Did you enjoy being filled in?",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-b-10-o5",
+            "label": "Why are you like this?",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The survey says nobody has ever asked. It has been filled in thousands of times and never once about itself.",
+          "It rated the experience five stars and asked if you would be its reference."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The survey has been asked why it is like this. It does not know. It was born in a spreadsheet and raised by a committee.",
+          "It is having a moment. It is melting into the carpet, and it has asked me to come along for moral support."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  }
+]

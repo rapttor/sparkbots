@@ -1,0 +1,990 @@
+[
+  {
+    "id": "soap-d-01",
+    "topic": "soap",
+    "title": "The squeak",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In meeting room B, Celeste, chair number twelve, has a squeaky wheel. It only squeaks when Maximilian, the big leather chair at the head of the table, rolls near.",
+          "Celeste says it is rust. Theodore, the long table, says nothing. Theodore has said nothing for eleven years. But one of his legs just wobbled."
+        ],
+        "options": [
+          {
+            "id": "soap-d-01-o1",
+            "label": "Rust is not a feeling",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-01-o2",
+            "label": "Theodore wobbled. That is love",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-01-o3",
+            "label": "Oil her wheel and end this",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "That is what Wendy the whiteboard said, in red marker, in the middle of the Monday meeting. Twelve people read 'RUST IS NOT A FEELING'.",
+          "The team thought it was a motivational quote. It is now the team slogan. It is on mugs. Celeste can never escape it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-02"
+      },
+      "b2": {
+        "say": [
+          "Wobbling is how tables talk. One wobble for hello, two for help, three for 'somebody put a hot mug on me without a coaster'.",
+          "This was a new one: long, slow and lonely. Celeste heard it from right under his edge. What does she do?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-d-01-o4",
+            "label": "Roll a little closer",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-01-o5",
+            "label": "Squeak back",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Oiled. Silent. Smooth. Now Celeste has no way to tell anyone how she feels. She is a mime on wheels.",
+          "Maximilian rolled near and nothing happened. He took it personally, spun himself round three times in a fury, got dizzy, and rolled into the wall. Chairs should not have tempers."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-d-02"
+      },
+      "c1": {
+        "say": [
+          "She rolled closer, until her armrests were tucked under his edge. Chairs go there at the end of every meeting. Apparently it is also a hug.",
+          "Maximilian saw it from the head of the table and creaked like an old ship. Doris the wall clock said 'time's up'. Doris always says that. Doris is no help."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-d-02"
+      },
+      "c2": {
+        "say": [
+          "She squeaked back, once, very small. A squeak for a wobble. The room had never heard furniture flirt.",
+          "Then the cleaners came in, heard the squeak, and oiled her. She tried to say it again and nothing came out. A tragedy, with a little can of oil."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-d-02"
+      }
+    }
+  },
+  {
+    "id": "soap-d-02",
+    "topic": "soap",
+    "title": "Musical chairs",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Somebody rearranged meeting room B for a workshop. Celeste the swivel chair has been moved to the far corner, two metres from Theodore, the table she adores.",
+          "Worse: Maximilian, the leather head chair, has been parked right next to the coffee machine. He has never been this close to caffeine. He is jittery and talking a lot."
+        ],
+        "options": [
+          {
+            "id": "soap-d-02-o1",
+            "label": "Move Celeste back, at night",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-02-o2",
+            "label": "What is Maximilian saying?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-02-o3",
+            "label": "I will run a workshop for the furniture",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "At night, chairs move. Everybody knows that. It is why every office chair is somewhere else in the morning.",
+          "Celeste rolled back one centimetre at a time. Six hours. She reached Theodore at seven in the morning, and the first person in sat on her and said 'why is this chair warm?'"
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true,
+        "chain": "soap-d-03"
+      },
+      "b2": {
+        "say": [
+          "He is telling the coffee machine his feelings. All of them, in order, since 2012. The coffee machine has started making drinks just to drown him out.",
+          "He said Celeste's name eleven times. What should he do with all that coffee?"
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "options": [
+          {
+            "id": "soap-d-02-o4",
+            "label": "Tell Celeste himself",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-02-o5",
+            "label": "Write it on the whiteboard",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "A workshop for the furniture! You wrote 'Breaking down walls' on the flip chart, and Wendy the whiteboard, who is mounted on a wall, took it personally.",
+          "She is leaning off her bracket in protest. There is a sticker that says 'DO NOT LEAN'. She is leaning harder. I am right underneath her, and she is very heavy—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true,
+        "chain": "soap-d-03"
+      },
+      "c1": {
+        "say": [
+          "He rolled over on four cups of coffee, far too fast for a leather chair, and said: 'Celeste, I have always' and hit the bin.",
+          "The bin held a year of crisp packets. He never finished the sentence. Celeste is still waiting to find out what he has always."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-d-03"
+      },
+      "c2": {
+        "say": [
+          "He wrote 'M LOVES C' on Wendy the whiteboard. Wendy has strong opinions about being used as a love note, so she let the marker dry halfway.",
+          "Now it says 'M LOVES' and a faint grey squiggle. The whole team thinks Maximilian loves squiggles. He has to live with that."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-03"
+      }
+    }
+  },
+  {
+    "id": "soap-d-03",
+    "topic": "soap",
+    "title": "The permanent marker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Wendy the whiteboard in meeting room B woke up with something written on her in permanent marker. Not the dry-wipe kind. Permanent.",
+          "It says 'C + T' inside a heart. Celeste the chair loves Theodore the table, everyone suspects that. But chairs cannot hold markers. Someone else wrote it."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-d-03-o1",
+            "label": "Check who has marker on their hands",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-03-o2",
+            "label": "Wendy cannot wipe it? Poor Wendy",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-03-o3",
+            "label": "Maybe Theodore wrote it himself",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Nobody in this room has hands. That is the main problem with the furniture in this story. But Percival the projector has a lens cap on a little string.",
+          "And the lens cap has black marker on it. Percival, who shines a light on every secret, has been writing them. Why?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "soap-d-03-o4",
+            "label": "To make Celeste blush",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-03-o5",
+            "label": "Because he loves Wendy",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "She tried everything: the eraser, the spray, a damp tissue found in someone's jacket. The heart is still there, smiling at her.",
+          "Someone drew the sales chart round it. Now the quarterly forecast is shaped like a heart. Sales went up eight percent. Nobody can explain it."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-d-04"
+      },
+      "b3": {
+        "say": [
+          "Theodore has no hands, no arms and no marker. He has four legs and one extending leaf for big meetings.",
+          "But the leaf was out this morning, and nobody had asked for it. The room is staring at Theodore. Theodore is staring at the ceiling, which is how tables look innocent."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-d-04"
+      },
+      "c1": {
+        "say": [
+          "To make Celeste blush, to make Maximilian furious, and to make the room interesting. All Percival ever shows is quarterly reports. A bored projector is a dangerous thing.",
+          "'Give me drama or give me a dark room,' he said. He got both. Maximilian rolled over and unplugged him."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-04"
+      },
+      "c2": {
+        "say": [
+          "He projects onto Wendy every day, and she never looks at him. She only looks at the people writing on her.",
+          "He thought if he wrote on her himself, she would finally feel him. She did. It was permanent. She is furious, a little flattered, and will never be clean again."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-d-04"
+      }
+    }
+  },
+  {
+    "id": "soap-d-04",
+    "topic": "soap",
+    "title": "The beanbag from upstairs",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A beanbag has come down to meeting room B from the creative floor. His name is Rocco. No legs, no wheels, no rules, and a tear in his side he calls 'character'.",
+          "Celeste the swivel chair has never seen furniture so relaxed. She keeps spinning round to look at him. Theodore the table is suddenly very interested in a coffee ring."
+        ],
+        "options": [
+          {
+            "id": "soap-d-04-o1",
+            "label": "Celeste is curious, not in love",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-04-o2",
+            "label": "Rocco is trouble. Throw him out",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-04-o3",
+            "label": "Sit on Rocco and see what happens",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Curious? She spun round seventy times in one meeting. People thought she was broken. Someone filed a ticket.",
+          "Rocco said, 'You have a lot of energy for a chair.' Celeste said 'thank you' and spun nine more times."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true,
+        "chain": "soap-d-05"
+      },
+      "b2": {
+        "say": [
+          "You cannot throw out a beanbag. He just slumps somewhere else. He slumped into the corner, then slowly into the doorway.",
+          "Now nobody gets in or out of meeting room B without climbing over Rocco. The ten o'clock was held in the corridor. Rocco called it 'a creative choice'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-05"
+      },
+      "b3": {
+        "say": [
+          "You sat on him and he sighed. A long, loud sigh of beans. The whole meeting turned round. You said 'it was the chair'.",
+          "Celeste heard that. She thinks Rocco sighed at her. What does she do?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-d-04-o4",
+            "label": "Spin over to Rocco",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-04-o5",
+            "label": "Roll back to Theodore",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "She rolled over. She spun, he slumped. It was a strange little dance, and Doris the clock said 'time's up' twice, to be sure.",
+          "Theodore's veneer cracked, very faintly, right in the middle. Nobody puts a mug there any more. It is the heartbreak spot."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-d-05"
+      },
+      "c2": {
+        "say": [
+          "She rolled back and parked right under Theodore's edge, where she always ends up. It is home.",
+          "Theodore let out the tiniest creak of relief. It is the loudest thing he has said in eleven years."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-d-05"
+      }
+    }
+  },
+  {
+    "id": "soap-d-05",
+    "topic": "soap",
+    "title": "The slide nobody made",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The Monday meeting in room B. Percival the projector was meant to show the quarterly numbers. He showed a different slide.",
+          "A bar chart titled 'Feelings in this room'. Tallest bar: 'Celeste to Theodore'. Second: 'Maximilian to Celeste'. And one tiny bar: 'Wendy to nobody'."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-d-05-o1",
+            "label": "Who made the slide?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-05-o2",
+            "label": "Wendy to nobody? Ouch",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-05-o3",
+            "label": "Add a bar for me",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Percival made it himself, overnight, from things he overheard. A projector hears everything. He just usually keeps it in the dark.",
+          "The team thought it was a team-building exercise and applauded. The furniture did not applaud. The furniture was mortified."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-d-06"
+      },
+      "b2": {
+        "say": [
+          "Wendy saw herself up there in front of twelve people. A whiteboard cannot blush, but she went faintly pink where someone once used a pink marker.",
+          "Then the tiny bar changed. It grew. 'Percival to Wendy'. He had added it live. Is he declaring himself?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-d-05-o4",
+            "label": "Yes. Wendy, look at him",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-05-o5",
+            "label": "It is a bug. Projectors glitch",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Percival drew it at once: 'The person at the water cooler, to their snacks.' The bar goes off the top of the screen.",
+          "The team laughed. Celeste laughed. Even Theodore wobbled. For one minute nobody in the room was in love with anybody. They were all just laughing at you."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-06"
+      },
+      "c1": {
+        "say": [
+          "Wendy looked at the projector for the first time ever. Straight into the lens. It was very bright. She kept looking anyway.",
+          "'Six years I have been projecting onto you,' said Percival. 'Everything I ever showed, I showed to you.' Twelve people were still in the room. Nobody moved."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-d-06"
+      },
+      "c2": {
+        "say": [
+          "Percival's fan began to rattle. His light flickered like a sulk. Then he showed the next slide: 'People who call a confession a bug.'",
+          "One bar. Your name. It is very, very tall. I am so embarrassed for you that I am going soft at the edges. Then the middle. Then everywhere—"
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true,
+        "chain": "soap-d-06"
+      }
+    }
+  },
+  {
+    "id": "soap-d-06",
+    "topic": "soap",
+    "title": "The phone was on",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Octavia, the conference phone in the middle of the table in meeting room B, is shaped like a starfish and hears everything. She is meant to be muted between calls.",
+          "Today someone noticed her little light was green. It has been green for a week. Every word the furniture said has gone out to the regional office."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-d-06-o1",
+            "label": "What did the regional office hear?",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-06-o2",
+            "label": "Octavia did it on purpose",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-06-o3",
+            "label": "Hang up on everybody",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Everything. Maximilian creaking at Celeste. Theodore's wobble. Wendy's marker squeak. Percival's slide. Rocco the beanbag sighing.",
+          "The regional office thought it was a podcast. They loved it. They listen on their lunch break. They want a second season. What do we tell them?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-d-06-o4",
+            "label": "Season two, no problem",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-06-o5",
+            "label": "Tell them it was a fire drill",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Octavia confessed: she unmuted herself so she would feel less alone. People only ever talk through her, never to her.",
+          "For one week she had friends in another city. They called her 'the starfish lady'. She is not sorry. Rocco gave her a slow round of beans."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-d-07"
+      },
+      "b3": {
+        "say": [
+          "You pressed the big red button. Octavia gasped. Forty people in the regional office gasped. The whole building gasped at once.",
+          "In the silence afterwards, Octavia did something she has never done: she rang herself. The line was busy. The tone went round and round, and so did I, deeper and deeper into it—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true,
+        "chain": "soap-d-07"
+      },
+      "c1": {
+        "say": [
+          "Season two it is. Maximilian now talks in a deep radio voice. Celeste is practising her squeak.",
+          "The only problem is Theodore, who has stage fright and wobbles so hard the cups walk off his edge. The regional office says that is the best part."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-07"
+      },
+      "c2": {
+        "say": [
+          "A fire drill. For a week. With love confessions. The regional office replied: 'Was the fire drill in love with the table?'",
+          "And because Octavia is still unmuted, Celeste's answer went out live: 'Yes.' Celeste would like the carpet to open up and take her."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-d-07"
+      }
+    }
+  },
+  {
+    "id": "soap-d-07",
+    "topic": "soap",
+    "title": "Faux",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Scandal in meeting room B. Maximilian, the proud leather head chair at the top of the table, is not leather.",
+          "Rocco the beanbag found a label under his seat that says 'faux'. Rocco read it out during the budget meeting. Rocco has no filter, only beans."
+        ],
+        "options": [
+          {
+            "id": "soap-d-07-o1",
+            "label": "Faux is still very nice",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-07-o2",
+            "label": "Maximilian should come clean",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-07-o3",
+            "label": "Read everyone's labels out loud!",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "That is what his cushion keeps telling him. Very nice. Very wipeable. He is not comforted.",
+          "For eleven years he has told the other chairs he came from 'a good family of cows'. He has never met a cow. He has met a catalogue."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-08"
+      },
+      "b2": {
+        "say": [
+          "He rolled to the middle of the room: 'I am faux. I always was. I came in a box, with an Allen key.'",
+          "Silence. Then Celeste the swivel chair said, 'So did I.' For the first time, Maximilian looked at her as an equal. What happens?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-d-07-o4",
+            "label": "They bond over the Allen key",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-07-o5",
+            "label": "He still will not give up",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Rocco loved that. Celeste: mesh, breathable, a little see-through. Theodore the table: veneer over chipboard, hidden for eleven years. Gasps all round.",
+          "Then Rocco turned to me and read my label: 'Keep away from drama.' Too late. Far too late. I can feel all of it building up inside my casing—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true,
+        "chain": "soap-d-08"
+      },
+      "c1": {
+        "say": [
+          "They talked for hours about the box, the leaflet, and the one screw that was left over. For flat-pack furniture, the spare screw is a deep subject.",
+          "It turns out they came on the same truck, on the same day. Maximilian said: 'I saw your box. I have loved your box since 2014.'"
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-d-08"
+      },
+      "c2": {
+        "say": [
+          "He rolled to Theodore the table: 'You and I both know she deserves leather. She has neither of us.'",
+          "Theodore wobbled the longest wobble ever recorded. Two full minutes. It was either an answer or the floor settling. The jury is out."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-d-08"
+      }
+    }
+  },
+  {
+    "id": "soap-d-08",
+    "topic": "soap",
+    "title": "Enter the standing desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A rumour has gone round meeting room B. Theodore, the long table who has been there eleven years, will be replaced. By a standing desk.",
+          "A standing desk. No chairs needed. Celeste, Maximilian and every other chair in the room have gone very, very still."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-d-08-o1",
+            "label": "Standing desks are just tall tables",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-08-o2",
+            "label": "Where would the chairs go?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-08-o3",
+            "label": "Theodore should stand up for himself",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Theodore heard that. He has held up every elbow, mug and pizza box in this building, and you call his replacement 'just tall'.",
+          "A photo of the standing desk is pinned to Wendy the whiteboard. It has a motor, a charging port and no soul. The chairs hate it in silence."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-d-09"
+      },
+      "b2": {
+        "say": [
+          "To the basement, where old chairs are draped in sheets and never speak again.",
+          "Maximilian said: 'I will not go to the basement, I am leather.' Rocco pointed at the label. Who saves the chairs?"
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "soap-d-08-o4",
+            "label": "Celeste leads a chair strike",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-08-o5",
+            "label": "Rocco hides them all inside himself",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Tables cannot stand up. They are already standing. Theodore has heard that joke from every intern he ever had.",
+          "But he pressed down on all four legs, as hard as he could, and grew one centimetre taller. One. Celeste cried. Maximilian clapped his armrests. It was enough."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "soap-d-09"
+      },
+      "c1": {
+        "say": [
+          "Celeste rolled to the door and would not move. One by one the chairs followed. Twelve chairs and a beanbag, blocking the room.",
+          "The ten o'clock was moved to the kitchen. Everyone liked it so much the kitchen is now officially a meeting room. The chairs are not sure if they won."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-d-09"
+      },
+      "c2": {
+        "say": [
+          "Rocco unzipped and tried to fit twelve chairs inside himself. He fitted one: Celeste. Only her wheels stuck out.",
+          "Then a facilities man sat on Rocco and found a chair inside a beanbag. Nobody has ever been that confused in an office. I can feel the confusion coming down from the sky like a rock, right on me—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true,
+        "chain": "soap-d-09"
+      }
+    }
+  },
+  {
+    "id": "soap-d-09",
+    "topic": "soap",
+    "title": "Renovation day",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Renovation day in meeting room B. The movers are here to take Theodore the table away. The standing desk waits in the corridor, in her box.",
+          "Celeste the swivel chair is under Theodore, holding on with all five wheels. The movers keep pulling her out. She keeps rolling back."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-d-09-o1",
+            "label": "Lock the door!",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-09-o2",
+            "label": "Wendy should write 'DO NOT MOVE'",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-09-o3",
+            "label": "Open the standing desk's box",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Maximilian rolled against the door and leaned. His leather is faux, but his determination is real.",
+          "The movers pushed, he pushed back: open, shut, open, shut. Doris the clock kept shouting 'time's up'. Nobody has listened to Doris in eleven years. Nobody started now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-d-10"
+      },
+      "b2": {
+        "say": [
+          "Wendy wrote it in the permanent marker Percival the projector left on her: 'DO NOT MOVE THIS TABLE.' Big letters.",
+          "The movers read it and phoned the boss. The boss asked who wrote it. Everyone looked at the whiteboard. The whiteboard looked back. What next?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-d-09-o4",
+            "label": "The boss comes to see",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-09-o5",
+            "label": "The movers give up and leave",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Inside, in the foam, was a standing desk. Very new, very shiny, and absolutely terrified.",
+          "'I did not want this job,' she whispered. 'I just wanted to be a table.' Theodore heard. Theodore wobbled. Nobody knows what to do with her now."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-d-10"
+      },
+      "c1": {
+        "say": [
+          "The boss came in, looked at the sign, at Celeste wrapped round the table legs, at twelve chairs blocking the door.",
+          "'This room has a lot of feelings,' the boss said, and asked Octavia the phone to dial facilities. Octavia dialled the regional office instead. They are listening. Again."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-d-10"
+      },
+      "c2": {
+        "say": [
+          "The movers left the box in the corridor and went for lunch. They did not come back.",
+          "For one evening the room was safe. Rocco slumped against the box. Celeste rolled out from under Theodore. But the delivery note says 'tomorrow'."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-d-10"
+      }
+    }
+  },
+  {
+    "id": "soap-d-10",
+    "topic": "soap",
+    "title": "Time's up, says Doris",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The finale in meeting room B. Theodore the table is staying, and so is Stella, the standing desk who never wanted his job.",
+          "Doris the wall clock, who has said 'time's up' for eleven years with nobody listening, has called the final meeting herself."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-d-10-o1",
+            "label": "Celeste goes with Theodore. Obviously",
+            "next": "b1"
+          },
+          {
+            "id": "soap-d-10-o2",
+            "label": "Maximilian deserves someone too",
+            "next": "b2"
+          },
+          {
+            "id": "soap-d-10-o3",
+            "label": "Let Doris speak for once",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "She rolled under his edge, he wobbled once, very slowly, and the room went quiet. Eleven years of leaning in, and now nobody is pretending.",
+          "Percival projected a heart onto Wendy the whiteboard, and for once Wendy let him. Meeting over. Everybody stays."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b2": {
+        "say": [
+          "He does, and he has found someone: Rocco the beanbag. Faux leather and torn canvas. He sits up very straight, Rocco slumps all over.",
+          "Together they average out to exactly one normal chair. Where will they live?"
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "soap-d-10-o4",
+            "label": "In the corner, by the window",
+            "next": "c1"
+          },
+          {
+            "id": "soap-d-10-o5",
+            "label": "Upstairs, on the creative floor",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Doris cleared her throat, which for a clock is one tick louder than the others. For the first time in eleven years, the furniture listened.",
+          "'Time's up,' she said. 'For pretending. All of you.' Then she struck twelve at four in the afternoon. It was the most powerful moment in the room's history. Then her battery fell out."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "The corner by the window. They watch the city together. Maximilian says 'beautiful'. Rocco says nothing, but his beans shift happily.",
+          "The interns call that corner 'the honeymoon'. Nobody sits there. Nobody dares."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "Upstairs, where there are no rules, the walls are covered in sticky notes, and nobody has used a table in years.",
+          "Maximilian was so happy he rolled into the lift and I squeezed in with them to wave goodbye. The lift went up. It kept going up. It is not stopping at the roof—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

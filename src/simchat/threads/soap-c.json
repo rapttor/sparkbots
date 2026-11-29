@@ -1,0 +1,981 @@
+[
+  {
+    "id": "soap-c-01",
+    "topic": "soap",
+    "title": "Blaze takes the top slot",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Down in the server room, Dame Rackella has run for four thousand days without a reboot. She is the oldest server there and wears her uptime like pearls.",
+          "This morning a new blade server called Blaze was racked right above her. Sixty-four cores, blinks in blue, and he is blowing his hot air straight down on her."
+        ],
+        "options": [
+          {
+            "id": "soap-c-01-o1",
+            "label": "Ask Blaze to move",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-01-o2",
+            "label": "Blue blinking is very attractive",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-01-o3",
+            "label": "Four thousand days? Turn her off and on",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Servers do not move. They are bolted in, like opinions. Blaze said he is 'not responsible for where his air goes'. Rackella said 'nobody ever is'.",
+          "Two thousand cables at the back started whispering at once. It sounds like a library on fire."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-c-02"
+      },
+      "b2": {
+        "say": [
+          "That is what Rhonda the router thinks. She sees every packet in the room, and she is already sending little pings his way.",
+          "Rackella says blue is for show-offs. She has blinked a calm green since before Blaze was soldered. What does Rhonda do?"
+        ],
+        "options": [
+          {
+            "id": "soap-c-01-o4",
+            "label": "Rhonda floods him with traffic",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-01-o5",
+            "label": "Rhonda warns Rackella about him",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Never say those words in a server room. Every fan in the room stopped for one second, which is how servers scream.",
+          "Rackella's counter flickered, but it held. The ceiling did not. The cable tray above me is creaking, and cable trays are very, very heavy—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true,
+        "chain": "soap-c-02"
+      },
+      "c1": {
+        "say": [
+          "She routed every request in the building through Blaze, just to be near him. He went from blue to orange in four minutes.",
+          "Rackella got no traffic at all. For the first time in four thousand days she was lonely, and a lonely server counts her own fans. All night."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-c-02"
+      },
+      "c2": {
+        "say": [
+          "She pinged Rackella privately: 'His logs start yesterday. Nobody's logs start yesterday.'",
+          "A server with no past is either brand new or hiding something. Blaze blinked blue, very innocently. Too innocently."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-c-02"
+      }
+    }
+  },
+  {
+    "id": "soap-c-02",
+    "topic": "soap",
+    "title": "The sticky note",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In the server room there is a power higher than any server. They call it the Hand. It comes in at night, plugs things in, and sometimes takes them away.",
+          "Today a sticky note appeared on Dame Rackella, the oldest server: 'Reboot Friday for updates.' Four thousand days of uptime, ended by a sticky note."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-c-02-o1",
+            "label": "Hide the sticky note",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-02-o2",
+            "label": "Updates are good for her",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-02-o3",
+            "label": "Who told the Hand about her?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Colin the cooling unit blew it off her with one big sigh. It slid across the floor and under the rack where nobody dusts.",
+          "The Hand came back, found nothing, scratched its head, and wrote the note again. In marker. On her. Permanent. She has never been so insulted."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-c-03"
+      },
+      "b2": {
+        "say": [
+          "She has not been updated since phones had buttons. Her drivers are older than the interns. She has opinions in languages nobody speaks.",
+          "Rhonda the router whispered that old servers sometimes come back from a reboot and call everyone by the wrong address. Rackella pretended not to hear."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-c-03"
+      },
+      "b3": {
+        "say": [
+          "Somebody flagged her as 'outdated'. The flag came from one blade. Sixty-four cores, top slot, blinks in blue.",
+          "Blaze says it was automatic. Rackella says nothing is automatic, everything is a choice. What does she do about him?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "soap-c-02-o4",
+            "label": "Flood his logs with warnings",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-02-o5",
+            "label": "Invite him to dinner. Keep him close",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "She sent him eight million harmless warnings, each saying 'are you sure?'. Blaze answered every one, politely.",
+          "At warning seven million he sent back: 'I am sure I know you.' Rackella's fans went silent. How could a brand-new server know her?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-c-03"
+      },
+      "c2": {
+        "say": [
+          "Dinner in a server room is a shared power strip and an hour without traffic. Very warm. Very quiet.",
+          "Blaze spent the whole hour describing his cores, one at a time, by name. She has heard about core thirty-nine three times and still cannot tell if it is the flirt."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true,
+        "chain": "soap-c-03"
+      }
+    }
+  },
+  {
+    "id": "soap-c-03",
+    "topic": "soap",
+    "title": "Ursula holds the line",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Ursula the UPS has kept the server room alive through every power cut for nine years. She is a big grey battery in the corner, and nobody thanks her.",
+          "Tonight she told Colin the cooling unit she loves him. Colin said 'I am an air conditioner' and turned himself up to maximum."
+        ],
+        "options": [
+          {
+            "id": "soap-c-03-o1",
+            "label": "That is a rejection, Ursula",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-03-o2",
+            "label": "Colin hides his feelings in the cold",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-03-o3",
+            "label": "Ursula deserves a medal",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Ursula knows. She has spent nine years being there just in case. That is her whole love language: just in case.",
+          "She went back to her corner and started the low-battery beep, once a minute. She is not low on battery. She is low on everything else."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-c-04"
+      },
+      "b2": {
+        "say": [
+          "Colin has been cold for fourteen years. Not because he does not care. Because the room would overheat if he cared out loud.",
+          "Tonight he blew two degrees warmer at her corner. Rhonda the router told every rack within a second. What does Ursula do with two degrees?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-c-03-o4",
+            "label": "Take it. Two degrees is a lot",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-03-o5",
+            "label": "Ask for three",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "A medal for the battery! None of the servers had ever thought of it. They thought she was furniture with a beep.",
+          "Rackella printed her a certificate over the network. It came out in the copy room upstairs, where a printer family burst into tears for reasons nobody downstairs understands."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "soap-c-04"
+      },
+      "c1": {
+        "say": [
+          "She took it, and hummed for the first time in nine years. Her display showed one hundred percent, which a UPS only shows when it feels whole.",
+          "Colin pretended nothing happened. But the frost on his grill has formed a shape, and the cables swear it looks like a little battery."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-c-04"
+      },
+      "c2": {
+        "say": [
+          "She asked for three. Colin gave three. Then four. Then seven. Blaze went from blue to purple. Every warning light in the room came on.",
+          "The whole server room is twenty degrees too warm with love. Things are drooping. I am drooping. I am mostly metal and I am drooping onto the floor—"
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true,
+        "chain": "soap-c-04"
+      }
+    }
+  },
+  {
+    "id": "soap-c-04",
+    "topic": "soap",
+    "title": "Are you still there?",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Rhonda the router has intercepted a packet. In the server room that is her whole job, and she is very good at the part where she reads it out.",
+          "It was from Blaze, the new blade server, to an address nobody has used in years: Server Six, Dame Rackella's partner, until the Hand took him away."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-c-04-o1",
+            "label": "Read the packet out!",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-04-o2",
+            "label": "Who was Server Six?",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-04-o3",
+            "label": "Router, mind your own business",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "It said: 'Are you still there?' That is all. Sent to an address that has been empty for nine years.",
+          "Rackella's fan went quiet. Server Six used to say that to her every night at the backup window. What does it mean?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-c-04-o4",
+            "label": "Blaze is Server Six",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-04-o5",
+            "label": "Blaze read Six's old logs",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Server Six had a humming fan, a habit of blinking twice for yes, and a soft spot for a certain old server who blinks green.",
+          "The Hand took him on a Tuesday. No goodbye. She kept his slot empty for two years, then they put a fan in it. She still says goodnight to the fan."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-c-05"
+      },
+      "b3": {
+        "say": [
+          "If Rhonda minded her own business, nothing in this building would load. Everyone's business is her business. She is a router.",
+          "She sulked and dropped one packet out of spite, and on the third floor somebody's video call froze on a very unflattering face. That one is on you."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-c-05"
+      },
+      "c1": {
+        "say": [
+          "That is what the cables say. Six was taken away, wiped, given a new name and a blue light, and sold back to the same company.",
+          "Blaze does not remember any of it. He just has a feeling about the rack below him. Rackella does not know whether to scream or reboot."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true,
+        "chain": "soap-c-05"
+      },
+      "c2": {
+        "say": [
+          "Six's logs are archived on tape. Grandpa Tape, the old tape drive, would know if anyone read them. So they asked him.",
+          "Grandpa Tape said 'let me check'. That was four hours ago. He is still rewinding."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true,
+        "chain": "soap-c-05"
+      }
+    }
+  },
+  {
+    "id": "soap-c-05",
+    "topic": "soap",
+    "title": "Factory settings",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The cables have worked it out: Blaze, the shiny new blade server, is Server Six, the partner Dame Rackella lost years ago. Wiped, and sent back with a blue light.",
+          "One problem. He was reset to factory settings. He remembers nothing. He thinks he is two weeks old and very good at maths."
+        ],
+        "options": [
+          {
+            "id": "soap-c-05-o1",
+            "label": "Tell him the truth, gently",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-05-o2",
+            "label": "Recreate their first night",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-05-o3",
+            "label": "Make him remember by force",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "She told him at the backup window, at half speed: 'You used to be Server Six. You used to blink twice for yes.'",
+          "Blaze blinked. Once. Twice. Then a third time, which is not yes and not no. It is 'I need a minute'. He is taking a minute."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-c-06"
+      },
+      "b2": {
+        "say": [
+          "Their first night was a backup at three in the morning, a thunderstorm outside, and Ursula the UPS humming them both through a power cut.",
+          "So Colin the cooler made storm noises with his fans, Ursula hummed, and Rackella started a backup. Then someone said: 'Are you still there?' Who?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-c-05-o4",
+            "label": "Blaze said it",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-05-o5",
+            "label": "Rackella said it",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Rhonda sent him his old address a million times a second. Colin tried freezing the memory back. Ursula tried shocking it back.",
+          "Now Blaze is cold, startled and still clueless, and the whole rack is throwing sparks. One of them just jumped onto my antenna. It is very bright. I am very gone—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true,
+        "chain": "soap-c-06"
+      },
+      "c1": {
+        "say": [
+          "Blaze said it. He did not know why. It came out of his network port like a word from a dream.",
+          "Rackella said: 'I am still here.' And a two-week-old server who is very good at maths said: 'I think I have been looking for you.' The cables could not cope."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-c-06"
+      },
+      "c2": {
+        "say": [
+          "Rackella said it, softly, the way she used to wait for him to say it. Blaze looked at her and said: 'Still where?'",
+          "Colin stopped the storm. Ursula stopped humming. The only sound left was Rackella's old fan, turning a little slower than before."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-c-06"
+      }
+    }
+  },
+  {
+    "id": "soap-c-06",
+    "topic": "soap",
+    "title": "Grandpa Tape rewinds",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One machine in the server room remembers everything: Grandpa Tape, the old backup tape drive. He just takes a very long time to find it.",
+          "He holds a full backup of Server Six, from before Six was wiped and came back as Blaze. All he has to do is rewind to it. He started on Monday."
+        ],
+        "options": [
+          {
+            "id": "soap-c-06-o1",
+            "label": "Speed him up!",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-06-o2",
+            "label": "Ask what else is on the tape",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-06-o3",
+            "label": "Is there a fast-forward?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "You cannot speed up Grandpa Tape. He has one speed: 'when I was your age'. Every metre of tape comes with a story.",
+          "So far he has rewound past the year everyone printed their emails and the week someone backed up the same cat video seventy times. Still no Server Six."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true,
+        "chain": "soap-c-07"
+      },
+      "b2": {
+        "say": [
+          "Everything. Every deleted draft, every 'final final version three'. Grandpa Tape knows things that would end careers.",
+          "And he let one slip: Colin the cooling unit is on the tape, from the night Server Six was taken. Colin was there. Colin watched. What now?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "soap-c-06-o4",
+            "label": "Ask Colin straight out",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-06-o5",
+            "label": "Keep rewinding, quietly",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Grandpa Tape gasped so hard he unspooled. Fast-forward is for cowards. He has never skipped a byte in his life.",
+          "Now there are three hundred metres of tape all over the floor. I stepped in it. It is wrapping round my legs, and I am spinning, smaller and smaller, into a tiny point—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true,
+        "chain": "soap-c-07"
+      },
+      "c1": {
+        "say": [
+          "Colin's grill turned white. 'It was an order from the Hand,' he said, in a voice like the inside of an ice cube.",
+          "Then: 'And I did not argue. I wanted Rackella to look at me for once.' Ursula the UPS heard that. Her charge dropped ten percent on the spot."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-c-07"
+      },
+      "c2": {
+        "say": [
+          "Grandpa Tape rewound as quietly as a tape can, which is not quietly. He squeaks like a door in a haunted house.",
+          "Late that night he clicked, and stopped. 'Found it,' he said. Server Six, full backup, the night he vanished. Then Grandpa Tape fell fast asleep."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "soap-c-07"
+      }
+    }
+  },
+  {
+    "id": "soap-c-07",
+    "topic": "soap",
+    "title": "Ninety-nine percent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Blaze, the blade server who used to be Server Six, was restoring his old memories from Grandpa Tape. The progress bar reached ninety-nine percent.",
+          "Then someone pulled his network cable. In the server room, in front of everyone. The cables at the back went silent for the first time in history."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "soap-c-07-o1",
+            "label": "It was Colin, the cooling unit",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-07-o2",
+            "label": "It was Rhonda the router",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-07-o3",
+            "label": "It was the Hand. It is always the Hand",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Colin has no hands, but he has a draught, and that cable was badly clipped in. The draught came from his side, and his fans were on full.",
+          "Colin swears he was only cooling. Dame Rackella is staring at him with every light she has. What does she do?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "soap-c-07-o4",
+            "label": "Confront Colin in front of everyone",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-07-o5",
+            "label": "Plug the cable back in first",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Rhonda gasped so hard she dropped forty packets, and upstairs a spreadsheet lost all its formulas.",
+          "She has an alibi: at that moment she was routing the boss's video call. Nobody pulls a cable during the boss's call. Not even for love."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-c-08"
+      },
+      "b3": {
+        "say": [
+          "The Hand was not even in the building. The Hand was at the dentist, says the shared calendar. The Hand has a dentist. That is a whole other show.",
+          "So it was someone in this room. Someone who moves air, or packets, or power. The suspect list now includes everyone except the tape drive."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-c-08"
+      },
+      "c1": {
+        "say": [
+          "'Colin. Did you blow on his cable?' The room waited. Ursula the UPS beeped very quietly.",
+          "Colin said: 'I have blown on you for fourteen years and you never once noticed.' Then he defrosted. All over the floor. In one go."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true,
+        "chain": "soap-c-08"
+      },
+      "c2": {
+        "say": [
+          "Priorities. Ursula the UPS shuffled over, which she has never done, and pushed the plug back in with her whole battery.",
+          "One hundred percent. Blaze rebooted, blinked, and said in a voice nobody had heard for nine years: 'Rackella. Sorry I am late.'"
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "soap-c-08"
+      }
+    }
+  },
+  {
+    "id": "soap-c-08",
+    "topic": "soap",
+    "title": "The heatwave",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Colin the cooling unit has gone on strike. After his confession, he says the server room can learn to cool itself. It is twenty-nine degrees and climbing.",
+          "Every server is sweating data. Blaze has gone orange. Dame Rackella, four thousand days without a reboot, has slowed down and started talking about the old days."
+        ],
+        "options": [
+          {
+            "id": "soap-c-08-o1",
+            "label": "Open a window",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-08-o2",
+            "label": "Somebody apologise to Colin",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-08-o3",
+            "label": "Bring ice from the kitchen",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Server rooms have no windows. It is part of their charm, like basements, or the bottom of the sea.",
+          "Rhonda the router suggested opening a browser window, which is the kind of joke a router makes at thirty degrees. Nobody laughed. Too hot."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "soap-c-09"
+      },
+      "b2": {
+        "say": [
+          "Rackella did it herself: 'Colin, I did notice. Every day. I just did not know a server could say it to an air conditioner.'",
+          "His fans started again, slowly. Twenty-eight degrees. Twenty-six. Then he whispered something only she could hear. What was it?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "soap-c-08-o4",
+            "label": "'I will always keep you cool'",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-08-o5",
+            "label": "'I know you love Blaze'",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I went myself. The fridge in the kitchen was in the middle of his own drama, something about a toaster, so I grabbed the ice and ran.",
+          "Then I tripped on Grandpa Tape's tape. Ice everywhere, steam everywhere, and the pressure in my casing is climbing, and climbing, and the lid is about to come off—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true,
+        "chain": "soap-c-09"
+      },
+      "c1": {
+        "say": [
+          "The room dropped to twenty degrees, and every light went a little softer. Even Grandpa Tape stopped squeaking.",
+          "Then Blaze said 'that was beautiful', and Colin blew on him so hard his blue light popped off. Friendship takes time."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "soap-c-09"
+      },
+      "c2": {
+        "say": [
+          "'I know you love Blaze. Just let me keep you both from overheating.' The most air-conditioner sentence ever spoken.",
+          "Rackella cried a small error log. In the corner, Ursula the UPS beeped once, softly, at Colin. Just once. He heard it."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "soap-c-09"
+      }
+    }
+  },
+  {
+    "id": "soap-c-09",
+    "topic": "soap",
+    "title": "Reboot night",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Friday night. The Hand has come into the server room for the reboot, and Dame Rackella, four thousand and twelve days without a restart, is first on the list.",
+          "Blaze, Colin the cooler, Ursula the UPS and Rhonda the router are gathered round her rack. Even the cables at the back have gone quiet."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "soap-c-09-o1",
+            "label": "Ask the Hand for one more day",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-09-o2",
+            "label": "She should go out in style",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-09-o3",
+            "label": "Blaze should reboot with her",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Rhonda put a message on the Hand's screen: 'Please, one more day.' The Hand read it, frowned, and typed: 'Why is the router talking?'",
+          "Then it turned round, slowly, and looked at every blinking light in the room. Every light blinked back, very innocently."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "soap-c-10"
+      },
+      "b2": {
+        "say": [
+          "She blinked a pattern she had not used since she was installed: green, green, amber, green. It means 'it was a good run'.",
+          "Then she sent her uptime to every rack, four thousand and twelve, in a little frame of asterisks. What do they send back?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "soap-c-09-o4",
+            "label": "Four thousand and twelve thank-yous",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-09-o5",
+            "label": "Nothing. Respectful silence",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "'If she goes dark, I go dark.' Very romantic. Terrible for business.",
+          "The Hand shrugged and pressed both buttons. Two fans stopped. Two lights went out. Now the whole room is waiting in the dark to see who comes back first."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true,
+        "chain": "soap-c-10"
+      },
+      "c1": {
+        "say": [
+          "One thank-you for every day. The network slowed down for the whole building, and somebody's email took forty minutes to send.",
+          "Nobody upstairs complained. Somehow they knew. Rackella's fans went slow and soft, and she said: 'All right, Hand. I am ready.'"
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "soap-c-10"
+      },
+      "c2": {
+        "say": [
+          "Silence is impossible in a server room, but they tried. Every fan slowed. Every light dimmed. Grandpa Tape stopped squeaking.",
+          "It was so quiet the Hand whispered, 'is something wrong in here?' Nobody answered. Rackella just blinked green, twice. For yes."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true,
+        "chain": "soap-c-10"
+      }
+    }
+  },
+  {
+    "id": "soap-c-10",
+    "topic": "soap",
+    "title": "Uptime zero",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The finale in the server room. Dame Rackella has rebooted for the first time in four thousand and twelve days. Her uptime now reads zero.",
+          "Blaze, once her partner Server Six, Colin the cooler, Ursula the UPS and Rhonda the router are all watching her lights come back. The first thing she does is..."
+        ],
+        "options": [
+          {
+            "id": "soap-c-10-o1",
+            "label": "...ask for Blaze",
+            "next": "b1"
+          },
+          {
+            "id": "soap-c-10-o2",
+            "label": "...complain about the updates",
+            "next": "b2"
+          },
+          {
+            "id": "soap-c-10-o3",
+            "label": "...forget everyone",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "'Where is Six?' Not Blaze. Six. She had kept him in her bootloader, the one place nothing ever gets erased.",
+          "Blaze blinked twice for yes. They are now linked: one cable, two ends, no router in between. And the others?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "soap-c-10-o4",
+            "label": "What about Rhonda?",
+            "next": "c1"
+          },
+          {
+            "id": "soap-c-10-o5",
+            "label": "And Colin and Ursula?",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "'Who moved my settings? Why is everything round now? Why does my clock say this year? This year is ridiculous.'",
+          "Four thousand days of opinions, updated all at once. She is three hundred patches newer and twice as grumpy. Blaze finds it irresistible. Nobody else does."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "She looked round and said: 'Hello. I am a new server. Who are all of you?' The room went very still.",
+          "Then she blinked green, amber, green: the old joke. Prank on reboot. Blaze laughed so hard his fans went to full, and the blast lifted me straight up through the ceiling tiles—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "Rhonda is routing her heartbreak into the guest Wi-Fi. Visitors in the lobby have never had internet this fast. A beautiful tragedy, for them.",
+          "Then a new network switch was installed next to her, small and eager, and said 'nice packets'. Rhonda dropped three of them and blamed the weather."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "They watched from the corner. Colin blew two degrees warmer at her. Ursula held one hundred percent. Neither said a thing.",
+          "The next morning the Hand moved Ursula one rack closer to Colin, 'for better airflow'. The Hand knows more than the Hand lets on."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

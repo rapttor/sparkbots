@@ -16,13 +16,9 @@ import { placeSlots } from "./tables";
 import { GamesOverlay } from "./GamesOverlay";
 import { BilliardsView, HoopsView } from "./GameScenes";
 import { mulberry32, type GameResult } from "./types";
-import { carryAt, droneSeconds, pickRide, type P2 } from "./transport";
+import { carryAt, pickRide } from "./transport";
+import { carries, carry, stepCarries } from "../carry";
 import { playBeam } from "../teleport";
-
-/** Agents being carried to a table by a drone (id -> ride). Their position is written here every frame while the ride lasts. */
-const carries = new Map<string, { from: P2; to: P2; t: number; dur: number }>();
-/** Who is being carried right now (for tests and the console). */
-export const carriedIds = (): string[] => [...carries.keys()];
 
 const TOP = 0.76;           // table top height
 /** Agent names can be a whole prompt; keep them short above tables, in the chips and in the rankings. */
@@ -76,7 +72,7 @@ export function GamesLayer({ layout }: { layout: Layout }) {
         if (!was && !isGuest(a)) { // first call for this table: a far-away agent is beamed up or flown in instead of walking for minutes
           const dist = Math.hypot(r.x - spot.x, r.z - spot.z), ride = pickRide(dist, Math.random());
           if (ride === "beam") { playBeam(r.x, r.z, "out"); r.x = r.tx = spot.x; r.z = r.tz = spot.z; playBeam(spot.x, spot.z, "in"); }
-          else if (ride === "drone") carries.set(a, { from: { x: r.x, z: r.z }, to: { x: spot.x, z: spot.z }, t: 0, dur: droneSeconds(dist) });
+          else if (ride === "drone") carry(a, r, spot, (q) => !!q.game);
         }
         r.game = { instance: inst, x: spot.x, z: spot.z, face: spot.face, arrived: !!was?.arrived && Math.hypot(r.x - spot.x, r.z - spot.z) < 0.25 };
       },
@@ -112,14 +108,7 @@ export function GamesLayer({ layout }: { layout: Layout }) {
 
   useFrame((_, dt) => {
     if (room) hub.tick(Math.min(dt, 0.1));
-    for (const [id, c] of carries) { // a drone carries the agent to the table
-      const r = roams.get(id);
-      if (!r || !r.game) { carries.delete(id); continue; }
-      c.t += Math.min(dt, 0.1);
-      const p = carryAt(c.from, c.to, c.t / c.dur);
-      r.x = r.tx = p.x; r.z = r.tz = p.z; r.moving = true;
-      if (c.t >= c.dur) { r.x = r.tx = c.to.x; r.z = r.tz = c.to.z; carries.delete(id); }
-    }
+    stepCarries(Math.min(dt, 0.1), roams); // drone rides: to a table, or to the desk
     // guest bots walk to their seat (real agents are moved by bots.ts)
     for (const [id, r] of roams) {
       if (!isGuest(id) || !r.game) continue;

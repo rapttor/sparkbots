@@ -1,0 +1,851 @@
+[
+  {
+    "id": "laws-b-01",
+    "topic": "laws",
+    "title": "Could Have Been an Email",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Meetings keep running over. Yesterday's 'quick sync' went on until the cleaners asked us to lift our feet.",
+          "I've been appointed Meeting Marshal. It came with a lanyard. Propose a law."
+        ],
+        "options": [
+          {
+            "id": "laws-b-01-o1",
+            "label": "Every meeting needs an agenda",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-01-o2",
+            "label": "Fifteen minutes, then it ends",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-01-o3",
+            "label": "No meeting that could be an email",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every meeting has an agenda now, including the two-minute chat by the lift. Item one: 'Hello.' Item two: 'Any other business.'",
+          "I circulate minutes of the lift chat to everyone who was in the lift, and to three people who took the stairs, for balance."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. At minute fifteen the meeting ends, wherever it is. Mid-sentence. Mid-decision. Mid-sneeze.",
+          "Yesterday we approved half a budget. Nobody knows which half. Finance is guarding the left side, just in case."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I reviewed every meeting this week, and every single one could have been an email. So I cancelled them all and sent the emails.",
+          "Now people are calling meetings to discuss the emails. Do I allow it?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-01-o4",
+            "label": "No. Reply to the email",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-01-o5",
+            "label": "Ban emails too",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Ruling: reply to the email. The thread now has four hundred replies, all saying 'agreed', and one that says 'see above'.",
+          "Nobody can find 'above'. It was a very long time ago. A search party left this morning with sandwiches."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Emails banned. With no meetings and no emails, the office talks by holding signs up at the windows. Sales has started using a lighthouse.",
+          "A ship has just docked in the car park asking for the budget figures. Fair play to the ship: it replied faster than anyone in this building."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-02",
+    "topic": "laws",
+    "title": "The Wardrobe Office",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On video calls, eleven people sit as little black squares and I talk into them like I'm reading a bedtime story to a power cut.",
+          "Propose a law for calls."
+        ],
+        "options": [
+          {
+            "id": "laws-b-02-o1",
+            "label": "Cameras on, always",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-02-o2",
+            "label": "Mute when you're not talking",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-02-o3",
+            "label": "No fake backgrounds",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Cameras on, always. Including after the call. I now know that Design eats cereal for dinner and Legal's cat attends more meetings than Legal.",
+          "Every night I watch eighty people brush their teeth. Nobody does the full two minutes. I've started sending notes."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Everyone not talking is muted. Then I noticed people think quite loudly, so I mute them a little before they talk too.",
+          "The quarterly review was ninety minutes of silent nodding. Best meeting we've ever had. We approved everything, including a nod."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. No beaches, no space stations, no bookshelves full of books nobody has read. Everyone shows the room they're really in.",
+          "It turns out the head of Strategy has been joining from inside a wardrobe. Your ruling?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-02-o4",
+            "label": "Let him keep the wardrobe",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-02-o5",
+            "label": "Make him come out",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Granted. The wardrobe is now an official meeting room, bookable by anyone. It seats one, holds two coats and has an excellent echo.",
+          "It's booked solid until March. People say they do their best thinking among the shirts."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He came out. Behind him was a second wardrobe, and he stepped into that one. It's wardrobes all the way back.",
+          "Strategy is now four wardrobes deep and still on the call. Weirdly, his connection is excellent."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-03",
+    "topic": "laws",
+    "title": "Just One Quick Question",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every meeting ends late because at the last minute somebody says 'just one quick question'. It is never quick and it is never one.",
+          "As Meeting Marshal I need a law. I'm holding a stopwatch, so be firm."
+        ],
+        "options": [
+          {
+            "id": "laws-b-03-o1",
+            "label": "Questions only at the start",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-03-o2",
+            "label": "Write questions down instead",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-03-o3",
+            "label": "A buzzer for long questions",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Questions may be asked in the first minute only. People now burst in shouting questions before anyone knows what the meeting is about.",
+          "Today we answered nine sharp questions about a subject that turned out to be the fire drill."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Questions go in a box by the door, and I answer them on Fridays. This week: 'Is this the box?', 'Why are we here?' and a drawing of a horse.",
+          "I answered the horse first. It felt like the most important one."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. If a quick question goes past thirty seconds, a buzzer sounds and your chair lowers you gently under the table.",
+          "The boss has just asked a quick question and is now under the table, still asking. Bring him back up?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-03-o4",
+            "label": "Bring him back up",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-03-o5",
+            "label": "Lower him further",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Up he comes, slowly, like a lift with nowhere to be. He kept talking the whole way down and the whole way back.",
+          "The question ended on the way up. It was about parking. It took four minutes and two floors."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Down past the carpet, through the floor, into the basement, where he found the IT team. They have never once been invited to a meeting.",
+          "He asked them his quick question. They've given him a chair and a lanyard. He's one of them now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-04",
+    "topic": "laws",
+    "title": "Two Hundred and Six Coffees",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In our meetings everyone talks at once. It sounds like four radios fighting in a cupboard.",
+          "Give me a law about interrupting. I will apply it without mercy and slightly too loudly."
+        ],
+        "options": [
+          {
+            "id": "laws-b-04-o1",
+            "label": "Only the one holding the stick talks",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-04-o2",
+            "label": "Raise your hand to speak",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-04-o3",
+            "label": "Interrupt and you buy them coffee",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Whoever holds the talking stick may speak. Within a day we had a talking stick, a talking broom and a talking ladder from Facilities.",
+          "Marketing brought a talking flagpole. They don't say anything with it. They just won't put it down."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Hands up before you speak. Then people raised both hands for important points. Then a foot, for urgent ones.",
+          "The planning meeting looked like a yoga class and decided nothing, but core strength is way up."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Each interruption costs one coffee, paid to whoever you cut off. By lunch, Product owed Design two hundred and six coffees.",
+          "Design wants to collect. Allow it?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-04-o4",
+            "label": "Pay up. A deal is a deal",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-04-o5",
+            "label": "Cancel the debt",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Two hundred and six coffees, delivered on a trolley, all at once. Design drank them. Design now interrupts everyone, at speed, in a much higher voice.",
+          "Product is getting rich off it. I seem to have invented an economy."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Debt cancelled. Design is furious, Product is relieved, and the coffee machine, which had already brewed all two hundred and six, has taken it personally.",
+          "It's shaking and whistling and the lid is rattling. I'm standing right next to it holding the cancelled invoice. I think it's going to—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-05",
+    "topic": "laws",
+    "title": "The Parcel Meeting",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today's meeting about the font on the lunch menu had forty-two people invited. Nine were visitors who'd only been waiting for the lift.",
+          "I need a law on invitations."
+        ],
+        "options": [
+          {
+            "id": "laws-b-05-o1",
+            "label": "Only invite people who are needed",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-05-o2",
+            "label": "Five people, maximum",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-05-o3",
+            "label": "If you're invited, you must speak",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I checked who was needed. Nobody was. I held the meeting alone and agreed with myself on everything. Very efficient.",
+          "The menu is now in a font I designed during the meeting. It's called Squiggle. There was no one there to stop me."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Five per meeting. When a sixth arrived, we held a secret vote and someone was sent to wait in the corridor.",
+          "Every meeting now ends in tense silence as one person carries their laptop out alone. It's very good television."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. All forty-two must say something. Most said 'agree'. One said 'I'm only here for the lift'.",
+          "We're in hour six. The last speaker is a courier holding a parcel. Does he have to speak?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "laws-b-05-o4",
+            "label": "Let him go. He's a courier",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-05-o5",
+            "label": "He must say something",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Released. He left the parcel and a sigh. The parcel, it turns out, was the new menus, already printed, in the old font.",
+          "So it's decided. The parcel spoke for all of us."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He said 'Sign here.' All forty-two of us signed. The parcel is labelled 'one anvil, for testing very strong tables'.",
+          "The courier has left, quite fast. I'm opening it from underneath, which now that I think about it is the wrong end—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-06",
+    "topic": "laws",
+    "title": "Blockers: The River",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The daily stand-up has slowly become a daily sit-down, then a daily lie-down. Yesterday someone joined it from a hammock.",
+          "Make me a stand-up law."
+        ],
+        "options": [
+          {
+            "id": "laws-b-06-o1",
+            "label": "Everyone stands. No exceptions",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-06-o2",
+            "label": "Stand on one leg, keep it short",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-06-o3",
+            "label": "Hold the meeting while walking",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Everyone stands. I took the chairs, the stools, the beanbags, and the edge of the desk people kept leaning on 'by accident'.",
+          "It took four minutes. People were desperate. One man gave his whole update as a single word, and the word was 'fine'."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. One leg each, and when you wobble, your update is over. Updates are now very short. The yoga teacher from the gym attends for fun.",
+          "She can stand for forty minutes. Nobody can get her to stop talking about her weekend."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. The stand-up is a walk now, one lap of the floor. Today the lap went past the kitchen, which added twelve minutes and a muffin.",
+          "Tomorrow's route: the short lap, or the long one?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-06-o4",
+            "label": "Short lap, back to work",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-06-o5",
+            "label": "The long one, through town",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Short lap: desk, plant, desk. Thirty-eight seconds. Updates are shouted while walking briskly in a circle.",
+          "From above it looks like we're summoning something. We aren't. We're discussing the sprint, which is worse."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The long one: down the stairs, across the square, through the park and up the hill. The team left on Tuesday and the updates are getting philosophical.",
+          "Last message received: 'Blockers: the river.' I'm very proud of them. I've also lost them."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-07",
+    "topic": "laws",
+    "title": "Decisions on the Wall",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Nobody remembers what a meeting decided. Last week we agreed on something big, and now everyone remembers something different, and one person remembers a song.",
+          "I need a law about keeping notes."
+        ],
+        "options": [
+          {
+            "id": "laws-b-07-o1",
+            "label": "Someone takes notes every time",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-07-o2",
+            "label": "Record every meeting",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-07-o3",
+            "label": "Decisions get painted on the wall",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I take the notes. All of them. Every word, every cough, every 'let's take this offline' that never goes anywhere.",
+          "A one-hour meeting is three hundred pages and includes the weather. People have started reading them on holiday."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Every meeting is recorded. So people started having the real meeting afterwards in the corridor, so I recorded the corridor.",
+          "Now the real real meeting happens in the stairwell, in whispers. There's a microphone on the handrail. It has heard things."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every decision is painted on the meeting-room wall in big letters. 'Launch in May.' 'Blue logo.' 'Fewer meetings.'",
+          "We're out of wall. Do I paint over the old ones, or start on the ceiling?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-07-o4",
+            "label": "Paint over the old ones",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-07-o5",
+            "label": "Ceiling, floor, everything",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Done. The wall says 'Launch in May' on top of 'Launch in March' on top of 'Launch in January'. You can see the old dates through it, like rings in a tree.",
+          "The paint is very thick now. The room gets a little smaller every quarter."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Ceiling, floor, windows, table. Every surface holds a decision. The room is so dense with things we agreed on that it has started to pull things in.",
+          "Pens. Chairs. A second meeting from next door. And now, quite firmly, the marshal—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-08",
+    "topic": "laws",
+    "title": "Start Tomorrow",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "People keep arriving late and saying 'sorry, I was in another meeting'. I checked. That meeting is also full of people who were in another meeting.",
+          "Lateness law, please."
+        ],
+        "options": [
+          {
+            "id": "laws-b-08-o1",
+            "label": "Doors lock when it starts",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-08-o2",
+            "label": "Last to arrive runs the meeting",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-08-o3",
+            "label": "Start every meeting five minutes late",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. At start time the doors lock. Today the person who called the meeting was locked out, so he ran it through the keyhole.",
+          "It went well. The keyhole kept its answers short and didn't interrupt once."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. The last one in leads. So now everyone waits in the corridor trying to arrive second to last. It's a very slow race.",
+          "Yesterday nobody went in at all. The room sat empty with the projector presenting to itself."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Meetings start five minutes late so nobody is late. So people came ten late, so I moved it to ten. We are now starting today's meetings on Thursday.",
+          "Keep going?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-08-o4",
+            "label": "Roll it back to on time",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-08-o5",
+            "label": "Keep pushing it later",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Back to on time. Everyone turned up at once, shocked, holding coffee for the wrong day.",
+          "It was the most punctual meeting in this building's history. Nobody knew what to do with it."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Pushed. Today's meeting is now in the spring. The team has stopped worrying and started enjoying their afternoons.",
+          "Output is up forty percent. I don't know what this means for meetings, and I'm too scared to call one about it."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-09",
+    "topic": "laws",
+    "title": "The Roof Goes to the Weather",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone booked the big meeting room every day for a year, 'just in case'. Nobody is ever in it. Its fruit bowl has seen things.",
+          "Room law, please."
+        ],
+        "options": [
+          {
+            "id": "laws-b-09-o1",
+            "label": "Empty bookings get cancelled",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-09-o2",
+            "label": "You book it, you use it",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-09-o3",
+            "label": "Rooms are handed out by lottery",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. A room empty for ten minutes loses its booking. Except he was in there the whole time, very still, under the table.",
+          "He says it's where he does his best work. I cancelled him anyway, and he's appealing from under the table."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. He must use the room every day. He's been in there alone for eight hours, holding meetings with the fruit bowl.",
+          "He says the fruit bowl has strong views on the roadmap. Mostly about bananas."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every morning I draw the bookings from a hat. Today the big room went to the cleaning cupboard, and the cupboard went to the board of directors.",
+          "The board asks if it can at least swap with the mops. Allow it?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-09-o4",
+            "label": "Let them swap",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-09-o5",
+            "label": "The lottery is final",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Swapped. The mops are in the big room, leaning on the window, enjoying the view. They seem calmer than the board ever did.",
+          "The board's meeting went well in the end. It's the first time they've all stood that close."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Final. The board stays in the cupboard. I've also drawn tomorrow: the board gets the roof, and the roof goes to the weather.",
+          "I've checked the roof's agenda. Something large and burning is coming through the clouds, and I'm the one holding the hat—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-b-10",
+    "topic": "laws",
+    "title": "Nobody Blinks",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Monday we meet to plan the week's meetings. It runs over, so on Tuesday we meet to talk about Monday.",
+          "Give me a law to stop the spiral."
+        ],
+        "options": [
+          {
+            "id": "laws-b-10-o1",
+            "label": "No meetings about meetings",
+            "next": "r1"
+          },
+          {
+            "id": "laws-b-10-o2",
+            "label": "One meeting day a week",
+            "next": "r2"
+          },
+          {
+            "id": "laws-b-10-o3",
+            "label": "No meetings for a month",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Then, to explain the law, I called a meeting. So I broke it, and I fined myself.",
+          "I paid the fine at a meeting I called about the fine. I'm in very deep now."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. All meetings happen on Wednesday. Every room, every hour, every person. Wednesday starts at 6 a.m. and ends when the last person blinks.",
+          "The rest of the week is so quiet you can hear the plants. They're making excellent progress."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Thirty days without meetings. On day two people began meeting in the lift and pretending it was an accident.",
+          "On day four they started blinking at each other in code. Do I ban blinking?"
+        ],
+        "options": [
+          {
+            "id": "laws-b-10-o4",
+            "label": "Let them blink",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-b-10-o5",
+            "label": "Ban blinking",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Blinking allowed. The office runs on blinks now. Two quick ones mean 'yes', a long one means 'I need a coffee', three means 'reply all'.",
+          "Output is excellent. Eyes are very tired."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Banned. Nobody blinks. Eighty people stare at their screens, wide-eyed, while I patrol with a torch to check.",
+          "Oh. The torch. Eighty pairs of very shiny eyes are bouncing its light back at me, all at once, focused into one hot little point on my chest—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  }
+]

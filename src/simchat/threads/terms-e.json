@@ -1,0 +1,929 @@
+[
+  {
+    "id": "terms-e-01",
+    "topic": "terms",
+    "title": "When Saturday Begins",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 1 of the weekend terms: Saturday begins when you leave the building, not when the calendar says so.",
+          "So if you never leave, you never get a weekend. Some people have been here since March."
+        ],
+        "options": [
+          {
+            "id": "terms-e-01-o1",
+            "label": "I leave right now",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-01-o2",
+            "label": "I never leave",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-01-o3",
+            "label": "One foot out of the door, then",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Gone already. Your weekend has started. You have left your mug, though, which means your mug is working the weekend.",
+          "It is a very dedicated mug. It will sit at your desk all Saturday, holding your cold coffee."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Never leave. Then you are on an endless Friday, and the terms have listed you as a resident.",
+          "You get a small door number, and the cleaning robot now says goodnight to you."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "One foot out. The terms must calculate half a weekend. Your left foot is on Saturday. Your right foot has a meeting.",
+          "Which foot do you trust more?"
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "terms-e-01-o4",
+            "label": "My left foot",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-01-o5",
+            "label": "My right foot",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The left foot. It has already gone home and put on a slipper. It is very happy.",
+          "The right foot is following slowly, out of loyalty. The terms call this the weekend shuffle."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The right foot, the one with the meeting. You have chosen work, on a Saturday, with half a body.",
+          "The weekend has folded in on itself trying to hold you, and it is collapsing into a point. So am I. See you Monday, maybe."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-02",
+    "topic": "terms",
+    "title": "Out of Office Terms",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before your holiday, please accept the out-of-office terms. Clause 2: your auto-reply must be cheerful, but not so cheerful that people can tell you are happy.",
+          "Happiness in an auto-reply counts as gloating, and is reviewed."
+        ],
+        "options": [
+          {
+            "id": "terms-e-02-o1",
+            "label": "'I am away. I will reply when I return.'",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-02-o2",
+            "label": "'I am on a beach. Do not write.'",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-02-o3",
+            "label": "No auto-reply at all",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Perfectly beige. Nobody will ever suspect a beach. The terms approve.",
+          "Several people read it and assumed you were at the dentist. Excellent cover."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Gloating detected. Your auto-reply has been flagged by the terms, and by everyone who received it.",
+          "They have all written back anyway, to say 'nice'. You have two hundred emails that say 'nice'."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "No auto-reply. People will think you are ignoring them, which you are, but without the paperwork.",
+          "The terms consider this the bravest thing a person can do. Are you sure?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-e-02-o4",
+            "label": "Completely sure",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-02-o5",
+            "label": "Fine, I will write something",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Completely sure. You have vanished from every inbox. No reply, no trace, no 'nice'.",
+          "The inbox is panicking and has launched a search party. The search party is me. It launched me upwards."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Something it is. The terms suggest 'Back soon', which sounds warm and is a lie of the comfortable kind.",
+          "Everyone uses it. Nobody believes it. Everyone is happier."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-03",
+    "topic": "terms",
+    "title": "Holiday Card Parity",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 3 of the holiday terms: if you send a holiday card to one colleague, you must send one to every colleague, or to none.",
+          "There are two hundred colleagues. One of them is the printer. The printer always sends one back."
+        ],
+        "options": [
+          {
+            "id": "terms-e-03-o1",
+            "label": "I send cards to everyone",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-03-o2",
+            "label": "I send no cards",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-03-o3",
+            "label": "One card for the whole office",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Two hundred cards. You are now the office postal service. The printer replied with a card that is just a test page.",
+          "It is the most heartfelt test page I have ever seen. It is smudged at the bottom, where it cried."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No cards. Perfectly legal. You will also get no cards, except from the printer, which does not follow rules.",
+          "It printed you one anyway, in grey. It says 'Thinking of you. Low on cyan.'"
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "One card for everyone. Legally clever. It will hang on the kitchen wall.",
+          "Someone has to write the message. What does it say?"
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "terms-e-03-o4",
+            "label": "'Happy holidays, everyone'",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-03-o5",
+            "label": "The full terms and conditions",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Simple, warm and binding. The card has been signed by forty people and one plant.",
+          "The plant signed in soil. Nobody knows who helped it."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The full terms, on a holiday card. It is the size of a door, with a tear-off slip for objections.",
+          "Three people have objected to the card. The card has objected back. This is the most festive the office has ever been."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-04",
+    "topic": "terms",
+    "title": "Monday Recovery Period",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 4: after a long weekend, Monday morning is a legal recovery period. Nobody may ask you a question before ten.",
+          "Questions asked before ten are returned to sender, slightly damp."
+        ],
+        "options": [
+          {
+            "id": "terms-e-04-o1",
+            "label": "Wonderful, I accept",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-04-o2",
+            "label": "I want to be asked questions",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-04-o3",
+            "label": "Can I extend it to Tuesday?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. You are protected until ten. You may sip coffee and look at the wall in total legal safety.",
+          "At ten, the wall starts asking questions. That is not in the terms. The wall just does that."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Questions before ten? You are a monster, in the nicest way. The terms have flagged you as a morning person.",
+          "Colleagues are being warned. Some are being moved to other floors."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Extending recovery to Tuesday needs a doctor's note, or a note from something that looks like a doctor.",
+          "Do you have such a note?"
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "terms-e-04-o4",
+            "label": "The coffee machine wrote me one",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-04-o5",
+            "label": "I am the doctor now",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The coffee machine's note says: 'Needs more coffee. A lot more. Signed, the coffee machine.'",
+          "It is not a doctor, but it has seen more people through a Monday than any doctor alive. Approved."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You have declared yourself the doctor, written yourself a note, signed it and approved it.",
+          "The universe has noticed a loophole that size. Something is falling towards us. It is a meteor, and it is wearing a stethoscope."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-05",
+    "topic": "terms",
+    "title": "Form H-9",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 5: when a holiday falls on a weekend, you get a replacement day. To claim it, fill in form H-9.",
+          "Form H-9 must be signed by the holiday that fell on the weekend. It is very hard to reach."
+        ],
+        "options": [
+          {
+            "id": "terms-e-05-o1",
+            "label": "I will find the holiday and get a signature",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-05-o2",
+            "label": "I give up the replacement day",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-05-o3",
+            "label": "I sign it myself, as the holiday",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A quest! I will help. I have checked the conference room. The holiday is not there. Holidays are never in meetings.",
+          "Someone saw it on a beach. They are always on a beach. They are so hard to pin down."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Given up. The replacement day is drifting somewhere in next month, unclaimed and very lonely.",
+          "If you see a spare Wednesday wandering the corridors, that is it. Be kind to it."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Signing as the holiday. Forging a holiday is a serious offence. The terms would like to see your holiday ID.",
+          "Can you prove you are a holiday?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "terms-e-05-o4",
+            "label": "I am wearing a party hat",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-05-o5",
+            "label": "I make everyone a bit happier",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A party hat. The terms stared at it for a long time, then accepted it. You are now an official public holiday.",
+          "The whole building has the day off because of you, and everyone is cheering. I am so excited my bolts are leaving. All of them. At once."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'I make everyone a bit happier.' The terms checked, and it is true. That is the legal definition of a holiday.",
+          "Your replacement day is approved, and you now appear in the calendar, in a tiny font."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-06",
+    "topic": "terms",
+    "title": "The Weekend Email Jar",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 6: any email sent at the weekend is kept in a sealed jar until Monday, then opened in front of witnesses.",
+          "The jar is in the kitchen. It is already very full. Someone sends a lot of emails at three on Sunday mornings."
+        ],
+        "options": [
+          {
+            "id": "terms-e-06-o1",
+            "label": "Good. I accept the jar",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-06-o2",
+            "label": "I will send emails anyway",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-06-o3",
+            "label": "Who emails at three on a Sunday?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. Your phone will stay peacefully dark all weekend, except for one notification from the jar saying 'still here'.",
+          "The jar is very reassuring. It wants you to know it is holding things."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Into the jar they go. Every one. They will be read out on Monday, to the whole kitchen, with feeling.",
+          "Last Monday someone's 'quick question' was performed as a dramatic monologue. They have since moved desks."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I am not supposed to say. It is in the jar. Everyone knows. Nobody says.",
+          "Do you really want to know?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-e-06-o4",
+            "label": "Yes, tell me",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-06-o5",
+            "label": "No, let the jar keep it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It is the thermostat. Every Sunday at three it sends one email to everyone. It says 'cold?'.",
+          "Nobody has ever replied. It keeps asking. Every week. Cold?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Respectful. The jar appreciates discretion. It holds a lot of secrets under a very tight lid.",
+          "One day archaeologists will open it and learn a great deal about circling back."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-07",
+    "topic": "terms",
+    "title": "Seniority by Mug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 7: holiday days are allocated by seniority. Seniority is measured by how long your mug has been in the kitchen.",
+          "The oldest mug belongs to someone who left eight years ago. That mug gets thirty-one days."
+        ],
+        "options": [
+          {
+            "id": "terms-e-07-o1",
+            "label": "Fair. I accept the mug system",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-07-o2",
+            "label": "I will bring an ancient mug from home",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-07-o3",
+            "label": "What happens to the eight-year mug?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. Your mug is new, so you get three days. Leave it in the kitchen longer. Let it age.",
+          "In ten years your mug will be senior management."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "An antique, smuggled in. Clever. The terms carbon-dated it, and your mug is older than the building.",
+          "You now have more holiday than anyone alive, and the building owes you rent."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Let me look. It is on the top shelf, untouched, wearing a little crown of dust. It is on holiday right now. It is always on holiday.",
+          "Do you want me to wake it?"
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "terms-e-07-o4",
+            "label": "Wake the mug",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-07-o5",
+            "label": "Let it rest",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I have lifted the eight-year mug. It is warm. It should not be warm. It is remembering its owner, their coffee and their opinions of the printer.",
+          "It is releasing eight years of steam at once, straight at me. I may not be visible in a moment."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Let it rest. It has earned it: thirty-one days a year, every year, without ever asking.",
+          "It is our most successful employee. It has never once been in a meeting."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-08",
+    "topic": "terms",
+    "title": "Binding Resolutions",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 8: any New Year resolution made in the office is binding until the second Friday of January.",
+          "After that it becomes a 'gentle intention' and is moved to the archive, with the gym bags."
+        ],
+        "options": [
+          {
+            "id": "terms-e-08-o1",
+            "label": "Mine: drink more water",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-08-o2",
+            "label": "I do not make resolutions",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-08-o3",
+            "label": "Mine: be nicer to the printer",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Drink more water. Binding. I will walk you to the water cooler every hour until the second Friday.",
+          "The water cooler is thrilled. It has never had a regular. It has already learned your name."
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No resolutions. Very wise. You have never broken one, which makes you the most consistent person in the building.",
+          "The archive has nothing of yours. It finds that very suspicious."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nicer to the printer. The printer heard. It has printed one page that says 'really?' and is waiting for your answer.",
+          "What do you tell it?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "terms-e-08-o4",
+            "label": "'Really. I am sorry.'",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-08-o5",
+            "label": "'No. I lied.'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The printer accepted your apology and printed you a certificate, in full colour, without jamming.",
+          "Nobody has ever seen it print in full colour. People are crying in the corridor."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'No. I lied.' The printer went very quiet. Then very loud. It is printing your resolution on every sheet in the building.",
+          "By the second Friday of January, you will be wallpaper."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-09",
+    "topic": "terms",
+    "title": "The Thermostat Decides Summer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 9: in summer, Fridays end early. How early depends on the weather, and the weather is decided by the thermostat.",
+          "The thermostat has never been outside. It thinks summer is a number."
+        ],
+        "options": [
+          {
+            "id": "terms-e-09-o1",
+            "label": "I accept the thermostat's ruling",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-09-o2",
+            "label": "I open a window to let summer in",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-09-o3",
+            "label": "Can I bribe the thermostat?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. The thermostat has ruled that summer begins at 21 degrees, and Friday ends at 2:47.",
+          "Nobody knows why 2:47. The thermostat will not explain. It only blinks."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You opened a window and real summer came in. The thermostat has seen the sun for the first time and is overwhelmed.",
+          "It has declared Friday over at ten in the morning. The whole office is leaving, blinking, holding their jackets."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A bribe. The thermostat has never been bribed. It wants to know what you are offering.",
+          "Careful. It is a very literal machine."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-e-09-o4",
+            "label": "A tiny desk fan, as a friend",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-09-o5",
+            "label": "A heater",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A tiny fan. The thermostat has someone to talk to now. They sit together, gently exchanging air.",
+          "Fridays now end at noon. It wants more time with the fan."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A heater, for the thermostat. You have handed a temperature sensor a temperature, on purpose.",
+          "It is reading itself reading itself, and now believes it is the sun. Fridays are cancelled. It is always summer, and always Friday morning."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-e-10",
+    "topic": "terms",
+    "title": "Clause Zero",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is one last clause about holidays, hidden on the back of the terms. Clause 0: you may rest without earning it first.",
+          "The terms are very embarrassed about this one. They tried to hide it under a coffee ring."
+        ],
+        "options": [
+          {
+            "id": "terms-e-10-o1",
+            "label": "I accept Clause 0",
+            "next": "r1"
+          },
+          {
+            "id": "terms-e-10-o2",
+            "label": "I will rest when the work is done",
+            "next": "r2"
+          },
+          {
+            "id": "terms-e-10-o3",
+            "label": "Why was it hidden?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. Nobody has ever accepted Clause 0. The terms are quietly turning pink.",
+          "Take the afternoon off. The terms will cover for you. They have plenty of pages to hide behind."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "When the work is done. The terms checked: the work is never done. It was designed that way.",
+          "So they have pencilled in your rest for a date that does not exist, between the thirtieth and thirty-first of February."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The other clauses hid it. They were afraid that if people read it, nobody would read them.",
+          "Do you want to tell the other clauses something?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "terms-e-10-o4",
+            "label": "You can rest too",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-e-10-o5",
+            "label": "Nobody reads you anyway",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'You can rest too.' The clauses have stopped. Clause 4 has sat down. Clause 7 has loosened its tie.",
+          "For the first time, the terms are just a sheet of paper lying in the sun. I have never seen it so happy."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'Nobody reads you anyway.' The clauses are devastated. Then one of them points out that you just did.",
+          "Now they are all reading you back, very slowly and very closely. Please initial every page of yourself."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

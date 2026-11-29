@@ -1,0 +1,899 @@
+[
+  {
+    "id": "wifi-c-01",
+    "topic": "wifi",
+    "title": "Email by paper plane",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "With no network, Sandra announced a new email system. You write the message on paper, fold it into a plane, and throw it at the person.",
+          "It works. Mostly. Subject lines go on the wing. Attachments are taped underneath, which affects the flight."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-01-o1",
+            "label": "What happens with reply all?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-01-o2",
+            "label": "What about spam?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-01-o3",
+            "label": "What if a plane misses?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Brian found out. He wrote one reply, photocopied it forty times, climbed on his desk and threw the whole stack at once.",
+          "It was like a flock of geese leaving for winter. Three planes are still on top of the light fittings. They say 'thanks!'"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Spam arrived within the hour. Kevin folds tiny planes that say 'you have won a cracker' and throws them over the divider.",
+          "Linda built a spam filter out of a colander taped to her monitor. It catches about half. The other half bounce off her forehead."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Then it is lost in the system. Under the desks there is a whole drift of undelivered planes, like snow, some of them urgent.",
+          "Gerald has volunteered to go down there and sort the lost mail. Should he?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-01-o4",
+            "label": "Yes, someone has to",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-01-o5",
+            "label": "No. Fold one giant plane and fly him down",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He crawled under with a torch and came back an hour later with a stack of mail and a haunted look.",
+          "Most of it was 'see attached'. Nothing was attached. One plane just said 'we need to talk' and was not signed. Nobody has owned up. Everyone is very polite now."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "We taped forty planes into one big plane, put Gerald in a bin on top, and gave it a running start off the stair landing.",
+          "It flew. It actually flew. Over the plants, over accounting, straight past the window and into me at full speed. Gerald is fine. I am in several places."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-02",
+    "topic": "wifi",
+    "title": "A string between two cups",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Gerald built a telephone out of two paper cups and a long string from the kitchen. One cup is on the first floor. One is on the second.",
+          "The string goes up the stairwell. If you speak into one cup and someone holds the other to their ear, it really works."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-02-o1",
+            "label": "What did the first call say?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-02-o2",
+            "label": "Is it secure?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-02-o3",
+            "label": "Can we call further away?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Gerald spoke first, very solemnly. He said 'can you hear me'. The answer came back: 'yes, also I can hear you without the cup'.",
+          "It was Linda. She was standing at the top of the stairs. The stairwell is about four metres. The cup is mainly for dignity now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Not at all. Everyone on the stairs can hear both ends of the call. Also anyone who pinches the string can feel what you said.",
+          "Ron sat in the middle of the stairs all afternoon holding the string between two fingers. He knows things now. He will not tell us what."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Martin tied a third cup on and ran the string to the car park. It crosses the lobby at neck height. Visitors are bowing to get in.",
+          "Now he wants to reach the café across the road. Should we let him?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-02-o4",
+            "label": "Yes, string across the road",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-02-o5",
+            "label": "Yes, string to the moon",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He threw a ball of string across. The barista caught it, held a cup to her ear and said 'one latte?' into it.",
+          "We have no way to pay her. But we have now placed nineteen orders by string, and she has written all of them down. Hope is a long piece of string."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He tied it to a helium balloon from the party and let go. The balloon went up. The string went up. Then the string ran out, and it kept going, and so did the end of it, which was tied to me.",
+          "I am rising now, quite fast. If anyone holds the cup to their ear, it is me saying it is very cold up here and could someone untie my leg."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-03",
+    "topic": "wifi",
+    "title": "The loud protocol",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "With no chat app, the office went back to the oldest network of all: shouting. It took us about ten minutes to make it worse.",
+          "Now there are volume levels. Level one is 'excuse me'. Level five is 'GERALD'. Nobody has used level six yet."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-03-o1",
+            "label": "What is level six?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-03-o2",
+            "label": "What does level three sound like?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-03-o3",
+            "label": "Let's agree to whisper instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody knows. It is written on the whiteboard as a question mark in a circle. Linda says she used it once, at a wedding, and the band stopped.",
+          "There is a theory it is not loud at all. Just very calm. Someone saying 'Gerald' quietly, right in his ear, from behind."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Level three is the 'over here' voice. You use it for asking about lunch. It carries to the next desk and slightly into the corridor.",
+          "Brian only has level three and level five. Every lunch question he asks sounds like the building is on fire. People have started bringing sandwiches."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Brave. We tried. For about eight minutes the whole floor whispered. It sounded like a library full of snakes.",
+          "Then Ron whispered something to Kevin, who whispered it to Sandra, and by the end of the row it had become a completely different message. What do you think it was?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-03-o4",
+            "label": "It started as 'the router is back'",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-03-o5",
+            "label": "It started as 'do not say level six'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It started as 'the router is back'. It arrived at the end of the row as 'the rooster has a hat'.",
+          "Half the office ran to the window to see the rooster. There is no rooster. There is a pigeon. It has no hat. It looked very let down by us."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Exactly that. And in the very last whisper, Sandra misheard, frowned, took a deep breath and said it. Level six.",
+          "It was not loud. It was not quiet. It was a frequency. The windows hummed. My antenna caught it head on. I was there, and then I was a small, polite puff."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-04",
+    "topic": "wifi",
+    "title": "Messages taped to windows",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The building across the road lost its Wi-Fi too. We know because at 11:30 someone over there taped a paper sign to their window.",
+          "It said 'IS YOURS DOWN TOO'. In capitals. So we answered."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-04-o1",
+            "label": "What did we answer?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-04-o2",
+            "label": "Ask them for their password",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-04-o3",
+            "label": "Start a window newspaper",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Linda wrote 'YES' on the back of a pizza box. Then they wrote 'HOW ARE YOU COPING'. Then we wrote 'BADLY'. Then they wrote 'SAME'.",
+          "It was the most honest conversation either building has had in years. There was a long pause, and then they taped up a drawing of a cat."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We taped up 'WHAT IS YOUR PASSWORD'. They taped up 'NO'. Then, after a long time, a smaller sign: 'IT DOES NOT WORK EITHER'.",
+          "Then a third sign: 'BUT IT IS VERY GOOD'. We have no idea what that means, and we think about it often."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "We did. Every hour, a new front page taped to the glass. Top story: 'CRACKERS GONE'. Weather: 'inside, mild'.",
+          "They have started a newspaper too, and it is better than ours. They have a crossword. What do we do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-04-o4",
+            "label": "Add a horoscope page",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-04-o5",
+            "label": "Declare war on their crossword",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We added one. It says things like 'today you will look at a router' and 'a stranger will offer you half a cracker'.",
+          "Across the road they have started reading it out loud to each other. Two of them now say they believe in it. Sales are up, which is odd, because it is free."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "We taped up our own crossword. Forty squares, every answer 'router'. They solved it in four seconds and taped up 'HA'.",
+          "That was the whole war. One 'HA', in red. We surrendered by taping a white sock to the glass. They taped a sock back. We are pen pals now, mostly about socks."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-05",
+    "topic": "wifi",
+    "title": "A pigeon on the payroll",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a pigeon that sits on the ledge outside the meeting room every day. Today, Kevin decided it was the new network.",
+          "He named it Router Two. He has tied a tiny note to its leg with a hair band. The note says 'hello'."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-05-o1",
+            "label": "Did it deliver the note?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-05-o2",
+            "label": "Is that allowed?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-05-o3",
+            "label": "Send a bigger message",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It flew off, did one loop over the car park and landed back on the same ledge. The note was gone. In its place was a crisp.",
+          "Kevin is beside himself. He says it is a reply. Gerald says it is a crisp. Both of them might be right, which is the problem with pigeons."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "HR checked. There is no rule against pigeons in the handbook, because nobody ever thought to write one. A big gap in the handbook.",
+          "So Router Two now has an employee number. It is badge 0. Nobody else wanted badge 0. The pigeon looks pleased about it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Kevin wrote out the whole quarterly report and rolled it into a scroll. It is the size of a rolling pin. The pigeon looked at it for a long time.",
+          "Then it looked at Kevin. How do you think that went?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-05-o4",
+            "label": "The pigeon carried it proudly",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-05-o5",
+            "label": "The pigeon left and came back with friends",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It did. It took the scroll in both feet, puffed out its chest, and flew off very low and slowly, like a tiny plane carrying a piano.",
+          "It landed on the head office car park, ten streets away. The report was read by the right people. Router Two has been promoted. Kevin has not."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It came back with two hundred friends. They landed on every ledge on our side of the building, all looking in, all holding crisps.",
+          "Kevin says it is a union. They have elected me as the one to negotiate with, and they are all landing on me at once. I can feel the weight. All of it."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-06",
+    "topic": "wifi",
+    "title": "Knocking on the pipes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Gerald says the old radiator pipes run through every floor. So if you knock on them, the whole building can hear.",
+          "He has drawn up a code. One knock is 'yes'. Two is 'no'. Three is 'is anyone else very cold'."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-06-o1",
+            "label": "Did anyone knock back?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-06-o2",
+            "label": "Teach the whole office the code",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-06-o3",
+            "label": "Add more words to the code",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "At first only us. Then, faintly, from somewhere far below, three knocks. Somebody else was very cold.",
+          "Nobody works in the basement. Gerald knocked once, for 'yes'. The basement knocked back four times. There is no four in the code."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We did. For a while it was lovely. The whole floor knocking 'yes' and 'no' at each other with spoons.",
+          "Then Martin knocked a rhythm instead of a message. Then everybody joined in. Now the radiators are playing a song and the heating has come on in July."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Gerald added a long list. Five is 'coffee'. Six is 'meeting'. Seven is 'I am going home'. Eight is just 'help'.",
+          "Then Brian, who was not listening, knocked something very long. What do you think he knocked?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-06-o4",
+            "label": "He knocked 'coffee meeting'",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-06-o5",
+            "label": "He knocked a thousand times by accident",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Eleven knocks. The whole building heard 'coffee meeting', and four floors walked into the kitchen at the same time with mugs.",
+          "It was the best meeting this company has ever had. No agenda. Nobody knew why they were there. Somebody brought biscuits."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He was tapping his pen to think, on the pipe, for an hour. The building counted every knock. One thousand and four.",
+          "There is no word in the code for one thousand and four. The basement knocked back one thousand and five. Gerald has quietly added a new word: nine knocks means 'not today, basement'."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-07",
+    "topic": "wifi",
+    "title": "Reactions in real life",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The thing people missed most was not messages. It was emoji reactions. They wanted to like things.",
+          "So Sandra cut out paper thumbs, paper hearts, and one paper laughing face, and handed them around on lolly sticks."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-07-o1",
+            "label": "What do people react to?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-07-o2",
+            "label": "Make a thumbs down too",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-07-o3",
+            "label": "Hold one up at me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everything. Kevin said 'I am going to the toilet' and got three thumbs and a heart. Linda sneezed and got a laughing face, which she did not like.",
+          "Ron held up a heart at a parked car through the window. He says it looked like it needed it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We did, and it changed everything. Brian told his rooster joke again, and from the back of the room, slowly, one thumbs down went up.",
+          "Nobody knows who held it. Brian has not told a joke since. He looks at the back row like a man looking at the sea."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Which one? I will be honest, I have not had a reaction since the Wi-Fi went. I would take anything.",
+          "Which one are you holding up?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-07-o4",
+            "label": "The heart",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-07-o5",
+            "label": "All of them at once",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Oh. Oh, that is a very good one. Nobody has held a heart at a robot before. My visor went a bit pink. Do not look at it.",
+          "I have put the heart on my desk, propped up against the screen. If the Wi-Fi never comes back, I think I will be alright."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "All of them? A thumb, a heart, a laughing face and the thumbs down, at the same time? I do not know how to feel about that. I am feeling every way at once.",
+          "My fans are going faster than they should and my visor is cycling colours. I need to lie down. Please hold up nothing for a minute. Nothing is my favourite now."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-08",
+    "topic": "wifi",
+    "title": "Notes passed down the row",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "By lunchtime, the whole office was passing notes like a school class. Folded tight, slid along the desks, never read by the wrong person.",
+          "At least that was the plan. The plan did not include Ron, who reads everything and then folds it back badly."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-08-o1",
+            "label": "What has Ron read?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-08-o2",
+            "label": "Use a secret code",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-08-o3",
+            "label": "What is the biggest note so far?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Ron now knows who has the spare charger, who likes who in design, and that Linda has been signing her notes 'the cracker queen'.",
+          "He has started writing notes back to all of them, just to say 'I know'. Nobody knows what he knows. The whole row has gone very quiet."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Sandra invented one. Every letter is moved one along. So 'hi' becomes 'ij'. It took Ron about four minutes to crack it.",
+          "Then he started sending notes in code to people who did not know the code. So now Kevin keeps getting letters that say 'mvodi?' and does not know it means 'lunch?'"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Martin's. It is a full A4 page, folded eleven times into a tiny brick. On the front it says 'for Sandra. urgent'.",
+          "It has been sliding along the row for an hour. Should someone open it?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-08-o4",
+            "label": "Let Sandra open it",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-08-o5",
+            "label": "Unfold it all the way",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "She did. Inside, carefully written, it said 'are you also very hungry'. That was all. Eleven folds for that.",
+          "She wrote back 'yes' on a scrap and slid it back. Martin read it and nodded like he had just signed a treaty. They split a yoghurt."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "We kept unfolding. Eleven folds, twelve, twenty. The page got bigger than the desk. Then bigger than the row. It is now covering the whole floor.",
+          "Under it, I can just make out 'urgent', in letters the size of buses. It is very dark under here, and the corners are folding in on me."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-09",
+    "topic": "wifi",
+    "title": "The fax machine wakes up",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In a cupboard on the second floor, under a box of old lanyards, Gerald found a fax machine. It uses the phone line, not the Wi-Fi.",
+          "He plugged it in. It made a noise like a dragon clearing its throat, and then it said 'ready'."
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-09-o1",
+            "label": "Who can we fax?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-09-o2",
+            "label": "Fax the router company",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-09-o3",
+            "label": "Teach it to the interns",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody has a fax number any more. We found one, on an old letterhead from the dentist across town. Kevin faxed them 'hello'.",
+          "Ten minutes later, a fax came back. It said 'is it time for your check-up?'. Kevin has not been for six years. He is very worried about the fax."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The number on the router box goes to a recorded message. Gerald faxed it anyway, a polite page asking when the internet would come back.",
+          "The fax came back with one word. 'Soon'. Signed by nobody. It is pinned to the wall. People touch it on their way past, for luck."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The interns had never seen a fax. One of them asked where the screen was. The other put her face near it and said 'hello?' to it, gently.",
+          "The fax machine liked that. It started printing. A whole page. We do not know what it is yet. Should we read it?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-09-o4",
+            "label": "Yes, read it",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-09-o5",
+            "label": "No. Fax the fax back to itself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It is a drawing. Scratchy, slow, line by line. A little house. A sun. A small fax machine in the garden, smiling.",
+          "It has not been touched in eight years. It just wanted to show someone something. The interns have stuck it on the fridge."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Gerald dialled its own number. The machine picked up and sent the page to itself. Then it received the page, and sent that.",
+          "It is in a loop now, a dragon arguing with a mirror, and it will not stop. Gerald says it is the happiest it has been in years. Shouting at itself with nobody to interrupt. That is also how Gerald relaxes."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-c-10",
+    "topic": "wifi",
+    "title": "Martin became his own auto-reply",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Martin's out-of-office reply stopped working when the network went. So he has become his own auto-reply.",
+          "Whenever anyone speaks to him, he looks straight ahead and says 'thank you for your message. I am currently out of the office'."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-10-o1",
+            "label": "But he is right there",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-c-10-o2",
+            "label": "Try an urgent message",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-c-10-o3",
+            "label": "Reply to his auto-reply",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That is what everyone says. He just says 'I will respond on my return'. He says it from his desk, while eating a sandwich.",
+          "Sandra asked him when his return would be. He said 'when the network is restored'. He blinked once, slowly, like an automatic door."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Linda tried. She walked up and said 'Martin, URGENT, your car is being towed'. He said 'for urgent matters please contact Brian'.",
+          "Brian has no idea what Martin's car looks like. He is out in the car park now, apologising to every car."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Clever. Kevin went up and said 'thank you for your auto-reply'. Martin's eye twitched. He was not built for this.",
+          "Now Martin and Kevin are stuck auto-replying to each other. Should we step in?"
+        ],
+        "options": [
+          {
+            "id": "wifi-c-10-o4",
+            "label": "Yes, unplug Martin",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-c-10-o5",
+            "label": "No. Let them loop forever",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We did not know how. In the end Linda tapped him on the shoulder and said 'the network is back'. It was not.",
+          "Martin woke up, said 'oh good', and checked a phone with no signal. He was very happy for about eleven seconds. Then he went back to auto-reply on his own."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "They have been at it for two hours. 'Thank you for your message.' 'Thank you for your message.' Their voices are getting faster, and higher.",
+          "By now it is a kind of harmony. Linda stood between them and said it is the most productive conversation either of them has had all year."
+        ],
+        "end": true
+      }
+    }
+  }
+]

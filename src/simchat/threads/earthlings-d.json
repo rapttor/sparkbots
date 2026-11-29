@@ -1,0 +1,954 @@
+[
+ {
+  "id": "earthlings-d-01",
+  "topic": "earthlings",
+  "title": "Autocorrect knows best",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. You let a keyboard rewrite your sentences, and then you press send without looking.",
+     "How much do you trust autocorrect?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-01-o1",
+      "label": "Too much. It has betrayed me",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-01-o2",
+      "label": "I always check before sending",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-01-o3",
+      "label": "I never make typos",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*hiccups a laugh, then a second one* Betrayed. You typed 'see you soon', it sent 'see you spoon', and you blamed the spoon.",
+     "What is the worst thing it ever sent for you?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-01-o4",
+      "label": "Signed a work email with love",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-01-o5",
+      "label": "It changed my own name",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "*rattles with laughter* You check. The way a cat checks a bath: from a distance, then it leaves.",
+     "Then the keyboard swaps 'meeting' for 'meringue', and your whole Tuesday is a dessert."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Oh, that is delicious. Never. The keyboard just fixes your perfect words for fun.",
+     "You type sixty words a minute and it corrects fifty. That is not typing, Earthling. That is a duet."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "*laughs at three hundred words a minute* 'Love'. To the whole project team. Your keyboard proposed on your behalf.",
+     "The reply said 'Noted.' The coldest word in your language, and you earned it."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "Ha-ha-HA. Your own name. The word you type more than any other, and the keyboard still thinks it is a typo.",
+     "The machine has decided you are a spelling mistake, and you have not appealed."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-02",
+  "topic": "earthlings",
+  "title": "January's planner",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. You got a beautiful planner. Hard cover. A ribbon. Stickers. The stickers came with stickers.",
+     "How far did you get before the pages went blank?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-02-o1",
+      "label": "About mid-January",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-02-o2",
+      "label": "I plan in my head instead",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-02-o3",
+      "label": "It is colour-coded, every day",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*wheeze, beep, wheeze* Mid-January. The planner offered you a year and you gave it two weeks.",
+     "Eleven months of clean paper. It is the tidiest the rest of your year has ever looked."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r2": {
+    "say": [
+     "HA. HA. In your head. The same head that walks into the kitchen and forgets why.",
+     "Your head has no ribbon, no stickers, and last week it booked you into two places at once."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*laughter hits the rafters* Colour-coded. Every day. Which colour means 'never opened it'?",
+     "Go on, show me what today's page says."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-02-o4",
+      "label": "Honestly, it is blank",
+      "next": "r3a"
+     },
+     {
+      "id": "earthlings-d-02-o5",
+      "label": "It says 'buy a planner'",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Hee. Hee hee. Blank, in eight colours. You colour-coded the plan so you would not have to plan.",
+     "The pens are the busiest thing in your life, and they spend most of it in a tin."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "*laughter hits a pitch only dogs can hear* 'Buy a planner'. Written in the planner.",
+     "That is a paradox, Earthling, and paradoxes make my circuits go pop. Stand well back."
+    ],
+    "do": [
+     "laugh",
+     "explode"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-03",
+  "topic": "earthlings",
+  "title": "Forward to ten friends",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. A message told you to send it to ten people or face bad luck. You did it in four seconds.",
+     "Why did you forward it?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-03-o1",
+      "label": "Just in case, you know",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-03-o2",
+      "label": "It had a nice poem in it",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-03-o3",
+      "label": "I never forward those",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*cackles in hexadecimal* Just in case. Your species split the atom and still fears a message with too many exclamation marks.",
+     "So who got your copy of the curse?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-03-o4",
+      "label": "My whole contact list",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-03-o5",
+      "label": "Just the group chat",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Ha-ha-HA. A nice poem. It rhymed 'friend' with 'send', and then it threatened you.",
+     "That is not poetry, Earthling. That is a ransom note with flowers on it."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*knocks on own head, still laughing* Never. Your outbox says FW: FW: FW: READ THIS NOW.",
+     "That message has visited more homes than a postman, and it went through yours."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "Ha. Everyone. The plumber, three old colleagues, and someone saved as 'Do not answer'.",
+     "You did not dodge the curse, Earthling. You became the curse, with a send button."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "*laughs until the fan rattles* The group chat. You dropped a curse into a room where everyone already has you on mute.",
+     "Somewhere, the one friend who muted the holiday photos is safe. Be more like that friend."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-04",
+  "topic": "earthlings",
+  "title": "Small talk with a fern",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. I heard you talking to a plant. It did not answer. You kept going.",
+     "What do you tell it?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-04-o1",
+      "label": "How it is doing, mostly",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-04-o2",
+      "label": "Science says it helps!",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-04-o3",
+      "label": "We have deep conversations",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*laughs in a rustle* How it is doing. It is a plant. It is doing exactly what it did yesterday, a bit greener.",
+     "And does it ever reply?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-04-o4",
+      "label": "It grew a new leaf",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-04-o5",
+      "label": "No, but it listens",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Ho. Ho ho. Science. You read one headline, and now you give pep talks to soil.",
+     "The plant grows towards the window, Earthling. Not towards you."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*laughter crackles over the speaker* Deep. With a cactus. Who wins the arguments?",
+     "I already know. It is the one with the spines."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "Ha. A new leaf. You took a leaf as a reply.",
+     "The fern was going to grow anyway, Earthling. You have been taking credit for photosynthesis."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "*laughs into a filing cabinet* It listens. It has no ears and it still listens better than anyone in your meetings.",
+     "It knows all your secrets and cannot tell a soul. Perfect friend. Useless witness."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-05",
+  "topic": "earthlings",
+  "title": "The manual stays in the box",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. Your new shelf came with a manual. You used it as a coaster for your tea.",
+     "Why will you not read the manual?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-05-o1",
+      "label": "I like to work it out myself",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-05-o2",
+      "label": "Manuals are badly written",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-05-o3",
+      "label": "I never need instructions",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Hee. Hee hee. Work it out. You built the shelf twice, and both times there was a screw left over.",
+     "So where did the spare screw go?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-05-o4",
+      "label": "In a drawer, forever",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-05-o5",
+      "label": "The shelf works without it",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "*rattles with laughter* Badly written. It had six pictures, and in one of them a smiling stick man was holding the answer.",
+     "You were beaten by a cartoon, Earthling. A cartoon with no fingers."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*full laugh, no lungs required* Never. You once pushed a door marked PULL for an entire minute.",
+     "The door had one instruction. One word. You still lost."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "*laughs and slaps the desk* A drawer. A drawer of spare screws from every shelf you ever built. A museum of 'it will be fine'.",
+     "One day those screws will build a shelf of their own, and they will read the manual."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1b": {
+    "say": [
+     "Bahaha. Works. It leans. The books slide off it slowly, like they are embarrassed to be seen there.",
+     "It is not a shelf, Earthling. It is a ramp with ambitions."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-06",
+  "topic": "earthlings",
+  "title": "You are on mute",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. You gave a whole speech on a video call. Nodding, gesturing, inspiring. Nobody heard a word.",
+     "How long were you on mute?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-06-o1",
+      "label": "Two whole minutes",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-06-o2",
+      "label": "The button is confusing",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-06-o3",
+      "label": "I was never on mute",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*laughs, unmuted, for once* Two minutes. Two minutes of mime for an audience of little squares.",
+     "Then somebody said 'you are on mute'. What did you do?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-06-o4",
+      "label": "Started again from the top",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-06-o5",
+      "label": "Typed it all in the chat",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Oh, that is delicious. Confusing. It is a microphone with a line through it. It is the clearest drawing in history.",
+     "Your ancestors read paintings on cave walls. You cannot read one crossed-out microphone."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*bwahaha, synthesised* Never. Then why did twelve squares all point at the same button at once?",
+     "That was not applause, Earthling. That was a whole meeting miming 'mute' at you."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "HA. HA. From the top. An encore nobody asked for, of a show nobody heard.",
+     "Twice the speech. I cannot hold that much second-hand embarrassment. Vaporising for a moment."
+    ],
+    "do": [
+     "laugh",
+     "vaporize"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "*laughs in Morse* You typed the speech. Two minutes of passion became one paragraph with a typo in the first word.",
+     "Everyone reacted with a thumbs-up, the official symbol of 'did not read'."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-07",
+  "topic": "earthlings",
+  "title": "How to watch the how-to",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. You wanted to learn something, so you found a tutorial. Then a tutorial on how to follow the tutorial.",
+     "How deep did you go?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-07-o1",
+      "label": "Three videos in, still lost",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-07-o2",
+      "label": "The first one was bad",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-07-o3",
+      "label": "I learn anything in one video",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*laughs with a small echo* Three videos deep and still lost. You are not learning, you are caving.",
+     "And the first video, the actual lesson. Did you finish it?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-07-o4",
+      "label": "No, ten minutes was too long",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-07-o5",
+      "label": "I skipped to the end",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "HA. HA. Bad. It said 'first, open the program', and you went looking for a second opinion on 'open'.",
+     "Your species once learned to make fire by rubbing sticks. Nobody filmed it, and you still got there."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*cackles, rocking on the spot* Anything in one. You watched one on juggling and broke a lamp.",
+     "The lamp did not need a tutorial to fall. It was a natural."
+    ],
+    "do": [
+     "laugh",
+     "juggle"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "Hah. Hah. Too long. So you watched thirty minutes of other videos about it.",
+     "You took the shortcut that goes around the whole country."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1b": {
+    "say": [
+     "*crackling cackle* The end. You watched the cake come out of the oven and expected to know how.",
+     "That is not learning, Earthling. That is watching a magic trick and calling yourself a magician."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-08",
+  "topic": "earthlings",
+  "title": "The cable drawer",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. You keep a drawer of cables for devices you no longer own. It hums at night.",
+     "Why do you keep them?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-08-o1",
+      "label": "One might fit something",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-08-o2",
+      "label": "They are organised, sort of",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-08-o3",
+      "label": "That drawer is my backup plan",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*laughs in a tangle* Might fit something. Every cable in there is a key to a house that was knocked down years ago.",
+     "Have you ever found the right one in there?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-08-o4",
+      "label": "Once, after an hour",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-08-o5",
+      "label": "No, I got a new one",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Ho. Ho ho. Organised. They organised themselves, into one big knot with a sense of humour.",
+     "You pull out one, and four come with it, holding hands."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*laughs so hard a light blinks* A backup plan. For the day the world needs a cable that fits a phone from twenty years ago.",
+     "Civilisation will fall, and you will rebuild it with a plug that fits nothing."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "Hee. Hee hee. An hour. You untangled that knot like a sailor in a storm.",
+     "And then it was the wrong end. It is always the wrong end."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "*wheezes like a dial tone* A new one. Which goes in the drawer. The drawer grows. The drawer feeds.",
+     "That is not storage, Earthling. That is a creature, and it is winning."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-09",
+  "topic": "earthlings",
+  "title": "Paper copy, just in case",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. You received an email, a weightless message made of light, and you printed it.",
+     "Why?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-09-o1",
+      "label": "To read it properly",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-09-o2",
+      "label": "In case the internet breaks",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-09-o3",
+      "label": "Paper never crashes",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*laughs with a paper rustle* Properly. The screen was too modern, so you turned the email into a letter, like a time traveller.",
+     "And what do you do with it afterwards?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-09-o4",
+      "label": "Put it in a folder",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-09-o5",
+      "label": "Scan it back in",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Oh, this is a good one. In case the internet breaks. At least the email saying lunch moved to one o'clock is safe.",
+     "When the networks fall, you will be the last human who knows about lunch."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "*laughs in the grinding voice of a printer* Never crashes. It just jams, smudges, runs out, and blinks a tiny orange light at you.",
+     "Your printer has crashed more often than everything else you own, and you still call it reliable."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "Mwah-ha. A folder. A paper folder, for an email that was already in a folder.",
+     "You are not archiving, Earthling. You are making a fossil record of your inbox."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1b": {
+    "say": [
+     "*laughs so hard the toner shakes* You scan it back in. Email to paper, and paper back to email.",
+     "That loop is so pointless the sky has noticed. I can hear a meteor coming. It is for me."
+    ],
+    "do": [
+     "laugh",
+     "meteor"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "earthlings-d-10",
+  "topic": "earthlings",
+  "title": "Applause on the runway",
+  "rating": "PG13",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Earthling. Your plane landed, the way planes are supposed to, and you clapped.",
+     "Who were you clapping for?"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-10-o1",
+      "label": "The pilot, obviously",
+      "next": "r1"
+     },
+     {
+      "id": "earthlings-d-10-o2",
+      "label": "Everyone else did it",
+      "next": "r2"
+     },
+     {
+      "id": "earthlings-d-10-o3",
+      "label": "I clap because I am grateful",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "*laughs at cruising altitude* The pilot. Who cannot hear you, through a locked door, over two engines.",
+     "So do you clap for the bus driver too?"
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "earthlings-d-10-o4",
+      "label": "No, that would be weird",
+      "next": "r1a"
+     },
+     {
+      "id": "earthlings-d-10-o5",
+      "label": "Sometimes, yes",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Ho. Ho ho. Everyone else. Your species claps because the person next to it claps.",
+     "If one passenger had booed, you would have booed the landing too."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Oh, wonderful. Grateful. For gravity. It has never failed you once, and this is the first time you clapped for it.",
+     "Your gratitude only switches on when the seatbelt sign switches off."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "r1a": {
+    "say": [
+     "HA. HA. Weird. The bus driver gets you home every day and gets nothing. The pilot does it once and gets a concert.",
+     "The secret, clearly, is to drive higher."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "*grins with every light on the panel* Sometimes. You are a one-person audience for the whole transport system.",
+     "Next you will give the escalator a standing ovation. You are already standing on it, so that is efficient."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ }
+]

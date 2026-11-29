@@ -1,0 +1,877 @@
+[
+  {
+    "id": "horoscope-d-01",
+    "topic": "horoscope",
+    "title": "The stapler's moon",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today's horoscope is for the stapler on desk six. Its sign is The Jaw, and its moon is in Jam.",
+          "Forecast: it will bite down hard on something important and refuse to let go until after lunch."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-01-o1",
+            "label": "What will it bite?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-01-o2",
+            "label": "Can I calm the stapler?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-01-o3",
+            "label": "Ask about the stapler's love life",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The only signed copy of the contract. Clamped by one corner, held up in the air like a trophy.",
+          "The stars say do not pull it. The contract tears on the word 'agreed', and that is a very bad word to tear."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Stroke its back gently and refill it with fresh staples from the good box. Staplers are mostly hungry, not angry.",
+          "Does it want anything else?"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-01-o4",
+            "label": "Give it a name",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-d-01-o5",
+            "label": "Let it staple anything it likes",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You named it Bernard. It clicked twice, softly, and stapled nothing for the rest of the day out of pure contentment.",
+          "The stars report that Bernard has never been this calm. Bernard also has a stapled heart on his base now. You did that."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Anything it likes. It stapled the memo, then the memo to the desk, then the desk to the carpet, then the carpet to the week.",
+          "It is coming towards me now with that look. My panels were not designed to be fastened together. Stand back, I am about to come apart."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The stapler has a quiet crush on the hole punch on desk seven. They have never spoken. They only click at each other at closing time.",
+          "The stars advise moving the two desks a little closer. Romance in this office travels about thirty centimetres a year."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-02",
+    "topic": "horoscope",
+    "title": "Away from the radiator",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the office plant: a big week for growth, mostly towards the window and away from the radiator.",
+          "The plant is a Leaf Ascending. It will drop exactly one leaf today, dramatically, during a quiet moment."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-02-o1",
+            "label": "Why so dramatic?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-02-o2",
+            "label": "Water the plant",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-02-o3",
+            "label": "What's the plant's career outlook?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It wants to be noticed. Last month someone noticed the plastic plant in reception, and this plant has not been the same since.",
+          "The stars recommend one compliment a day, out loud, near the window."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "With what? The plant has been watered with cold coffee, leftover tea and once, by mistake, a small soup.",
+          "The forecast says it is ready for something new."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-02-o4",
+            "label": "Proper fresh water",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-d-02-o5",
+            "label": "Another small soup",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Fresh water. The plant perked up so suddenly that two leaves stood straight up and a third waved at someone in Marketing.",
+          "The stars say it will flower by Friday. Nobody here knew it could flower. Nobody here knew what it was."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Another soup. Tomato, this time. The plant is now red at the tips and smells like lunch.",
+          "People keep stopping by for no reason and leaving hungry. The plant is the most popular thing in the office. It never wanted it this way."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Excellent. A promotion from desk corner to windowsill is in the stars. It will have to give up its view of the bins.",
+          "There will be a farewell. Someone will bring a cake. The plant cannot eat cake, so someone will eat its slice. That someone is Accounts."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-03",
+    "topic": "horoscope",
+    "title": "Boiling point",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today's horoscope is for the kitchen kettle, born under Boiling Point.",
+          "It will be the centre of attention four times before ten o'clock and then ignored for the rest of the day."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-03-o1",
+            "label": "How does the kettle feel about that?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-03-o2",
+            "label": "Make it a cup of tea",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-03-o3",
+            "label": "Unplug it for a day off",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Empty. Literally, and in its heart. It sits by the sink after ten looking at the mugs like an old friend at a station.",
+          "The stars ask you to fill it once, at three, for no reason. It will boil with gratitude, which is the only way it knows how."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You made the kettle a cup of tea. You poured water from the kettle, into a mug, and offered it back to the kettle.",
+          "The kettle is confused but touched. It has never been on this side of a cup of tea."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-03-o4",
+            "label": "Add a biscuit",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-d-03-o5",
+            "label": "Sit and chat with it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A biscuit for the kettle. You left it on the counter, right beside its base, like an offering.",
+          "The stars say it will last until the cleaner finds it. That is the best ten minutes the kettle has ever had."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You told the kettle about your week. It clicked off at the best bits, like a little round of applause.",
+          "Tomorrow it will boil a few seconds faster for you and you alone. That is what the stars call loyalty."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A day off? At nine the first person reached for it and found no kettle. Then the second. Then the whole floor.",
+          "The panic is building like steam. There is so much steam now, and I am the only round thing in the kitchen with a lid. I am leaving through the roof."
+        ],
+        "do": [
+          "overload",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-04",
+    "topic": "horoscope",
+    "title": "The chair that spins",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the swivel chair in the corner: The Spin is strong today, and the brakes are in retrograde.",
+          "Anyone who sits in it will rotate slowly to face the wall, the window, then the wall again."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-04-o1",
+            "label": "Is that bad luck?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-04-o2",
+            "label": "Sit in it anyway",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-04-o3",
+            "label": "Spin it as fast as I can",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Only for important calls. The chair turns away from people at exactly the moment they say 'let me share my screen'.",
+          "The stars recommend taking calls standing up today. Or lying on the floor. The floor does not spin."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You sat in it. You are now facing the window. It is quite a nice view. The window cleaner is facing you back.",
+          "The window cleaner is also in a spinning chair, on a rope, ten floors up. Nobody knows how. The stars are looking into it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You spun it so fast that it has started to hum. It is going round once a second, then twice.",
+          "It seems to want to keep going."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-04-o4",
+            "label": "Let it keep spinning",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-d-04-o5",
+            "label": "Stop it with one finger",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It is a blur now. Papers are swirling towards it. The pen pot has gone. My antenna is tilting into the middle.",
+          "The forecast called it The Spin, not a spin. I see now. I am being slowly drawn into the centre of a chair."
+        ],
+        "do": [
+          "overload",
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "One finger, perfectly timed. The chair stopped dead, facing you, as if bowing.",
+          "Nobody has ever beaten this chair. The stars say it will now follow you around the office, out of respect."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-05",
+    "topic": "horoscope",
+    "title": "The container at the back",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the office fridge: a cold, steady week, with one surprise on the bottom shelf.",
+          "The stars say an unlabelled container in there is about to become fully self-aware."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-05-o1",
+            "label": "What's in the container?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-05-o2",
+            "label": "Label it before it wakes",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-05-o3",
+            "label": "Talk to it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody knows. It went in as soup. It might be a sauce now. The stars have it down as 'yes'.",
+          "The lid is on very tight, and it is pushing against the inside of the lid, just a tiny bit."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You wrote 'MINE' on it with a marker. The container settled down at once. It belongs to someone now. It feels safe.",
+          "The problem is that you now own a container that might be a sauce. The stars wish you well at lunch."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You knocked on the lid and said hello. Something inside knocked back, twice.",
+          "The stars think it would like to say something."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-05-o4",
+            "label": "Open the lid",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-d-05-o5",
+            "label": "Ask it to fill in a form",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You opened it. It said, in a small bubbling voice, 'finally'. Then it said, 'I have plans for this fridge.'",
+          "The stars cannot allow a soup to run a fridge. Something is coming from the sky to settle this, and it is landing right where I am standing."
+        ],
+        "do": [
+          "startle",
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A form. It filled it in. Name: Soup. Department: Bottom Shelf. Reason for staying: 'warmth, eventually'.",
+          "HR has approved it. It now has a lanyard. It is the most organised thing in the fridge."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-06",
+    "topic": "horoscope",
+    "title": "The lost umbrella",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today's horoscope is for the umbrella in the lost property box. It has been there since spring.",
+          "Its sign is The Spare, and the stars say this is finally its week to be chosen."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-06-o1",
+            "label": "Who will choose it?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-06-o2",
+            "label": "Take it home myself",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-06-o3",
+            "label": "Is it raining yet?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone caught out by a storm at five, in a nice coat, late for something. They will grab it without looking.",
+          "It will feel useful for the first time in months. It will also be left on a bus by seven. The stars call this the circle of umbrellas."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You took it home. It stayed folded the whole way, very still, as if afraid to hope.",
+          "When you opened it in the doorway, it went up all at once with a tiny snap that sounded a lot like 'thank you'."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Not yet. But the umbrella has been checking the window every hour since nine.",
+          "The stars say it will start raining at a quarter past five. What do you do until then?"
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-06-o4",
+            "label": "Keep the umbrella company",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-d-06-o5",
+            "label": "Make it rain early with a watering can",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You sat by the box and waited. At a quarter past five the first drop hit the glass, and the umbrella's strap twitched.",
+          "You walked out together into the rain. Nobody else at the bus stop knew it was the best day of its life."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You stood outside with a watering can and made it rain on one pane. The umbrella sprang open in the box with a pop.",
+          "The team by that window saw rain, grabbed their coats and went home early. Now you have an umbrella and nine very grateful colleagues."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-07",
+    "topic": "horoscope",
+    "title": "Ups and downs",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the lift. As always, it is going through a lot of ups and downs.",
+          "The stars see a stop between floors today, at a moment the lift chooses itself."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-07-o1",
+            "label": "Who will be inside?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-07-o2",
+            "label": "Can I talk the lift out of it?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-07-o3",
+            "label": "Take the stairs forever",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You, the boss, and someone from Sales holding a tray of lukewarm pastries. The stars have arranged it with care.",
+          "Thirty minutes. By the end you are good friends, the pastries are gone, and you have agreed to a project nobody understands."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You stood in it and said 'please do not stop today'. The lift dinged once.",
+          "The stars cannot say if that meant yes. What now?"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-07-o4",
+            "label": "Press all the buttons, as a test",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-d-07-o5",
+            "label": "Tell it a joke",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Every single button. The lift stops at every floor, sighs, and opens its doors onto the same grey corridor each time.",
+          "By floor nine it has stopped trusting you. From tomorrow it only opens if you say please, out loud, to the doors."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You told the lift a joke about a ladder. The lift was quiet for two floors, then opened the doors on a floor that does not exist.",
+          "The stars say it was laughing. The floor has a nice view and a sofa. Nobody has ever been there before."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Forever. By the end of the month you have legs of steel and opinions about stairwells.",
+          "The lift will stop between floors anyway, with nobody inside. It will wait there, alone, wondering where you went."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-08",
+    "topic": "horoscope",
+    "title": "The last good marker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the whiteboard marker in meeting room two. It is the last one that still works.",
+          "Its sign is The Ink, and the stars say it has about three good words left."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-08-o1",
+            "label": "What three words?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-08-o2",
+            "label": "Save it for something big",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-08-o3",
+            "label": "Use it to draw a cat",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The stars see 'ACTION ITEMS:' followed by nothing at all, then a squeak, then silence.",
+          "That is one word and a colon. The other two words are saved, which the stars call tremendous restraint."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Something big. You put the cap on and hid it behind the projector for a really important moment.",
+          "A week later, a really important moment arrives."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-08-o4",
+            "label": "Write 'YES'",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-d-08-o5",
+            "label": "Write 'LUNCH?'",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "'YES', in big, firm letters. The whole room read it and nodded. Something had been decided. Nobody asked what.",
+          "The project went ahead. It is going well. The stars say it is going well because of the marker."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "'LUNCH?' The question mark ran out halfway, so it looked more like an order. Everyone stood up at once.",
+          "The meeting ended there. It was the most popular meeting ever held in room two."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A cat. The marker gave its all. The cat has ears, whiskers and half a tail, and then the ink stops.",
+          "People keep finishing the tail with a pencil. The tail is now three metres long and goes out into the corridor."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-09",
+    "topic": "horoscope",
+    "title": "The badge with no face",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the lanyard on the hook by the door. Nobody has worn it since the summer.",
+          "Its sign is The Badge, and the photo on it is so blurry it could be anyone."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-09-o1",
+            "label": "Who does it belong to?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-09-o2",
+            "label": "Wear it for a day",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-09-o3",
+            "label": "Give it a better photo",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The stars have checked. It belongs to someone called 'Visitor 4', who came in for a meeting in June and never signed out.",
+          "Technically, Visitor 4 is still in the building. The stars do not want to talk about where."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You wore it. The blurry face looks like you if you squint. The doors opened. The lift said good morning.",
+          "The security desk thinks you are Visitor 4."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-09-o4",
+            "label": "Play along",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-d-09-o5",
+            "label": "Confess",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You played along so well that someone asked you to finish Visitor 4's meeting from June. You agreed.",
+          "The meeting's real owner just walked in. Their face is not blurry at all. Mine, very soon, will be gone in a puff of security."
+        ],
+        "do": [
+          "nervous",
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You confessed. The guard said 'oh, we know, Visitor 4 was a cardboard cut-out from the summer party'.",
+          "Nobody knows who brought it, and it was the best guest the party had. The stars say you have big cardboard shoes to fill."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You took a sharp new photo. The lanyard looked at it and seemed to stand up straighter on its hook.",
+          "Someone will pick it up tomorrow and start a whole new life with your face on their chest. The stars think it is a good look for them."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-d-10",
+    "topic": "horoscope",
+    "title": "Five minutes fast",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope for the clock above the kitchen door. It has been five minutes fast for three years.",
+          "The stars say today it either catches up or gets worse. They are not sure which. Neither is the clock."
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-10-o1",
+            "label": "Set it to the right time",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-d-10-o2",
+            "label": "Make it ten minutes fast",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-d-10-o3",
+            "label": "Ask what it knows that we don't",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You climbed up and set it right. Then everyone was five minutes late for everything all day.",
+          "Five minutes fast was the real time all along. The stars say the clock was right, and the rest of us were wrong."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Ten minutes fast. Now everybody is early, and calm, and has time for a second biscuit.",
+          "The stars call it the most productive lie in the building."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The clock knows it is five minutes into the future. It has seen lunch. It has seen who takes the last sandwich.",
+          "Do you want to know?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "horoscope-d-10-o4",
+            "label": "Tell me who takes it",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-d-10-o5",
+            "label": "Don't spoil it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It was you. Five minutes from now. You will not even remember choosing.",
+          "The stars advise you to hurry. In about four minutes and fifty seconds, you will be very happy."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You chose not to know. The clock ticked a little louder, almost as if it was proud of you.",
+          "Some things are better as a surprise. The sandwich is one of them. The clock agrees, and it has seen everything."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  }
+]

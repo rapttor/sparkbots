@@ -8,10 +8,12 @@ import { player, roams } from "../world/roam";
 import { useSwallowEvents } from "../world/games/swallow";
 import { isRateLimited, useSimChat, type ChatLine } from "./store";
 import { getSettings, subscribeSettings } from "./settings";
-import { distanceStep, optionForKey, step } from "./pacing";
+import { NEAR, distanceStep, optionForKey, step } from "./pacing";
 import { shouldInitiate } from "./engine";
-import { threadById } from "./data";
-import { TOPICS, TOPIC_INFO } from "./schema";
+import { threadById, topicsFor } from "./data";
+import { isAway, isBusy, perform, stopActs } from "./acts";
+import { DESTRUCTIVE, TOPIC_INFO } from "./schema";
+import { earned } from "./earned";
 import { useSyncExternalStore } from "react";
 import "./simchat.css";
 
@@ -45,7 +47,8 @@ function Stack({ who, older, children }: { who: "bot" | "me"; older: ChatLine[];
 
 function Bubble({ who, line, typed, onContinue, onTopic, onClose }: { who: "bot" | "me"; line: ChatLine; typed: number; onContinue?: () => void; onTopic?: () => void; onClose?: () => void }) {
   return (
-    <div className={`sc-bub ${who}`}>
+    <div className={`sc-bub ${who}${line.mood ? ` fx-${line.mood}` : ""}`}>
+      {line.tag && <div className="sc-src">{line.tag}</div>}
       <div className="sc-text">{line.text.slice(0, typed)}<span className="sc-ghost">{line.text.slice(typed)}</span></div>
       {(onContinue || onTopic || onClose) && (
         <Clickable className="sc-cont">
@@ -79,9 +82,21 @@ function ActiveChat({ id }: { id: string }) {
   const [picking, setPicking] = useState(false);
   const pickingRef = useRef(false); pickingRef.current = picking;
   const goNext = () => { setIdx(shownIdx + 1); setT0(performance.now()); };
+  /** Do something that adds lines, then show the first new one (found by id: old lines drop off a long history). */
+  const showNew = (act: () => void) => {
+    const last = lines[lines.length - 1]?.id ?? 0;
+    act();
+    const after = useSimChat.getState().chats[id]?.lines ?? [];
+    setIdx(Math.max(0, after.findIndex((l) => l.id > last))); setT0(performance.now());
+  };
+  const carryOn = () => showNew(() => next(id)); // the conversation goes on with the same topic
+  const goOn = () => { if (shownIdx < lines.length - 1) goNext(); else carryOn(); };
 
   useEffect(() => { const h = setInterval(() => setNow(performance.now()), 50); return () => clearInterval(h); }, []);
-  useEffect(() => { if (out?.advance) goNext(); }); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => { if (out?.advance) goNext(); else if (out?.carryOn && !picking && !isBusy(id)) carryOn(); }); // eslint-disable-line react-hooks/exhaustive-deps
+  // a line with actions: the robot steams, laughs, walks off, ... as the words appear
+  useEffect(() => { if (cur?.do) perform(id, cur.do); }, [cur?.id]); // eslint-disable-line react-hooks/exhaustive-deps
+  useEffect(() => () => stopActs(id), [id]);
   // the agent you talk to comes to you like a follower (it wakes up if it slept) and goes back to what it did when the chat ends
   useEffect(() => {
     const st = useStore.getState();
@@ -95,20 +110,23 @@ function ActiveChat({ id }: { id: string }) {
   useEffect(() => {
     const h = setInterval(() => {
       const r = roams.get(id); if (!r || !player.on) return;
-      const d = distanceStep(Math.hypot(player.x - r.x, player.z - r.z), armed.current, performance.now() - opened.current);
+      const dist = Math.hypot(player.x - r.x, player.z - r.z);
+      if (isAway(id, dist <= NEAR)) return; // it walked off as part of the chat
+      const d = distanceStep(dist, armed.current, performance.now() - opened.current);
       armed.current = d.armed; if (d.end) close();
     }, 300);
     return () => clearInterval(h);
   }, [id, close]);
+  function pickOpt(oid: string) { showNew(() => choose(id, oid)); }
   // keys: 1-9 pick an option, Enter continues
   const keys = useRef({ options, canContinue: false, pick: (_: string) => {}, go: () => {} });
-  keys.current = { options, canContinue: !!out?.canContinue, pick: (o) => choose(id, o), go: goNext };
+  keys.current = { options: out?.showOptions ? options : [], canContinue: !!out?.canContinue, pick: (o) => pickOpt(o), go: goOn };
   useEffect(() => {
     const k = (e: KeyboardEvent) => {
       if ((e.target as HTMLElement | null)?.closest?.("input,textarea,select")) return;
       const { options: o, canContinue, pick, go } = keys.current;
       const i = pickingRef.current ? -1 : optionForKey(e.key, o.length);
-      if (i >= 0) { e.stopImmediatePropagation(); e.preventDefault(); pick(o[i].id); setIdx((x) => x + 1); setT0(performance.now()); }
+      if (i >= 0) { e.stopImmediatePropagation(); e.preventDefault(); pick(o[i].id); }
       else if (e.key === "Enter" && canContinue) { e.stopImmediatePropagation(); e.preventDefault(); go(); }
     };
     window.addEventListener("keydown", k, true);
@@ -123,31 +141,28 @@ function ActiveChat({ id }: { id: string }) {
   const agentAt = () => { const r = roams.get(id); return r ? { x: r.x, z: r.z } : null; };
   const meAt = () => { const r = roams.get(id); return player.on ? { x: player.x, z: player.z } : r ? { x: r.x + 1.6, z: r.z + 1.6 } : null; };
   const typedFor = (i: number) => (i === shownIdx && out ? out.typed : lines[i].text.length);
-  const pickTopic = (tp: string | undefined) => { setPicking(false); startTopic(id, tp); setIdx(lines.length); setT0(performance.now()); };
-  const pickOpt = (oid: string) => { choose(id, oid); setIdx(shownIdx + 1); setT0(performance.now()); };
+  const pickTopic = (tp: string | undefined) => { setPicking(false); showNew(() => startTopic(id, tp)); };
   return (
     <>
-      {bi >= 0 && <Anchored at={agentAt} y={AGENT_Y}><Stack who="bot" older={olderOf(bi)}><Bubble who="bot" line={lines[bi]} typed={typedFor(bi)} onContinue={bi === shownIdx && out?.canContinue ? goNext : undefined} onTopic={() => setPicking((p) => !p)} onClose={close} /></Stack></Anchored>}
+      {bi >= 0 && <Anchored at={agentAt} y={AGENT_Y}><Stack who="bot" older={olderOf(bi)}><Bubble who="bot" line={lines[bi]} typed={typedFor(bi)} onContinue={bi === shownIdx && out?.canContinue ? goOn : undefined} onTopic={() => setPicking((p) => !p)} onClose={close} /></Stack></Anchored>}
       {mi >= 0 && Date.now() - lines[mi].at < ME_SHOW_MS && <Anchored at={meAt} y={ME_Y}><Stack who="me" older={olderOf(mi).filter((l) => Date.now() - l.at < ME_SHOW_MS * 2)}><Bubble who="me" line={lines[mi]} typed={typedFor(mi)} /></Stack></Anchored>}
-      {(picking || out?.showOptions || (out?.done && nextWho === null && options.length === 0)) && (
+      {(picking || out?.showOptions) && (
         <Anchored at={meAt} y={ME_Y - 0.9}>
           <Clickable className="sc-opts3">
             {picking ? (
               <>
                 <div className="sc-ask">Let&apos;s talk about…</div>
                 <div className="sc-topics">
-                  {TOPICS.map((tp) => <button key={tp} onClick={() => pickTopic(tp)}><span className="sc-ti">{TOPIC_INFO[tp].icon}</span>{TOPIC_INFO[tp].label}</button>)}
+                  {topicsFor(settings.filter).map((tp) => <button key={tp} onClick={() => pickTopic(tp)}><span className="sc-ti">{TOPIC_INFO[tp].icon}</span>{TOPIC_INFO[tp].label}</button>)}
                   <button onClick={() => pickTopic(undefined)}><span className="sc-ti">🎲</span>Surprise me</button>
                 </div>
+                <div className="sc-ask" title={earned().map((a) => DESTRUCTIVE[a]).join(", ") || "Give a silly enough answer to see one"}>Destructions earned: {earned().length} of {Object.keys(DESTRUCTIVE).length} {earned().map((a) => DESTRUCTIVE[a].split(" ")[0]).join(" ")}</div>
                 <button className="sc-bye" onClick={() => setPicking(false)}>Back</button>
               </>
             ) : (
               <>
-                {options.length > 0 && <div className="sc-ask">What do you say?</div>}
+                <div className="sc-ask">What do you say?</div>
                 {options.map((o, i) => <button key={o.id} onClick={() => pickOpt(o.id)}><kbd>{i + 1}</kbd> {o.label}</button>)}
-                {options.length === 0 && <button onClick={() => { next(id); setIdx(lines.length); setT0(performance.now()); }}>Another one…</button>}
-                <button onClick={() => setPicking(true)}>🔀 Change the topic…</button>
-                <button className="sc-bye" onClick={close}>Bye for now</button>
               </>
             )}
           </Clickable>

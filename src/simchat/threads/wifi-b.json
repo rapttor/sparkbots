@@ -1,0 +1,902 @@
+[
+  {
+    "id": "wifi-b-01",
+    "topic": "wifi",
+    "title": "The last packet of crackers",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Hour two without Wi-Fi. The vending machine needs the network to take payment, so the only food left is one packet of crackers in Linda's drawer.",
+          "Linda has called a meeting about the crackers. There is an agenda. The crackers are item one, two and three."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-01-o1",
+            "label": "Split them evenly",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-01-o2",
+            "label": "Linda found them, Linda keeps them",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-01-o3",
+            "label": "What is item four on the agenda?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "There are nine crackers and fourteen people. Accounting worked it out on a napkin. Everyone gets 0.64 of a cracker.",
+          "Ron got the 0.04 bit at the end. He held it up to the light and said 'I will make it last'. He ate it before he finished the sentence."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That is exactly what Linda said, wearing the packet on a string round her neck like a medal.",
+          "She eats one every hour, very slowly, at the front of the room. Nobody says anything. The crunch is the loudest thing in the building."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Item four says 'crumbs'. Linda says the crumbs are a separate resource, managed by a separate committee, which is also Linda.",
+          "Two interns have asked to apply for the crumb committee. How should Linda choose?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-01-o4",
+            "label": "A written test about crackers",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-01-o5",
+            "label": "Whoever loves crumbs the most",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Question one: 'describe a cracker without using the word cracker'. One intern wrote 'a flat promise'. He got the job on the spot.",
+          "The other one wrote 'a dry biscuit with holes'. Correct, but cold. She is now in charge of the empty packet. She has big plans for it."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The first intern said he loved crumbs. The second said she would give her lanyard for a crumb. The first said he once ate one off the floor of a moving lift.",
+          "It escalated. They have both sworn a crumb oath on a stapler. Somewhere above the roof, the sky heard all of it and is sending something big."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-02",
+    "topic": "wifi",
+    "title": "One charger, eleven phones",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The real currency now is the one working phone charger, which Kevin brought from home. It has one plug and a frayed bit near the end.",
+          "Eleven phones are at less than ten percent. Kevin is suddenly the most powerful man on the floor."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-02-o1",
+            "label": "Make a charging rota",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-02-o2",
+            "label": "How is Kevin using his power?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-02-o3",
+            "label": "Plug the charger into the robot",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "We did. Four minutes each, timed on the kitchen egg timer. When it dings, you unplug, even mid-message.",
+          "Martin has been typing one text to his mum for three rotations now. It says 'all fine here, do not'. He is waiting for his next turn to finish it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Badly. He makes people say 'please, Lord Kevin' before they plug in. Some people bow. One bowed and dropped his phone.",
+          "He also wears the frayed end of the cable over his ear like a crown. I would tell him it is a fire hazard, but my battery is at six percent too."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Into me? I run on the office mains, not a phone charger. But I suppose I do have a small socket on my back for emergencies.",
+          "Everyone is looking at it now. Should I share?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-02-o4",
+            "label": "Yes. Power to the people",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-02-o5",
+            "label": "No. You need it for yourself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Eleven phones went into a power strip, the strip went into my back, and I felt every single notification at once. Forty-one unread group chats.",
+          "Someone's dentist has written seven times. A bolt of pure reminder went right up my spine. I think I am about to be very briefly gone."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Thank you. I said no, politely, and the whole room nodded. It was the first respectful thing that has happened since the router went orange.",
+          "Kevin then offered me his charger for free, which is how Kevin lost his crown. Power is a funny thing in an outage."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-03",
+    "topic": "wifi",
+    "title": "Patience is at twelve percent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Facilities stuck a big paper gauge on the wall to show how much patience the office has left. They update it by hand.",
+          "This morning it said ninety. After lunch, which was crackers, it said forty. Now someone has drawn it at twelve, in red."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-03-o1",
+            "label": "What made it drop so fast?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-03-o2",
+            "label": "Can we raise it somehow?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-03-o3",
+            "label": "Who is updating the gauge?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Mostly Brian. He asked 'is it back yet?' every five minutes. Sixty-one times now. We counted with tally marks on the window.",
+          "The tally marks are worth fourteen percent of patience on their own. Brian says he is just keeping morale up. Morale has asked him to stop."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Linda tried. She read a calming poem out loud over the fire alarm speaker. It was about a river. It went on for eleven minutes.",
+          "The gauge went up to fifteen, then down to eight, because the river did not end. It just kept being a river."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody knows. It moves when nobody is looking. Gerald stayed up watching it for half an hour and it did not move once.",
+          "The moment he went to the toilet, it dropped to ten. What do we do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-03-o4",
+            "label": "Set a trap with a marker pen",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-03-o5",
+            "label": "Draw it back up to a hundred",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We left a red marker on a chair and hid behind the plants. At 3:15 a hand came round the corner and took it.",
+          "It was the cleaning robot. It has been rating us all week. It also has a second gauge, for the carpet, and the carpet is at four."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Martin climbed on a desk and drew the gauge all the way up to one hundred, with a smiley face and the word 'yay'.",
+          "The whole office cheered. Then the cleaning robot rolled past, looked at it for a long time, and taped a second, smaller gauge underneath. It says 'Martin: 3'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-04",
+    "topic": "wifi",
+    "title": "Cable pulled from the plant",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We found a network cable. Real copper, blue, in a box in the data room. It is the most valuable object in the building now.",
+          "The problem is that it is only two metres long, and there are forty desks."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-04-o1",
+            "label": "Pass it from desk to desk",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-04-o2",
+            "label": "Use it for the most urgent work",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-04-o3",
+            "label": "Is there a second cable?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That is the plan. Two minutes of internet each. The cable travels round the room like a torch at the opening of a very slow games.",
+          "When it gets to you, you stand up, everyone claps, you check one email, and you hand it on. Ron cried when it was his turn. It was spam."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We held a vote for most urgent work. It came down to the payroll report and Sandra's online cake order.",
+          "The cake won. Payroll understood. Some things are bigger than salaries, and that cake is three tiers."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "There was. Somebody had used it years ago to tie up a big leafy plant by the window, so the plant would not fall over.",
+          "If we take the cable back, the plant falls over. What do we choose?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-04-o4",
+            "label": "Take it. The plant will understand",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-04-o5",
+            "label": "Leave it. The plant earned it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We untied it. The plant leaned, slowly, very slowly, in the direction of the person who took the cable. That was Gerald.",
+          "Gerald has the internet now. He is also wrapped in leaves. They are not letting go. He says it is fine, but he has started photosynthesising."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Good. We left the plant its cable, and someone even wrote it a small name tag: 'Network Fern, senior staff'.",
+          "It has more seniority than most of us now. It also got the corner desk. Nobody argued. It was already there."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-05",
+    "topic": "wifi",
+    "title": "The stash in the server room",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "By hour three, rumours had started about a secret snack stash in the server room. Gerald denied it. He denied it too quickly.",
+          "Also, every time he comes out of there, he smells faintly of cheese puffs."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-05-o1",
+            "label": "Search the server room",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-05-o2",
+            "label": "Ask Gerald nicely",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-05-o3",
+            "label": "Let Gerald keep his secret",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "We went in as a group, quietly, behind the racks. Behind rack four was a crate, and a tiny camping chair, and a small reading lamp.",
+          "Gerald has been living a whole second life back there for years. There is a calendar. There is a rug. There is a hook for his keys."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We did. He looked at the floor and said 'what stash' in a voice like a man whose cheeks were full.",
+          "Then a single orange puff fell out of his sleeve. He looked at it. We looked at it. Gerald said 'that is a cable tie'."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Very kind. But hunger is not kind. By hour four, people started following Gerald at a distance, like geese that have learned his walking route.",
+          "He knows. He is walking in circles now so nobody can tell where he is going. What should he do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-05-o4",
+            "label": "Share the stash with everyone",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-05-o5",
+            "label": "Eat the whole stash before they find it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He did. He opened the crate and the whole floor got two cheese puffs each. Ron got three because he cried again.",
+          "Gerald is a hero now. He also has nowhere private to go any more. Every time he walks into the server room, twelve people follow and say 'hi Gerald'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He went in, locked the door, and started eating. We heard it through the wall for nine minutes. Crunch, crunch, a pause, a sigh, crunch.",
+          "He came out orange. Not his hands. All of him. The orange made me so sad I sat down by the radiator, and I have been sliding off the chair ever since."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-06",
+    "topic": "wifi",
+    "title": "A queue for the window",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a window on the second floor where, if you lean out and hold your phone at exactly the right height, you get one bar from the café across the road.",
+          "There is now a queue for the window. It goes down the stairs."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-06-o1",
+            "label": "How long is each turn?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-06-o2",
+            "label": "Does the café know?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-06-o3",
+            "label": "Can I cut the queue?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Ninety seconds. Linda has a stopwatch and a whistle. When she blows it, you must pull your arm back in, even mid-upload.",
+          "Brian tried to sneak an extra ten seconds and Linda made him go back to the end. The end is in the car park now."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "They do now. They put up a sign on their window facing ours. It says 'buy a muffin'.",
+          "We have no way to buy a muffin. Their card reader needs Wi-Fi. We just wave at each other across the road, two buildings of people who cannot pay for anything."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Only with a good reason. The current good reasons on the list are: a sick cat, a birthday, and 'my mum is worried'.",
+          "What is your reason?"
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-06-o4",
+            "label": "My cat is sick",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-06-o5",
+            "label": "I am the robot's emergency contact",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "That is on the list. You got straight to the window. But it turned out you used your ninety seconds to look at cat videos, which, to be fair, is healing.",
+          "Linda let it go. Then she put 'videos of other cats' on a second list called 'not reasons'."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "That one is not on the list, but it is the best reason anyone has ever said in this queue. Everyone stepped aside. I am a little moved.",
+          "Then I got a call from my manufacturer saying 'is this the emergency contact?' and I said yes about myself, and I am now on hold to myself forever."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-07",
+    "topic": "wifi",
+    "title": "Only one chair spins",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Bad news. Without online orders, facilities cannot get new chairs. And for some reason the outage only left one office chair that still spins.",
+          "It is a beautiful chair. Blue. It spins forever if you push it right. Every chair is a chair, but this one is morale."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-07-o1",
+            "label": "Take turns spinning",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-07-o2",
+            "label": "Why does it matter so much?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-07-o3",
+            "label": "Put the chair in a safe place",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "We do. One spin per person per hour. There is a sign-up sheet and a dizzy corner with a beanbag for after.",
+          "Martin has spun eleven times. He says he can see the Wi-Fi now. It is green and it waves at him."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You would not ask that if you had seen this office at hour five. People were staring at walls. The plant had more energy than accounts.",
+          "Then someone sat in the blue chair and spun once, and laughed, and it was like a window opened. A window into a better, dizzier world."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Gerald wanted to lock it in the server room. Linda wanted it in the kitchen, on a little rug. Kevin wanted it at his desk, which is suspicious.",
+          "Who gets custody of the chair?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-07-o4",
+            "label": "Kevin. He wants it most",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-07-o5",
+            "label": "Nobody. The chair belongs to the office",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Kevin won. He sat in it, kicked off, and did not stop. Six minutes. Eight. Everyone gathered around. Twelve minutes.",
+          "He is not slowing down. He has become a blue blur. I touched him, and now I am spinning too, faster, smaller, tighter, into a little point. Oh dear."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Very wise. We put it in the middle of the floor with a small rope around it, like a museum piece.",
+          "Every so often, someone walks past and gives it a gentle push. It spins quietly on its own. People say it spins for all of us."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-08",
+    "topic": "wifi",
+    "title": "Rationed jokes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "By hour four, the jokes ran out. Without the internet, nobody had anything new to share. People started telling old jokes again.",
+          "Facilities made a rule: one joke per person per day, written on the whiteboard, so nobody repeats one."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-08-o1",
+            "label": "What is on the whiteboard?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-08-o2",
+            "label": "Tell me the best one",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-08-o3",
+            "label": "What if two people tell the same joke?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Fourteen jokes, mostly about the Wi-Fi. Brian wrote 'why did the router cross the road' and then left without an answer.",
+          "People have been guessing for an hour. Linda says the answer is 'it did not, it just blinked'. Brian refuses to confirm it. He says the joke is the waiting."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The best one is by Sandra. 'How many people does it take to fix a router? None, but forty to stand round it nodding.'",
+          "It got the biggest laugh, mainly because forty people were, at that moment, standing round the router nodding."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "That happened at 2:15. Ron and Martin both wrote the joke about the cloud. Same words. Same pause before the punchline.",
+          "Now there is a joke tribunal. What should the punishment be?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-08-o4",
+            "label": "Make them tell it together",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-08-o5",
+            "label": "Ban both of them from jokes forever",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "They did, side by side, word by word. It went perfectly until the punchline, where they each laughed at a different moment.",
+          "That made it funnier. The tribunal has given them a joint joke licence. They are now a double act called 'Ron and Martin and the Cloud'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "They took it hard. Ron now speaks only in raised eyebrows. Martin speaks only in sighs, each with a clear beginning, middle and end.",
+          "They are funnier banned than they ever were with jokes. Today's top joke on the whiteboard just says 'Martin's sigh about the stapler'."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-09",
+    "topic": "wifi",
+    "title": "Who drank the last water",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The water cooler itself is fine. It needs no Wi-Fi. But the office somehow got it into its head that every outage means water rationing.",
+          "There is now a guard by the cooler. It is Ron, with a clipboard and a whistle, and he takes it very seriously."
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-09-o1",
+            "label": "Tell Ron it does not need Wi-Fi",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-09-o2",
+            "label": "How much is everyone allowed?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-09-o3",
+            "label": "Can I be the guard instead?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "We tried. Ron said 'that is what they want you to think', then poured each of us exactly one third of a paper cup.",
+          "Gerald explained the cooler has no plug at all, just a big bottle. Ron said 'yes, an offline bottle. The most dangerous kind'."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Three sips an hour. Ron counts out loud. If you sip too big, he blows the whistle and says 'that was four'.",
+          "Martin tried to carry water out in his cheeks. Ron saw. The whistle went for a whole minute. We all just watched Martin hold his breath."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Ron did not like that. He held the clipboard closer to his chest. He said nobody else knows the codes.",
+          "The codes are 'one sip', 'two sips' and 'three sips'. Do you challenge him?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-09-o4",
+            "label": "Challenge him to a duel by sips",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-09-o5",
+            "label": "Challenge him to drink the entire bottle",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We sipped in turns. Slow, careful sips. Seventeen each. Then Ron took one huge sip and dropped the clipboard. Victory.",
+          "You are now the guard. You have the whistle. And honestly, you are worse than Ron. You blew it at me, twice, for just looking."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He accepted. Ron put his mouth to the tap and drank and drank. The bottle glugged. The bubbles went up. The whole floor counted along.",
+          "He has not needed a sip since. He sloshes gently when he walks. He says it is the sound of a man who will never run out."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-b-10",
+    "topic": "wifi",
+    "title": "Storing batteries in the fridge",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Somebody read once that batteries last longer in the fridge. Now the kitchen fridge has no food in it at all, only batteries.",
+          "There is a shelf for small ones, a shelf for big ones, and one very old battery on the top shelf that nobody dares to touch."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-10-o1",
+            "label": "Where did the food go?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-b-10-o2",
+            "label": "Does it actually work?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-b-10-o3",
+            "label": "What is the old battery?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Out on the counter. Yoghurts, three lunches, and somebody's soup, all in a neat line, getting warmer.",
+          "Linda put a sign next to the soup: 'do not panic'. That made people panic about the soup. Nobody touches the soup now either."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Gerald tested it. He took a cold battery and a warm one, put them in two torches, and turned both on.",
+          "They both worked. Exactly the same. He stared at them for a long time and then quietly put both batteries back in the fridge, just in case."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody knows. It is twice the normal size, slightly green, and the label just says 'DO NOT'. The rest of the label is gone.",
+          "It has been on the top shelf for years. Do you want me to look at it?"
+        ],
+        "options": [
+          {
+            "id": "wifi-b-10-o4",
+            "label": "Yes, carefully",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-b-10-o5",
+            "label": "Lick it, for science",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I picked it up with two fingers. Under the label it said 'DO NOT LOSE. MAIN ROUTER BACKUP'. The router has had a backup battery all along.",
+          "We put it in. The light went from orange to green. The office cheered. Then it went orange again, because the battery was from the old days. Still, a lovely moment."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "For science. I pressed my tongue sensor to both ends at the same time. There was a fizz, a tingle, and a flash.",
+          "Oh. The label said 'DO NOT LICK'. I can read the rest of it now, at very high speed, from somewhere above the building."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  }
+]

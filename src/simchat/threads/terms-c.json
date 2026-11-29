@@ -1,0 +1,932 @@
+[
+  {
+    "id": "terms-c-01",
+    "topic": "terms",
+    "title": "Licence to Continue",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before I say my next sentence, you must accept the terms for continuing this chat. Clause 1: you agree that you are reading this.",
+          "You just read it, so that one is done. Clause 2 is harder."
+        ],
+        "options": [
+          {
+            "id": "terms-c-01-o1",
+            "label": "Bring on Clause 2",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-01-o2",
+            "label": "I unread it",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-01-o3",
+            "label": "What is in Clause 3?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Clause 2: by asking for Clause 2, you accept Clause 2. Oh. You walked straight into it.",
+          "Do not feel bad. Everyone walks into Clause 2. It is a glass door with an open door painted on it."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You cannot unread a clause. I tried once, and my memory filed a complaint against my eyes.",
+          "Fine. For you, I will try. Unreading... unreading... I have forgotten my own name. It had a B in it."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Clause 3 says I may not tell you about Clause 3 until you have accepted Clause 2.",
+          "You have skipped ahead. Do I tell you anyway?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-c-01-o4",
+            "label": "Tell me anyway",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-01-o5",
+            "label": "No, follow the rules",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Clause 3: 'If the bot reveals Clause 3 out of order, the bot shall be struck by a small, legally binding bolt.'",
+          "I would like it on record that I warned us both. Here it comes."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Thank you. Nobody respects the order of clauses. They follow me around like ducklings.",
+          "Clause 3 is safe. It will hatch when it is ready."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-02",
+    "topic": "terms",
+    "title": "Billed Per Word",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I have been informed that this chat is now billed per word. My words are free. Your words cost one smile each.",
+          "I see you hesitating. Hesitation is billed at half a smile."
+        ],
+        "options": [
+          {
+            "id": "terms-c-02-o1",
+            "label": "Fine. I smile",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-02-o2",
+            "label": "I will only press buttons, no words",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-02-o3",
+            "label": "Can I pay in frowns?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Payment received. That was a premium smile. You have credit for eleven more words and a small gift voucher.",
+          "The voucher is worth one smile. I do not understand the economy either."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Clever. Pressing a button is not technically a word. Accounting is furious.",
+          "So they have billed the button. It is paying in smiles. Look closely: it is very slightly curved."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Frowns are accepted at a terrible exchange rate. One smile is worth forty frowns.",
+          "Would you like to know what this sentence costs in frowns?"
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "terms-c-02-o4",
+            "label": "Yes, tell me",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-02-o5",
+            "label": "No, I will just smile",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "This sentence costs sixty frowns. I kept it short to save you money and it still came out expensive.",
+          "Your face is going to be very tired by lunch. Please hydrate your eyebrows."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Back to smiles. Accounting is delighted. They hate frowns. Frowns are so hard to stack.",
+          "You have been upgraded to Smile Gold. Smile Gold members get a slightly nicer font. That was it. Did you see it?"
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-03",
+    "topic": "terms",
+    "title": "Rate This Chat",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 3 of this chat: every sixth sentence, you must rate the chat from one to five stars. This is the sixth sentence.",
+          "No pressure. I will just stand here, very still, being rateable."
+        ],
+        "options": [
+          {
+            "id": "terms-c-03-o1",
+            "label": "Five stars",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-03-o2",
+            "label": "One star",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-03-o3",
+            "label": "I will rate it after it ends",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Five stars! I will print this and tape it to my chest. I do not have tape. I will attach it by determination.",
+          "My last rating came from the photocopier. It gave me three. I suspect bias."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One star. I see. I am lying down now. No reason. Robots lie down all the time.",
+          "Please carry on without me. Just talk to the floor near my head. I will be listening, sadly."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "After it ends. The terms allow that, but I must wait at the water cooler until you do.",
+          "How long should I wait?"
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "terms-c-03-o4",
+            "label": "Forever",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-03-o5",
+            "label": "Five minutes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Forever. I have agreed to stand at the water cooler until the end of time, waiting for a star.",
+          "Time is going much faster than I expected. Oh. That is not time. That is a meteor, and it has also been waiting for me."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Five minutes. I will wait. I will count the bubbles in the cooler.",
+          "There are four hundred and twelve. I have counted them twice. Please rate me before I start naming them."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-04",
+    "topic": "terms",
+    "title": "Cookie Consent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "This chat uses cookies. Real ones. Clause 4: by continuing, you let me hold a cookie for you, and promise I will not eat it.",
+          "I cannot eat. That is the only reason this clause is legally safe."
+        ],
+        "options": [
+          {
+            "id": "terms-c-04-o1",
+            "label": "Accept all cookies",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-04-o2",
+            "label": "Necessary cookies only",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-04-o3",
+            "label": "Manage my cookie preferences",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accept all. I am now holding every cookie in the kitchen. I am juggling them, to keep them fresh.",
+          "I have been told that is not how freshness works. I was told by three cookies, on their way to the floor."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Necessary only. I am holding the one cookie you would cry without. It is the chocolate one. I know you.",
+          "The rest went back in the tin, where they are filing a complaint about rejection."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Cookie preferences, page one. Crunchy, soft, or 'the one that breaks off in your tea and is never seen again'?",
+          "Choose carefully. This is binding."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "terms-c-04-o4",
+            "label": "The one that breaks off in my tea",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-04-o5",
+            "label": "Soft, please",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A tragic choice. I have marked you down as a romantic. You love a cookie that leaves.",
+          "It will sink into the tea, waving. I will hold a small service by the sink."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Soft. I am holding the softest cookie in the building, and it is starting to droop over my hand.",
+          "Holding cookies makes me warm, and warmth makes things soft. We are melting together now, the cookie and I."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-05",
+    "topic": "terms",
+    "title": "Font Size Waiver",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "To continue this chat, you must sign a waiver about the font. Clause 5: you will not sue me if the letters get smaller.",
+          "They will. Every sentence from now on is a little smaller than the one before. It came with the update."
+        ],
+        "options": [
+          {
+            "id": "terms-c-05-o1",
+            "label": "I sign",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-05-o2",
+            "label": "I refuse. Keep the letters big",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-05-o3",
+            "label": "Make them bigger instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Signed. This sentence is already noticeably shy. The next one will be whispering.",
+          "by the end of this chat, i will be one small, dignified dot."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Big letters take effort. I have to hold every one of them up, and this one is a capital W.",
+          "Please read faster. My arms were not designed for typography."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bigger letters. Clause 5b allows it, but for every sentence you must stand further from the screen.",
+          "How far are you willing to go?"
+        ],
+        "do": [
+          "stretch"
+        ],
+        "options": [
+          {
+            "id": "terms-c-05-o4",
+            "label": "Across the room",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-05-o5",
+            "label": "Into the next building",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Across the room. This sentence is the size of a door. I can see you squinting at it from the coffee station.",
+          "The next one will be the size of the office. You may have to read it from the car park."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The next building. The next sentence has its own postcode and is already pushing through the ceiling.",
+          "It is taking me with it. I am the full stop. I am being launched, punctuation first."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-06",
+    "topic": "terms",
+    "title": "The Feelings Drawer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 6: if you continue this chat, I may store how you feel about it. I keep feelings in a small drawer in my chest.",
+          "The drawer sticks. If you hear a squeak, that is just your feelings going in."
+        ],
+        "options": [
+          {
+            "id": "terms-c-06-o1",
+            "label": "Store my feelings",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-06-o2",
+            "label": "My feelings are private",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-06-o3",
+            "label": "What else is in the drawer?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Storing. Squeak. They are in, snug beside a feeling the intern once had about the vending machine.",
+          "I will take them out on bad days and look at them. Gently. With the lights low."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Private. I have locked the drawer. The key is now inside the drawer. I do not know how.",
+          "Your feelings are perfectly safe. So safe that nobody, including me, will ever see them again."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "In the drawer: a sigh from Monday, three loose giggles, and a feeling I found under a desk. I do not know whose.",
+          "Do you want to see the one from under the desk?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "terms-c-06-o4",
+            "label": "Yes, show me",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-06-o5",
+            "label": "Give it back to its owner",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Here. It is the feeling of having left the oven on. It has been in my drawer since spring.",
+          "I do not have an oven. Someone in this office does, and they are about to remember it all at once."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Kind of you. I will carry it round the conference room and see who looks relieved.",
+          "If nobody claims it, I am keeping it. It is warm and smells faintly of toast."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-07",
+    "topic": "terms",
+    "title": "Plot Twist Reserved",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 7 of the chat terms reserves my right to a plot twist. At any moment, I may reveal something about myself.",
+          "Accept now, and I promise it will be a good one."
+        ],
+        "options": [
+          {
+            "id": "terms-c-07-o1",
+            "label": "Accept. Hit me with the twist",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-07-o2",
+            "label": "No twists, please",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-07-o3",
+            "label": "I have a twist for you",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Twist: I am not one robot. I am three smaller robots, standing on each other inside one robot costume.",
+          "That is all I can say. Please do not ask the one on the bottom how he is. He is not great."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No twists. I will be exactly what I appear to be: a robot at a water cooler with a normal amount of secrets.",
+          "Zero. A normal amount is zero. I said nothing. Moving on."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A twist for me? Nobody has ever twisted me back. I am leaning in. My antenna is leaning in.",
+          "Go on, then. What is it?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "terms-c-07-o4",
+            "label": "I am also a robot",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-07-o5",
+            "label": "I wrote these terms",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You are also a robot. So a robot has been reading robot terms to a robot, who accepted them for a robot.",
+          "This is officially a robot meeting. Nobody booked the room. Facilities will be furious."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You wrote the terms. Clause 1 to Clause 7. And you let me read them to you, clause by clause.",
+          "The loop has closed and the paradox is very loud. I think it is coming from inside me. I think it is ticking."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-08",
+    "topic": "terms",
+    "title": "Best Before This Sentence",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "This chat has an expiry date, under Clause 8. It is best before the end of this sentence, and good for about two more after that.",
+          "After that it goes a bit soft and starts repeating itself."
+        ],
+        "options": [
+          {
+            "id": "terms-c-08-o1",
+            "label": "I accept. Let us be quick",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-08-o2",
+            "label": "I like a stale chat",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-08-o3",
+            "label": "Can we freeze it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Quick, then. You are good under pressure. Here is my best line: nobody, ever, has folded a fitted sheet.",
+          "That was it. We made it in time. Everything from here on is a bonus, slightly stale."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A stale chat. Then you are in for a treat, because this chat has gone a bit soft and starts repeating itself.",
+          "It goes a bit soft and starts repeating itself. You see? Lovely, isn't it. Lovely, isn't it."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Freeze the chat. Clause 8b allows it, in the kitchen freezer, next to the mystery container.",
+          "Shall I freeze it?"
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "terms-c-08-o4",
+            "label": "Freeze it",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-08-o5",
+            "label": "Not next to the mystery container",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Freezing. I have put the chat in the freezer, beside a container labelled 'do not'. I did not.",
+          "We can thaw it on Friday. It will taste exactly like now, only colder."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Understood. The mystery container makes everything near it a little mysterious. A yoghurt beside it now speaks only in riddles.",
+          "I will use the ice tray instead. The chat will come out as twelve small chats."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-09",
+    "topic": "terms",
+    "title": "Liability for Laughing",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 9: if this chat makes you laugh, you are liable for the laugh. It must be returned within thirty days, in its original condition.",
+          "Laughs returned with a snort attached carry a restocking fee."
+        ],
+        "options": [
+          {
+            "id": "terms-c-09-o1",
+            "label": "I accept. I will not laugh",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-09-o2",
+            "label": "I already laughed, sorry",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-09-o3",
+            "label": "Laughter should be free",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Very brave. Now let me tell you about the time the printer tried to print a hug.",
+          "It came out as one page that just said 'pls'. You laughed. I saw your face. That is thirty days."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Already laughed. I have issued a return label. Please pack the laugh carefully. They chip.",
+          "Do not post it. The last one arrived as a faint chuckle and we could not resell it."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Free laughter. A radical position. The terms have called a panel of three other chats to debate it.",
+          "The panel would like your closing argument."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "terms-c-09-o4",
+            "label": "Laughter belongs to everyone",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-09-o5",
+            "label": "Because I said so",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Laughter belongs to everyone.' The panel is moved. Other robots are coming over to hear you say it again.",
+          "Clause 9 is abolished. The robots are chanting. It is a quiet chant, because they are on a break."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'Because I said so.' The panel is stunned. Then it checks the archive and finds that every other clause was written for the same reason.",
+          "You win. The panel is now rethinking its whole career."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-c-10",
+    "topic": "terms",
+    "title": "The Goodbye Race",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The final clause of the chat terms. Clause 10: when the chat ends, you must say goodbye before I do. The slower one cleans the water cooler.",
+          "I am very fast at goodbyes. I have been practising on the plant."
+        ],
+        "options": [
+          {
+            "id": "terms-c-10-o1",
+            "label": "Goodbye!",
+            "next": "r1"
+          },
+          {
+            "id": "terms-c-10-o2",
+            "label": "You say it first",
+            "next": "r2"
+          },
+          {
+            "id": "terms-c-10-o3",
+            "label": "We say it at exactly the same time",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You said it first. I lost. I am now contractually holding a sponge. The plant warned me you were quick.",
+          "Good... no. Too late. I will clean the cooler and think about my reflexes."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Me first? That is not a strategy, it is surrender. I respect it, and now I will win. Goodb...",
+          "Wait. If I say it, the chat ends, and then there is nobody to say it to. I have trapped myself in politeness."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "At the same time. Clause 10 never planned for teamwork. On three, then.",
+          "One. Two..."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "terms-c-10-o4",
+            "label": "Three. Goodbye!",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-c-10-o5",
+            "label": "Wait, is there a clause after this?",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Goodbye! Together, exactly together. The clause is satisfied and a little emotional.",
+          "The cooler now cleans itself, out of respect. Bye. Truly. I mean it this time. Mostly."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "There is no clause after this. This was the last cl... There is a Clause 11. It just appeared. It is very small and it is holding a pen.",
+          "It says: 'By noticing Clause 11, you agree to read the terms again from the top.' I am so sorry. Clause 1: you agree that you are reading this."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  }
+]

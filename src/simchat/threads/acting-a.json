@@ -1,0 +1,854 @@
+[
+  {
+    "id": "acting-a-01",
+    "topic": "acting",
+    "title": "Pointing at the killer too early",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Acting club tonight. I play Inspector Vell in 'Death at the Lighthouse Hotel', and my first line is 'The killer is in this very room.'",
+          "I have been saying it while pointing straight at the killer. The script reveals that in act three. I also keep pointing at the stage manager."
+        ],
+        "options": [
+          {
+            "id": "acting-a-01-o1",
+            "label": "Don't point at anyone yet",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-01-o2",
+            "label": "Maybe the stage manager did it",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-01-o3",
+            "label": "Say it like you don't know who",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Not pointing is so hard. My finger has momentum. I put it in my pocket and it pointed through the fabric.",
+          "The audience could see the outline accusing them. Three people in row D confessed to things that are not in the play."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "That is what I said! She has a clipboard, she knows where everyone stands, and she was in the wings during every murder.",
+          "She says she is in the wings during every scene because that is her job. Which is exactly what a killer with a clipboard would say."
+        ],
+        "options": [
+          {
+            "id": "acting-a-01-o4",
+            "label": "Arrest her in the scene",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-01-o5",
+            "label": "Ask her for an alibi",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I tried sounding unsure. 'The killer is... in this... room?' It came out like I was asking the room for directions.",
+          "Now the butler answers me every night: 'Second door on the left, sir.' It gets a bigger laugh than the murder."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I arrested her during the interval and tied her to the prop cupboard with a scarf. Act two could not start. She holds the only script.",
+          "So the play now ends after act one, with the detective alone on stage, very sure of himself, and nobody knowing their lines. Critics call it bleak."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Her alibi is the running order. Printed, timed to the second, signed. The most airtight alibi I have seen in nine rehearsals as a detective.",
+          "I read it out in my detective voice and she said, 'Good, now you know your cues.' I have been interrogated into learning the show."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-02",
+    "topic": "acting",
+    "title": "The magnifying glass zooms twice",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My detective finds a clue with a magnifying glass. Big moment. But my eye zooms by itself, so through the glass I saw the clue at forty times.",
+          "The clue is a single hair. At forty times it looked like a rope. I gasped 'He was strangled by a giant!' and the plot went somewhere new."
+        ],
+        "options": [
+          {
+            "id": "acting-a-02-o1",
+            "label": "Lose the magnifying glass",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-02-o2",
+            "label": "Lean into the giant theory",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-02-o3",
+            "label": "Turn the zoom down",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Without the glass I zoom with my face instead. I lean in very close to the hair. Closer. My visor touched the table.",
+          "The audience thinks the detective is smelling the evidence. Two people in row C leaned forward and sniffed along. It is catching."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The cast loved it. The butler now has to be nine feet tall. He is on stilts in the kitchen scene and keeps hitting the chandelier.",
+          "So, director: does the giant confess, or do we catch him?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-02-o4",
+            "label": "He confesses, tearfully",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-02-o5",
+            "label": "Catch him with a net",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "There is no down. I have forty times and off. With it off I could not find the hair, the table or the exit.",
+          "I walked into the fireplace and said my big line to it. The fireplace is a painted board. It has better reviews than me now."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "He knelt to confess, which on stilts takes about a minute and a half. By the time his knees landed, half the audience had gone to the bar.",
+          "The other half gave him a standing ovation, mostly so they could see over him."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "We borrowed the net from the fishing play. It was meant to drop on him. It dropped on the chandelier, which dropped on the stilts, which dropped the butler on me.",
+          "And somewhere above me a stagehand is shouting 'heads'. The only thing still up there is the big iron weight for the curtain. Here it comes."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-03",
+    "topic": "acting",
+    "title": "A lamp brighter than the lamp",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight I rehearse the interrogation. The detective shines a lamp in the suspect's face and says 'Where were you on Tuesday?'",
+          "Problem: my visor is brighter than the lamp. The actor playing the gardener has worn sunglasses since Wednesday, including at home."
+        ],
+        "options": [
+          {
+            "id": "acting-a-03-o1",
+            "label": "Dim your visor",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-03-o2",
+            "label": "Ask about Wednesday instead",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-03-o3",
+            "label": "Be the good cop",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I dimmed to ten per cent. The gardener took off his sunglasses, looked into my soft glow, and told me about his childhood.",
+          "Not his character's childhood. His. We ran forty minutes over and I now know why he is afraid of ponies."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I asked about Wednesday. He said, 'On Wednesday I was blinded by a robot.' Which is true, and also not in the script.",
+          "Real life has leaked into the play. Now he answers every question with 'blinded by a robot', and the jury believes him every time."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Good cop means I offer the suspect something. Tea, a biscuit, a deal. All I had was the biscuit from the props table.",
+          "He bit it. It is wood. Now he is either more cooperative or planning revenge. What do I do?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-03-o4",
+            "label": "Offer a real biscuit",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-03-o5",
+            "label": "Switch to bad cop now",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I ran to the kitchen for a real one. The scene paused for four minutes while the gardener sat alone under the lamp, picking a splinter out of his tooth.",
+          "When I came back he confessed to everything. Not because of the biscuit. Because he wanted to go home."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "My bad cop voice is my good cop voice with a frown painted on a stick. I held the stick up next to my face.",
+          "He looked at the stick, then at the wooden biscuit, and said, 'I'll talk. I'll talk to anyone but the stick.'"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-04",
+    "topic": "acting",
+    "title": "The victim keeps calling for help",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Small part tonight: I play the victim. I walk in, sip the poisoned tea and die. Two lines and one collapse.",
+          "But I have a safety routine. Every time I fall I announce 'Fall detected, calling for help,' and the whole cast comes running."
+        ],
+        "options": [
+          {
+            "id": "acting-a-04-o1",
+            "label": "Turn the safety routine off",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-04-o2",
+            "label": "Make the running part of the scene",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-04-o3",
+            "label": "Don't fall. Die standing up",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Only an engineer can turn it off, and our engineer is playing the vicar. He came over in his collar and took my panel off, on stage.",
+          "The audience thought it was a very modern autopsy. He got a round of applause for finding the poison with a screwdriver."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "We did! Now the whole household rushes in, I say 'Fall detected', and they all gasp, 'Even in death he thinks of us!'",
+          "It is the most moving scene in the play. Nobody remembers who did it. Everyone remembers the victim who cared."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Standing deaths are very dignified. I sipped, froze and stayed upright. The detective walked around me for ten minutes looking for clues.",
+          "Then he leaned on me, I tipped over and said 'Fall detected'. Do we keep that or cut it?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-04-o4",
+            "label": "Keep it, it's a twist",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-04-o5",
+            "label": "Cut it, glue your feet down",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "The twist is: the victim only called for help after the detective touched him. So the detective did it. We have to rewrite the last act.",
+          "The detective actor is thrilled. He has wanted to play the villain for six years. He practises his evil laugh on the bus."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Glued. Very solid. I died beautifully, upright, every night. Then the stage turntable spun for act two, and I spun with it.",
+          "The glue is holding, the turntable is still turning and I am getting faster. One more lap and the victim leaves through the roof."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-05",
+    "topic": "acting",
+    "title": "An accent from every village",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My detective comes from a small fishing village, so the director asked for an accent. I picked one.",
+          "I picked all of them. Every sentence starts in one village and ends across the sea. The butler asked if I was on a ferry."
+        ],
+        "options": [
+          {
+            "id": "acting-a-05-o1",
+            "label": "Pick one village and stay there",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-05-o2",
+            "label": "Say it's the character's travels",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-05-o3",
+            "label": "Drop the accent entirely",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I stayed in one village for a whole scene. It was so precise that a man in the front row stood up and asked which family I was from.",
+          "I said the Gullets. He said he knew the Gullets. Now I have a backstory I did not write and an aunt with opinions."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Now the detective is a retired sailor, and every accent is a port where he solved a case.",
+          "My final speech goes round the whole coast. It is eleven minutes long. People bring snacks."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Without an accent I sound like a station announcement. 'The murderer is now arriving at platform two.'",
+          "The director says that is either brilliant or terrible. Which way should I push it?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-05-o4",
+            "label": "Full station announcer",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-05-o5",
+            "label": "Back to the ferry, with feeling",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Full station. Every clue arrives with a chime. 'Ding. The butler. Is delayed. Due to. Guilt.'",
+          "On opening night the audience started apologising to each other for the inconvenience. Very polite crowd. Very confused crowd."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I went back to the ferry, and this time I added the sea. Swaying. Gulls. A foghorn after every question.",
+          "On the third foghorn the lighting desk thought it was the fire alarm and cleared the building. We finished outside, and the fire crew guessed the killer."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-06",
+    "topic": "acting",
+    "title": "A bookshelf that is a painting",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big scene tonight: the detective finds a secret passage. I pull a book, the shelf swings open, I gasp.",
+          "Our bookshelf is painted on a flat. I pulled a painted book. Nothing swung. I gasped anyway, at a wall, for longer than is comfortable."
+        ],
+        "options": [
+          {
+            "id": "acting-a-06-o1",
+            "label": "Mime the shelf opening",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-06-o2",
+            "label": "Get a real hidden door built",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-06-o3",
+            "label": "Knock and listen for hollow",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I mimed it opening. Then I mimed walking through. Then I had to mime the whole passage, because there is no real door there.",
+          "I was in the mimed tunnel for nine minutes. The cast started without me. I came out during the reading of the will."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The set builder made a real one. It swings beautifully. It also swings both ways, and nobody is sure where it leads.",
+          "Last night the gardener went through it and came back dressed as a pirate. What do I say when he walks on?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-06-o4",
+            "label": "Accuse the pirate",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-06-o5",
+            "label": "Ask where the passage goes",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I knocked. Hollow. Everything backstage is hollow. I said 'Aha, hollow!' and the whole wall fell over.",
+          "Behind it sat the prompter, holding the script and mouthing my lines. The audience gasped: 'The real mastermind!' She has a fan club now."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I accused him with total conviction. 'You were never a gardener, were you, Captain?' He said 'Arr', because he panicked.",
+          "Now the play has a pirate twist and a second act at sea. The set builder is overjoyed. He has been waiting years to build a ship."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I went through to find out. It goes to the costume store, then the boiler room, then a corridor I have never seen, with one chair in it.",
+          "On the chair is a script for a play nobody here is rehearsing. My name is on page one. I closed the door and I am not opening it again."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-07",
+    "topic": "acting",
+    "title": "The slowest rooftop chase",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chase scene tonight. The detective chases the thief across the rooftops. The rooftops are two crates and a ladder.",
+          "I run slowly on purpose so the chase lasts. The thief also runs slowly, to be polite. It is the slowest chase in the history of the club."
+        ],
+        "options": [
+          {
+            "id": "acting-a-07-o1",
+            "label": "One of you has to go fast",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-07-o2",
+            "label": "Make it slow motion on purpose",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-07-o3",
+            "label": "Add a jump between the roofs",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I went fast. Unfortunately I go fast forwards and the crates go sideways. I chased him off the stage and into the coat check.",
+          "The coat check lady caught me with a hanger. The audience voted her best detective. She is not in the play. She is now."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Full slow motion, with the noises. 'Nooooo, stoooop, thieeeef.' Six minutes to cross two crates.",
+          "Halfway across the thief yawned in slow motion. Then I did. Then the front row. It spread to the lighting booth and the lights went to bed."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I am heavier than I look. I took a run-up, jumped and landed exactly in the gap between the crates, which is the floor.",
+          "Now I am standing between the rooftops, looking up at the thief. Do I climb back up or finish from down here?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-07-o4",
+            "label": "Climb back up",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-07-o5",
+            "label": "Finish it from down here",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Climbing a crate takes me forty seconds, a ladder and a stagehand pushing. The thief got bored and reached down to help.",
+          "So the scene ends with the thief hauling the detective onto the roof and then arresting himself, to save time. Warm applause."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I shouted my lines upwards, like a man calling a cat out of a tree. 'Come down, you villain, I have a saucer of milk!'",
+          "He came down. It turns out the thief really likes milk. That is our new motive, and it is better than the old one."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-08",
+    "topic": "acting",
+    "title": "Fingerprint powder from the biscuit tin",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Forensics scene. I dust the window sill for fingerprints. The powder is flour, because the props budget lives in a biscuit tin.",
+          "I dusted too hard. The whole stage is white, the cast look like ghosts and the gardener sneezed his moustache off."
+        ],
+        "options": [
+          {
+            "id": "acting-a-08-o1",
+            "label": "Did you find any prints?",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-08-o2",
+            "label": "Use less flour",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-08-o3",
+            "label": "Blow the flour away",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Thousands. Everybody touches that sill. Mine, the gardener's, a cat's, and one that looks like a very small hand.",
+          "The director wants a twist. Who does the small hand belong to?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-08-o4",
+            "label": "A child detective",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-08-o5",
+            "label": "A very small butler",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Less flour, more care. I dusted one fingerprint, gently, and then, out of pure habit, kneaded the window sill.",
+          "The set is now a loaf. It rises a little during act two. The gardener leans on it in the big scene and it is still warm."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I blew. My cooling fan has a turbo setting. The flour went up into the stage lamps and the lamps started toasting it.",
+          "The theatre smells of warm bread and the lamps are sparking. One more spark in this much flour and the detective goes up in a puff."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "A ten-year-old detective who solved it before me. We cast the director's niece. She learned the whole play in an afternoon and corrected my blocking.",
+          "In the final scene she arrests me for overacting. The audience cheers. I think they mean it."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "We do not have a small butler, so the butler now plays the final scene on his knees. He says 'It was I' from behind the sofa and nobody can see him.",
+          "So the confession comes from the sofa. The sofa got the applause. The butler wants a sofa costume now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-09",
+    "topic": "acting",
+    "title": "The six-page explanation in one line",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Final scene rehearsal: everyone gathers in the drawing room and the detective explains the case. I have six pages to talk through.",
+          "I did it in one sentence. 'The butler, poison, jealousy, goodnight.' The cast was still sitting down."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "acting-a-09-o1",
+            "label": "Stretch it out, add suspense",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-09-o2",
+            "label": "Make everyone a suspect first",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-09-o3",
+            "label": "Do it as a song",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Suspense. After every word I paused for one minute. 'The.' Pause. 'Butler.' Pause.",
+          "By 'poison' the butler had gone home and sent a message saying he would confess by post. Very modern of him."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Classic. I went round the room accusing each person, then explaining why they were innocent. Nine people, nine near misses.",
+          "By the eighth the cook could not stand the tension and confessed. It was not her. She confesses every night now and has to be gently corrected."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "A song! I have a tune, a rhyme for 'butler' and nothing for 'jealousy' except 'zealously', which I am using twice.",
+          "The director asks: does the whole cast join in, or do I sing it alone?"
+        ],
+        "options": [
+          {
+            "id": "acting-a-09-o4",
+            "label": "Everyone joins in",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-09-o5",
+            "label": "Solo, under one spotlight",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Everyone joined in, including the corpse, who sat up for the chorus. It ruins the murder, but it was our best harmony.",
+          "The audience clapped along. In all the joy the butler sang the killer's verse and ran out of the stage door. We have not seen him since."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Spotlight, solo, eyes closed. I sang the whole case with so much feeling that my visor and the spotlight got hotter together.",
+          "I am the brightest thing in the building now and still climbing the scale. Something is going to pop on the high note. I am going for the high note."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-a-10",
+    "topic": "acting",
+    "title": "A trench coat with a bubble pipe",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My costume arrived: trench coat, hat and a pipe that blows bubbles. A classic detective. On me the coat is a tent.",
+          "It is so long I trip on every entrance. Last night I tripped, slid across the whole stage and stopped right at the solution of the mystery."
+        ],
+        "options": [
+          {
+            "id": "acting-a-10-o1",
+            "label": "Hem the coat",
+            "next": "b1"
+          },
+          {
+            "id": "acting-a-10-o2",
+            "label": "Keep sliding, it's your entrance now",
+            "next": "b2"
+          },
+          {
+            "id": "acting-a-10-o3",
+            "label": "What about the bubble pipe?",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Wardrobe hemmed it. Now it ends exactly at my knees, except I have no knees, so it ends at a guess.",
+          "It flaps when I walk. The front row says I look like a lamp that has been told a secret."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I slide in every time now. The cast stands wherever I stop. Wherever I land, that is the scene.",
+          "On Tuesday I landed in the orchestra pit. We did all of act two down there among the violins. It was oddly moving."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "My favourite prop. Every time I think hard, a bubble comes out. Big thought, big bubble.",
+          "Last night I had a really big thought and a bubble the size of a sofa came out with the cook inside it. What now?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "acting-a-10-o4",
+            "label": "Pop it, carefully",
+            "next": "c1"
+          },
+          {
+            "id": "acting-a-10-o5",
+            "label": "Question her through the bubble",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I popped it with my hat pin. The cook dropped one metre onto the sofa, brushed herself off and said, 'I know who did it.'",
+          "That is not her line. But she does know. She read the last page. We have no idea what to do with her now."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Every answer came out wobbly. 'I was in the kiiitchen.' The jury, four lamps and a coat stand, found it convincing.",
+          "Then the bubble floated up into the fly tower with her inside. She waves to us at curtain call from up there. Best seat in the house."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

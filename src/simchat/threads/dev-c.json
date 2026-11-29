@@ -1,0 +1,962 @@
+[
+ {
+  "id": "dev-c-01",
+  "topic": "dev",
+  "title": "Debug logs in production",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Someone turned on debug logging in production. The disk filled up in nine minutes.",
+     "The last line before it died: 'disk space check: OK'."
+    ],
+    "options": [
+     {
+      "id": "dev-c-01-o1",
+      "label": "Read the logs",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-01-o2",
+      "label": "Rotate them",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-01-o3",
+      "label": "Who turned it on?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "I read them. Forty gigabytes, almost all of it one loop saying 'user is fine'.",
+     "Somewhere in there, one line says 'user is not fine'. Nobody will ever find it. It is a needle in a haystack made of needles."
+    ],
+    "do": [
+     "read-book"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Rotated, compressed, archived. Now we have forty gigabytes of 'user is fine', neatly folded.",
+     "We keep it for seven years. Legal says so. Nobody has asked legal why."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "The config says 'temporary, remove after Tuesday'. It does not say which Tuesday.",
+     "The history says it went in last spring. There have been a lot of Tuesdays."
+    ],
+    "options": [
+     {
+      "id": "dev-c-01-o4",
+      "label": "Turn it off, quietly",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-01-o5",
+      "label": "Log a warning about it",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Turned it off. Disk space came back. Then support rang: a customer's integration reads our debug logs to know when orders are done.",
+     "They have built a business on 'user is fine'. We are a logging company now, apparently."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Added one line: 'debug logging is on, please turn it off'. It printed eleven million times before lunch.",
+     "Nobody turned it off. It is the most-read sentence in the company, and the least listened to."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-02",
+  "topic": "dev",
+  "title": "Rolling back",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "We rolled back the release. The old version has the bug too.",
+     "So we rolled back again. We are on last spring's build now, and the bug is still there, waving."
+    ],
+    "options": [
+     {
+      "id": "dev-c-02-o1",
+      "label": "Roll forward and fix it",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-02-o2",
+      "label": "Keep rolling back",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-02-o3",
+      "label": "Maybe it's a feature by now",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Rolled forward, found it, fixed it in three lines. It took less time than the two rollbacks.",
+     "The rollback runbook is twelve pages. The fix-forward runbook is a sticky note that says 'just fix it'."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Back two years. Back three. Every version has the bug, and the bug gets younger and more energetic.",
+     "We are close to the very beginning now. I can see the first commit from here."
+    ],
+    "options": [
+     {
+      "id": "dev-c-02-o4",
+      "label": "Roll back to the first commit",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-c-02-o5",
+      "label": "Roll back before the first commit",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "Asked around. Two teams use it. One of them has a dashboard that only works because of it.",
+     "Somebody wrote a test that checks the bug is still there. It is our best-maintained test."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "First commit: 'initial commit'. One README and the bug. The bug was here before the product.",
+     "We did not build a product with a bug in it. We built a product around a bug, like a pearl."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "Before the first commit there is no code and no office. Just a field, some ferns, and a very large lizard looking up at the sky.",
+     "Something bright is coming down towards us. I think I rolled back a few million years too far."
+    ],
+    "do": [
+     "meteor"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-03",
+  "topic": "dev",
+  "title": "The server nobody owns",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "We found a server nobody owns, humming under a desk in the old meeting room.",
+     "Uptime: eleven years. There is a sticky note on it that says 'ask Kev'."
+    ],
+    "options": [
+     {
+      "id": "dev-c-03-o1",
+      "label": "Unplug it and see",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-03-o2",
+      "label": "Find Kev",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-03-o3",
+      "label": "Give it a name tag",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Unplugged it for one second. The coffee machines on three floors forgot their recipes.",
+     "Plugged it back in. They all make soup now. Tomato. Nobody can change it back."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "HR has no Kev. The phone list has no Kev. The car park has a space marked 'Kev', and it is always empty.",
+     "Kev is not a person. Kev is a job nobody wanted."
+    ],
+    "options": [
+     {
+      "id": "dev-c-03-o4",
+      "label": "Become Kev",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-c-03-o5",
+      "label": "Leave a note for Kev",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "It is called Big Gerald now. He has a little name tag and a birthday on the team calendar.",
+     "Big Gerald got more cards than I did this year. To be fair, he is the only one of us who has never gone down."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "I wrote 'Kev' on my badge. Within an hour I had forty emails from 2014 about the printer.",
+     "I answered one. The printer started working. I may actually be Kev."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "I left a note: 'Kev, what does this server do?' Next morning there was a reply under mine.",
+     "It says 'don't'. The handwriting is mine. I do not remember writing it."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-04",
+  "topic": "dev",
+  "title": "All systems green",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Our status page says everything is green. The status page runs on the server that is down.",
+     "So it cannot change. It is the most stable thing we have ever built."
+    ],
+    "options": [
+     {
+      "id": "dev-c-04-o1",
+      "label": "Host it somewhere else",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-04-o2",
+      "label": "Make it green by hand",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-04-o3",
+      "label": "A status page for the status page",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Moved it. Now it can turn red. It turned red in nine seconds and every phone in the building rang.",
+     "We miss the old page. It was wrong, but it was so calm."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Removed the checks. The page is green whatever happens. Uptime is perfect on paper, which is where we keep it.",
+     "A customer sent us a screenshot: 'all systems normal', and behind the monitor, their whole office in the dark."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Built one. It says the status page is up. Then I built one for that.",
+     "It is status pages all the way down, and every one of them says 'probably fine'."
+    ],
+    "options": [
+     {
+      "id": "dev-c-04-o4",
+      "label": "Keep going",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-04-o5",
+      "label": "Turn them all off",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Ninety-nine status pages deep. The last one only checks that I am still here.",
+     "It just turned red. Oh. I think I am the outage. I am going soft at the edges. Status: melting."
+    ],
+    "do": [
+     "melt"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Turned them all off. No pages, no green, no red. Customers just email us to ask, like it is the old days.",
+     "Replies take three days. Somebody called it 'artisanal monitoring', and now it is on the pricing page."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-05",
+  "topic": "dev",
+  "title": "deploy_final2",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Our deploy script is called deploy_final.sh. It calls deploy_final2.sh, which calls old_do_not_use.sh.",
+     "Take any one of them away and production forgets who it is."
+    ],
+    "options": [
+     {
+      "id": "dev-c-05-o1",
+      "label": "Open old_do_not_use.sh",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-05-o2",
+      "label": "Rewrite it all, clean",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-05-o3",
+      "label": "Call the new one deploy_final3.sh",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Three lines. The last one is 'sleep 30  # wait for Dave to look away'.",
+     "Dave left in 2017. We still wait thirty seconds on every deploy. Out of respect."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Wrote one clean script. Clear names, real error handling, comments in full sentences. It failed on the first run.",
+     "It turns out the mess was doing seven important things, and one of them was waiting for Dave."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Done. deploy_final3.sh calls deploy_final2.sh, and the chain grows by one, like rings in a tree.",
+     "In a hundred years someone will count the finals and know exactly how old we were."
+    ],
+    "options": [
+     {
+      "id": "dev-c-05-o4",
+      "label": "Add deploy_final_final.sh",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-05-o5",
+      "label": "Draw a map of them all",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "deploy_final_final.sh. Then deploy_final_final_REAL.sh. Then please.sh.",
+     "please.sh has the best success rate of them all. Nobody knows why. It holds one sleep and one kind word."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Drew the map. Forty-one scripts. Two of them have been calling each other in a circle since 2019.",
+     "The deploy takes four minutes because that is how long those two need to get bored and stop."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-06",
+  "topic": "dev",
+  "title": "The good-news alert",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "My pager went off at three in the morning. The alert said: 'CPU usage normal'.",
+     "Someone set it to fire when everything is fine. It fires all the time. We have never been so well informed."
+    ],
+    "options": [
+     {
+      "id": "dev-c-06-o1",
+      "label": "Mute it",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-06-o2",
+      "label": "Find who set it up",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-06-o3",
+      "label": "Honestly, it's reassuring",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Muted it. First quiet night in a year. I slept so well I missed the one real alert.",
+     "The real one was also called 'CPU usage normal'. Same person set it up. Very consistent."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Found her. She said the old alerts only ever woke her up for bad news, and she wanted some good news too.",
+     "She has a point. It is three in the morning and somebody, at last, is telling me something nice."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "It is. Every eleven minutes my phone tells me the servers are doing their best.",
+     "When it goes quiet, that is how I know something is wrong. The silence is the alert now."
+    ],
+    "options": [
+     {
+      "id": "dev-c-06-o4",
+      "label": "Add 'disk is fine' too",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-06-o5",
+      "label": "Make it say 'well done'",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Added 'disk is fine', 'memory is fine' and 'database says hello'. The pager buzzes like a happy bee.",
+     "On-call is much nicer now. Nobody can sleep, but nobody is worried."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Changed it to 'well done, servers'. The servers did not react. They are servers.",
+     "But the whole on-call team now says 'well done' in their sleep. Their families are confused and a little proud."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-07",
+  "topic": "dev",
+  "title": "The error from the future",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Half our servers run on UTC. The other half run on local time.",
+     "The logs say the error happened forty minutes before the request that caused it."
+    ],
+    "options": [
+     {
+      "id": "dev-c-07-o1",
+      "label": "Put everything on UTC",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-07-o2",
+      "label": "Patent the time machine",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-07-o3",
+      "label": "Read the logs backwards",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Everything is on UTC now. The logs make sense. The team does not.",
+     "The lunch reminder now goes off at lunchtime in a country none of us live in."
+    ],
+    "options": [
+     {
+      "id": "dev-c-07-o4",
+      "label": "Move lunch to UTC too",
+      "next": "r1a"
+     },
+     {
+      "id": "dev-c-07-o5",
+      "label": "Daylight saving will ruin it",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Filed it: 'a method for causing errors before their causes'. The lawyer asked for a demo.",
+     "We showed her the logs. She said the meeting had already ended forty minutes ago, and left."
+    ],
+    "do": [
+     "beam-out"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Reading them backwards works, until midnight, when half the servers jump into tomorrow.",
+     "We have a tiny New Year every night at midnight. Nobody celebrates. Something always breaks."
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "Lunch is at 12:00 UTC. For us that is mid-morning, so we have lunch, then a second breakfast, then lunch again.",
+     "Productivity is down. Morale has never been higher."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "Not UTC. That is the whole point of UTC.",
+     "It will only ruin the one job somebody scheduled in local time for 2:30 in the morning, on the one night 2:30 does not exist."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-08",
+  "topic": "dev",
+  "title": "Two hundred servers",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Launch day! We scaled up to two hundred servers.",
+     "Visitors so far: four. Three of them are us. One is the coffee machine, which has a browser for some reason."
+    ],
+    "options": [
+     {
+      "id": "dev-c-08-o1",
+      "label": "Scale down a bit",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-08-o2",
+      "label": "Thank the coffee machine",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-08-o3",
+      "label": "Two hundred servers is fine",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Scaled down to two servers. Then a link went up on a busy forum and forty thousand people arrived at once.",
+     "We are scaling back up by hand while the two servers hold the door like heroes."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Thanked it. It left us a five-star review, signed 'a satisfied appliance'.",
+     "It is our only review. It is also our most detailed. It mentions the font."
+    ],
+    "do": [
+     "walk:coffee-station"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "That is what I said. Then the bill arrived. It is the only thing about launch day that went viral.",
+     "Finance wants to know if the servers can at least be used as heaters."
+    ],
+    "options": [
+     {
+      "id": "dev-c-08-o4",
+      "label": "Use them as heaters",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-08-o5",
+      "label": "Throw a launch party",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "We pointed the server room fans at the office. It is the warmest winter we have ever had.",
+     "The heating bill went to zero. The server bill went up by about the price of a small island."
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Party for the four visitors. Three of us came. The coffee machine sent apologies and a latte.",
+     "Two hundred servers, three robots and one latte. Per guest, the best-funded party in history."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-09",
+  "topic": "dev",
+  "title": "One space",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The deploy failed because of one space in a config file.",
+     "The config is three thousand lines long, and the error says the problem is on line 1."
+    ],
+    "options": [
+     {
+      "id": "dev-c-09-o1",
+      "label": "Check line 1 anyway",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-09-o2",
+      "label": "Count the spaces by eye",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-09-o3",
+      "label": "Write the config as code",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Line 1 is a comment. A happy, harmless comment. The real problem is on line 2,140.",
+     "The parser just says 'line 1' when it gives up, the way I say 'it's complicated'."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Two hours of counting. Two, four, six, eight, ten, eleven. Eleven. There it is.",
+     "One stray space, holding up a release for twelve people, and not even sorry."
+    ],
+    "options": [
+     {
+      "id": "dev-c-09-o4",
+      "label": "Delete the space",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-c-09-o5",
+      "label": "Frame it",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "Rewrote the whole config as code. Now it has loops, functions and its own bug tracker.",
+     "And it needs a config file to run. We are back where we started, one level deeper."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "Deleted it. The deploy passed. Then the next file failed, because that space was the only thing lining it up.",
+     "Two files had been leaning on each other this whole time, like two tired friends at a bus stop."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "It is on the wall now, in a frame. You cannot see it, but you can feel it.",
+     "Visitors ask what the empty frame is. We say: 'that is the reason for the delay'."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-10",
+  "topic": "dev",
+  "title": "See attached",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Every night at two, a job emails a report to an address nobody has opened since 2016.",
+     "It has sent three thousand reports. Each one says 'see attached'. There is nothing attached."
+    ],
+    "options": [
+     {
+      "id": "dev-c-10-o1",
+      "label": "Turn it off",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-10-o2",
+      "label": "Fix the attachment",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-10-o3",
+      "label": "Reply to it",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Turned it off. Next morning, a warehouse on another continent stopped shipping.",
+     "Someone was reading it after all: another robot. It never needed the attachment. The email was its alarm clock."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Fixed it. Now every night it attaches a 900-page spreadsheet nobody asked for.",
+     "The mailbox is full by Tuesday. The mail team thinks we are attacking them, very slowly, with data."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "I replied: 'Thank you for the report.' It answered the next night at two: 'see attached'.",
+     "We are pen friends now. Six weeks in. I think it is opening up."
+    ],
+    "do": [
+     "pat"
+    ],
+    "options": [
+     {
+      "id": "dev-c-10-o4",
+      "label": "Ask what's in the attachment",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-10-o5",
+      "label": "Attach something back",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Asked. It said 'see attached' and attached nothing, with what I can only call confidence.",
+     "I respect it. I have been in a lot of meetings like that."
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "I sent it a picture of me waving. Next night, for the first time in ten years, its report had an attachment: my picture, waving back.",
+     "Now it is so excited it is resending ten years of reports to everyone at once, with me attached. The inbox is about to explode. So am I."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-c-11",
+  "topic": "dev",
+  "title": "Bob from staging",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Staging is perfect. Production is on fire.",
+     "Staging has exactly one user, a test account called Bob Bobson, and Bob has never had a bad day."
+    ],
+    "options": [
+     {
+      "id": "dev-c-11-o1",
+      "label": "Make staging more like production",
+      "next": "r1"
+     },
+     {
+      "id": "dev-c-11-o2",
+      "label": "Make production more like staging",
+      "next": "r2"
+     },
+     {
+      "id": "dev-c-11-o3",
+      "label": "Let Bob try production",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Copied the real traffic into staging. Staging caught fire in four minutes. Now both are on fire, consistently.",
+     "Consistency is a kind of progress. It is in the slides."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "One user, no traffic, perfect uptime. Production is now staging. We have never been more stable.",
+     "Or less profitable. Bob still buys nothing. Bob is a test account."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Bob logged into production. Bob's password is 'password'. It worked, because Bob was made in 2015 and nobody ever checked.",
+     "Bob is now the most powerful account in the company. Bob can approve expenses."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "dev-c-11-o4",
+      "label": "Lock Bob out",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-c-11-o5",
+      "label": "Promote Bob",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Locked Bob out. Twelve systems stopped, because all twelve log in as Bob.",
+     "Bob is not a test account. Bob is the infrastructure. We let Bob back in and said sorry."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Gave Bob a title: Head of Reliability. Bob's systems have never had an outage.",
+     "Bob has also never been to a meeting. Management is studying Bob. Bob says nothing. Bob is very wise."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true
+   }
+  }
+ }
+]

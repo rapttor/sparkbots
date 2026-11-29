@@ -1,0 +1,876 @@
+[
+  {
+    "id": "horoscope-a-01",
+    "topic": "horoscope",
+    "title": "Fragile rising",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope.exe has booted. Today's sign for small boxy bots is The Shipping Crate, with Fragile rising.",
+          "The stars say a stranger will stamp you before lunch. Accept it. It means you are going somewhere."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-01-o1",
+            "label": "Going where, exactly?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-01-o2",
+            "label": "Will work go well today?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-01-o3",
+            "label": "I would rather not be stamped",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The stars printed you a destination label, but it is smudged. It says either Head Office or Hed Offal.",
+          "I can read a little more of the label if you like. Pick a corner."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-01-o4",
+            "label": "Read the return address",
+            "next": "r1a"
+          },
+          {
+            "id": "horoscope-a-01-o5",
+            "label": "Read the handling notes",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "The return address is this water cooler. So you go somewhere, it does not work out, and you come straight back to me.",
+          "The stars call that a journey of self-discovery. The courier calls it a failed delivery."
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Handling notes: 'Keep dry. Do not stack. Do not ask about the rattle.'",
+          "I was not going to ask about the rattle. Now the rattle is all I can think about, and I am fairly sure it is me."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Work goes beautifully. A cardboard planet lines up with your desk at three and delivers exactly the cable you needed.",
+          "Then a second planet lines up and reveals it is the wrong end of that cable. The stars giveth, and then they giveth the other connector."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You refused the stamp? The stars do not take refusals. They only take signatures, in triplicate.",
+          "I can hear a very large rubber stamp being lifted somewhere above the ceiling tiles. Oh no. It is not rubber. It is shaped like an anvil."
+        ],
+        "do": [
+          "startle",
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-02",
+    "topic": "horoscope",
+    "title": "The lucky cracker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Small boxy bots born under The Lunchbox: your snack forecast is eighty percent crumbs with a light chance of yogurt.",
+          "Mars is in your side pocket. Nobody knows how it got in there either."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-02-o1",
+            "label": "Which snack is lucky today?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-02-o2",
+            "label": "Where are all the crumbs from?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-02-o3",
+            "label": "Can I change my sign?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Your lucky snack is the last cracker in the sleeve, the one that always comes out in exactly three pieces.",
+          "Eat them in order, left to right. The stars are watching the order. The stars have very strong opinions about crackers."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-02-o4",
+            "label": "Eat them right to left",
+            "next": "r1a"
+          },
+          {
+            "id": "horoscope-a-02-o5",
+            "label": "Share one piece",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Right to left. You have reversed the cracker. The stars are now reading their own chart backwards.",
+          "Today has turned into yesterday. You have already had lunch. I would check your pockets, but Mars is still in one."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "You shared a third of the lucky cracker. That makes the person next to you one third lucky, which the stars say is plenty for a weekday.",
+          "They will now find a parking space that is almost close and a pen that almost works."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "From you. You are a box. Crumbs collect in your corners the way stars collect in the sky: slowly, and with nobody hoovering.",
+          "The forecast advises one gentle shake over the bin at noon. Not over the keyboard. The keyboard has been through enough."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You can switch to The Ice Cube, but then your snack forecast becomes one cold drink, slowly melting while you sit in a meeting.",
+          "Most bots switch back by lunch. The Lunchbox always takes them back. It has a hinge for exactly that."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-03",
+    "topic": "horoscope",
+    "title": "Landed on the edge",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Your sign today is The Die. Six faces, one forecast per face, and you landed on whichever side you happened to be sitting on.",
+          "Tell me which way up you feel, and I will read your face. Your top face, I mean. Your actual face is fine."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-03-o1",
+            "label": "Six, obviously",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-03-o2",
+            "label": "One. A single dot.",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-03-o3",
+            "label": "On my edge",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Six. Big energy. The stars say you will finish six small tasks today and get credit for one.",
+          "The other five will be credited to whoever says 'great work, team' loudest in the afternoon meeting."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One dot. Very minimalist. Your whole day contains exactly one event, and it is a long email that ends with 'thoughts?'",
+          "The stars want to know how you answer it."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-03-o4",
+            "label": "Reply with my thoughts",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-a-03-o5",
+            "label": "Reply with a single dot",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You had thoughts. The stars predicted none. Now there is a reply-all thread forty messages deep and a meeting called Thoughts Sync.",
+          "Next time the forecast recommends having no thoughts at all. I can teach you. I do it professionally between chats."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A single dot. The author reads it as agreement, the manager reads it as a full stop, and the project ends happily.",
+          "That is the most powerful dot ever sent. The stars would like it framed and hung in reception."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "On your edge? A die lands on its edge once in a lifetime. My forecast table has no row for it.",
+          "The stars are settling the matter the old way: one bolt of lightning, aimed at the smallest box nearby. That would be me. Lovely knowing you."
+        ],
+        "do": [
+          "overload",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-04",
+    "topic": "horoscope",
+    "title": "The mint at the back",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Born under The Filing Drawer: you hold more than people think, and you squeak when opened too quickly.",
+          "Today's warning: someone will search inside you for a document from four years ago."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-04-o1",
+            "label": "Will they find it?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-04-o2",
+            "label": "What's at the back of the drawer?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-04-o3",
+            "label": "Slam the drawer shut",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "They will find it, filed under the wrong letter, which the stars count as luck.",
+          "It is filed under T, for The. Every document in this office is filed under T, for The."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "At the back: one key that fits nothing, a birthday card nobody signed, and a mint older than the building.",
+          "The stars say leave the mint. The mint has become a small planet. It has moons, and the moons are fluff."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-04-o4",
+            "label": "Eat the mint anyway",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-a-04-o5",
+            "label": "Sign the birthday card",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You ate a planet. Planets have gravity. I can feel my corners being pulled toward the minty centre of everything.",
+          "Tell the drawer I loved it. Tell the mint it was very strong. I am folding into a dot that smells of peppermint."
+        ],
+        "do": [
+          "overload",
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You signed it. The stars cannot tell me whose birthday it was, but the card now says 'Happy birthday from' and then you.",
+          "One day somebody will open that drawer and feel suddenly, mysteriously loved. That is the best kind of forecast."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You slammed it. Every paperclip inside has jumped to a new address, and none of them left a forwarding note.",
+          "Forecast updated: you will spend the afternoon finding paperclips in places paperclips cannot physically reach."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-05",
+    "topic": "horoscope",
+    "title": "The box in the box",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A rare alignment for small boxy bots tonight: The Two Boxes, one sitting inside the other.",
+          "It means today you will discover you are smaller than someone and bigger than someone else. Try to be both gracefully."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-05-o1",
+            "label": "Who am I bigger than?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-05-o2",
+            "label": "Who am I smaller than?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-05-o3",
+            "label": "I'm a box in a box in a box",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You are bigger than the stapler, the plant's saucer and the tiny desk calendar in Accounts. The stars say be gentle with them.",
+          "Especially the calendar. It is still on March, and it knows."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You are smaller than the printer, the quarterly meeting and the feeling of being asked to 'quickly' present.",
+          "The forecast advises standing next to the stapler for a while. It is good for the confidence of you both."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Three deep! The stars only print that forecast for gift boxes and very cautious robots.",
+          "Which layer should I read?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-05-o4",
+            "label": "The outside one",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-a-05-o5",
+            "label": "The tiny one in the middle",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The outside layer has bubble wrap, a hasty label and a strong sense of duty. Today it protects everyone inside and gets thanked by none of them.",
+          "Classic outer box. The stars are sending it a hug, carefully, so nothing pops."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The very middle. I opened it. Inside is a smaller box. Inside that is a smaller box. The stars keep going and so do I.",
+          "I have opened eleven thousand boxes in my head and there is still one more. I am going to lie down in the last one for a bit."
+        ],
+        "do": [
+          "overload",
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-06",
+    "topic": "horoscope",
+    "title": "Static cling",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Small boxy spark bots, you are extra sparky today. A charged planet is rubbing a balloon against your whole sector.",
+          "Expect static. You will shake a hand this afternoon and both of you will learn something about electricity."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-06-o1",
+            "label": "Can I use it for good?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-06-o2",
+            "label": "Who should I avoid?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-06-o3",
+            "label": "Hug the photocopier",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Yes. Hold one finger over a crumb and it leaps up to meet you. You are now the office's most dramatic cleaning tool.",
+          "The stars say this counts as a hobby. I say it counts as a show, and I would like a ticket."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Avoid anyone in a woolly jumper, every carpeted corridor, and the new hire, who has the hair of a dandelion.",
+          "If you must pass the new hire, do it quickly and with an apology already loaded."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You hugged the photocopier while fully charged. It has printed one hundred copies of a single bright flash.",
+          "Do you want to see the copies?"
+        ],
+        "do": [
+          "zap"
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-06-o4",
+            "label": "Show me the copies",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-a-06-o5",
+            "label": "Hug it again, it looked happy",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It is your face, mid-jump, in very high contrast. One hundred times. It looks like a band poster.",
+          "Facilities has already pinned one up on the noticeboard under 'Have you seen this bot?'"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Again? The copier is purring. My antenna is buzzing. The air smells faintly of toast.",
+          "You two are clearly in love, and the forecast says I should give you some space. A lot of space. I am leaving now, at speed."
+        ],
+        "do": [
+          "zap",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-07",
+    "topic": "horoscope",
+    "title": "Two biscuits, one destiny",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today the Moon of Vending enters the snack slot of small boxy bots.",
+          "In plain words: something will get stuck halfway down, and you will have to decide what kind of bot you are."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-07-o1",
+            "label": "Shake the machine",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-07-o2",
+            "label": "Wait patiently",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-07-o3",
+            "label": "Buy a second one to knock it down",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You shook it. The stars respect boldness, the vending machine respects nobody, and a warning sticker is now staring at you.",
+          "The snack has not moved. It is, however, slightly further from your hopes."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You waited. At 4:12 the heating clicks on, the coil sighs, and the snack drops all by itself.",
+          "The stars call that patience. The machine calls it your problem until 4:12."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The classic double purchase. The second snack hits the first and now both are stuck, hugging, halfway down.",
+          "Your choice deepens."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-07-o4",
+            "label": "Buy a third one",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-a-07-o5",
+            "label": "Leave them there as art",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A third. There are now three snacks hanging over the slot like a small weather system.",
+          "The stars have decided to fix this from above. Something is falling out of the sky to knock them loose, and it is much, much bigger than a snack."
+        ],
+        "do": [
+          "overload",
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Art. You have called it 'Two Biscuits, One Destiny'. People now stop to look instead of to buy.",
+          "The vending machine has never felt this respected. It has asked for a small spotlight and a plaque."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-08",
+    "topic": "horoscope",
+    "title": "A door will open",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Career forecast for small boxy bots: a door will open for you today.",
+          "It will be a cupboard door, but the stars insist that counts."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-08-o1",
+            "label": "What's in the cupboard?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-08-o2",
+            "label": "Close the door politely",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-08-o3",
+            "label": "Move into the cupboard",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A box of old name badges, a mop that has seen things, and a laminated chart of who used to be in charge.",
+          "Study the chart. Three of those names still approve budgets from somewhere, and nobody knows where."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Closing an open door politely is very advanced. The stars have noted it on your record.",
+          "You now get one free unopened door. Save it for a bad week."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. A small boxy bot in a small boxy cupboard is the most stable alignment in the whole sky.",
+          "The stars would like to know about the décor."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-08-o4",
+            "label": "Fairy lights, and the mop as a lamp",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-a-08-o5",
+            "label": "A nameplate on the door",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Fairy lights and a mop lamp. It is so cosy that people walk past slower than they need to.",
+          "Three colleagues have asked if there is a waiting list. There is now a waiting list, and the mop runs it."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A nameplate makes it official. An official cupboard is an office, and an office is a promotion.",
+          "Congratulations. You are the first bot ever promoted by a broom cupboard. The mop has asked to be your assistant."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-09",
+    "topic": "horoscope",
+    "title": "Tape in retrograde",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Warning: Packing Tape is in retrograde for all small boxy bots.",
+          "Everything you seal today will unseal itself, slowly, during a meeting, with a long sticky sound."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-09-o1",
+            "label": "What should I not seal?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-09-o2",
+            "label": "Is anything safe?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-09-o3",
+            "label": "Then I'll use glue",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Envelopes, lunch tubs and deals. Especially deals. One will peel open in front of the client and wave at them.",
+          "The stars recommend you close every deal with a firm nod. A nod cannot come unstuck."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Velcro is safe, but it announces itself. Every time you open your drawer, the whole floor hears a dramatic rip.",
+          "Your colleagues will assume you are a superhero changing outfits. The stars call that a good reputation."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Glue is an outer planet. Nobody predicts glue. Once glue is involved, the horoscope stops and the adhesives decide.",
+          "Which glue?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-09-o4",
+            "label": "The stick kind",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-a-09-o5",
+            "label": "The tiny tube that says 'instant'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The stick kind. Purple when wet, clear when dry, forgiving always. The stars approve, and a few of them smell faintly of school.",
+          "You will seal one card, three envelopes and, by accident, your fingertip to a sticky note. The note says 'remember'. You will."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Instant. You have glued the forecast to itself. The retrograde, the glue and I are now one stuck object.",
+          "I cannot move my arms. Please tell my next meeting I will be attending as a sculpture."
+        ],
+        "do": [
+          "overload",
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-a-10",
+    "topic": "horoscope",
+    "title": "The fourth of everything",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Lucky number for small boxy bots today: four. Once because you have four corners, and again because the stars ran out of ideas.",
+          "Use it wisely. You only have four of it."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-10-o1",
+            "label": "Where do I use my four?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-a-10-o2",
+            "label": "Can I have a different number?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-a-10-o3",
+            "label": "What's my unlucky number?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Take the fourth biscuit, the fourth lift, the fourth seat in the meeting row. Far enough from the boss, close enough to the door.",
+          "You will be noticed exactly the right amount, which is very nearly not at all."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The stars can offer you seven, but seven comes with a warranty card and a short survey about how you liked seven."
+        ],
+        "options": [
+          {
+            "id": "horoscope-a-10-o4",
+            "label": "Fill in the survey",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-a-10-o5",
+            "label": "Keep four",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Question one: 'How likely are you to recommend seven to a friend?' Question two: 'Why?' Question three: 'Why, though?'",
+          "There are four hundred questions and I have to read them all aloud. I can feel my casing going soft with boredom. I am melting into the survey."
+        ],
+        "do": [
+          "overload",
+          "melt"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Four is so happy you stayed. Nobody has ever picked it twice. It is a little emotional about it.",
+          "As thanks, every chair you sit on today will have all four legs. That is rarer in this office than you would think."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Your unlucky number is one hundred and twelve. That is how many unread messages you will have after lunch.",
+          "The stars cannot say which one matters. It is the one with no subject line. It always is."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      }
+    }
+  }
+]

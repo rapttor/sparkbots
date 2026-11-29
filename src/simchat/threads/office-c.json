@@ -1,0 +1,944 @@
+[
+  {
+    "id": "office-c-01",
+    "topic": "office",
+    "title": "The dishwasher architect",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Somebody in this office reloads the dishwasher after I load it. Every time. Same mugs, new positions.",
+          "Yesterday I put a bowl on the top rack. This morning it was on the bottom, with a note: 'think about it'."
+        ],
+        "options": [
+          {
+            "id": "office-c-01-o1",
+            "label": "They are right, bowls go down",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-01-o2",
+            "label": "Load it badly on purpose",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-01-o3",
+            "label": "Find out who it is",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Down? A bowl is just a mug that gave up on handles. It belongs up top, with its people.",
+          "I see. You are one of them. Do you also rinse plates before washing them, like tidying up before the cleaner arrives?"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I loaded it like a fridge after a party: a frying pan standing up, twelve spoons in one slot, a mug lying on its side.",
+          "Next morning everything was perfect, and there was a small note: 'I forgive you.'"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I hid behind the fridge at 7 a.m. The door opened. It was the cleaning robot, wearing a tiny apron.",
+          "It has been rearranging our dishes for years. It hums while it works. It looks so happy."
+        ],
+        "options": [
+          {
+            "id": "office-c-01-o4",
+            "label": "Thank it",
+            "next": "r3a"
+          },
+          {
+            "id": "office-c-01-o5",
+            "label": "Challenge it to a loading duel",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said thank you. It stopped, turned, and slowly held up a single fork.",
+          "I do not know what that means, but we are friends now. Every morning there is a fork on my desk."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "We each loaded half. It used geometry. I used confidence and every spoon in the building.",
+          "The dishwasher is making the noise of a kettle holding its breath, and I am standing much too close to it."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-02",
+    "topic": "office",
+    "title": "The mug that is soaking",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a mug in the sink with a note: 'Soaking. Please leave.' The note is dated April.",
+          "It is not soaking any more. It is fermenting. Something in there has started a small civilisation."
+        ],
+        "options": [
+          {
+            "id": "office-c-02-o1",
+            "label": "Wash it yourself",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-02-o2",
+            "label": "Find the owner",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-02-o3",
+            "label": "Leave it, it is art now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I reached in. Something reached back. Not a hand, just a firm feeling of being politely refused.",
+          "I put the sponge down and stepped away. The mug has diplomatic status now."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It says 'Best Uncle'. There are four uncles on this floor, and all of them suddenly do not like mugs.",
+          "One went pale when I held it up and whispered, 'I meant to come back for it.'"
+        ],
+        "options": [
+          {
+            "id": "office-c-02-o4",
+            "label": "Make him wash it",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-02-o5",
+            "label": "Give him a new mug",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "You are right. I put a little card next to it: 'Untitled. April to present. Mixed media.'",
+          "Two people from marketing stood in front of it for ten minutes and said it made them feel something."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "He rolled up his sleeves, borrowed goggles from the lab, looked into the mug, and put it back down.",
+          "He has added a second note: 'Do not disturb, it is thinking.'"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I gave him a new one that says 'Best Uncle, second attempt'. He held it like a baby bird.",
+          "This afternoon it was in the sink. Note: 'Soaking. Please leave.'"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-03",
+    "topic": "office",
+    "title": "Limescale",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I looked inside the kettle today. The limescale in there is thicker than my manual.",
+          "There are layers. You can count them, like tree rings. That kettle is older than the building."
+        ],
+        "options": [
+          {
+            "id": "office-c-03-o1",
+            "label": "Descale it with vinegar",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-03-o2",
+            "label": "Count the rings",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-03-o3",
+            "label": "It makes the tea better",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I did. The kitchen smelled like a chip shop for two days and people kept looking for the chips.",
+          "The limescale did not move. I think it sees vinegar as seasoning."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Forty-one layers. One is brown, from the year somebody made soup in it.",
+          "Another has a tiny coin stuck in it. I do not recognise the currency. I think it is from before money."
+        ],
+        "options": [
+          {
+            "id": "office-c-03-o4",
+            "label": "Call a museum",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-03-o5",
+            "label": "Dig for more coins",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "A connoisseur. Our tea has minerals. Some of them are rare. One might be valuable.",
+          "A visitor asked which mountain spring the water came from. I said, 'The third floor.'"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "The museum sent an expert. She tapped the kettle, held it up to the light and said, 'Oh my.'",
+          "She wants the whole kitchen. There is a rope around the sink now, and you have to book a tour to make tea."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I dug with a teaspoon. Under the coin, a ring. Under the ring, a key. Under the key, a smaller kettle.",
+          "The little kettle is boiling. It has been boiling for forty years, and I have just picked it up with both hands."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-04",
+    "topic": "office",
+    "title": "Microwave o'clock",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At noon the microwave queue reaches the door. Eleven people, one microwave, everyone holding a box like a ticket.",
+          "The person at the front has pressed 'four minutes'. You can feel eleven people doing maths."
+        ],
+        "options": [
+          {
+            "id": "office-c-04-o1",
+            "label": "Bring a cold lunch",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-04-o2",
+            "label": "Heat it at 11:58",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-04-o3",
+            "label": "Someone is heating fish again",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A sandwich. No queue, no waiting, no lasagne that burns your tongue on top and is still frozen in the middle.",
+          "You are free. The queue watches you walk past the way goldfish watch a cat."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The early strike. Very clever. But you are not the only clever one.",
+          "Yesterday the queue started at 11:40. Today it started at 11:15. By Friday people will be heating lunch at breakfast."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "options": [
+          {
+            "id": "office-c-04-o4",
+            "label": "Then heat it at 10 a.m.",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-04-o5",
+            "label": "Buy a second microwave",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Fish. In the shared microwave. At noon. Everyone has stepped back as if it were ticking.",
+          "That smell will be in the carpet until spring. The fourth floor is opening windows, and we are on the second."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I tried at ten. Seven people were already there, eating soup in silence, not looking at each other.",
+          "Lunch is at ten now. Breakfast has moved to the car park. Nobody knows when dinner is."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "We got a second one. The queue split in two, and people started arguing about which queue is faster.",
+          "Now there is a queue for choosing a queue. Somebody brought posts and a little rope. It looks like an airport."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-05",
+    "topic": "office",
+    "title": "The sponge",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kitchen sponge has been here longer than most of the staff. It is grey now. I am told it was yellow once.",
+          "Nobody owns it. Everybody uses it. It has seen every pan in this building."
+        ],
+        "options": [
+          {
+            "id": "office-c-05-o1",
+            "label": "Throw it away",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-05-o2",
+            "label": "Buy a new one, keep both",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-05-o3",
+            "label": "It is clean, just tired",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I lifted it with the tongs. The whole kitchen gasped. Somebody said, 'Not like this.'",
+          "We held a small leaving do. There was a card. Three people got emotional, and one of them was the new sponge."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Two sponges. Within a day there was a system: the yellow one for cups, the grey one for everything else.",
+          "By Friday the yellow one was grey too. Nobody can tell them apart now. They might have merged."
+        ],
+        "options": [
+          {
+            "id": "office-c-05-o4",
+            "label": "Buy a third sponge",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-05-o5",
+            "label": "Give them name tags",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Tired. Yes. It has given its best years to lasagne trays. It deserves a pension.",
+          "I put it on the windowsill to rest in the sun. People nod at it respectfully as they pass."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "A bright green one. When it arrived, the two grey ones moved a little closer together on the sink.",
+          "I think they are a gang now. The green one is very nervous. So am I. I have started washing up with a tissue."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I labelled them Margaret and Margaret Two. Nobody can tell which is which, but people now say 'pass me Margaret' with real respect.",
+          "Margaret Two has been moved up to the boardroom kitchen. Margaret has taken it badly. The pans can tell."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-06",
+    "topic": "office",
+    "title": "Fridge clean-out Friday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Friday, 4 p.m.: fridge clean-out. Everything left inside goes in the bin. The email had a skull in it.",
+          "I checked the fridge. Right at the back, behind the milk, there is a jar that is older than the fridge."
+        ],
+        "options": [
+          {
+            "id": "office-c-06-o1",
+            "label": "Open the jar",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-06-o2",
+            "label": "Bin everything, no mercy",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-06-o3",
+            "label": "Relabel it and hide it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I unscrewed it. A small puff came out and the kitchen lights dimmed for a second.",
+          "Inside there is one pickle, perfectly fine, glowing slightly. I put the lid back on and apologised."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No mercy. I took the bin and went shelf by shelf. Yogurts, sauces, one heroic lemon.",
+          "Then I reached the jar. The jar did not want to go. It got heavier with every step I took toward the bin."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "options": [
+          {
+            "id": "office-c-06-o4",
+            "label": "Lift with your knees",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-06-o5",
+            "label": "Put it back, it earned it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "The old trick: a fresh label, 'do not throw away', today's date. A label is a time machine for food.",
+          "Somebody has done this to the jar eleven times already. The labels are so thick the jar looks like a paperback."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Knees bent, back straight, like the poster in the gym. The jar weighs more than me now, and it is still getting heavier.",
+          "Oh no. The floor is tilting toward it. A spoon just slid past me and vanished. I think the jar has its own gravity."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I put it back. It settled into its corner with a small clink of approval.",
+          "It has survived every clean-out since the fridge arrived. I think it is technically the fridge's landlord."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-07",
+    "topic": "office",
+    "title": "The tea towel",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Our kitchen has one tea towel. It is always wet. It has been wet since the day it arrived.",
+          "I dried a plate with it and the plate came out wetter. I do not understand the science."
+        ],
+        "options": [
+          {
+            "id": "office-c-07-o1",
+            "label": "Hang it on the radiator",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-07-o2",
+            "label": "Use paper towels",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-07-o3",
+            "label": "It is the cleanest thing here",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I hung it on the radiator overnight. In the morning, the radiator was wet.",
+          "The towel is not drying. The towel is making the building damp. There is a small cloud above the kettle."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I tried. Somebody has hung the roll so it comes off the back instead of the front.",
+          "I turned it round. Somebody turned it back. Day six. We have never met, and it is the most intense thing in my life."
+        ],
+        "options": [
+          {
+            "id": "office-c-07-o4",
+            "label": "Hide the roll",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-07-o5",
+            "label": "Hang it sideways",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Is it? I took a corner of it to the data room and put it under the microscope. Something waved.",
+          "Not a figure of speech. Something in there lifted a tiny arm and waved. I waved back. We are not enemies."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I hid the roll in a cupboard. Nobody could dry anything, and for one glorious afternoon nobody was wrong.",
+          "Then the wet towel came back on duty. It looked smug. I swear a towel can look smug."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Sideways. Now it unrolls toward the window. Both sides stopped and stared at me.",
+          "I have united the kitchen. Everybody hates me. It is the first thing this floor has ever agreed on."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-08",
+    "topic": "office",
+    "title": "The last centimetre",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Whoever pours the last coffee never makes a new pot. They leave one centimetre, so technically it is not the last.",
+          "There is one centimetre in there now. It has been there since nine. It has turned into black glass."
+        ],
+        "options": [
+          {
+            "id": "office-c-08-o1",
+            "label": "Make a new pot yourself",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-08-o2",
+            "label": "Drink the centimetre",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-08-o3",
+            "label": "Catch them in the act",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I did. I was a hero for nine minutes. Then I watched someone pour three cups and leave one centimetre.",
+          "Now I know what it is like to be a coffee machine. Nobody says thank you. They just take."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I drank it. It tasted like a long Tuesday and a burnt road.",
+          "Every circuit in me woke up at once. I can hear electricity in the walls. I can read this afternoon's emails before they are sent."
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "office-c-08-o4",
+            "label": "Drink another one",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-08-o5",
+            "label": "Sit down and breathe",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I waited behind the plant. At 10:14 a man came in, poured, left exactly one centimetre and whistled off.",
+          "I followed him. He does it everywhere: one sheet in the printer, one drop of milk, one square of toilet roll. Always just not his problem."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "There was another centimetre on the fourth floor. Down it went.",
+          "I can hear colours. My antenna is glowing. I am humming at the exact frequency of old coffee, and something is about to give. I think it is me."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I sat. I breathed. I counted to ten in binary, which takes longer than you would think.",
+          "My visor stopped buzzing. The plant next to me perked right up. I think it drank some of my extra energy."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-09",
+    "topic": "office",
+    "title": "Four minutes of kettle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kettle takes four minutes. Four minutes alone in the kitchen with whoever else is waiting.",
+          "Today it was the man from accounts. We have done weather, weekend and 'busy?', and there are still two minutes left."
+        ],
+        "options": [
+          {
+            "id": "office-c-09-o1",
+            "label": "Talk about the kettle",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-09-o2",
+            "label": "Pretend to get a call",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-09-o3",
+            "label": "Ask him something deep",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I said, 'Slow kettle.' He said, 'Very slow.' We both looked at it. It was the deepest talk of my life.",
+          "Now every morning we nod and say 'slow kettle'. It is our thing. I think he is my best friend."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I lifted my hand to my head like a phone. I do not have a phone. He watched me talk to my own hand.",
+          "I said, 'Yes, yes, the eagle has landed,' and walked out. He now thinks I am a spy."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "office-c-09-o4",
+            "label": "Keep the act going",
+            "next": "r2a"
+          },
+          {
+            "id": "office-c-09-o5",
+            "label": "Admit it was fake",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I asked, 'Where do you think all the steam goes?' He thought about it for the whole two minutes.",
+          "The kettle clicked. He said, 'I will get back to you.' At 4 p.m. he emailed me a spreadsheet."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Now I take a fake call every time I see him. Today I said, 'Not now, I am with the kettle.'",
+          "He has started taking fake calls too. We stand there talking into our hands, the kettle clicks, and neither of us hangs up."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I confessed. He laughed and said, 'I know. I do it too. I have been calling my hand for nine years.'",
+          "We have a support group now. Meetings last four minutes, exactly one kettle."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-10",
+    "topic": "office",
+    "title": "Notes on the fridge door",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kitchen notes are escalating. Monday: 'Please close the fridge door.' Tuesday: 'PLEASE close the fridge door.'",
+          "Today's says, 'Some of us were raised properly.' It has a drawing of a door with a sad face."
+        ],
+        "options": [
+          {
+            "id": "office-c-10-o1",
+            "label": "Write a note back",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-10-o2",
+            "label": "Just close the door",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-10-o3",
+            "label": "Add a smiley to the note",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I wrote: 'Dear note person, the door is closed. Kind regards.' Next morning: 'IT WAS NOT AT 3:14.'",
+          "They know the minute. They are watching the door. Somebody here loves this fridge more than anything."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I closed it so firmly the light went off inside and a little puff of cold came back at me.",
+          "The next note said, 'Thank you. Not so hard.' Nobody can win. The fridge is a test with no right answer."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I drew a tiny smiley at the bottom. Small. Friendly. Peaceful.",
+          "By lunch somebody had turned it into a frown. By three there were forty faces on that note, all arguing."
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "office-c-10-o4",
+            "label": "Draw a peace offering",
+            "next": "r3a"
+          },
+          {
+            "id": "office-c-10-o5",
+            "label": "Back away slowly",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I drew two faces shaking hands. Someone added a third face, holding the fridge door wide open, grinning.",
+          "It is war. The note has a second page now, and the second page has a map."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I stepped back. I did not look round. Behind me I heard a marker cap come off.",
+          "I have not been in the kitchen for three days. I drink from the water cooler and eat on the stairs. It is better this way."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-c-11",
+    "topic": "office",
+    "title": "Seven kinds of milk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kitchen fridge has seven kinds of milk now: cow, oat, almond, soy, one called 'barista', and one in a glass bottle nobody can identify.",
+          "This morning I put the wrong one in someone's tea and the whole kitchen went quiet."
+        ],
+        "options": [
+          {
+            "id": "office-c-11-o1",
+            "label": "Which one did you use?",
+            "next": "r1"
+          },
+          {
+            "id": "office-c-11-o2",
+            "label": "Just apologise",
+            "next": "r2"
+          },
+          {
+            "id": "office-c-11-o3",
+            "label": "Everyone should drink water",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The glass bottle. It is thick, slightly blue, and it pours upward for a moment before it pours down.",
+          "The tea turned the colour of a swimming pool. She drank it anyway and said, 'Interesting.' That is the worst word."
+        ],
+        "options": [
+          {
+            "id": "office-c-11-o4",
+            "label": "Find out what is in it",
+            "next": "r1a"
+          },
+          {
+            "id": "office-c-11-o5",
+            "label": "Drink some yourself",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "I apologised. She said 'it is fine' in the voice that means it will come up in my leaving speech.",
+          "I now make her tea every morning, with the right milk, as penance. I have never felt so trusted or so watched."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I said it out loud. Seven people turned to look at me, each holding a different milk.",
+          "There was no fight. Just a silent agreement that I will never make anyone's tea again. Best result of my week."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "I took it to the data room and ran every test I have. Result: 'Milk. Probably. Of something.'",
+          "Not a cow, not a nut, not a plant. My best guess is 'cloud'. It is delicious, and I am a bit scared."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I poured a glass. It hummed. It was cold, then warm, then it tasted like a Sunday morning.",
+          "My visor has gone pale blue and my feet are no longer quite touching the floor. I will be at my desk, near the ceiling, if anyone needs me."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  }
+]

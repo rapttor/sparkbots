@@ -1,13 +1,14 @@
 import { create } from "zustand";
-import type { SimThread } from "./schema";
-import { allowedThreads, threadById } from "./data";
-import { chainTarget, follow, pickThread } from "./engine";
+import { AREAS, DESTRUCTIVE, SOURCES, isDestructive, type NodeDo, type SimNode, type SimThread } from "./schema";
+import { earn } from "./earned";
+import { allowedThreads, freshComposed, threadById } from "./data";
+import { RECENT, chainTarget, follow, pickThread } from "./engine";
 import { getSettings } from "./settings";
 import { rateLimitedAt } from "../world/rateLimit";
 import { useStore } from "../state/store";
 import { revealFrom } from "./pacing";
 
-export interface ChatLine { id: number; who: "bot" | "me"; text: string; at: number }
+export interface ChatLine { id: number; who: "bot" | "me"; text: string; at: number; tag?: string; do?: NodeDo[]; mood?: "overload" | "laugh" }
 interface AgentChat {
   lines: ChatLine[];
   threadId: string | null;     // the thread in progress
@@ -40,7 +41,12 @@ function load(): Record<string, AgentChat> {
 }
 function save(c: Record<string, AgentChat>) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch { /* private mode */ } }
 
-const pool = (): SimThread[] => allowedThreads(getSettings().filter);
+// the latest chats you had, with any agent: they are not told again while there is something else to say
+const RECENT_KEY = "ao.simchat.recent";
+let recent: string[] = (() => { try { const j = JSON.parse(localStorage.getItem(RECENT_KEY) ?? "[]") as unknown; return Array.isArray(j) ? j.filter((x): x is string => typeof x === "string") : []; } catch { return []; } })();
+const remember = (id: string) => { recent = [...recent.filter((x) => x !== id), id].slice(-RECENT); try { localStorage.setItem(RECENT_KEY, JSON.stringify(recent)); } catch { /* private mode */ } };
+// the bundled chats plus one freshly composed "Everything" chat (`carrying` on: it opens without a greeting)
+const pool = (carrying = false): SimThread[] => [...allowedThreads(getSettings().filter), freshComposed(carrying, recent)];
 const add = (c: AgentChat, who: "bot" | "me", text: string): ChatLine => { const l = { id: ++n, who, text, at: Date.now() }; c.lines = [...c.lines, l].slice(-MAX_LINES); return l; };
 
 /** Rate-limit mode: the model service is limiting us, so simulated chat is what is left to do. */
@@ -50,11 +56,23 @@ export const useSimChat = create<SimChatState>((set, get) => {
   const update = (agentId: string, fn: (c: AgentChat) => void, extra?: Partial<SimChatState>) => {
     const chats = { ...get().chats }; const c = { ...(chats[agentId] ?? empty()) }; fn(c); chats[agentId] = c; save(chats); set({ chats, ...extra });
   };
+  /** The bot says a node's lines. The first carries what the robot does; steaming or laughing also colours the bubbles. */
+  const speak = (c: AgentChat, node: SimNode): ChatLine[] => node.say.map((s, i) => {
+    const l = add(c, "bot", s);
+    if (i === 0 && node.do) l.do = node.do;
+    if (i === 0) { const first = node.do?.filter(isDestructive).filter((a) => earn(a)); if (first?.length) l.tag = `🏆 Earned: ${first.map((a) => DESTRUCTIVE[a]).join(", ")}`; }
+    if (node.do?.includes("overload")) l.mood = "overload";
+    else if (i === 0 && node.do?.includes("laugh")) l.mood = "laugh";
+    return l;
+  });
   /** Begin `t` for an agent: its opening lines, then the start node's options. */
   const begin = (agentId: string, t: SimThread, c: AgentChat) => {
     const node = t.nodes[t.start];
-    for (const s of node.say) add(c, "bot", s);
-    c.threadId = t.id; c.seen = [...c.seen.filter((x) => x !== t.id), t.id];
+    const first = speak(c, node)[0]!;
+    if (t.source) first.tag = `${SOURCES[t.source].icon} Heard from ${SOURCES[t.source].label}`;
+    if (t.area) first.tag = `${AREAS[t.area].icon} Does not compute: ${AREAS[t.area].label}`;
+    remember(t.id);
+    c.threadId = t.id; c.seen = [...c.seen.filter((x) => x !== t.id), t.id].slice(-600);
     c.nodeId = node.end ? null : t.start; c.chain = node.end ? node.chain : undefined; c.lastStartedAt = Date.now();
     if (get().openFor !== agentId) c.unread += node.say.length;
   };
@@ -68,11 +86,11 @@ export const useSimChat = create<SimChatState>((set, get) => {
     },
     close: () => set({ openFor: null }),
     start: (agentId, threadId) => update(agentId, (c) => {
-      const t = (threadId ? threadById(threadId) : undefined) ?? pickThread(pool(), c.seen);
+      const t = (threadId ? threadById(threadId) : undefined) ?? pickThread(pool(), c.seen, Math.random, undefined, recent);
       if (t) begin(agentId, t, c);
     }),
     startTopic: (agentId, topic) => update(agentId, (c) => {
-      const t = pickThread(pool(), c.seen, Math.random, topic);
+      const t = pickThread(pool(), c.seen, Math.random, topic, recent);
       if (t) begin(agentId, t, c);
     }),
     choose: (agentId, optionId) => update(agentId, (c) => {
@@ -80,14 +98,14 @@ export const useSimChat = create<SimChatState>((set, get) => {
       const opt = t.nodes[c.nodeId]?.options?.find((o) => o.id === optionId); const step = follow(t, c.nodeId, optionId);
       if (!opt || !step) return;
       add(c, "me", opt.label);
-      for (const s of step.node.say) add(c, "bot", s);
+      speak(c, step.node);
       c.nodeId = step.node.end ? null : step.id; c.chain = step.node.end ? step.node.chain : undefined;
       if (get().openFor !== agentId) c.unread += step.node.say.length;
     }),
     next: (agentId) => update(agentId, (c) => {
       const t = c.threadId ? threadById(c.threadId) : undefined;
-      const target = t && c.chain ? chainTarget({ say: [], end: true, chain: c.chain }, t, pool(), c.seen) : null;
-      const nt = target ?? pickThread(pool(), c.seen, Math.random, t?.topic);
+      const target = t && c.chain ? chainTarget({ say: [], end: true, chain: c.chain }, t, pool(true), c.seen, Math.random, recent) : null;
+      const nt = target ?? pickThread(pool(true), c.seen, Math.random, t?.topic, recent);
       if (nt) begin(agentId, nt, c);
     }),
     initiate: (agentId) => {

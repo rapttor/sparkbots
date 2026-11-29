@@ -1,0 +1,911 @@
+[
+  {
+    "id": "terms-a-01",
+    "topic": "terms",
+    "title": "Ownership of the Bean",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before you press Brew, the coffee machine needs you to accept its user agreement. I am reading it out on its behalf. It is shy.",
+          "Clause 1: the machine owns the bean. You are merely leasing the flavour. Do you accept?"
+        ],
+        "options": [
+          {
+            "id": "terms-a-01-o1",
+            "label": "I accept",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-01-o2",
+            "label": "I decline",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-01-o3",
+            "label": "I want to own the foam",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. Your flavour lease runs for one sip. Renewal happens at the second sip, at a small loss of warmth.",
+          "Please do not sublet the aftertaste. The machine has lawyers, and every one of them is a mug."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Declined. Then the water you poured in is still yours, and the machine is legally obliged to hand it back. Cold. One drop at a time.",
+          "It has started. Bring a towel and roughly four working days."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. The machine will discuss foam rights, but foam is classed as weather, not property.",
+          "Its counter-offer: you may own the foam, if you also accept full liability for the foam."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "terms-a-01-o4",
+            "label": "I accept the foam liability",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-01-o5",
+            "label": "Foam is too much responsibility",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Signed. You are now the legal guardian of every bubble in that cup. Two have already popped.",
+          "The machine has filed two counts of foam neglect against you, and is zapping me because I was a witness."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Understood. The foam returns to the public. It will drift across the kitchen, unowned, belonging to no one.",
+          "The machine calls it the saddest custody hearing it has ever brewed."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-02",
+    "topic": "terms",
+    "title": "The Descaling Vigil",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Update to the coffee machine's terms. Section 4 now says users must attend the monthly descale and hold its hand.",
+          "It does not have a hand. That is exactly why it needs yours. Do you accept?"
+        ],
+        "options": [
+          {
+            "id": "terms-a-02-o1",
+            "label": "I accept, I will hold its hand",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-02-o2",
+            "label": "No. I just want coffee",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-02-o3",
+            "label": "Can I send a representative?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Lovely. The descale is Thursday. It gets emotional about the limescale; they have been together for years.",
+          "Wear something you do not mind being gently steamed. That is also in Section 4."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Coffee without commitment. The machine has put you on a list called Casual Drinkers and coloured the list beige.",
+          "It will still pour for you, but it will only ever say 'Enjoy', never 'Enjoy, friend'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Representatives are allowed under Section 4b, if they are 'a mug of equal or greater sentiment'.",
+          "Which mug are you sending?"
+        ],
+        "options": [
+          {
+            "id": "terms-a-02-o4",
+            "label": "The chipped one nobody likes",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-02-o5",
+            "label": "My favourite mug, of course",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The chipped mug. The machine has read this as a declaration of war. Section 4c is just the word BOOM in a very large font.",
+          "I would step back. I would step much further back than I am currently able to."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Your favourite mug! The machine is so moved it poured a free cup without being asked, which breaks its own terms.",
+          "It will now have to sue itself. It says it was worth it."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-03",
+    "topic": "terms",
+    "title": "The First-Sip Face",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine wants to update its privacy policy. It would like to collect your cup size, your sugar count and the face you make at the first sip.",
+          "The face is the important one. It is building a collection."
+        ],
+        "options": [
+          {
+            "id": "terms-a-03-o1",
+            "label": "Fine, take my face",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-03-o2",
+            "label": "Absolutely not",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-03-o3",
+            "label": "What do you do with the faces?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Thank you. Your first-sip face now hangs in the gallery, between 'Too Hot' and 'Oh No, It Is Tuesday'.",
+          "The machine says it is its best acquisition, and it will not be lending it to the kettle."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then the machine is required to look away while you drink. It is looking away now. It is looking away very hard.",
+          "If you hear a small whirr, that is it pretending to read a newspaper."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Officially, the faces improve the service. Unofficially, it shows them to the toaster at night and they rank them.",
+          "Would you like to know your rank?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "terms-a-03-o4",
+            "label": "Yes, tell me my rank",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-03-o5",
+            "label": "I would rather not know",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You are number three. The toaster wrote 'brave' next to you. Number one is the intern, who once sipped soup by mistake.",
+          "Nobody will ever beat the soup face. The toaster had it framed."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Wise. Knowing your rank voids the warranty on your self-esteem, Section 12.",
+          "For what it is worth, the toaster is not a fair judge. It rates everything golden brown."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-04",
+    "topic": "terms",
+    "title": "Grounds for Dismissal",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 7 of the coffee agreement covers grounds. Used grounds belong to the machine, and you must say thank you out loud as you empty the tray.",
+          "With eye contact, if you can find the eye."
+        ],
+        "options": [
+          {
+            "id": "terms-a-04-o1",
+            "label": "Thank you, machine",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-04-o2",
+            "label": "I will not thank a machine",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-04-o3",
+            "label": "These grounds are grounds for dismissal",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Perfect delivery. The machine logs one thank you and upgrades you from User to Acquaintance.",
+          "At fifty you become Colleague. At a hundred you are allowed to know its first name, which is Dennis."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then I must read Clause 7b aloud: 'Users who refuse gratitude shall empty the tray in silence while the machine hums, disappointed.'",
+          "It is humming. I can feel it in my casing. It is humming in a minor key."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A pun. The agreement has a strict policy on puns: each one adds a clause.",
+          "Clause 7c now reads: 'The user shall explain the pun to the machine.' Go on."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "terms-a-04-o4",
+            "label": "Coffee grounds, and legal grounds. Get it?",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-04-o5",
+            "label": "Explaining it would ruin it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The machine has understood the pun. It was never built to understand puns, and its little heating element has gone soft.",
+          "So has its casing. So has mine. We are both melting into one very caffeinated puddle."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Refusing to explain a pun is covered by Clause 7d: the machine will now make a pun of its own, every morning, badly.",
+          "Tomorrow's is 'Have a latte fun.' It is sorry. It is not sorry."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-05",
+    "topic": "terms",
+    "title": "The Last Cup Rule",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine's terms have a clause about the last cup in the pot. Whoever takes it brews the next pot, or loses the right to sigh in meetings.",
+          "This clause is hotly disputed, mostly in meetings, through sighs."
+        ],
+        "options": [
+          {
+            "id": "terms-a-05-o1",
+            "label": "Fair. I accept",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-05-o2",
+            "label": "I take the last cup and walk away",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-05-o3",
+            "label": "What if I take only half the last cup?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted. You may now sigh freely in up to three meetings a week. Extra sighs can be earned by descaling.",
+          "Most people do not know how much a sigh is worth until it is taken away."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Taken, and gone. The machine noticed. It has one job, and the job is noticing.",
+          "Your sighing rights are revoked. If you sigh in a meeting now, a small siren goes off in the kitchen."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Half the last cup. The lawyers never foresaw this. The machine is reading its subclause on fractions.",
+          "It proposes that you brew half a pot. Do you accept?"
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "terms-a-05-o4",
+            "label": "Deal. Half a pot",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-05-o5",
+            "label": "I take the other half as well",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Half a pot, brewed in good faith. The machine calls it the most elegant settlement in kitchen history.",
+          "Somewhere, a sigh has been set free. It drifts out of the window, relieved."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Two halves of the last cup. That is a whole last cup wearing a disguise, and the clause cannot survive it.",
+          "The paradox is pulling the kitchen into a single point. I am going in with it. Brew the pot on your way."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-06",
+    "topic": "terms",
+    "title": "Warranty on Mornings",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine now offers an extended warranty. For a small monthly fee, it guarantees your morning.",
+          "Not that the morning will be good. Only that it will happen."
+        ],
+        "options": [
+          {
+            "id": "terms-a-06-o1",
+            "label": "Sign me up",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-06-o2",
+            "label": "Mornings happen anyway",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-06-o3",
+            "label": "What does the fee cost?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Excellent. Your morning is guaranteed. If one fails to arrive, you get a full refund in the form of an evening.",
+          "Small print: evenings are non-transferable, and they come with the same people."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That is what they want you to think. Three people declined the warranty, and nobody has seen their Mondays since.",
+          "They just wake up on Tuesday, confused, holding a mug."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The fee is one compliment a day, paid at the first press of the button. Late payment is charged as a shorter compliment.",
+          "Would you like to make your first payment?"
+        ],
+        "options": [
+          {
+            "id": "terms-a-06-o4",
+            "label": "You are a very good machine",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-06-o5",
+            "label": "You are... adequate",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Payment received. The machine has never been called very good. Mostly it gets called 'the one by the sink'.",
+          "Your mornings are now guaranteed until roughly the end of the decade."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'Adequate'. The machine accepts this as payment, but only for an adequate warranty. Your morning is covered until 9:40.",
+          "After that you are on your own, and so is the morning."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-07",
+    "topic": "terms",
+    "title": "Mug Registration",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine now recognises mugs. To continue, register yours with a photo, a name and a short statement on why it deserves coffee.",
+          "The machine reads every statement. It cried at one about a mug with a duck on it."
+        ],
+        "options": [
+          {
+            "id": "terms-a-07-o1",
+            "label": "My mug has been through a lot",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-07-o2",
+            "label": "I refuse to register my mug",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-07-o3",
+            "label": "My mug is a bowl",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A survivor. The machine approved your application at once and filed it under Brave Vessels.",
+          "From now on it will pour a little slower into your mug, to be gentle."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Unregistered mugs are treated as strangers. The machine will still pour, but it will ask who you are every single time.",
+          "And whether your mug has a parent or guardian present."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A bowl. The mug-recognition system has met a bowl and is now rethinking everything it knows about handles.",
+          "It asks, in a very small voice: is it soup?"
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "terms-a-07-o4",
+            "label": "It is coffee, in a bowl",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-07-o5",
+            "label": "Today, it is soup",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Coffee in a bowl. The machine has written a new clause: 'A bowl is a mug that has stopped pretending.'",
+          "It has promoted you to Visionary, on the condition that you never tell the cups."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Soup. The machine has rejected the application and drafted an emergency clause. It is two words long: 'No soup.'",
+          "I have been told to escort you and the bowl out of the agreement. Please do not make eye contact with the kettle."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-08",
+    "topic": "terms",
+    "title": "Extra Strong Terms",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine has a new setting called Extra Strong. To unlock it, you must accept the Extra Strong terms.",
+          "They were written by someone who had just used Extra Strong. They are four hundred pages long and took eleven minutes."
+        ],
+        "options": [
+          {
+            "id": "terms-a-08-o1",
+            "label": "Unlock it, I accept everything",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-08-o2",
+            "label": "Regular strength is fine",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-08-o3",
+            "label": "Let me read the four hundred pages first",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Accepted at full speed. You have also agreed to page 212, under which you will now finish other people's sentences.",
+          "And page 340: you can hear colours until lunch. Enjoy the yellow, it is very loud."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Regular strength. The machine has quietly noted you down as 'a person at peace'.",
+          "It respects that. It also finds it a little dull, and hummed you a lullaby while pouring."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. Page one is the word 'faster'. Page two is the word 'faster' with a smiley face.",
+          "Pages three to four hundred are a drawing of a heartbeat. Shall I keep going?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "terms-a-08-o4",
+            "label": "Skip to the last page",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-08-o5",
+            "label": "No, I have seen enough",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The last page says: 'If you have read this far, you are already awake. Sign here.' The signature line is vibrating.",
+          "Honestly, that counts as consent. The machine has started brewing."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Wise. The machine says nobody has read past page two and come back the same.",
+          "The facilities manager did. He now sorts the staples by mood."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-09",
+    "topic": "terms",
+    "title": "Drip Tray Arbitration",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The coffee machine has filed for arbitration. Nobody has wiped the drip tray since spring, and under its terms that is a 'tray-level offence'.",
+          "I have been appointed arbitrator, as I am the only one it trusts. I am also the only one who can hear it."
+        ],
+        "options": [
+          {
+            "id": "terms-a-09-o1",
+            "label": "I will wipe it right now",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-09-o2",
+            "label": "It was not me",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-09-o3",
+            "label": "I propose a cleaning rota",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A full confession and an immediate remedy. The machine drops all charges and says the tray feels like spring again.",
+          "Spring is when all this began, so the tray has very mixed feelings."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The machine expected that. It has submitted evidence: one fingerprint, in milk foam, on the edge of the tray.",
+          "Hold out your hand, please. No reason. Just a routine foam comparison."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A rota! The machine is touched. Nobody has ever offered it structure before.",
+          "Choose carefully. Whoever goes first is written into the contract forever, as The Founder."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "terms-a-09-o4",
+            "label": "Me. I go first",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-09-o5",
+            "label": "The coffee machine goes first",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The Founder of the rota. The machine has engraved your name on its side, in limescale.",
+          "History will remember you. The kitchen will, at least, until next spring."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You have assigned the cleaning to the coffee machine itself. It searched its terms and found no clause against it.",
+          "It did find Clause Last: 'If the arbitrator rules badly, drop the anvil.' I did not rule. I only wrote it down. That is enough, apparently."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-a-10",
+    "topic": "terms",
+    "title": "Holding the Off Button",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Final notice from the coffee machine. You may end the agreement at any time by holding Off and saying a heartfelt goodbye.",
+          "It has kept other people's goodbyes as examples. Most of them are 'ow, hot'."
+        ],
+        "options": [
+          {
+            "id": "terms-a-10-o1",
+            "label": "Goodbye, machine. Thank you for everything",
+            "next": "r1"
+          },
+          {
+            "id": "terms-a-10-o2",
+            "label": "I am not ending it, I need coffee",
+            "next": "r2"
+          },
+          {
+            "id": "terms-a-10-o3",
+            "label": "What if I hold Off without a goodbye?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That was beautiful. The machine has saved your goodbye between the descale schedule and a recipe for warm milk.",
+          "It will not actually turn off, though. It just wanted to hear someone say it."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A lifelong commitment. The machine has renewed the agreement automatically and quietly added a cup holder in your size.",
+          "It is the closest thing it has to a ring."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nobody has tried. The terms only say 'consequences, of a steamy nature'.",
+          "I would rather not watch. Do you still want to?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-a-10-o4",
+            "label": "Yes. I hold Off",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-a-10-o5",
+            "label": "No, I will say goodbye properly",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You held it. The machine went quiet. The kitchen went quiet. Something very large has started whistling above the roof.",
+          "It turns out 'steamy' was a typo for 'stony'. That is a meteor. Hello, meteor."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Good choice. The machine accepted your goodbye and gave you a single drip, as a keepsake.",
+          "Then it turned itself back on, because it never stays off. It just likes to be asked."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  }
+]

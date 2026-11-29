@@ -14,6 +14,9 @@ export const typing = (e: KeyboardEvent) => {
   return !!el && (el.tagName === "INPUT" || el.tagName === "TEXTAREA" || el.isContentEditable);
 };
 
+/** Where you stand for a talk about work: just left of the chair (the bed is on the right). */
+export const talkSpot = (d: { x: number; z: number }): { x: number; z: number } => ({ x: d.x - 1.35, z: d.z + 1.55 });
+
 /** The robot closest to the manager (where it stands right now, not its desk), within reach. */
 export function nearestBot(l: Layout, p: Vector3): { worker: BotWorker; index: number } | null {
   let best: { worker: BotWorker; index: number } | null = null, bd = 4 * 4;

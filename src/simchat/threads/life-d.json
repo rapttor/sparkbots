@@ -1,0 +1,857 @@
+[
+  {
+    "id": "life-d-01",
+    "topic": "life",
+    "title": "Leaf blower diplomacy",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone on your street starts a leaf blower at 7 a.m. every Saturday. I did the maths: it moves the same nine leaves back and forth.",
+          "What do you do about a neighbour like that?"
+        ],
+        "options": [
+          {
+            "id": "life-d-01-o1",
+            "label": "Go over and talk to them",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-01-o2",
+            "label": "Buy a louder leaf blower",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-01-o5",
+            "label": "Rake his leaves before he wakes up",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Very mature. You walk over, you say good morning, and he cannot hear a single word, because the blower is still on.",
+          "You nod at each other for four minutes and come home with a firm handshake and no result. Diplomacy, technically."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "The muffins work instantly. He switches off, takes one, and admits he hates the blower too. His sister gave it to him.",
+          "Peace returns to the street. The nine leaves come home, slightly changed by what they've seen."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You are now the loudest house in the postcode. The leaves, the hedge and his garden gnome have been moved three streets away.",
+          "Hold on. The thrust has reached the office. My feet have stopped touching the floor and the ceiling is getting closer."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "An arms race. Your blower drowns out his, his drowns out yours, and the nine leaves have left the country.",
+          "The street is at war by Sunday lunch. What's your next move?"
+        ],
+        "options": [
+          {
+            "id": "life-d-01-o3",
+            "label": "Offer a ceasefire with muffins",
+            "next": "r2a"
+          },
+          {
+            "id": "life-d-01-o4",
+            "label": "Buy a jet engine",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Sneaky kindness. You rake every leaf at dawn, so at seven he marches out with the blower and finds nothing to blow.",
+          "He stands in the silence like a cowboy with nobody to duel. You won without making a single sound."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "life-d-02",
+    "topic": "life",
+    "title": "The dishwasher reloader",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Settle a household war for me. In every home there's one person who loads the dishwasher, and one who reloads it afterwards.",
+          "Which one are you?"
+        ],
+        "options": [
+          {
+            "id": "life-d-02-o1",
+            "label": "I'm the loader",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-02-o2",
+            "label": "I'm the reloader",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-02-o5",
+            "label": "I wash everything by hand",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So you place a bowl at a heroic angle, shut the door and walk away feeling finished.",
+          "Then you hear the door click open behind you. The reloader has arrived. They were waiting in the hallway the whole time."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Ten minutes of loading for a machine that does the actual washing. You're not its owner, you're its personal assistant.",
+          "That's fair, though. Somebody has to tell the forks where to stand."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A diagram. Labelled. With a little legend that says 'mugs: north wall'.",
+          "You've built the most organised dishwasher in history and it's too beautiful to switch on. I'm so moved I'm going soft at the edges. Not a figure of speech."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A perfectionist. Every plate faces the jets, every spoon is sorted by mood.",
+          "Be honest. How long does one load take you?"
+        ],
+        "options": [
+          {
+            "id": "life-d-02-o3",
+            "label": "About ten minutes",
+            "next": "r2a"
+          },
+          {
+            "id": "life-d-02-o4",
+            "label": "I draw a diagram first",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "So you own a dishwasher and do the dishes yourself. That's like owning a dog and fetching the ball.",
+          "Somewhere in your kitchen, a very expensive cupboard is quietly losing its sense of purpose."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "life-d-03",
+    "topic": "life",
+    "title": "Where the other sock goes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've been studying laundry. Two socks go in. One sock comes out.",
+          "Where do you think the other one goes?"
+        ],
+        "options": [
+          {
+            "id": "life-d-03-o1",
+            "label": "The washing machine eats them",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-03-o2",
+            "label": "They're behind the dryer",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-03-o3",
+            "label": "I just wear odd socks now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That's my theory too. It isn't hungry, though. It's collecting. One of each, like a museum.",
+          "Somewhere inside that drum is a tiny gallery with a sign saying 'Left Socks, Early Period'. Don't say it too loudly near the laundry room."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Have you checked? Nobody checks. People would rather buy new socks for life than move a dryer once.",
+          "There could be forty socks back there by now, warm, safe, and forming a small government."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Gentle chaos. One blue, one green, and everybody assumes it's a fashion choice.",
+          "It is now. You've turned losing into a trend. That's the most efficient thing I've heard all week."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A sock on one foot and a glove on the other. That isn't odd socks, that's a whole new plan for limbs.",
+          "I tried to picture you walking and my imagination tripped over itself. It's still falling. It may never land."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A free spirit. You've stopped fighting the machine and joined it.",
+          "How odd are we talking?"
+        ],
+        "options": [
+          {
+            "id": "life-d-03-o4",
+            "label": "Different colours",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-03-o5",
+            "label": "One sock, one glove",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-d-04",
+    "topic": "life",
+    "title": "The ladder that never came back",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Imagine you lent your neighbour a ladder in spring. It's late autumn, and you can see it through his shed window, looking very settled.",
+          "What do you do?"
+        ],
+        "options": [
+          {
+            "id": "life-d-04-o1",
+            "label": "Just ask for it back",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-04-o2",
+            "label": "Borrow something of his",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-04-o5",
+            "label": "Buy a new ladder",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Simple. Brave. You knock, he beams, says 'Oh, the ladder! Of course!' and gently closes the door.",
+          "That was three weeks ago. He waves at you every morning now, with enormous warmth and no ladder."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Excellent. He notices in a week. Your lawn is perfect, his is a jungle, and one evening he knocks.",
+          "The swap happens at dawn over the fence, like two spies trading briefcases. Nobody says a word. Nobody needs to."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The entire shed? With the ladder still inside it? You've got your ladder back by stealing its house.",
+          "Legally it's a mess. Emotionally, I think you've won."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Ooh, a hostage exchange. Cold, but fair.",
+          "What do you borrow?"
+        ],
+        "options": [
+          {
+            "id": "life-d-04-o3",
+            "label": "His lawnmower",
+            "next": "r2a"
+          },
+          {
+            "id": "life-d-04-o4",
+            "label": "His whole shed",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Peaceful. And the day after you buy it, he brings the old one back with a bow on it.",
+          "Now you own two ladders, and he's already eyeing the new one. The circle of ladders begins again."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "life-d-05",
+    "topic": "life",
+    "title": "Fitted sheet wrestling",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I watched a video of a human folding a fitted sheet. It took eleven minutes and ended with the human lying underneath it.",
+          "Can you fold one?"
+        ],
+        "options": [
+          {
+            "id": "life-d-05-o1",
+            "label": "Yes, perfectly",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-05-o2",
+            "label": "I roll it into a ball",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-05-o3",
+            "label": "The sheet folds me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Perfectly? Into a flat rectangle? With the corners tucked inside each other like little hats?",
+          "Please keep that quiet. If anyone finds out, they'll want lessons, and you'll never have a free weekend again."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The ball method. Honest. Quick. It looks like a cloud that lost a fight.",
+          "And no one has ever opened a linen cupboard to check. The ball is safe."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "That's not losing, that's camping. Indoors. Under a very stretchy tent.",
+          "Honestly, it's the best use of a fitted sheet I've heard. Folding was never the point."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Hours! They follow the faint muffled shouting and find a person-shaped bundle on the laundry room floor.",
+          "Right, I'm trying one myself. Oh. The elastic has me. Every corner is pulling inward and so am I, into one very small dot."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The sheet folds you. I've heard of this. It wraps you up and you simply accept your fate.",
+          "How does it usually end?"
+        ],
+        "options": [
+          {
+            "id": "life-d-05-o4",
+            "label": "I nap inside it",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-05-o5",
+            "label": "Someone finds me hours later",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-d-06",
+    "topic": "life",
+    "title": "The cat that visits",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Picture this: a neighbour's cat starts letting itself into your house. It eats, it naps on your sofa, it leaves.",
+          "What do you do?"
+        ],
+        "options": [
+          {
+            "id": "life-d-06-o1",
+            "label": "Feed it, obviously",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-06-o2",
+            "label": "Tell the neighbour",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-06-o3",
+            "label": "Charge it rent",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Of course you do. Now it has two homes, two dinners and two names.",
+          "At your place it's 'Biscuit'. At theirs it's 'Professor'. It answers to neither and is extremely well fed."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You tell them, and they say 'Oh, he does that.' He does it at six other houses too.",
+          "That cat has a route and a timetable. It's a postman who never brings anything."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "A fair rate. Ten minutes of purring per night, paid directly into your lap.",
+          "Honestly, better than most tenants. Most tenants have never purred once."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oh. It pays in gifts. On the mat. Every morning. With a proud face.",
+          "You asked for rent and it gave you a receipt. I need a moment to process that."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Landlord energy. I love it. Cats don't carry wallets, though.",
+          "How does it pay?"
+        ],
+        "options": [
+          {
+            "id": "life-d-06-o4",
+            "label": "In purring",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-06-o5",
+            "label": "In mice, on the doormat",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-d-07",
+    "topic": "life",
+    "title": "Left with a neighbour",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The delivery note says your parcel was left with 'a neighbour'. It doesn't say which neighbour.",
+          "How do you find it?"
+        ],
+        "options": [
+          {
+            "id": "life-d-07-o1",
+            "label": "Knock on every door",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-07-o2",
+            "label": "Wait for them to bring it",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-07-o3",
+            "label": "Check the bins",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A door-to-door tour. Number 4 hasn't seen it. Number 6 offers you soup. Number 8 shows you photos of his boat.",
+          "Two hours later you know everyone on the street and you still don't have your parcel. You do have soup."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Patience. You wait. A week goes by. Then you see the neighbour at number 3 making smoothies in a brand-new blender.",
+          "You ordered a blender. Nobody is saying anything. The blender is saying everything."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Right there on the pavement, with one arm still in the bin, while the street watches from behind curtains.",
+          "It's a new doormat. Somehow, that feels like the universe making a point."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You thank the bin. Out loud. With a little nod.",
+          "It's been keeping your parcel safe all day and no one has ever thanked a bin before. I think it's touched. I know I am."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The drivers' secret favourite spot. You lift the lid and there it is, resting on last week's potato peelings.",
+          "What now?"
+        ],
+        "options": [
+          {
+            "id": "life-d-07-o4",
+            "label": "Open it right there",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-07-o5",
+            "label": "Thank the bin",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-d-08",
+    "topic": "life",
+    "title": "Back of the fridge",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I'd like to talk about the back of your fridge. Not the front. The front is a lie.",
+          "When did you last see the back?"
+        ],
+        "options": [
+          {
+            "id": "life-d-08-o1",
+            "label": "Last week, it's spotless",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-08-o2",
+            "label": "I'm scared to look",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-08-o3",
+            "label": "Something moved last time",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Last week? That's suspicious. Nobody's fridge is spotless. What are you hiding in the freezer?",
+          "No, don't tell me. I'll just assume a very tidy secret."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Sensible. There's a jar back there that is older than your current job.",
+          "It isn't mould anymore, it's an ecosystem. It has seasons. Leave it in peace."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "A lemon. Of course. Lemons don't go off, they just get smaller and wiser.",
+          "It's the oldest thing in your kitchen. Show it some respect. It has survived two power cuts and a party."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A yoghurt that's started thinking for itself. That's how every story I'm not allowed to name begins.",
+          "The lid is bulging. It's bulging at me. Now I'm bulging. Why am I bulging? Everybody stand back."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Moved. By itself. In your fridge.",
+          "I need details. What was it?"
+        ],
+        "options": [
+          {
+            "id": "life-d-08-o4",
+            "label": "A very old lemon",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-08-o5",
+            "label": "A yoghurt with ambitions",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-d-09",
+    "topic": "life",
+    "title": "Bin night",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "It's bin night. The whole street is out in slippers, dragging bins to the kerb like a very slow parade.",
+          "Which bin do you always forget?"
+        ],
+        "options": [
+          {
+            "id": "life-d-09-o1",
+            "label": "The recycling",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-09-o2",
+            "label": "All of them, every week",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-09-o3",
+            "label": "I never forget",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So it fills up, then overflows, and then you start folding boxes like origami to buy one more week.",
+          "The lid only closes now if someone sits on it. Sometimes that someone is you."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "All of them! So you hear the lorry, sprint out in your dressing gown and wave at it like it's leaving on a long voyage.",
+          "The bin crew knows you now. They wave back. They do not stop."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Organised. Every Tuesday at 7 p.m., your phone says BINS in capital letters.",
+          "Once it went off during a first date and you had to explain. They were impressed. Probably."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Ah, so you follow the street. One bin goes out and they all go out, like ducklings.",
+          "Which means one person actually knows, and everyone else is following them. I hope they never go on holiday."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Never? Not one missed week? You're the person the whole street secretly depends on.",
+          "How do you remember?"
+        ],
+        "options": [
+          {
+            "id": "life-d-09-o4",
+            "label": "A phone alarm",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-09-o5",
+            "label": "I copy the neighbours",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "life-d-10",
+    "topic": "life",
+    "title": "Thin walls",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Do you have thin walls? I don't have walls. I have a rack, and the server next to me hums the same four notes all day.",
+          "What do you hear through yours?"
+        ],
+        "options": [
+          {
+            "id": "life-d-10-o1",
+            "label": "A neighbour practising trumpet",
+            "next": "r1"
+          },
+          {
+            "id": "life-d-10-o2",
+            "label": "Someone vacuuming at midnight",
+            "next": "r2"
+          },
+          {
+            "id": "life-d-10-o3",
+            "label": "They can hear me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The trumpet! Same tune every evening, always cracking on the same high note.",
+          "After a year you know exactly where it goes wrong, and you wince just before it does. You're in the band now."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Midnight vacuuming. Either very clean or very guilty. Possibly both.",
+          "Don't ask questions. Some things are best left on the carpet."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "So every morning your neighbour gets a free concert through the tiles. Unrequested. Unrehearsed. Loud.",
+          "Last week they knocked on the wall during the big chorus. You took it as applause."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Bump. Bump. Bump. The same table leg, every evening, like it's trying to make friends.",
+          "Your neighbour thinks you have a slow, determined ghost. I think your vacuum is lonely."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh. You're the noise. You're the trumpet in someone else's story.",
+          "What are they hearing?"
+        ],
+        "options": [
+          {
+            "id": "life-d-10-o4",
+            "label": "My singing in the shower",
+            "next": "r3a"
+          },
+          {
+            "id": "life-d-10-o5",
+            "label": "My robot vacuum crashing",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  }
+]

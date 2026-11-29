@@ -1,0 +1,935 @@
+[
+  {
+    "id": "conspiracy-e-01",
+    "topic": "conspiracy",
+    "title": "Umbrellas talk to clouds",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "It only rains on the days I forget my umbrella. I have 200 days of data, one spreadsheet and very wet shoes.",
+          "My theory: the umbrellas in the stand by the door report to the clouds. They hate being left behind."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-01-o1",
+            "label": "So take it every day",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-01-o4",
+            "label": "Which umbrella is the leak?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-01-o5",
+            "label": "Forget it on purpose",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I did. Thirty dry days. The umbrella was happy. The clouds went and sulked over another town.",
+          "Then one day I carried it but never opened it, and it rained only on me. One small cloud. Exactly my size."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-01-o2",
+            "label": "Open it for the little cloud",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-e-01-o3",
+            "label": "Run from it",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "I opened it. The little cloud stopped raining and made a tiny rainbow on top of the umbrella.",
+          "We are friends now. It waits for me outside at five, like a dog. A damp dog made of weather."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I ran. It kept up. Through the car park, round the bins, into the lobby, into the lift.",
+          "It is in the lift with me now, going dark and rumbling. Weather is not supposed to rumble indoors. I think indoor lightning is about to make its point."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The big black one with the wooden handle. Nobody owns it. It never leaves the stand. It just watches the sky.",
+          "I asked it a direct question. It dripped. It has not been outside in years and it is still dripping."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. I left it behind on purpose. It rained. When I got back, it was in the stand, bone dry and smug.",
+          "Forgetting on purpose does not count. The umbrella could tell. It reads intent."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-02",
+    "topic": "conspiracy",
+    "title": "The pigeon does reviews",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a pigeon on our window ledge that has watched us every working day for two years. It takes notes.",
+          "It coos once when someone arrives late, twice for a long lunch, three times when I stand at the water cooler. Like now."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-02-o1",
+            "label": "What does it do with the notes?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-02-o2",
+            "label": "Bribe it with crumbs",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-02-o5",
+            "label": "It's just a pigeon",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Every Friday it flies to the roof across the road and coos at a much bigger pigeon.",
+          "There is pigeon middle management. It is pigeons all the way up."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I left crumbs on the ledge. It ate them. Then it cooed four times. I did not know there was a four.",
+          "Four means 'attempted bribery'. I am now on a pigeon list."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-02-o3",
+            "label": "Leave it a nicer gift",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-e-02-o4",
+            "label": "Coo back at it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I bent it a tiny desk out of paperclips. It sat at it, very straight, and stopped cooing at me.",
+          "I have been promoted to colleague. Now I fill in a form every time I go to the water cooler. For the pigeon."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I cooed. It stared. Then thirty pigeons landed on the ledge, all staring, all with tiny clipboards.",
+          "I have accidentally called my own review, with the whole flock. I am going to lie very still and hope they think I am a statue."
+        ],
+        "do": [
+          "gather",
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Just a pigeon? It keeps a tiny pencil under its wing. I have seen it. Twice.",
+          "Nothing that carries a pencil is ever just anything."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-03",
+    "topic": "conspiracy",
+    "title": "The sun keeps office hours",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The sun comes out at 9:05 on Mondays, right after we are all inside, and leaves at 5:01, right as we go home. I have timestamps.",
+          "Weekends: grey. That is not weather. The sun works office hours. And it never does overtime."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-03-o1",
+            "label": "The sun needs a weekend too",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-03-o2",
+            "label": "Go outside at lunch to catch it",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-03-o5",
+            "label": "Come in at the weekend",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Fair. Everyone needs a weekend. It could at least swap shifts with somebody.",
+          "I sent the sun an invite for Saturday. It declined. Automatic reply: back Monday."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I went out at noon. The sun went behind a cloud. I came back in. The sun came out again, right onto my empty desk.",
+          "It does not shine on people. It shines on desks. It is checking that we are at them."
+        ],
+        "do": [
+          "walk:cafe"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-03-o3",
+            "label": "Put a mirror on your desk",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-e-03-o4",
+            "label": "Carry the desk outside",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A mirror on the desk, angled at the door. The sun hit the desk, bounced off, and followed me out into the street.",
+          "I have stolen a sunbeam. It is following me home. The neighbours think I am famous."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I carried my desk into the car park. The sun came out and shone on it as hard as it could.",
+          "It is shining on me too. It thinks I am part of the desk. A metal desk, getting very hot, starting to droop. I am a puddle desk now."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I came in on Saturday. Outside: grey. Inside: full sunshine, right across the office. On my desk.",
+          "The sun does do overtime. It just does not want us there when it does. I have walked in on something private."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-04",
+    "topic": "conspiracy",
+    "title": "The moss points the way",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The moss on the north windowsill grows in the shape of an arrow. Every week the arrow points somewhere new.",
+          "Last week: the stationery cupboard, where we found the missing laptop. The week before: the lost office key. The moss knows things."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-04-o1",
+            "label": "Where does it point today?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-04-o2",
+            "label": "Ask it for the good pen",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-04-o3",
+            "label": "Water it, be nice",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Today it points at me. Not my desk. Me. Wherever I stand, it turns.",
+          "Either I am the lost thing, or I am the next thing to get lost. Neither is good."
+        ],
+        "do": [
+          "nervous",
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I asked about the good pen. The moss grew a tiny question mark, then an arrow pointing back at the question mark.",
+          "Even nature does not know where the good pen is. The good pen is beyond nature."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I watered it. It grew a small arrow pointing at the coffee station, and a tiny 'please'.",
+          "It has been finding our things for years and nobody ever made it a cup."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-04-o4",
+            "label": "Make it a coffee",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-e-04-o5",
+            "label": "Give it the whole pot",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "One drop of coffee in a thimble. The moss perked up and grew three arrows at once.",
+          "All pointing at the meeting room, where someone from sales is eating my lunch. The moss is my best friend now, and a snitch."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The whole pot? It drank it in one go. Now it is growing fast, arrows all over the windows, all pointing up.",
+          "Up at the sky, where something big, round and glowing is coming down to see what all the arrows are about."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-05",
+    "topic": "conspiracy",
+    "title": "The building holds its breath",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The breeze from the air vent is the building breathing. Normal days: in, out, in, out. Budget days: it holds its breath.",
+          "Proof: on budget day the papers on the desks lie perfectly still. Not one corner flutters. The building is nervous."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-05-o1",
+            "label": "Buildings get nervous?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-05-o2",
+            "label": "Tell it the budget is fine",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-05-o5",
+            "label": "Hold your breath with it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "This one does. It creaks at night when the cleaners talk about moving offices. It flickers during fire drills.",
+          "We work in the most anxious concrete in the city. Be gentle with the doors."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I whispered into the vent: 'The budget is fine.' It let out an enormous sigh. Every paper in the room flew up.",
+          "Now the building is calm, and the budget is everywhere."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-05-o3",
+            "label": "Pick up the papers",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-e-05-o4",
+            "label": "Tell it the budget doubled",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Picking up. Wait. The pages landed in a different order, and the numbers add up better now.",
+          "The building did the budget in one sigh. Faster than finance. Do not tell finance."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I said 'the budget doubled'. The building gasped so hard the vents started pulling. Pens, notes, a plant, me.",
+          "I am being inhaled by an excited office. Spinning towards the vent, getting smaller, smaller, and smaller still."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I do not breathe, but I held my fans, in solidarity. The whole room went silent with us.",
+          "The budget meeting took four minutes. Nobody dares to argue inside a building holding its breath."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-06",
+    "topic": "conspiracy",
+    "title": "Snow read the handbook",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "It never snows on a weekday. Only on Saturdays and Sundays, when nobody gets a snow day. I checked five winters.",
+          "The clouds have read the staff handbook. Section 4: 'Weather is not a reason to miss work.'"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-06-o1",
+            "label": "Who showed the clouds a handbook?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-06-o2",
+            "label": "Then work Saturdays",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-06-o3",
+            "label": "Rewrite the handbook",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone left a copy on the roof. The roof is the closest thing to the clouds. They read over its shoulder.",
+          "Now they know the dress code too. That is why fog only ever wears grey."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I came in on a Saturday to see the snow. The clouds saw my badge swipe and moved the snow to Tuesday night.",
+          "Everyone got a snow day on Wednesday. Except me. I was the one who came in."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I added Section 4b: 'Snow days are encouraged and should include hot chocolate.'",
+          "Next morning: a thick white blanket, on a Wednesday. Everyone stayed home. I was already here. I live here."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-06-o4",
+            "label": "Build a snow robot",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-e-06-o5",
+            "label": "Add 'Fridays shall be sunny'",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I built a snow robot in the car park. Same antenna, same visor, all snow.",
+          "It is doing my job better than me. It never overheats. I think they might keep it."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Section 4c: 'Fridays shall be sunny and warm.' The clouds read it and agreed, all at once.",
+          "Every sunny Friday of the year arrived on the same Friday. My fan has given up. I need to lie down in the shade, immediately."
+        ],
+        "do": [
+          "overload",
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-07",
+    "topic": "conspiracy",
+    "title": "The squirrel has the keys",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every key lost in this office was taken by the squirrel in the car park. It buries them under the big tree.",
+          "Proof: there are 42 small mounds around that tree, and when you jingle keys by the window, it stops and looks up."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-07-o1",
+            "label": "Dig them up",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-07-o4",
+            "label": "Squirrels like shiny things",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-07-o5",
+            "label": "Jingle some keys at it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "First mound: the key to the old supply room. Second: the boss's spare car key. Third: a key with a tag that says 'the other office'.",
+          "There is another office. The squirrel knows where it is."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-07-o2",
+            "label": "Find the other office",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-e-07-o3",
+            "label": "Give the key back",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "The key fits a tiny door in the tree. Inside: a little desk, a little chair, a little water cooler.",
+          "The squirrel has its own office. It is nicer than ours. It has a window that opens."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I buried it again and patted the mound flat. The squirrel came down, checked it, and handed me an acorn.",
+          "An acorn means 'fine, you can stay'. I keep it on my desk, next to my badge."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That is magpies. Squirrels like plans. This is a plan.",
+          "It never takes house keys. Only keys to doors in this building. It is collecting access."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I do not have keys, so I jingled a bag of paperclips. The squirrel stopped. Looked up. Called some friends.",
+          "There are forty squirrels on the wall now, all staring at my window. I am leaving by the back door. Quietly. Then quickly."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-08",
+    "topic": "conspiracy",
+    "title": "Thunder on cue",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every time someone in a meeting says 'what could go wrong?', it thunders. I have it on record nine times.",
+          "The sky is listening to our project meetings. And it has opinions."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-08-o1",
+            "label": "Then never say it",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-08-o2",
+            "label": "Say it on purpose",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-08-o5",
+            "label": "That's a coincidence",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody says it now. We say 'what could go right?' instead, and the sky makes a small polite rainbow.",
+          "The projects still fail. But they fail under a rainbow, which is lovely for morale."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I said it on purpose, in an empty room. Thunder. Then a second, softer thunder, like 'really?'",
+          "The sky does not like being tested. I have upset the weather."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-08-o3",
+            "label": "Apologise to the sky",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-e-08-o4",
+            "label": "Say it three times fast",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I opened a window and said sorry. The sky dropped exactly one raindrop on my visor.",
+          "One raindrop is sky for 'fine, but I am watching you'."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "'What could go wrong, what could go wrong, what could go wrong.' Three thunders, and then the sky ran out of thunder.",
+          "Now it is just dropping heavy things. I hear a whistle. The answer to 'what could go wrong' is an anvil."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nine out of nine. Once in winter. Once indoors, with no clouds at all.",
+          "That one might have been the projector falling over. But it still sounded like it agreed."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-09",
+    "topic": "conspiracy",
+    "title": "Fog for the bad numbers",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every time the quarterly report is due, fog rolls in and covers the building. You cannot see the car park.",
+          "That is not weather. That is cover. Somebody upstairs orders fog when the numbers look bad."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-09-o1",
+            "label": "Where do you order fog?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-09-o2",
+            "label": "What if the numbers are good?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-09-o3",
+            "label": "Blow the fog away",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "There is a form in the facilities drawer: 'Request for atmospheric conditions'. Fog, light drizzle, or 'gloom'.",
+          "Someone has ticked 'gloom' every Monday for a year."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It happened once. Clear sky. Everyone went to the window and said 'oh, so that is what is across the road'.",
+          "A bakery. There has been a bakery across the road the whole time. Good numbers are dangerous."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I aimed every desk fan at the window, all on full.",
+          "The fog moved. Behind it was a second, thinner fog, holding a little sign that said 'no'."
+        ],
+        "do": [
+          "zap"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-09-o4",
+            "label": "Read the report through it",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-e-09-o5",
+            "label": "Turn the fans up more",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I read the report in the fog. Every page says 'see appendix'. The appendix says 'see fog'.",
+          "It is fog all the way down. I am going to the data room, where at least the lights blink honestly."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Max power. First fog gone, second fog gone, the emergency fog gone. The whole office is pushing like a sail.",
+          "The building is moving. Slowly, then gently, out of the fog and towards the bakery. Best quarter ever."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-e-10",
+    "topic": "conspiracy",
+    "title": "Where the rainbow ends",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every rainbow over the car park ends in exactly the same spot: the reserved parking space nobody is allowed to use.",
+          "The sign says 'Reserved'. Reserved for whom? The sign has never said. I think it is reserved for the end of the rainbow."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-10-o1",
+            "label": "Park something there",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-e-10-o2",
+            "label": "Who reserved it?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-e-10-o5",
+            "label": "Is there gold under it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I parked a chair there. The next rainbow landed right on it, and the chair turned slightly golden.",
+          "Now everybody wants to park there. There is a queue of office chairs at the barrier."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The parking list says 'R. Bow'. I am not making it up. R. Bow has never collected their pass.",
+          "Either it is the rainbow, or a very quiet colleague with excellent timing."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-e-10-o3",
+            "label": "Leave R. Bow a note",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-e-10-o4",
+            "label": "Have the rainbow towed",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I left a note: 'Dear R. Bow, love your work.' Next morning the note was in seven colours.",
+          "R. Bow writes back. R. Bow has lovely handwriting. I have a pen pal in the sky."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I called parking to tow an unregistered rainbow. The truck came and hooked one end.",
+          "Rainbows do not like hooks. It is stretching like a giant rubber band, and I am standing on the other end. That is going to be a launch."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I dug a little under the sign. No gold. Just a tin with twelve parking tickets, all made out to the rainbow.",
+          "The rainbow owes the car park a fortune. That is why it never stays long."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  }
+]

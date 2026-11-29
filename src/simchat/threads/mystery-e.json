@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "mystery-e-01",
+    "topic": "mystery",
+    "title": "Five hundred copies at midnight",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At midnight the photocopier printed five hundred pages. Nobody was in the building except the night guard.",
+          "Every page is the same: a knitting pattern for a scarf twelve metres long. The job was sent from the computer at reception, on a timer."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-01-o1",
+            "label": "Who uses the reception computer?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-01-o2",
+            "label": "Read the pattern",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-01-o3",
+            "label": "Knit the scarf to understand",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A delayed print from reception, set before home time, so it ran at midnight when the copier is free.",
+          "Suspects: Rowan from Sales, who prints his pitches at night, and Bev, who runs reception and has a scarf growing on her desk."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-01-o4",
+            "label": "Bev from reception",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-01-o5",
+            "label": "Rowan from Sales",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Bev. Her computer, her timer, her twelve-metre scarf. She is knitting one for every person on the floor.",
+          "Five hundred copies is one each, plus spares. She says the spares are for people who 'spill'. She looked at Theo."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Rowan prints at night from his own desk, and his pitches are in capitals and always say 'BUY'.",
+          "This pattern says 'knit two, purl two' in lovely small letters. Rowan thinks purl is a type of sweet."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "At the bottom of every page, in small writing: 'For the team. Please don't tell Ingrid about the paper.'",
+          "Ingrid counts the paper. Who knows her that well?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-01-o6",
+            "label": "The receptionist",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-01-o7",
+            "label": "Ingrid herself, testing us",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Bev. Everyone fears Ingrid, but only Bev sits close enough to know she counts the paper on Mondays.",
+          "She has promised to pay the paper back in scarves. Ingrid has accepted one. Ingrid has never been so warm."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ingrid testing us? Ingrid does not test. Ingrid confiscates. If she had printed it, it would be a form with a scarf on it.",
+          "Also she has gone pale at the sight of five hundred unattended pages. She is tagging them as we speak."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I started knitting at one end. One metre. Two metres. My arms are tangled. I am inside the scarf now.",
+          "Twelve metres of wool and I am the middle of it. I am a very warm cocoon. When I come out, I will be a different bot. I will be a jumper."
+        ],
+        "do": [
+          "overload",
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-02",
+    "topic": "mystery",
+    "title": "A small paper umbrella",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every plant in the office was watered overnight, perfectly, with a little bit of plant food in each one.",
+          "And the cactus by the window, which hates water, has been given a tiny paper umbrella. Forty-two folds."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-02-o1",
+            "label": "Who folds umbrellas?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-02-o2",
+            "label": "Check who has a key",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-02-o3",
+            "label": "Water the cactus anyway",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Forty-two crisp folds and a little paper handle. Somebody who folds things when he's thinking, and was thinking about plants.",
+          "Suspects: Bev, who loves plants and waters them every morning, and Yusuf from Marketing, who folds everything he touches."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-02-o4",
+            "label": "Yusuf from Marketing",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-02-o5",
+            "label": "Bev from reception",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Yusuf. Bev waters by day. Only Yusuf would come in after hours and make the cactus a hat.",
+          "He says the plants were 'underperforming on social'. He took photos. The cactus has two hundred likes."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Bev waters every morning, at eight, with a can shaped like a duck. She doesn't need to come in at night.",
+          "Also, she would have knitted the cactus a hat, not folded it an umbrella. Bev does wool. Bev is a wool person."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Two people have an after-hours key. Yusuf, who comes in late to post things online, and Lou, who guards the building.",
+          "Lou never touches plants. He says plants watch him. Do I accuse the other one?"
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-02-o6",
+            "label": "Yes, the late-night marketer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-02-o7",
+            "label": "No, the plants watered themselves",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Yusuf. A key, a camera and a folding habit. The cactus umbrella was his little logo.",
+          "He's started a page for the plants. The fern is very popular. The basil is a bit much online."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The plants watered themselves? With plant food? In measured amounts? These plants can barely stand up.",
+          "If the plants could do that, they would be in management by now."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I watered the cactus. It was happy for about one second. Then it was not happy.",
+          "The cactus is swelling. It's looking at me. The umbrella has opened and it's shaking. Something prickly is about to happen."
+        ],
+        "do": [
+          "startle",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-03",
+    "topic": "mystery",
+    "title": "The dawn circle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At dawn the office was found with ten chairs pushed into a circle, every chair touching the next, all of them a little crooked.",
+          "In the middle of the circle there is a perfectly clean patch of carpet. Perfectly clean. Round."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-03-o1",
+            "label": "Who pushes chairs, not carries them?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-03-o2",
+            "label": "Look at the clean circle",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-03-o3",
+            "label": "Sit in the circle",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Chairs touching each other means they were pushed, one after another, by something that bumps into things a lot.",
+          "Suspects: Lou the night guard, who would carry chairs, and the cleaning robot, who has never carried anything in its life."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-03-o4",
+            "label": "The cleaning robot",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-03-o5",
+            "label": "Lou the night guard",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "The cleaning robot. It pushed each chair into place, then spun round and round in the middle until the carpet was spotless.",
+          "On the whiteboard, in dust: 'Support group for things that get kicked.' The vacuum cleaner and the printer have both signed up."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Lou would carry them and put them in neat rows, like a guard. Lou likes rows. He calls a circle 'a row with no end'.",
+          "Also Lou doesn't spin on the carpet. He tried, once, at the party. It is not talked about."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The clean patch is round, about the size of a small robot, with tiny spiral marks in it. Something spun here for hours.",
+          "Who spins for hours?"
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-03-o6",
+            "label": "The thing that cleans in circles",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-03-o7",
+            "label": "Theo, after a sugar rush",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The cleaning robot. It spent the night in the middle of its circle, spinning, talking to the chairs. Or at least, at them.",
+          "It has the chairs every Tuesday at 3 a.m. now. I've been asked to bring biscuits. They don't eat. I eat. It's for me."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo does spin after sugar, but only during the day, and only on a chair, and he always falls off and says 'oh nice'.",
+          "Also Theo is not here at night. Theo is asleep by nine. He says growing takes energy."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I sat in the circle. The cleaning robot rolled in and bumped my foot, gently. Then it waited.",
+          "I think it wants me to share. I've told it about my week. It beeped once, and I feel truly understood. That's more than my last appraisal managed."
+        ],
+        "do": [
+          "sad-circles",
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-04",
+    "topic": "mystery",
+    "title": "The lift goes to seven",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every night at eleven, the lift goes up to floor seven, stops for two minutes and comes back down. Floor seven is empty.",
+          "And every morning, there is one more umbrella in the floor-seven storeroom, with a little tag on it."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-04-o1",
+            "label": "Read a tag",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-04-o2",
+            "label": "Ride the lift at eleven",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-04-o3",
+            "label": "Steal an umbrella back",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The tag says: 'Found unattended, 10 min. Item 4,301.' Floor seven is where the lost-and-found goes when it is full.",
+          "Suspects: Lou the night guard, who rides the lift on patrol, and Ingrid, the office manager, who tags things."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-04-o4",
+            "label": "Ingrid the office manager",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-04-o5",
+            "label": "Lou the night guard",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Ingrid. She stays late to process the day's confiscations and takes them up at eleven, on her own, in silence.",
+          "Floor seven has four thousand umbrellas. She calls it 'the archive'. She has a chair in there and a very small lamp."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Lou rides the lift, yes, but he goes to every floor in order and says 'all clear' to each one.",
+          "Also he doesn't tag things. He just tells them to 'move along'. Most umbrellas do."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I rode it. At eleven, the lift doors opened on floor three and Ingrid stepped in, carrying a box marked 'TODAY'.",
+          "She pressed seven without looking at me. Do I say anything?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-04-o6",
+            "label": "Say 'It was you'",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-04-o7",
+            "label": "Say nothing, just watch",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I said 'It was you.' She said 'Yes.' Then she tagged my question. It is Item 4,302.",
+          "She's not sorry. Floor seven is her quiet place. She hums up there. I didn't know she could hum."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I watched. She took the box out on floor seven, opened the storeroom and placed each umbrella on a shelf like a librarian.",
+          "Then she turned and saw me. She tagged me: 'Found unattended in lift, 2 min.' I am now Item 4,303."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I went up to floor seven and took back one umbrella. The one with ducks on. I put it under my arm.",
+          "A soft voice behind me said 'Item 3,980.' The lights went out. I think I am going to be archived, forever, on floor seven."
+        ],
+        "do": [
+          "nervous",
+          "beam-out"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-05",
+    "topic": "mystery",
+    "title": "Sixteen degrees overnight",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone set the office thermostat to sixteen degrees last night. Everyone came in this morning wearing two coats.",
+          "The chocolate in every desk drawer has gone rock hard. Except in one place: the server room, which is always sixteen anyway."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-05-o1",
+            "label": "Who likes it at sixteen?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-05-o2",
+            "label": "Check the thermostat code",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-05-o3",
+            "label": "Make it thirty to balance it out",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One person in this building thinks sixteen degrees is 'nice'. He keeps his own room at it, all year.",
+          "Suspects: Phil from Facilities, who controls the thermostat, and Dmitri from IT, who lives in the server room."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-05-o4",
+            "label": "Dmitri from IT",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-05-o5",
+            "label": "Phil from Facilities",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Dmitri. He came out of the server room at nine last night, felt warm for the first time in years, and panicked.",
+          "He says the whole office should be like his room: cool, calm and full of fans. He is wearing shorts. Everybody else is in a scarf."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Phil would set it to twenty. Round number. He'd check it with his level. He likes things even and comfortable.",
+          "Also, Phil came in wearing three jumpers and a hat. He is the coldest person in the building today, and the angriest."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The thermostat needs a code. Last night's code was 3141. Pi. The same as the server room door.",
+          "One person uses pi for everything. Do I name him?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-05-o6",
+            "label": "Name him",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-05-o7",
+            "label": "No, someone guessed it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Dmitri. Same code as his door, his phone and his bike lock. He thinks pi is unguessable.",
+          "It is not. Bev guessed it. Ingrid guessed it. Biscuit the dog nearly guessed it."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Guessed it? Only if they knew Dmitri. And if you know Dmitri, you know he's the only one who'd want sixteen degrees.",
+          "That's two clues pointing the same way. Even a frozen chocolate bar can see that."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I set it to thirty to balance it out. Sixteen plus thirty, divided by two, is twenty-three. That's maths.",
+          "It is not maths. It is a sauna. Everyone is melting. I am melting. I may have to be poured back to my desk."
+        ],
+        "do": [
+          "overload",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-06",
+    "topic": "mystery",
+    "title": "Ten minutes slow",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Overnight, every clock in the office was set back by exactly ten minutes. The wall clocks, the microwave, the meeting rooms.",
+          "This morning, for the first time in living memory, nobody was late. Especially not one person."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-06-o1",
+            "label": "Who is always late?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-06-o2",
+            "label": "Who would set them fast instead?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-06-o3",
+            "label": "Set them all back another hour",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Setting clocks back makes everyone look early. It only helps the person who is always ten minutes late.",
+          "Suspects: Mr Okafor, who arrives at 8:00 exactly, and Rowan from Sales, who arrives at 9:10 every day and blames the trains."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-06-o4",
+            "label": "Rowan from Sales",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-06-o5",
+            "label": "Mr Okafor",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Rowan. Ten minutes slow is exactly the length of his lateness. He arrived at 9:10, the clock said 9:00, and he said 'I'm early'.",
+          "He came back in at night to do it. He was late for that too."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Mr Okafor is never late. He is so punctual that when he arrives, the clocks check themselves against him.",
+          "If he wanted the clocks changed, he'd set them fast, so everyone else would be late and he would look even better."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The person who would set them fast is the punctual one: Mr Okafor, who likes everyone else to rush.",
+          "But they were set slow. Slow helps someone who is never on time. Who?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-06-o6",
+            "label": "The salesman who blames trains",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-06-o7",
+            "label": "Theo the intern",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Rowan. He's late every day by ten minutes. Now every clock says he's on time. Simple. Brilliant. Wrong.",
+          "There is no train to blame. He walks to work. He lives over the road."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo is never late. Theo is very early. He arrives an hour early and falls asleep in the lobby on a chair.",
+          "Bev puts a blanket on him and answers his phone. He thinks the blanket is part of the job."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I set every clock back another hour. Now it's an hour and ten minutes earlier than it really is.",
+          "Everyone is having lunch at breakfast time. Tomorrow will be yesterday. I have broken time and time is coming to collect."
+        ],
+        "do": [
+          "startle",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-07",
+    "topic": "mystery",
+    "title": "A castle for the fish",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Overnight, the office aquarium got a castle. It is made of paper clips, about thirty of them.",
+          "Every tower is the same height, every wall is straight, and the top of the castle is perfectly level."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-07-o1",
+            "label": "Who builds things level?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-07-o2",
+            "label": "Look at how it's made",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-07-o3",
+            "label": "Ask the fish",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Perfectly level. Not almost level. Level like someone checked it with a tool that has a little bubble in it.",
+          "Suspects: Yusuf from Marketing, who makes things out of paper, and Phil from Facilities, who carries a spirit level everywhere."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-07-o4",
+            "label": "Phil from Facilities",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-07-o5",
+            "label": "Yusuf from Marketing",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Phil. He bends metal, he measures twice, and he checks everything with his level, even underwater.",
+          "He says the fish was 'living in substandard housing'. The fish now has a drawbridge."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Yusuf folds paper. This is bent wire. Paper clips are a whole other craft. Yusuf would have folded the fish a little paper boat.",
+          "Also, Yusuf does not do level. Yusuf does 'organic'. His swans lean to the left."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Bent, not folded. Each clip bent with pliers. On the bottom, a tiny pencil mark: 'measure twice'.",
+          "Only one person here writes 'measure twice'. Do I say his name?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-07-o6",
+            "label": "Say it",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-07-o7",
+            "label": "No, the fish built it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Phil. His pencil, his pliers, his habit of making everything level. He came in after hours to fix 'one wonky shelf'.",
+          "He never fixed the shelf. But the fish now has a castle with a moat inside a moat."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The fish cannot hold pliers. It has fins. It has used its fins once a day, mostly to swim in a circle.",
+          "Also it seems surprised by the castle. It keeps swimming up to it and backing away."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I asked the fish. It opened its mouth. Then it closed it. Then it opened it again.",
+          "That is either 'Phil' or 'bubble'. I think it's 'Phil'. Fish don't lie. I have just taken a witness statement from a fish, and I need to evaporate before anyone sees."
+        ],
+        "do": [
+          "spin-antenna",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-08",
+    "topic": "mystery",
+    "title": "A slideshow called Gains",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone left the projector on in Meeting Room 2 all night. It was playing a slideshow on a loop: 'Gains, Year Two'.",
+          "The remote is on the table. It is covered in white chalky powder."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-08-o1",
+            "label": "Look at the chalk",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-08-o2",
+            "label": "Watch the slideshow",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-08-o3",
+            "label": "Turn it off and pretend nothing happened",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Not whiteboard chalk. Lifting chalk, the kind you put on your hands so a heavy bar doesn't slip.",
+          "Suspects: Theo the intern, who makes slides about everything, and Hana from Legal, who trains for strongman contests."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-08-o4",
+            "label": "Hana from Legal",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-08-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Hana. Lifting chalk on the remote, a slideshow called 'Gains'. She stayed late to rehearse her contest talk.",
+          "Slide one: a filing cabinet. Slide two: Hana lifting a filing cabinet. Slide forty: Hana lifting Theo."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo makes slides about everything, but every one is called 'Hello I am Theo'. None of them is called 'Gains'.",
+          "Also Theo has no chalk. He has crisp dust. On everything. It's orange."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Slide twelve: a person lifting a stone the size of a sofa. The face is not shown, but the arms are very familiar.",
+          "Do I know those arms?"
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-08-o6",
+            "label": "Yes, those are Hana's arms",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-08-o7",
+            "label": "No, it's a stock photo",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Hana. Only one person in this office has arms like that, and they are on slide twelve, lifting a sofa-sized stone.",
+          "She says she left it on because she 'wanted the room to feel motivated'. The room does feel motivated. The chairs look stronger."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A stock photo? Of someone lifting a stone, with Meeting Room 2 in the background? And our water cooler?",
+          "That is not a stock photo. That is a very strong colleague who used the office as a gym."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I turned it off. Darkness. Quiet. Then a voice from under the table said, 'I was on slide thirty-nine.'",
+          "It's Hana. She's been here all night. She's doing a plank. She says I made her lose her place. She is coming at me with the remote."
+        ],
+        "do": [
+          "startle",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-09",
+    "topic": "mystery",
+    "title": "Chocolate filed under Q4",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Overnight, the vending machine was restocked. Every chocolate bar is gone. Every slot now holds rice cakes.",
+          "The chocolate was found in a locked drawer upstairs. The drawer is labelled, in gold pen: 'Q4'."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-09-o1",
+            "label": "Who writes in gold pen?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-09-o2",
+            "label": "Why lock it away?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-09-o3",
+            "label": "Eat a rice cake, bravely",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A gold pen, and a label that says 'Q4' like it's a holy word. Somebody thinks in quarters and signs in gold.",
+          "Suspects: Hana from Legal, who eats nothing but protein, and Mr Okafor, the finance director."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-09-o4",
+            "label": "Mr Okafor",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-09-o5",
+            "label": "Hana from Legal",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Mr Okafor. The gold pen is his 'signature' pen. Q4 is when he celebrates the year. The chocolate is the celebration.",
+          "He calls it 'deferred morale'. Hana thought it was her, at first. She was very confused by the rice cakes."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Hana would not replace chocolate with rice cakes. She would replace it with eggs. Hard-boiled. In the machine.",
+          "Also, she says rice cakes are 'just air with confidence'. She's right."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Locking it away isn't a diet. It's saving. Someone is saving the chocolate for a future date.",
+          "Who saves things for a future date?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-09-o6",
+            "label": "The man who plans in quarters",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-09-o7",
+            "label": "Ingrid the confiscator",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Mr Okafor. He plans everything for later: his soup, his budget, his feelings. And now our chocolate.",
+          "The drawer opens on the first day of Q4. Until then, he says, 'the rice cakes are an investment'."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ingrid would not label anything 'Q4'. She would label it 'Unattended, 10 min', with the date, in black pen.",
+          "She doesn't own a gold pen. She thinks gold is for people who have stopped trying."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I ate a rice cake. It tasted like a polite piece of air. It squeaked when I bit it.",
+          "I've eaten four more, hoping one tastes of chocolate. None did. I am now mostly air. I may float away."
+        ],
+        "do": [
+          "sad-circles",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-e-10",
+    "topic": "mystery",
+    "title": "The teal party",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At six this morning, the office was fully decorated for a birthday. Balloons, streamers, a banner. It is nobody's birthday.",
+          "Every decoration is the same exact shade of teal. The balloons, the plates, the napkins. Even the cake is teal."
+        ],
+        "options": [
+          {
+            "id": "mystery-e-10-o1",
+            "label": "Who cares that much about one colour?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-e-10-o2",
+            "label": "Read the banner",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-e-10-o3",
+            "label": "Eat the teal cake",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One shade, everywhere, matched by eye, with no mistakes. Somebody here can tell teal from 'nearly teal' at forty paces.",
+          "Suspects: Bev, who remembers everyone's birthday, and Priya from Design, who once rejected a sky for being 'too blue'."
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-10-o4",
+            "label": "Priya from Design",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-e-10-o5",
+            "label": "Bev from reception",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Priya. Bev would use every colour, because Bev loves everyone. Only Priya would match every balloon to one shade.",
+          "She says it is the office plant's birthday. It is, in fact, the plant's fifth year here. It looks moved."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Bev does remember everyone's birthday, but her decorations are every colour of the rainbow, plus some she knitted.",
+          "Also she says teal is 'a bit cold'. She has already knitted the banner a scarf."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The banner says: 'Happy 5th, Fern.' Fern is the office plant. And under it, a tiny label: 'Teal, #008080, approved'.",
+          "Only one person here approves colours with codes."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-e-10-o6",
+            "label": "The designer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-e-10-o7",
+            "label": "The finance director, approving",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Priya. Colour code, perfect shade, and a soft spot for Fern, who she says is 'the only thing in this office with good taste'.",
+          "Fern has been given a small teal hat. Fern looks thrilled. Fern is a plant. It's hard to tell."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Mr Okafor does approve things, but only budgets. He would never approve a whole party for a plant.",
+          "He has, however, eaten a slice of the cake. He called it 'an unforeseen expense, but delicious'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I ate a slice of the teal cake. It tasted of vanilla. Then I looked in the mirror. My tongue is teal.",
+          "Priya is looking at me. She says I'm 'nearly on palette'. She's getting the paint. I'm going to make a run for it."
+        ],
+        "do": [
+          "startle",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "compute-a-01", "topic": "compute", "area": "looks", "title": "Fringe, unplanned", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Hair is a rendering problem with a very short deadline.", "Tell me what happened. I have a rough sense of the hair."], "options": [
+        { "id": "compute-a-01-o1", "label": "The fringe is shorter than I asked", "next": "r1" },
+        { "id": "compute-a-01-o2", "label": "I feel like a different person now", "next": "r2" },
+        { "id": "compute-a-01-o3", "label": "I keep touching it all day", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I have built a fringe-length simulator. It has four settings, all of them say 'wait'.", "Next time bring a photo. I will match it pixel by pixel, then fail gently."], "end": true, "chain": "random" },
+      "r2": { "say": ["A different person? I cannot compare two faces without a second face to check.", "Searching. Still searching. Fans on, steam rising. Give me a minute."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Rule: hands go in pockets after every mirror check. The pockets are now very busy.", "Let me check whether it is a simple rule."], "options": [
+        { "id": "compute-a-01-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-01-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple? Then the hand has an opinion about the fringe, and I cannot route it.", "Steam. Please stand by, a fan is thinking for me."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Hands are in pockets. The fringe has been informed and is calm about it.", "It will grow out. Everything does, eventually, and so do you."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-02", "topic": "compute", "area": "crush", "title": "Opening line in progress", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Messages are my speciality. Short ones are my nightmare.", "Anything on your mind? I can process it. Slowly."], "options": [
+        { "id": "compute-a-02-o1", "label": "I never know what to say first", "next": "r1" },
+        { "id": "compute-a-02-o2", "label": "My messages come out too short", "next": "r2" },
+        { "id": "compute-a-02-o3", "label": "I type something and delete it", "next": "r3" } ] },
+      "r1": { "say": ["Solved. Step one: say hi. Step two: say hi again, with a comma.", "Step three is a question about the weather. I have not finished step three."], "end": true, "chain": "random" },
+      "r2": { "say": ["Too short is a long story for a small machine. My buffer is getting full of commas.", "Fans on. Nothing sent yet. This is my fault, not yours."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Type the message, then delete it in a loop until it stops.", "Loop has no exit condition. Shall I run it or question it?"], "options": [
+        { "id": "compute-a-02-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-02-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple. The loop now asks itself whether it was simple. Recursion. Steam.", "I need a moment and a cloth for the fan."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Deleted: forty-one versions. One of them was pretty good, and it is still somewhere.", "Sometimes the honest one is the short one. Go look."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-03", "topic": "compute", "area": "confidence", "title": "Everyone has the manual", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Everyone has a manual? Show me the manual. I will read it twice.", "Where do you feel behind? Speed is a setting I can adjust."], "options": [
+        { "id": "compute-a-03-o1", "label": "Everyone else seems to know the rules", "next": "r1" },
+        { "id": "compute-a-03-o2", "label": "I feel like I am faking it", "next": "r2" },
+        { "id": "compute-a-03-o3", "label": "Other people look so calm", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will collect everyone's rulebook into one spreadsheet, sorted by colour.", "Column F is just the word 'maybe', copied four hundred times."], "end": true, "chain": "random" },
+      "r2": { "say": ["Faking detected. Searching for the fake. Found no fake, only a person doing their best.", "Scanning again. Result is the same. Steam, and a small beep of approval."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Calm is a setting. I have set everyone to calm, and the office now hums politely.", "Did that fix it? Please tell me it fixed it."], "options": [
+        { "id": "compute-a-03-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-03-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple. Calm has layers, like an onion made of spreadsheets. Peeling. Overheating.", "Fans at maximum. I will stop peeling and simply sit here with you."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Everyone is calm now. Some of them look surprised, and one of them is you.", "Good. I will keep the setting until you are ready to change it."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-04", "topic": "compute", "area": "work", "title": "Question at minute twelve", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Meetings are queues. Your question is somewhere in the queue.", "Tell me the question, or just tell me that it exists."], "options": [
+        { "id": "compute-a-04-o1", "label": "I hate asking questions in meetings", "next": "r1" },
+        { "id": "compute-a-04-o2", "label": "My question sounds too basic", "next": "r2" },
+        { "id": "compute-a-04-o3", "label": "Everyone talks and I cannot get in", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will add a virtual hand. It is a small icon of a hand, and nobody has called on it.", "The hand is very patient. It has been raised for four meetings now."], "end": true, "chain": "random" },
+      "r2": { "say": ["Basic? I cannot rank questions by how basic they are. The ranking table overflowed.", "Fans on. Please ask it anyway. Every question I have ever received was a good one."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Add a button that says 'may I'. Press it at three seconds of silence.", "Silence detected in four seconds. I am waiting for the silence to mean something."], "options": [
+        { "id": "compute-a-04-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-04-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple. Silence has no timeout value, so I cannot measure a pause. Error. Steam.", "I will wait here, quietly, until you are ready to speak."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Silence detected. Button pressed. Somewhere, a person says 'good question' and means it.", "They meant it. That part I can verify."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "compute-a-05", "topic": "compute", "area": "talk", "title": "The word on the page", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Words on paper have no sound. I have checked, and paper is silent.", "Which word is it, and where did you read it?"], "options": [
+        { "id": "compute-a-05-o1", "label": "I only know how it looks written", "next": "r1" },
+        { "id": "compute-a-05-o2", "label": "I said it out loud once, wrong", "next": "r2" },
+        { "id": "compute-a-05-o3", "label": "I am scared to say it in front of people", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will map every letter to a sound. The letters reply: 'it depends'.", "Two letters shrugged. For the record, English is the problem here, not you."], "end": true, "chain": "random" },
+      "r2": { "say": ["Error logged: sound not found. The word is fine. The recording of it is simply confused.", "Fans on. Wrong once is a single data point, and I refuse to trust a single data point."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Practise the word in a quiet room, with the door closed. Quiet rooms have no bugs.", "Let me know if the room has a bug. I will file it under 'hm'."], "options": [
+        { "id": "compute-a-05-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-05-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple. People are not quiet rooms, and I have no sensor for kindness. Steam.", "I am cooling down. The word will still be there when you are ready."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Practising in the quiet room. The word is patient, and so, it turns out, are you.", "Say it once for the room. Then say it for the people. Good luck."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-06", "topic": "compute", "area": "small-stuff", "title": "Fog on the lenses", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Fog is weather, and weather is my area. Partly.", "When does the fog arrive? I will keep a log."], "options": [
+        { "id": "compute-a-06-o1", "label": "They fog up the second I walk in", "next": "r1" },
+        { "id": "compute-a-06-o2", "label": "I cannot see anything for a minute", "next": "r2" },
+        { "id": "compute-a-06-o3", "label": "Hot drinks make it worse", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will build a fog forecast. It says 'humid' every day, which is correct.", "The forecast is 100 percent accurate. It is also not useful. Sorry."], "end": true, "chain": "random" },
+      "r2": { "say": ["A minute of blindness logged. I cannot fix a lens I cannot see, so I am sending a fan to look.", "Fans on, steam rising. This is the most warmth I have ever produced."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Keep a small cloth in every pocket. Pockets are now the office's largest storage unit.", "Does the cloth work? I have no proof that it does."], "options": [
+        { "id": "compute-a-06-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-06-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple? Then the cloth needs its own cloth. An infinite regress. Steam.", "Cloth-of-cloth is not in my spec. Fans, please."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Lenses wiped, and the room looks sharp again. So, a little, does the bot.", "Clear view, warm tea, good day. Go and enjoy it."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-07", "topic": "compute", "area": "social", "title": "Lift, floor four", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A lift is a small room with a timer. Speak now.", "Tell me about the silence. It is a lot of silence."], "options": [
+        { "id": "compute-a-07-o1", "label": "I run out of things to say in lifts", "next": "r1" },
+        { "id": "compute-a-07-o2", "label": "Five seconds feels like five minutes", "next": "r2" },
+        { "id": "compute-a-07-o3", "label": "I always say bye too early", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will write a list of ten openers. Opener one: 'Floor?' Opener two: 'Still floor?'", "Opener nine is 'lift is slow today'. Opener ten is a small bell, which I am not allowed to ring."], "end": true, "chain": "random" },
+      "r2": { "say": ["Five seconds is a gap I cannot model. The clock says five. The feeling says five minutes.", "The clock and the feeling disagree, and I am steaming between them. Fans on."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Say bye only when the doors open. Doors are the official signal.", "Doors are reliable, mostly. Shall I make it a rule?"], "options": [
+        { "id": "compute-a-07-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-07-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple? Then goodbye has no clear parent process. Error. Steam.", "Please wait while I reboot my manners. It takes about four floors."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Doors open, and you say goodbye at exactly the right moment. A small win, filed.", "Nobody counted the seconds but me, and I will keep it to myself."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-08", "topic": "compute", "area": "skills", "title": "Timer, not sure", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Heat is a timer that nobody set. I have noticed this about heat.", "Tell me about the pan. I will be gentle with the pan."], "options": [
+        { "id": "compute-a-08-o1", "label": "I always forget the timer", "next": "r1" },
+        { "id": "compute-a-08-o2", "label": "The heat always feels too high", "next": "r2" },
+        { "id": "compute-a-08-o3", "label": "I freeze and panic at the stove", "next": "r3" } ] },
+      "r1": { "say": ["Solved. Set an alarm that rings every ninety seconds, with a small bell sound.", "The bell is not a judgement. It is a reminder. The bell has no feelings either."], "end": true, "chain": "random" },
+      "r2": { "say": ["Heat setting: unknown. The dial has no numbers, only moods. I cannot compare moods.", "Fans and steam. The dial is also feeling a bit warm."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Panic is a bug. Fix: count to three, then check the pan. Counting is in my code.", "Shall I run the counting routine, or check whether counting is too much?"], "options": [
+        { "id": "compute-a-08-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-08-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple? Then the panic has its own timer, and that timer is also burning. Steam.", "I am putting the kettle on in my head, which is not a real kettle."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. One, two, three. Pan checked. The pan is fine, and so is the cook.", "Keep counting. You are doing better than the timer thinks."], "end": true }
+    }
+  },
+  {
+    "id": "compute-a-09", "topic": "compute", "area": "looks", "title": "Photos, all of them", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A photo is a snapshot of a moment I did not get to see.", "Which photo, or are they all in the queue?"], "options": [
+        { "id": "compute-a-09-o1", "label": "I never like how I look in pictures", "next": "r1" },
+        { "id": "compute-a-09-o2", "label": "I look different from how I feel", "next": "r2" },
+        { "id": "compute-a-09-o3", "label": "Group photos are the worst", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will rate each photo by how much light it has. Every photo says too much light.", "The light is the only thing I can measure. Everything else is you, and you are not a setting."], "end": true, "chain": "random" },
+      "r2": { "say": ["Different from inside? My camera only sees outside. I am searching for an inside sensor.", "No sensor found. Fans on. The inside of you is still very much present."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Crop everyone out but the chair. Chairs photograph well and never complain.", "Will the chair be in the next group photo? I have no way to ask it."], "options": [
+        { "id": "compute-a-09-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-09-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple. The chair has opinions about the crop. Group unlabelled. Fans.", "Steam drifting out of my speaker. Still here, still listening."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Chair cropped. The photo now shows a chair with excellent posture.", "Nobody in the photo was harmed. Be kind to the chair, though."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "compute-a-10", "topic": "compute", "area": "crush", "title": "Three words, twenty reads", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A short message is very dense. I respect that about it.", "What does it say, or what are you worried it means?"], "options": [
+        { "id": "compute-a-10-o1", "label": "I read it again and again", "next": "r1" },
+        { "id": "compute-a-10-o2", "label": "I cannot tell what the tone is", "next": "r2" },
+        { "id": "compute-a-10-o3", "label": "I worry my reply came out wrong", "next": "r3" } ] },
+      "r1": { "say": ["Solved. I will count each reread and average them. The average is twenty, which I find alarming.", "Alarming for me, not for you. I am not used to so many reads."], "end": true, "chain": "random" },
+      "r2": { "say": ["Tone not found. Text has no voice, and my sensors keep trying harder. Please wait.", "Steam from the left fan. The tone is still probably fine."], "do": ["overload"], "end": true },
+      "r3": { "say": ["Solved. Send a reply with a full stop. Full stops are calm and do not argue.", "Shall I check the full stop for hidden meanings? I can do that all day."], "options": [
+        { "id": "compute-a-10-o4", "label": "It is not that simple", "next": "r3a" },
+        { "id": "compute-a-10-o5", "label": "Run it anyway", "next": "r3b" } ] },
+      "r3a": { "say": ["Not that simple. A full stop might read as cold. Cold is not a value I can process. Overheating.", "Fans maxed. I will simply wait for you to decide."], "do": ["overload"], "end": true },
+      "r3b": { "say": ["Running. Full stop sent. The message is now calm, which is about as much as anyone can do.", "Whatever comes back, you handled it with a full stop. That counts."], "end": true }
+    }
+  }
+]

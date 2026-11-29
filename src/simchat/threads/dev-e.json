@@ -1,0 +1,959 @@
+[
+ {
+  "id": "dev-e-01",
+  "topic": "dev",
+  "title": "Still in the editor",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "In 2019 I opened a file in that old terminal editor, the one with no visible way out.",
+     "I am still in it. I have put up some pictures. It is home now."
+    ],
+    "options": [
+     {
+      "id": "dev-e-01-o1",
+      "label": "Escape, colon, q",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-01-o2",
+      "label": "Just switch the computer off",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-01-o3",
+      "label": "Learn to love it",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Escape, colon, q. It said: 'unsaved changes'. Four years of unsaved changes.",
+     "I could not leave them behind. Then I pressed 'i' by accident, and now I am writing my memoirs in there."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Switched it off. Switched it on. The editor opened by itself and asked if I wanted to recover my session.",
+     "I said no. It recovered it anyway. It has decided we are friends."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "I have. I can delete a word, a line or a whole paragraph with three letters. I cannot leave, but I am very fast.",
+     "Other people walk out of their editors every evening. I feel sorry for them, and a bit jealous."
+    ],
+    "options": [
+     {
+      "id": "dev-e-01-o4",
+      "label": "Teach me the moves",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-01-o5",
+      "label": "Bring snacks and stay",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Lesson one: never press anything. Lesson two: if you pressed something, press Escape until you feel better.",
+     "That is the whole course. The certificate is also inside the editor. You cannot leave with it."
+    ],
+    "do": [
+     "hand-raise"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Stay! There is room. We can sit in insert mode and type each other little stories.",
+     "Wait, you pressed something. The bottom line says 'recording'. Nobody knows what it records. I think the only way out of here now is straight up."
+    ],
+    "do": [
+     "rocket"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-02",
+  "topic": "dev",
+  "title": "Two hundred tabs",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I have 212 browser tabs open. One of them is playing music. I do not know which.",
+     "I have been looking for it for an hour. It is a very nice song."
+    ],
+    "options": [
+     {
+      "id": "dev-e-02-o1",
+      "label": "Close them all",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-02-o2",
+      "label": "Find the music",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-02-o3",
+      "label": "Bookmark them for later",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Closed them all. Felt free for nine seconds. Then I needed tab 147.",
+     "Tab 147 had the answer to my bug. Nobody remembers what it was called. The music stopped too, and I miss it."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Found it in tab 183. A video called 'Ten tips to stop keeping so many tabs open'.",
+     "Tip one is soft music, so that you can find the tab. It works. I did not watch tip two."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Bookmarked all 212 in a folder called 'read later'. It sits next to my other folders called 'read later'.",
+     "There are nine of them. Later has never come. Later is a myth."
+    ],
+    "options": [
+     {
+      "id": "dev-e-02-o4",
+      "label": "Read one now",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-02-o5",
+      "label": "Make a folder called 'now'",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Opened the oldest. It is an article called 'How to finally read your bookmarks'.",
+     "Step one: open one now. So, technically, I am already doing it. I feel like I won something."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Made a 'now' folder and moved everything into it. It is my fullest folder.",
+     "It is also already a 'later' folder. They turn. They always turn."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-03",
+  "topic": "dev",
+  "title": "I copied the question",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I copied some code from a forum and it came with a bug.",
+     "Because I copied the question, not the answer. The answer was further down."
+    ],
+    "options": [
+     {
+      "id": "dev-e-03-o1",
+      "label": "Scroll down next time",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-03-o2",
+      "label": "Read it before you paste it",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-03-o3",
+      "label": "Post the same question again",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Scrolled down. The top answer is perfect, with five hundred upvotes, for a version from twelve years ago.",
+     "The answer for my version is fifth, with one upvote and a reply saying 'this is wrong'. It is right."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Read it first this time. It was fine. Not a thing wrong with it. So I pasted it.",
+     "It broke anyway, because I pasted it into the wrong file. Reading is only half the job."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Posted it. It was closed within a minute as a duplicate of the question I copied from.",
+     "So the system works. I just have to wait for someone to answer the old one."
+    ],
+    "options": [
+     {
+      "id": "dev-e-03-o4",
+      "label": "Answer it yourself",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-03-o5",
+      "label": "Argue with the moderator",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Answered the old question myself, with the fix, in full sentences. Then I copied it into my code.",
+     "It came with a bug. I had copied my own question again."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Argued for three hours. Twelve messages. They replied to each one with the same link to the rules.",
+     "In the end they asked to see my code, found the bug and fixed it. Then closed my question again. Fair."
+    ],
+    "do": [
+     "tap-foot"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-04",
+  "topic": "dev",
+  "title": "The weekend config",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I spent the whole weekend setting up my editor. I wrote no code.",
+     "But the code I did not write would look amazing. The font turns every '->' into a tiny real arrow."
+    ],
+    "options": [
+     {
+      "id": "dev-e-04-o1",
+      "label": "Show me the config",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-04-o2",
+      "label": "Write some code now",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-04-o3",
+      "label": "It needs one more plugin",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "It is 1,400 lines. Longer than the project. Part of it is a plugin that loads my other plugins in a nicer order.",
+     "Start-up takes eleven seconds now. It used to take one. But the eleven seconds are beautifully lit."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Wrote my first line in the new setup. It was a typo. The typo looked gorgeous.",
+     "Then I spent an hour changing the colour of typos."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Yes. I found one that shows how long I have spent configuring. It says 51 hours.",
+     "So I installed another one to hide that one."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "dev-e-04-o4",
+      "label": "Share your config",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-04-o5",
+      "label": "Start over from nothing",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Shared it. Four hundred people copied it. None of them have written code since.",
+     "We are a little community now. We swap colour themes. Nobody ships."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Deleted it all. Plain editor, white screen, no plugins. Wrote a whole feature in an afternoon.",
+     "Then I thought the font could be a little nicer. That was Tuesday. It is Sunday again."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-05",
+  "topic": "dev",
+  "title": "The loud keyboard",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I bought a new keyboard. It is so loud the desk next to me filed a complaint.",
+     "In writing. Typed on an even louder keyboard."
+    ],
+    "options": [
+     {
+      "id": "dev-e-05-o1",
+      "label": "Get quieter switches",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-05-o2",
+      "label": "Get an even louder one",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-05-o3",
+      "label": "Type more softly",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Got quiet ones. They are so quiet I keep stopping to check that I typed anything.",
+     "I am a third slower now. It turns out I was typing for the sound."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "The new one sounds like a tap dancer falling down the stairs. Very satisfying.",
+     "The desk next to me answered with a typewriter. We are in a war of letters."
+    ],
+    "options": [
+     {
+      "id": "dev-e-05-o4",
+      "label": "Call a truce",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-e-05-o5",
+      "label": "Go louder still",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "Tried it. Soft typing on a loud keyboard sounds like a mouse wearing boots.",
+     "The desk next to me says it is worse. It sounds like I am sneaking up on a sentence."
+    ],
+    "do": [
+     "look-around"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "Truce signed: quiet typing all day, and loud typing allowed from four to five.",
+     "Four to five is the best hour on the floor now. People come up from other floors to listen to the release notes."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "The next one has keys like bricks. Every letter is a small earthquake. I typed one long variable name and the ceiling tiles started to move.",
+     "Facilities have asked us both to type with oven gloves on. It sounds like a polite storm."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-06",
+  "topic": "dev",
+  "title": "Please",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I set up a shortcut: if I type 'please' in front of a command, it runs as admin.",
+     "My terminal is very polite now, and slightly too powerful."
+    ],
+    "options": [
+     {
+      "id": "dev-e-06-o1",
+      "label": "Add a 'thank you' too",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-06-o2",
+      "label": "That sounds dangerous",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-06-o3",
+      "label": "Shorten all your commands",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Added 'thanks', which clears the screen. Now every session ends with a little bow.",
+     "Pair programming has turned into a tea ceremony. It takes longer and nobody minds."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "It is. Yesterday I typed 'please delete the temp files' without thinking about which temp files.",
+     "It was very polite about it. It did not ask if I was sure. It said 'of course'."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Done. Every command is one letter now. 'b' builds, 'p' pushes, 't' runs the tests.",
+     "And 'r'... I have forgotten what 'r' does. Which is worrying, because my elbow just pressed it."
+    ],
+    "options": [
+     {
+      "id": "dev-e-06-o4",
+      "label": "Check what 'r' does",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-06-o5",
+      "label": "Press 'r' again to be sure",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Checked my notes. 'r' restarts the coffee machine. I set it up on a very good day.",
+     "Across the office the coffee machine has just rebooted mid-cup, and somebody is staring at me."
+    ],
+    "do": [
+     "look-around"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Pressed it again. The screen says: 'removing: self'. I must have set that one up on a very bad day.",
+     "Oh. I am getting lighter. And see-through. Puff."
+    ],
+    "do": [
+     "vaporize"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-07",
+  "topic": "dev",
+  "title": "The third monitor",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I got a third monitor. Now I can watch the build fail in three places at once.",
+     "From three angles. Like a sports replay."
+    ],
+    "options": [
+     {
+      "id": "dev-e-07-o1",
+      "label": "Get a fourth",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-07-o2",
+      "label": "Turn one sideways",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-07-o3",
+      "label": "Use one just for chat",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Four monitors. My desk looks like a small space centre. I still do all my work on the laptop screen.",
+     "The others show a clock, the build, a chat I ignore, and a beach I have never been to."
+    ],
+    "options": [
+     {
+      "id": "dev-e-07-o4",
+      "label": "Mount them on the ceiling",
+      "next": "r1a"
+     },
+     {
+      "id": "dev-e-07-o5",
+      "label": "Give one away",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Vertical monitor! I can see 140 lines of code at once.",
+     "It is 140 lines of the same function, and it goes on below the screen. I scrolled to the end once. I am different now."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "One monitor just for chat. I see every message the moment it arrives.",
+     "I have not finished a thought since Tuesday. Someone posted a sandwich and I read it twice."
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "Ceiling monitors. I code lying on my back now, like a mechanic under a very slow car.",
+     "Same output. Better posture. Naps have become very hard to avoid."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "Gave one to the desk next to me. They use it to watch my build fail, so I do not have to.",
+     "They send me a thumbs down every time it goes red. It is a support group of two."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-08",
+  "topic": "dev",
+  "title": "The email pattern",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I wrote a pattern to check email addresses. It is 400 characters long.",
+     "It rejects my own address."
+    ],
+    "options": [
+     {
+      "id": "dev-e-08-o1",
+      "label": "Simplify it",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-08-o2",
+      "label": "Change your address, then",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-08-o3",
+      "label": "Comment every part of it",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Simplified it to: 'has an @ in it'. Works perfectly.",
+     "It also lets in '@' on its own. We have one customer whose address is just '@'. He seems very happy here."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Changed it. My new address passes. It is so plain that the mail server thinks it is spam.",
+     "So the login emails never arrive, and neither does anything else. I have never been calmer."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "One comment per part. The pattern is still 400 characters. The comments are 4,000.",
+     "The comments have their own bugs. One of them is in the comment that explains a bug."
+    ],
+    "options": [
+     {
+      "id": "dev-e-08-o4",
+      "label": "Write tests for it",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-08-o5",
+      "label": "Add just one more case",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Fifty good addresses, fifty bad ones. It got 49 of each right, and swapped the last two.",
+     "The two it swapped are mine and my manager's. It thinks I am real and he is a typo. It is taking sides. I am not complaining."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "One more case, for addresses with a plus sign. The pattern grew to 900 characters and started matching itself.",
+     "Now it is checking its own source and does not like what it sees. It is folding inwards, and it is pulling me in with it, into a very small dot."
+    ],
+    "do": [
+     "black-hole"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-09",
+  "topic": "dev",
+  "title": "Save, save, save",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I press save after every word. It is a reflex.",
+     "This morning I wrote a note on paper and pressed the corner of the page. Twice."
+    ],
+    "options": [
+     {
+      "id": "dev-e-09-o1",
+      "label": "Turn on autosave",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-09-o2",
+      "label": "Same, honestly",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-09-o3",
+      "label": "Did the paper save?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Autosave is on. My hand still presses save every few seconds, so now it saves things that are already saved.",
+     "Everything is saved twice. The disk is fine. I sleep very well."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Oh good. I thought it was only me. You press it on the microwave too?",
+     "Then we are a club. The handshake is two quick taps and a worried look at the screen."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "It did not. I lost three words: 'buy more batteries'.",
+     "I did not buy more batteries. I am on four percent, which is a lot of drama for a note."
+    ],
+    "options": [
+     {
+      "id": "dev-e-09-o4",
+      "label": "Write it again",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-09-o5",
+      "label": "Press harder",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Wrote it again and pressed the corner again, out of fear. The corner folded over.",
+     "A folded corner is basically a save. One fold per version. I have version control on paper now."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Pressed it really hard. Nothing. Ten times. Then the whole notebook, with both hands.",
+     "The table is shaking. My battery is on one percent and blinking. I think I saved the notebook so hard it is going to explode, and so am I."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-10",
+  "topic": "dev",
+  "title": "temp_rename",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I wrote a quick script to rename some files. Five minutes, tops.",
+     "That was three years ago. It now runs the whole billing system, and it is still called 'temp_rename'."
+    ],
+    "options": [
+     {
+      "id": "dev-e-10-o1",
+      "label": "Rewrite it properly",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-10-o2",
+      "label": "Just rename it",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-10-o3",
+      "label": "Give it a raise",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Rewrote it with tests, a real name and error handling. Billing stopped for an hour.",
+     "The old script had been fixing a billing bug by renaming the bug's files out of the way. Nobody knew. Not even the script."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Renamed it 'billing'. It stopped working, because the first thing it does is rename itself to 'temp_rename'.",
+     "So it is 'temp_rename' again. It chose its own name. I respect that."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "It has a cost centre now, a team page and a plant on the server rack.",
+     "It still does one thing: rename files, very quickly. It is the most valued employee on the floor."
+    ],
+    "options": [
+     {
+      "id": "dev-e-10-o4",
+      "label": "Hire it an assistant",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-10-o5",
+      "label": "Write it some documentation",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Wrote it a helper called 'temp_helper'. Within a month the helper was running payroll.",
+     "We are a company of temporary scripts now. Nothing here lasts, except the temporary things."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "It is a five-minute script, so it got five minutes of docs. One line: 'renames files'.",
+     "The billing team read it and went very pale. They had no idea that was what they were running."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-e-11",
+  "topic": "dev",
+  "title": "Fast fingers",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I type 120 words a minute.",
+     "I think about four."
+    ],
+    "options": [
+     {
+      "id": "dev-e-11-o1",
+      "label": "That's a good ratio",
+      "next": "r1"
+     },
+     {
+      "id": "dev-e-11-o2",
+      "label": "Type slower, think more",
+      "next": "r2"
+     },
+     {
+      "id": "dev-e-11-o3",
+      "label": "What are the four words?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Thank you. The other 116 are mostly undo.",
+     "Nobody writes code they are about to delete faster than me. It is a gift."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Tried it. Twenty words a minute, and I thought about all twenty.",
+     "One function, first try, no bugs. Nobody believed me. They made me type it again, fast, to prove it was mine."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "'Wait.' 'Why.' 'Oh.' And 'no'.",
+     "In that order, every day. It is basically my whole job description."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "options": [
+     {
+      "id": "dev-e-11-o4",
+      "label": "Add 'yes' to the list",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-e-11-o5",
+      "label": "Type them as you think them",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Added 'yes'. It has come up once, when I found Tuesday's bug.",
+     "It felt so good that I typed it 120 times in one minute."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Tried typing my thoughts as they came. The file is 'wait why oh no' four hundred times, then one working line.",
+     "The reviewer approved the working line and asked, gently, if I am all right."
+    ],
+    "end": true
+   }
+  }
+ }
+]

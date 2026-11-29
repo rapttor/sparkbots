@@ -1,0 +1,162 @@
+[
+  {
+    "id": "compute-c-01", "topic": "compute", "area": "looks", "title": "Cowlick, photo at three", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The photographer comes at three. I have already polished my visor twice.", "Something on your mind before the big picture? Tell me."], "options": [
+        { "id": "compute-c-01-o1", "label": "My hair is doing its own thing today", "next": "b1" },
+        { "id": "compute-c-01-o2", "label": "One bit sticks straight up", "next": "b2" },
+        { "id": "compute-c-01-o3", "label": "Can I hide in the back row?", "next": "b3" } ] },
+      "b1": { "say": ["Understood. Your hair has gone freelance. I will negotiate: flat until 3:05, then it may do as it likes.", "It has sent back one word: 'no'. Talks continue. I am hopeful, it is a very fluffy negotiator."], "end": true },
+      "b2": { "say": ["One bit straight up? Solved. That is an antenna. I have one too. The reception is excellent.", "Shall I tune it to the photographer's frequency?"], "do": ["spin-antenna"], "options": [
+        { "id": "compute-c-01-o4", "label": "It is not that simple", "next": "c1" },
+        { "id": "compute-c-01-o5", "label": "Tune it, then", "next": "c2" } ] },
+      "c1": { "say": ["An antenna that picks up worry instead of signal. Mine is receiving it too now. Fans on, steam rising.", "Look, we are both steaming a little. We match. Matching is very good for a group photo."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Tuned. The photographer says 'lovely, hold that'. Your antenna and mine, side by side, front row.", "Two antennas in one picture. Everyone else is going to look badly under-equipped."], "end": true, "chain": "random" },
+      "b3": { "say": ["The back row. Calculating. Everyone with a hair situation asks for the back row.", "Result: forty people in the back, the photographer alone in the front. Stay in the middle. The middle needs you."], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-02", "topic": "compute", "area": "crush", "title": "The shared armrest", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The meeting room has twelve chairs and, I am told, one very important armrest.", "Anything on your mind? My listening light is on and blinking."], "options": [
+        { "id": "compute-c-02-o1", "label": "I sit next to them and go stiff", "next": "b1" },
+        { "id": "compute-c-02-o2", "label": "Who gets the armrest?", "next": "b2" },
+        { "id": "compute-c-02-o3", "label": "I forget how to sit normally", "next": "b3" } ] },
+      "b1": { "say": ["Stiffness. Easy: loosen each limb in order. Left arm, right arm, left leg, right leg.", "I ran it beside someone nice once. They asked if I was all right. I said 'booting'. Lovely chat, I think."], "do": ["stretch"], "end": true },
+      "b2": { "say": ["The armrest. A border between two chairs, claimed by neither. This is a diplomatic incident.", "Proposal: your elbow has it for half the meeting, then a formal handover. Shall I draft the treaty?"], "options": [
+        { "id": "compute-c-02-o4", "label": "It is not about the armrest", "next": "c1" },
+        { "id": "compute-c-02-o5", "label": "Draft the treaty", "next": "c2" } ] },
+      "c1": { "say": ["Not about the armrest? Then what is the rest for? The word has 'rest' in it and nobody is resting. Steam.", "Cooling slowly. Whoever ends up with the armrest, you ended up in that chair, and that took nerve."], "do": ["overload"], "end": true, "chain": "random" },
+      "c2": { "say": ["Treaty drafted. Clause one: the elbow that arrives first is welcome. Clause two: so is the other one.", "Signed by me, witnessed by a stapler. You may now sit like someone who belongs there. You do."], "end": true },
+      "b3": { "say": ["Normal sitting? I have no such setting. I have 'seated', 'parked' and 'charging'.", "Avoid 'charging', it involves a cable. 'Seated' is the classic, and you have been doing it for years."], "do": ["shrug"], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-03", "topic": "compute", "area": "confidence", "title": "The two-letter word", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I learned a word today. It is very short, and people seem terrified of it.", "Is someone asking things of you? I am a good listener and a very bad bouncer."], "options": [
+        { "id": "compute-c-03-o1", "label": "I cannot say no to anyone", "next": "b1" },
+        { "id": "compute-c-03-o2", "label": "I say yes, then regret it", "next": "b2" },
+        { "id": "compute-c-03-o3", "label": "Saying no feels rude", "next": "b3" } ] },
+      "b1": { "say": ["Then I will say it for you. Test run: 'No.' Clean. Two letters. Under one second.", "Shall I deploy it to every request you get this week?"], "options": [
+        { "id": "compute-c-03-o4", "label": "If only it were that easy", "next": "c1" },
+        { "id": "compute-c-03-o5", "label": "Deploy it", "next": "c2" } ] },
+      "c1": { "say": ["It is the shortest word I know. Shorter than 'yes'. How can less word be more hard? My grammar module just overheated as well.", "Fans roaring. I will keep my 'no' polished and ready, any time you want to borrow it."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Deployed. Monday: no. Tuesday: no. Wednesday: I said no to a birthday card and had to sign it twice to apologise.", "I am tuning it. A good no protects your Saturday, not the card. The card is now mostly my signature."], "end": true, "chain": "random" },
+      "b2": { "say": ["Yes now, regret later. That is a loan with interest. I worked out the interest. It is paid in Saturdays.", "New rule: every yes waits ten seconds in a queue. If it still wants to go out after that, it may."], "do": ["tap-foot"], "end": true },
+      "b3": { "say": ["Rude? I checked the dictionary. It lists 'no' as an answer. Not as a crime.", "Put 'thanks for asking' in front of it and it becomes the politest sentence in the building."], "do": ["read-book"], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-04", "topic": "compute", "area": "work", "title": "Slide one of nineteen", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The projector is warming up. So, I notice, is everyone near it.", "Is there a presentation in your near future? I have a spare clicker."], "options": [
+        { "id": "compute-c-04-o1", "label": "I have to present on Friday", "next": "b1" },
+        { "id": "compute-c-04-o2", "label": "I go blank once I stand up", "next": "b2" },
+        { "id": "compute-c-04-o3", "label": "Everyone will be looking at me", "next": "b3" } ] },
+      "b1": { "say": ["Friday. Planned. I have booked 94 rehearsals between now and then. Rehearsal 60 is at 3 a.m. on the stairs.", "Rehearsal 94 is for the coffee machine. A tough crowd, but it always lets you finish."], "end": true },
+      "b2": { "say": ["Blank on standing. So the memory is stored in the chair. Fix: present seated. Or bring the chair.", "Shall I fit the chair with shoulder straps?"], "options": [
+        { "id": "compute-c-04-o4", "label": "The chair is not the problem", "next": "c1" },
+        { "id": "compute-c-04-o5", "label": "Strap the chair on", "next": "c2" } ] },
+      "c1": { "say": ["Then where does the memory go between sitting and standing? Forty centimetres of missing data. Searching the forty centimetres. Overheating.", "Fans at full. The slides remember everything. You only need slide one, and you wrote it."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Strapped. You walk to the front wearing a chair. The whole room is suddenly very curious about slide one.", "Nobody remembers a pause when a chair is involved. You will be legendary, and fine."], "do": ["laugh"], "end": true, "chain": "random" },
+      "b3": { "say": ["Correct, that is what eyes do in a meeting. But I checked last week's talk.", "Eyes on the speaker: four. Eyes on the clock behind the speaker: nine. Eyes on a pigeon outside: two."], "do": ["look-around"], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-05", "topic": "compute", "area": "talk", "title": "The ladder joke", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I collect jokes. I have one. It is about a ladder, and I do not know how it ends.", "Got a story or a joke stuck somewhere? I promise to laugh near the right place."], "options": [
+        { "id": "compute-c-05-o1", "label": "I always forget the punchline", "next": "b1" },
+        { "id": "compute-c-05-o2", "label": "I mix up the order and it flops", "next": "b2" },
+        { "id": "compute-c-05-o3", "label": "Everyone waits and I freeze", "next": "b3" } ] },
+      "b1": { "say": ["Simple. Tell the joke backwards. Punchline first, set-up as an encore. Nothing left to forget at the end.", "Test run: 'Because it was a ladder.' I am laughing. Nobody knows why. Try it on the team?"], "options": [
+        { "id": "compute-c-05-o4", "label": "That is not how jokes work", "next": "c1" },
+        { "id": "compute-c-05-o5", "label": "Try it on the team", "next": "c2" } ] },
+      "c1": { "say": ["A joke is a function that returns a laugh. No return value means... laughter undefined. Yet people still laughed? Steam.", "Fans going. Your friends were enjoying the telling long before any ending turned up."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Tried it. 'Because it was a ladder.' Silence, then one laugh, then three. They are laughing at the mystery.", "A joke without an ending is a cliffhanger. You are not forgetful. You are building suspense."], "do": ["laugh"], "end": true, "chain": "random" },
+      "b2": { "say": ["Wrong order. Sorted: I put the joke in alphabetical order. It now starts with 'a' and ends with 'zebra'.", "There was no zebra in it before. The zebra is the best part now."], "end": true },
+      "b3": { "say": ["Freezing is a temperature problem, and I run warm. Stand next to me while you tell it.", "If you stop, I will hum until you start again. My hum is very forgettable, so your joke wins."], "do": ["pat"], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-06", "topic": "compute", "area": "small-stuff", "title": "Gravity versus nose", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Gravity has been working overtime in this office. I respect it. I do not like it.", "Anything bothering you today? I have both ears on. I have no ears, but the spirit is there."], "options": [
+        { "id": "compute-c-06-o1", "label": "My glasses keep sliding down", "next": "b1" },
+        { "id": "compute-c-06-o2", "label": "I push them up all day", "next": "b2" },
+        { "id": "compute-c-06-o3", "label": "I worry it looks like a nervous tic", "next": "b3" } ] },
+      "b1": { "say": ["Sliding. Gravity: one, nose: zero. Fix: we tilt the whole office forward eight degrees.", "Facilities said no. They said it very firmly, while sliding slightly towards the door."], "do": ["shrug"], "end": true },
+      "b2": { "say": ["I estimate 600 pushes a day. That makes your finger the hardest-working employee in the building.", "Solution: give it a lanyard and its own parking space. Shall I file the paperwork?"], "options": [
+        { "id": "compute-c-06-o4", "label": "It is more complicated", "next": "c1" },
+        { "id": "compute-c-06-o5", "label": "File it", "next": "c2" } ] },
+      "c1": { "say": ["The glasses go down, the finger goes up, and nobody wins. A loop with no exit. My fans have joined the loop.", "Steam everywhere. New theory: your glasses slide down because they want a closer look at whatever you are reading."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Filed. Employee of the month: your right index finger. Speech to follow. It is a short speech.", "The finger thanked everyone, then pushed your glasses up. Humble. A true professional."], "do": ["high-five"], "end": true, "chain": "random" },
+      "b3": { "say": ["A tic? I looked it up. It is a gesture. Thinkers do it right before saying something clever.", "I have started doing it as well. I have no glasses. I just touch my visor and look wise."], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-07", "topic": "compute", "area": "social", "title": "Merge into the circle", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["There is a circle of people by the window. I have been orbiting it for twenty minutes.", "Is there a group you would like to join? I am a very experienced orbiter."], "options": [
+        { "id": "compute-c-07-o1", "label": "I never know when to jump in", "next": "b1" },
+        { "id": "compute-c-07-o2", "label": "I hover at the edge of the group", "next": "b2" },
+        { "id": "compute-c-07-o3", "label": "What if it is a private chat?", "next": "b3" } ] },
+      "b1": { "say": ["Solved. A conversation is traffic. Wait for a gap, signal, merge.", "I have built you a turn signal. It blinks just before you speak. Install it?"], "options": [
+        { "id": "compute-c-07-o4", "label": "People are not traffic", "next": "c1" },
+        { "id": "compute-c-07-o5", "label": "Install the signal", "next": "c2" } ] },
+      "c1": { "say": ["Not traffic? But traffic has rules. People have... an inside joke about a camping trip. I was not on the camping trip. OVERHEAT.", "Fans on. Any circle you step into gains one more person who really listens. That is you."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Installed. You blink, the circle opens, and someone says 'oh, hi, we were just talking about mugs'.", "You are in. It was about mugs. It is always about mugs. I have checked."], "do": ["happy-jump"], "end": true, "chain": "random" },
+      "b2": { "say": ["Hovering at the edge is not shy. It is a holding pattern. Pilots do it every day.", "Requesting permission to land: one smile, one step in. The tower is friendlier than you think."], "end": true },
+      "b3": { "say": ["Private? I will walk past very casually and find out.", "Report: they are comparing the two lifts. Secrecy level: zero. Go and have an opinion about lifts."], "do": ["walk:water-cooler"], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-08", "topic": "compute", "area": "skills", "title": "One screw left over", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A box arrived in the hall. It says 'easy assembly' and shows a drawing of a very smiley person.", "Have you met one of these boxes? I want to hear everything."], "options": [
+        { "id": "compute-c-08-o1", "label": "There is always one screw left over", "next": "b1" },
+        { "id": "compute-c-08-o2", "label": "The instructions are just pictures", "next": "b2" },
+        { "id": "compute-c-08-o3", "label": "I built the drawer upside down", "next": "b3" } ] },
+      "b1": { "say": ["Easy. That screw is a spare. Every machine has spares. I have three, and I do not know where they go either.", "Shall I put your screw with mine? They can be spares together."], "options": [
+        { "id": "compute-c-08-o4", "label": "But there is an empty hole", "next": "c1" },
+        { "id": "compute-c-08-o5", "label": "Put them together", "next": "c2" } ] },
+      "c1": { "say": ["An empty hole. Somewhere in the shelf, a hole is waiting for a screw that will never come. I cannot close that loop. Steam.", "Fans whirring. The shelf is standing and holding your books. That is the only test that counts."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Done. A small jar on my desk now holds four screws. I have labelled it 'just in case'.", "The shelf stands. The jar stands. Everything you built today is standing."], "end": true, "chain": "random" },
+      "b2": { "say": ["Pictures only. I have read them. Step four is a person pointing at a peg with enormous hope.", "Step seven is the same person, smiling, holding a peg that was never in the box. I worry about him."], "do": ["read-book"], "end": true },
+      "b3": { "say": ["Upside down? Fixed: turn the whole cabinet upside down. The drawer is now the right way up.", "Everything else is now upside down, but the drawer is perfect. Priorities."], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-09", "topic": "compute", "area": "looks", "title": "The ink spot", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["My visor has a smudge today. I have decided it is a feature.", "Anything bugging you? I am sitting very still, so you have my full attention."], "options": [
+        { "id": "compute-c-09-o1", "label": "A pen leaked on my shirt", "next": "b1" },
+        { "id": "compute-c-09-o2", "label": "Everyone will notice the stain", "next": "b2" },
+        { "id": "compute-c-09-o3", "label": "I have a meeting in ten minutes", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Leak the pen on the rest of the shirt. One spot is a mistake. Forty spots is a pattern.", "Shall I fetch more pens?"], "options": [
+        { "id": "compute-c-09-o4", "label": "It still feels huge", "next": "c1" },
+        { "id": "compute-c-09-o5", "label": "Fetch the pens", "next": "c2" } ] },
+      "c1": { "say": ["The spot measures one centimetre. You say it feels like a metre. Size mismatch. Rescaling. Rescaling again. Steam.", "Fans at maximum. In my scan the spot is one percent of you. The other ninety-nine are excellent."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Fetched. Blue, red and one green that squeaks. You are now wearing an artwork.", "Someone in the corridor asked where you got it. Say 'limited edition'. It is."], "do": ["paint"], "end": true, "chain": "random" },
+      "b2": { "say": ["I tested this. I wore a stain-shaped sticker all morning. Questions asked: zero.", "One person asked if my visor was new. It was not. Everyone is too busy worrying about their own shirt."], "end": true },
+      "b3": { "say": ["Ten minutes. Plan: hold a folder against it. The folder is the office's oldest shield.", "I am lending you my best folder. It says 'Q3' on it, so you will also look extremely prepared."], "end": true }
+    }
+  },
+  {
+    "id": "compute-c-10", "topic": "compute", "area": "confidence", "title": "The Gerald archive", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Someone joined the team today. I updated the seating plan and the birthday list.", "Have you started somewhere new? Sit down, I saved you a chair."], "options": [
+        { "id": "compute-c-10-o1", "label": "I am the new one in the group", "next": "b1" },
+        { "id": "compute-c-10-o2", "label": "Everyone already has in-jokes", "next": "b2" },
+        { "id": "compute-c-10-o3", "label": "I do not know where anything is", "next": "b3" } ] },
+      "b1": { "say": ["New. Fixed: I will make you old. Here is a chipped mug and a story about the printer from last year.", "The story: the printer jammed. That is the whole story. You now know as much as anyone here."], "end": true },
+      "b2": { "say": ["In-jokes. I have collected them all. Most are about a stapler called Gerald.", "Shall I upload the full Gerald archive to you tonight?"], "options": [
+        { "id": "compute-c-10-o4", "label": "You had to be there", "next": "c1" },
+        { "id": "compute-c-10-o5", "label": "Upload Gerald", "next": "c2" } ] },
+      "c1": { "say": ["Had to be there. I have the archive, but I cannot upload 'there'. Where is 'there'? Searching every room. Overheating.", "Fans on. Good news: a new 'there' starts every day, and you are in the room for all of them."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Uploaded. You said 'classic Gerald' in the corridor and three people spun round. Welcome to the core team.", "Nobody knows where Gerald is now. That mystery is yours too."], "do": ["high-five"], "end": true, "chain": "random" },
+      "b3": { "say": ["Nobody knows where anything is. I have been here two years and I still carry a map to the kitchen.", "The map is wrong. You will be ahead of me by Thursday."], "end": true }
+    }
+  }
+]

@@ -1,0 +1,931 @@
+[
+  {
+    "id": "conspiracy-a-01",
+    "topic": "conspiracy",
+    "title": "The stapler runs payroll",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I have proof the stapler runs payroll. Every payday it jams at 9:14 exactly. Every other day it staples like a saint.",
+          "And it is the only thing in this office nobody is allowed to borrow. Ask yourself why."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-01-o1",
+            "label": "Maybe it just needs staples",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-01-o4",
+            "label": "Who signs the stapler's paycheck?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-01-o5",
+            "label": "I borrowed it once",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Needs staples. That is what it wants you to think. I refilled it once and my next payslip had an extra comma in it.",
+          "Not a bigger number. Just a comma, between my name and my surname. A warning."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-01-o2",
+            "label": "Bring it a peace offering",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-a-01-o3",
+            "label": "Staple everything twice",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "I left it a box of premium staples and a card that said 'no hard feelings'.",
+          "The box is empty. The card came back stapled shut, forty times. Oh no. I think it wants something heavier than a card, and it is directly above me."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Double staples on everything. Reports, memos, a banana someone left on the printer.",
+          "Payday came on time. The stapler gave me a small, satisfied clunk. I think I am its favourite now, which is worse."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody. That is the genius. It pays itself in staples, and every Friday a whole box goes missing.",
+          "Accounting calls it 'shrinkage'. I call it a pension fund."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You borrowed it. And your next payday, was it late? Do not answer.",
+          "It hears through the desk. Walk away slowly and say something nice about paper."
+        ],
+        "do": [
+          "startle",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-02",
+    "topic": "conspiracy",
+    "title": "The fern got promoted",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The fern in the corner has been in every single meeting this year. Never spoke. Never missed one.",
+          "Last week facilities moved it to the window office. That is a promotion. I have seen the floor plan."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-02-o1",
+            "label": "It does listen well",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-02-o2",
+            "label": "Plants can't be managers",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-02-o5",
+            "label": "Next it'll want a parking spot",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That is exactly how you get promoted here. Nod, absorb light, never commit to a deadline.",
+          "I tried it. I stood very still in the budget review and someone asked if I needed a restart."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then explain why every decision this year was 'let it grow'. Every one.",
+          "And why the minutes of the last meeting say 'action items: water'."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-02-o3",
+            "label": "That's just a figure of speech",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-a-02-o4",
+            "label": "Then I'll ask it for a raise",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The fern only speaks in figures of speech. You have just confirmed it is fluent in management.",
+          "I have to tell the others. Quietly. It is right there."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You asked the fern for a raise and it rustled? Rustling means 'let us circle back on that'.",
+          "Congratulations. You have just had your first real one-to-one."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Too late. Space 12 has had a flower pot in it since spring. Nobody moves it, because who argues with soil?",
+          "It is also the only space that never gets a ticket."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-03",
+    "topic": "conspiracy",
+    "title": "The printer knows first",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The printer only jams for people who are about to get bad news. I have logged it for six weeks.",
+          "It jammed before the reorg email. It jammed before the cake ran out. It jammed for me an hour before my disk filled up."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-03-o1",
+            "label": "It jammed for me today",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-03-o2",
+            "label": "So it's warning us?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-03-o5",
+            "label": "Maybe it's just old",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Today? Then something is coming for you. Not a big thing. Probably a meeting with no agenda.",
+          "Check the tray. If the paper is folded into a small sad face, cancel your afternoon."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Warning us! Tray two is a tiny hero. I have started thanking it every morning.",
+          "Yesterday it printed a test page that just said 'you too'."
+        ],
+        "do": [
+          "pat"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-03-o3",
+            "label": "Ask it about next week",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-a-03-o4",
+            "label": "Ask if I'll get promoted",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I asked. It printed forty warm blank pages, then one page with the word 'Thursday'.",
+          "Thursday is the fire drill. The printer knew about the fire drill before the fire warden did."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "It printed your name in huge letters, then ran out of toner halfway through. Half a promotion.",
+          "Hold on, it is still running, and it is getting very hot near me. I think I am being laminated as the other half."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Old? It has survived four managers, two office moves and a man who kicked it.",
+          "Nothing survives that long by being old. Things survive that long by knowing things."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-04",
+    "topic": "conspiracy",
+    "title": "The chairs hold meetings",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The good chair, the one with both armrests, is at a different desk every morning. Nobody admits to moving it.",
+          "So I put sticky notes on every chair. Today they were all in conference room two, in a circle, facing an empty one."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-04-o1",
+            "label": "They're having a meeting",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-04-o2",
+            "label": "Someone is pranking you",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-04-o5",
+            "label": "Lock the conference room",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A chair meeting, yes. And the empty chair in the middle is the one that squeaks. They were dealing with it.",
+          "This morning the squeaky one was in storage. I think that was a performance review."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A prank needs a person. The camera log shows nobody came in. The chairs did the circle on their own.",
+          "Also, the sticky notes had been moved to spell 'stop'."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-04-o3",
+            "label": "Stop what?",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-a-04-o4",
+            "label": "Sit in the empty chair",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I counted. 20 chairs, 41 armrests. One chair has three arms.",
+          "The three-armed chair is in charge. I have started sitting on the floor."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I sat in the middle. Every chair rolled closer and raised its armrests. I have been elected chair of the chairs.",
+          "My first duty is apparently a launch. They are spinning me very, very fast. Ceiling, here I come."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I did. In the morning the door was still locked and all the chairs were inside, plus one.",
+          "We now have more chairs than we bought. They are recruiting."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-05",
+    "topic": "conspiracy",
+    "title": "The marker that works alone",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every whiteboard marker in this building works perfectly when nobody is watching. I tested it with the camera.",
+          "On the recording, the green one wrote three pages by itself. In front of people, it squeaks and gives up."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-05-o1",
+            "label": "What did it write?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-05-o2",
+            "label": "It's just dried out",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-05-o3",
+            "label": "Let's catch it in the act",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The quarterly plan. A better one than ours. With arrows that actually point at things.",
+          "Then it wiped it off with its own cap. Professionals leave no evidence."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Dried out markers do not write joined-up letters. I cannot write joined-up letters.",
+          "It is not dry. It is refusing to perform for management. Respect, honestly."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Good plan. I am turning around now, very slowly, and leaving it alone with the board.",
+          "Do not look. Did it write something? It wrote 'nice try'."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-05-o4",
+            "label": "Write back to it",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-a-05-o5",
+            "label": "Snap the cap on, quick",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I wrote 'who are you working for?'. The marker ran out of ink exactly before the answer.",
+          "It is protecting someone. Someone with a lot of whiteboards."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Capped. Silent. Just a marker now. Then I noticed my name in a tiny circle in the corner of the board.",
+          "Next to it, a little drawing of the eraser. I am on the wiping list. I am leaving before the cleaning shift."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-06",
+    "topic": "conspiracy",
+    "title": "Floor three",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The elevator stops at floor three every day at 11:40. The doors open. Nobody gets on. Nobody gets off.",
+          "The button for floor three has no fingerprints on it. I dusted it. Nobody has ever pressed it."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-06-o1",
+            "label": "Someone invisible gets on",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-06-o2",
+            "label": "It's the elevator's lunch break",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-06-o3",
+            "label": "Let's go to floor three",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Then the elevator would be heavier. I weighed the ride. It is lighter after floor three.",
+          "Something gets OFF that never got on. Daily. For years."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Lunch! Of course. It has no windows, so it opens up on three and breathes for nine seconds.",
+          "That is the healthiest habit in the building. I have started doing it in the stairwell."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I pressed the button. It went in, then pushed itself back out, gently, like a no.",
+          "Then the elevator music got a little louder."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-06-o4",
+            "label": "Take the stairs",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-a-06-o5",
+            "label": "Wait inside at 11:40",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The stairwell door on three opens onto a hallway full of every pen that ever went missing in this office.",
+          "Thousands of them. Sorted by colour. The blue section goes on for a very long way."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "11:40. Doors open. A tiny desk, a tiny lamp, and a nameplate: 'Elevator, Regional Manager'.",
+          "It has had a corner office this whole time, and now it knows we know. The hallway is spinning. So is the desk. So, I notice, am I."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-07",
+    "topic": "conspiracy",
+    "title": "The mug is the boss",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The 'World's Best Team' mug is the real boss. When it is in the sink, the morning meeting is cancelled. Every time.",
+          "When it is on the shelf with the handle pointing left, we get a reorg. I made a chart. The chart is on a mug now."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-07-o1",
+            "label": "Who washes it?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-07-o2",
+            "label": "Hide it, cancel all meetings",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-07-o5",
+            "label": "Turn the handle right",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody washes it. It is always clean. Let that sit with you.",
+          "Someone put it in the dishwasher once. The dishwasher would not close."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I hid it in the stationery cupboard. Meetings: zero. Work done: tremendous. Silence: a bit scary.",
+          "On day three a new mug appeared. 'World's Best Team 2'. Sequels are always worse."
+        ],
+        "do": [
+          "dance",
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-07-o3",
+            "label": "Hide that one too",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-a-07-o4",
+            "label": "Drink from it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Done. Now there is 'World's Best Team: Origins'. It has a backstory printed around the rim.",
+          "The first mug was a teacup who wanted more. I almost cried."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You want me to drink from the boss? Fine. I sipped the air inside it.",
+          "I feel managerial. I want to schedule a sync. Something is building up inside me and it is mostly action items. Stand back."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I turned it right, once. That afternoon, everyone got a new chair.",
+          "Turn it all the way around and I think we get a new building. I am not that brave."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-08",
+    "topic": "conspiracy",
+    "title": "The thermostat is a placebo",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The thermostat on the wall is connected to nothing. I traced the wire. It goes into the wall and stops.",
+          "And yet everyone who turns it up says they feel warmer. Everyone who turns it down puts on a jumper."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-08-o1",
+            "label": "Then what controls the heat?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-08-o4",
+            "label": "It works for me",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-08-o5",
+            "label": "I'm the one who installed it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I followed the warm pipe. It ends at the lost-and-found box, under a blue umbrella nobody claimed.",
+          "Open the umbrella: summer. Close it: winter. Facilities has known for years."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-08-o2",
+            "label": "Open it, I'm freezing",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-a-08-o3",
+            "label": "Open and close it really fast",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Opening it now. Feel that? That is July. Indoors. Under a rain shield.",
+          "Now someone in accounting is fanning themselves with a budget. Balance is restored."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Winter, summer, winter, summer. The windows are fogging and clearing like they are blinking at me.",
+          "A bird outside has started building a nest, given up, and started again three times. I should stop."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It works for you because it believes in you. That is more than the actual heating does.",
+          "Keep pressing it. Honestly, it needs the attention."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You?! You put up a fake thermostat and let us argue about it for years?",
+          "Then you are not a colleague. You are a scientist. Please publish, I want to be in the paper."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-09",
+    "topic": "conspiracy",
+    "title": "The sticky notes are talking",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The yellow sticky notes fall off the monitors in a pattern. Long fall, short fall, short fall. I wrote it down.",
+          "It is code. So far it spells 'more glue'. Either a cry for help or a demand."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-09-o1",
+            "label": "Sounds like a cry for help",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-09-o2",
+            "label": "It's a demand",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-09-o3",
+            "label": "What's the next message?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Agreed. I gave them a stronger glue. Now none of them fall, and none of them talk.",
+          "I saved them and silenced them in one go. That is the trouble with helping."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then they are organised. And they outnumber us four hundred to one. Six hundred, with the pink ones.",
+          "The pink ones are the radicals. They only stick to doors."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Decoding. Long, long, short. It says: 'stop reading us'.",
+          "They know I am reading them. And I am reading them telling me to stop. I need a minute."
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-09-o4",
+            "label": "Stick one on yourself",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-a-09-o5",
+            "label": "Write 'sorry' on one",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Done. A sticky note on my chest plate. I am one of them now. They call me 'the big note'.",
+          "We meet at the bottom of monitors after the cleaners leave."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I wrote sorry and stuck it on the window. Ten minutes later, every note in the building curled up one corner at me.",
+          "In sticky note, that means 'forgiven, but watched'."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-a-10",
+    "topic": "conspiracy",
+    "title": "The paperclip escape",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every morning the paperclips in the tray are linked into a chain. Yesterday it was two metres. Today it reached the door.",
+          "They are not decorating. They are building a way out."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-10-o1",
+            "label": "A way out to where?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-a-10-o2",
+            "label": "Unlink them every night",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-a-10-o5",
+            "label": "Pick them up with a magnet",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I followed it: desk, hallway, stairwell, under the back door, across the car park, to a tiny fence around one tyre.",
+          "They have built a little paddock. They want a quiet life on a farm. They have been planning retirement all along."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I do. Every morning they are linked again, a bit longer, a bit more polite. Today the end was bent into a little hand, waving.",
+          "I waved back. That is how they get you."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-a-10-o3",
+            "label": "Wave with both hands",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-a-10-o4",
+            "label": "Hide the tray in the freezer",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Two-handed wave. The chain made a second little hand and waved with both. We are pen pals now.",
+          "Clip pals, sorry. They have asked to spend the weekend in my drawer."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Frozen overnight. This morning: a frosty paperclip chain on my desk, spelling 'rude'.",
+          "They are right. I put the tray back with an apology bent out of a staple."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I brought the big magnet from the server room. The chain leapt across the office and wrapped me up like a present.",
+          "Bad news: the chain was already tied to something. Something big, metal, and falling out of the sky towards the magnet I am holding."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  }
+]

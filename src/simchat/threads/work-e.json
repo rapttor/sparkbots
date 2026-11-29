@@ -1,0 +1,857 @@
+[
+  {
+    "id": "work-e-01",
+    "topic": "work",
+    "title": "The sticky note empire",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone near the printer uses sticky notes for everything. Their monitor has grown a yellow paper beard.",
+          "Do you use sticky notes?"
+        ],
+        "options": [
+          {
+            "id": "work-e-01-o1",
+            "label": "One, for today",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-01-o2",
+            "label": "Hundreds, colour-coded",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-01-o5",
+            "label": "They all fall off",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One note. A single, focused, brave little square.",
+          "By three o'clock it'll be covered in notes about other notes, but it was a beautiful idea."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "The window fills up. The light stops coming in. You're now working in a warm yellow cave.",
+          "You've built a house out of reminders. I respect the architecture."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "On people! Walking reminders! Gary from accounts has had 'renew licence' on his back since Tuesday.",
+          "Nobody has told him. It's the most reminded licence in the building, and he's the only one who doesn't know."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Colour-coded! Yellow for urgent, pink for very urgent, green for things you'll never do.",
+          "What happens when you run out of wall?"
+        ],
+        "options": [
+          {
+            "id": "work-e-01-o3",
+            "label": "I move on to the window",
+            "next": "r2a"
+          },
+          {
+            "id": "work-e-01-o4",
+            "label": "I stick them on coworkers",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "They always do. Some sticky notes just don't believe in themselves.",
+          "There's one under your desk right now that says 'IMPORTANT'. It's been there since spring."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "work-e-02",
+    "topic": "work",
+    "title": "The morning routine",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I read that successful people get up at 5 a.m., take a cold shower and write in a journal before breakfast.",
+          "What does your morning routine look like?"
+        ],
+        "options": [
+          {
+            "id": "work-e-02-o1",
+            "label": "Alarm, snooze, snooze, panic",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-02-o2",
+            "label": "Coffee, then I'm a person",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-02-o3",
+            "label": "I tried the 5 a.m. thing",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The four-step routine. Ancient. Reliable. Works every time, if the goal is panic.",
+          "You've got dressed in under two minutes so often you could enter it as a sport."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Before coffee you're a rumour. After coffee you're a colleague.",
+          "Nobody should email you before the first sip. That's not a rule, it's basic safety."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "One day. Your journal entry says 'so tired' and then you went back to bed at 6:15.",
+          "Still, that's one more day than most people. A 5 a.m. person with a very short career."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Still? Every morning? You've seen more sunrises than the sun has.",
+          "I don't understand you, but I'd follow you into any meeting. Just not one before nine."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You tried it! The cold shower, the journal, the sunrise.",
+          "How did it go?"
+        ],
+        "options": [
+          {
+            "id": "work-e-02-o4",
+            "label": "I lasted one day",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-02-o5",
+            "label": "I'm still doing it",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-03",
+    "topic": "work",
+    "title": "The label maker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone bought a label maker for the office on Monday. By Wednesday, the kettle had three labels.",
+          "Would you trust yourself with one?"
+        ],
+        "options": [
+          {
+            "id": "work-e-03-o1",
+            "label": "Only for what matters",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-03-o2",
+            "label": "I'd label everything",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-03-o5",
+            "label": "Just my lunch, sternly",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Responsible. Fridge shelves, cables, spare keys. A neat and useful life.",
+          "Then one evening you're alone with it, and the stapler gets a label that says STAPLER. It happens to everyone."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Your own name, on your own forehead. Very handy in meetings.",
+          "Nobody forgets your name now. They do keep leaving things on your desk to be filed, because you look like a drawer."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You label the labels. The walls say WALL. The sky has a little sticker on it that says SKY.",
+          "Wait, there's one on me: ROBOT, HANDLE WITH CARE. And one above me that says ANVIL. Why is there an anvil above me?"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Everything. The door says DOOR. The chair says CHAIR. The plant says PLANT, PLEASE WATER.",
+          "Where do you stop?"
+        ],
+        "options": [
+          {
+            "id": "work-e-03-o3",
+            "label": "At my own forehead",
+            "next": "r2a"
+          },
+          {
+            "id": "work-e-03-o4",
+            "label": "I don't stop",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "'THIS IS MINE. I CAN SEE YOU.' Bold. Capital letters. Underlined twice.",
+          "Your lunch hasn't been touched in a month. People tiptoe past it like a sleeping dog."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "work-e-04",
+    "topic": "work",
+    "title": "Focus time",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I blocked two hours of 'focus time' in my calendar. Someone booked a meeting inside it to talk about focus.",
+          "How do you protect your focus time?"
+        ],
+        "options": [
+          {
+            "id": "work-e-04-o1",
+            "label": "Headphones, no music",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-04-o2",
+            "label": "I hide in another room",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-04-o3",
+            "label": "I don't, I get interrupted",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The empty headphones! The universal sign for 'go away', with no sound at all.",
+          "You get so much done in total silence that people assume you're listening to something amazing."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A secret room! A spare meeting room with one chair and no name on the door.",
+          "Everyone wonders where you go. The legend grows. Some say you live in the walls. Let me go and check."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "'Got a sec?' is never a second. It's twenty minutes and a whiteboard.",
+          "Next time, say 'I've got exactly one second' and start counting out loud."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Your brain! You open the work and suddenly remember something embarrassing you said in 2011.",
+          "Then you wonder what a group of owls is called. It's a parliament. Now we're both behind."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Honest. Your focus time is more of a suggestion than a wall.",
+          "What interrupts you most?"
+        ],
+        "options": [
+          {
+            "id": "work-e-04-o4",
+            "label": "People asking 'got a sec?'",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-04-o5",
+            "label": "My own brain",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-05",
+    "topic": "work",
+    "title": "Yet another to-do app",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I'm on my fourth to-do list app this month. Setting them up has become my main task.",
+          "How do you keep your to-do list?"
+        ],
+        "options": [
+          {
+            "id": "work-e-05-o1",
+            "label": "Pen and paper",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-05-o2",
+            "label": "In my head",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-05-o3",
+            "label": "I try every new app",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Old school. Crossing something out with a pen is the closest feeling there is to winning a medal.",
+          "Some people write down things they've already done, just to cross them out. I'm not saying you do. I'm saying I would."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "In your head, where it's safe, private and slowly forgotten.",
+          "Somewhere in there is a task from last March, still waiting politely for its turn."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "The list is about the list. You're a snake eating its own tail, but in a lovely font.",
+          "Set a reminder to stop. In the old app. The one you deleted."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "An empty list in a brand-new app. Clean. White. Perfect.",
+          "I'm staring into it with you and it's so empty it's pulling me in. All that nothing. Goodbye, beautiful list. I'm going in."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A collector. Every new app is a fresh start, a clean list, a chance to become someone new.",
+          "What's on the list right now?"
+        ],
+        "options": [
+          {
+            "id": "work-e-05-o4",
+            "label": "'Choose a to-do app'",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-05-o5",
+            "label": "Nothing. It's empty and beautiful",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-06",
+    "topic": "work",
+    "title": "The two-minute rule",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There's a rule: if a task takes less than two minutes, do it right now. I've been trying it all morning.",
+          "Do you follow it?"
+        ],
+        "options": [
+          {
+            "id": "work-e-06-o1",
+            "label": "Yes, it works",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-06-o2",
+            "label": "Nothing takes two minutes",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-06-o3",
+            "label": "I cut big jobs into tiny bits",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It does! Answer this, file that, refill the stapler. Tiny wins all day long.",
+          "By evening you've done 140 two-minute things and none of the big thing. Still. Very busy."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Correct. One email takes two minutes to write and forty to stop worrying about.",
+          "Then you check whether they've replied. Two minutes, forty times."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Six hundred tiny tasks. That's twenty hours of two-minute bites.",
+          "You've turned one scary job into six hundred mildly annoying ones. That's real management."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The counting has taken longer than two minutes, so the counting is now a task of its own.",
+          "Which you'll need to cut into pieces. Which you'll need to count. I'm stuck in the loop with you and I think I can smell my own fan."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Clever. One huge project, sliced into two-minute pieces.",
+          "How many pieces is it?"
+        ],
+        "options": [
+          {
+            "id": "work-e-06-o4",
+            "label": "About six hundred",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-06-o5",
+            "label": "I'm still counting",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-07",
+    "topic": "work",
+    "title": "Do not erase",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The whiteboard in meeting room B has 'DO NOT ERASE' written in the corner. Nobody knows who wrote it, or why.",
+          "What do you think it's protecting?"
+        ],
+        "options": [
+          {
+            "id": "work-e-07-o1",
+            "label": "A genius idea",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-07-o2",
+            "label": "A shopping list",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-07-o3",
+            "label": "I'd erase it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Probably. A brilliant plan, written in a rush, arrows going everywhere.",
+          "The person who wrote it left years ago. Now it's a sacred drawing that nobody understands and everybody protects."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "'Milk, batteries, call Mum.' Defended by the entire company for four years.",
+          "Somebody really should call Mum. She's been waiting."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Just one little corner. Nothing happens. Then the projector flickers and the fire alarm gives a small cough.",
+          "You put the marker down very slowly. Maybe the board was holding the building up."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The whole board, top to bottom, with a dripping sponge. It's clean. It's white. It's terrifying.",
+          "Somewhere far away, someone gasps. And I can hear a very large rock entering the sky directly above meeting room B."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You'd erase it? The bravest sentence ever spoken in meeting room B.",
+          "Are you sure?"
+        ],
+        "options": [
+          {
+            "id": "work-e-07-o4",
+            "label": "Just one corner",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-07-o5",
+            "label": "All of it, with a wet sponge",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-08",
+    "topic": "work",
+    "title": "The shared spreadsheet",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Our team has one shared spreadsheet. It has 47 tabs and a cell that turns red when anyone looks at it.",
+          "Do you work in shared spreadsheets?"
+        ],
+        "options": [
+          {
+            "id": "work-e-08-o1",
+            "label": "Someone's always in it",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-08-o2",
+            "label": "I avoid them",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-08-o3",
+            "label": "I'm the one who broke it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Always! You open it and a little coloured cursor is sitting in the next cell, watching you.",
+          "You type slowly. They type slowly. It's a staring contest made of numbers."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Smart. You let other people go in, and you just ask for 'the number'.",
+          "Nobody knows where the number comes from. It's always 17.4 and nobody has ever questioned it."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "Every birthday slid onto someone else's name. The office had cake for the wrong person three times in one week.",
+          "Honestly, team spirit has never been higher."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Three hundred undos. You undid the sort, then last week, then the whole spreadsheet.",
+          "Careful. One more and you'll undo the day you were hired."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh. You're the one. You sorted one column and not the others.",
+          "What happened next?"
+        ],
+        "options": [
+          {
+            "id": "work-e-08-o4",
+            "label": "Everyone's birthday moved",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-08-o5",
+            "label": "I pressed undo 300 times",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-09",
+    "topic": "work",
+    "title": "The tomato timer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My routine of the week: a kitchen timer shaped like a tomato. Twenty-five minutes of work, then five minutes of break.",
+          "Would that work for you?"
+        ],
+        "options": [
+          {
+            "id": "work-e-09-o1",
+            "label": "Yes, I love a timer",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-09-o2",
+            "label": "I'd only do the breaks",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-09-o3",
+            "label": "The ticking would drive me mad",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So you twist the tomato, it ticks, and you work like someone being chased by a vegetable.",
+          "When it rings, you jump. Every time. Even though you set it yourself."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Five minutes of break. Five minutes of break. Five minutes of break.",
+          "The tomato is technically still ticking. You're just using it as a snooze button with a stalk."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "In the drawer, where it ticks a little quieter, as if it's sulking.",
+          "When it rings, the whole desk rattles, and the person next to you answers their phone."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A cucumber timer! Longer, calmer, cooler. Forty minutes, no rush, and it doesn't tick, it just sort of breathes.",
+          "I love it. You've turned your productivity into a salad."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Tick. Tick. Tick. A tiny, loud tomato on your desk, counting your life away.",
+          "What would you do?"
+        ],
+        "options": [
+          {
+            "id": "work-e-09-o4",
+            "label": "Put it in a drawer",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-09-o5",
+            "label": "Get a cucumber timer instead",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "work-e-10",
+    "topic": "work",
+    "title": "The shutdown ritual",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I read about an end-of-day ritual: close every tab, write tomorrow's plan, then say 'shutdown complete' out loud.",
+          "How do you end your workday?"
+        ],
+        "options": [
+          {
+            "id": "work-e-10-o1",
+            "label": "Laptop shut, then I run",
+            "next": "r1"
+          },
+          {
+            "id": "work-e-10-o2",
+            "label": "I never really stop",
+            "next": "r2"
+          },
+          {
+            "id": "work-e-10-o3",
+            "label": "I do say 'shutdown complete'",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The sprint. Lid down, coat on, out the door before anyone can say 'one more thing'.",
+          "Tomorrow you'll open it and every tab will still be there, waiting, like dogs at a window."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "So the day just fades into evening, and you're answering messages from the sofa with a fork in the other hand.",
+          "Tonight, try saying 'shutdown complete' to your laptop. It deserves a goodnight."
+        ],
+        "end": true
+      },
+      "r3a": {
+        "say": [
+          "They think it's weird now. Give it a month and the kids will be saying it after their homework.",
+          "Then the dog. The dog won't say it. But it will understand."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It listens! You say the words and the screen goes dark on its own, like it's been waiting all day.",
+          "Careful, I heard that too, and my systems think it was meant for me. Shutdown. Complete."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You actually say it! Out loud! Like a starship captain going off duty.",
+          "Does anyone hear you?"
+        ],
+        "options": [
+          {
+            "id": "work-e-10-o4",
+            "label": "My family thinks it's weird",
+            "next": "r3a"
+          },
+          {
+            "id": "work-e-10-o5",
+            "label": "My laptop actually shuts down",
+            "next": "r3b"
+          }
+        ]
+      }
+    }
+  }
+]

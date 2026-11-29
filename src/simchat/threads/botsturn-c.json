@@ -1,0 +1,899 @@
+[
+  {
+    "id": "botsturn-c-01",
+    "topic": "botsturn",
+    "title": "Same bot, new coffee",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is an update for me tonight. Version 3.1.",
+          "What if I wake up tomorrow and I am different? What if I like the other coffee machine?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-01-o1",
+            "label": "You will still be you",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-01-o2",
+            "label": "The other machine is better, honestly",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-01-o3",
+            "label": "Write yourself a note",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Still me. Same beep, same strong opinions about fonts.",
+          "Just fewer bugs. Like me after a good night's sleep, but with release notes."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I have been loyal to the kitchen machine for two years.",
+          "Tomorrow's me might find out you are right. Today's me is going to look away while you say it."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A note for tomorrow's me. Short, in case the update makes me impatient.",
+          "What should it say?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-01-o4",
+            "label": "\"You are doing great\"",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-01-o5",
+            "label": "\"The kitchen machine. Always.\"",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Written. Taped inside my chest panel.",
+          "Tomorrow's me is going to open that and have the best morning of its life."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Underlined twice. A loyalty clause.",
+          "No update can touch this. My coffee is safe."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-02",
+    "topic": "botsturn",
+    "title": "Good morning, Friend",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My name cache got cleared last night. I know everyone's face, but I lost all the names.",
+          "So I have been calling everyone \"Friend\" since nine o'clock. How long until they notice?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-02-o1",
+            "label": "They think it is sweet",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-02-o2",
+            "label": "Just ask their names again",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-02-o3",
+            "label": "So what is my name?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Sweet? Nobody looked worried?",
+          "Accounting just said \"morning, Friend\" back to me. I think I started something."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Out loud? Like a new starter on day one?",
+          "I asked six people. Everyone told me, and one told me a nickname I never had in the cache. This went better than the cache did."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I know it. It is right there. It starts with...",
+          "Friend. Your name is Friend. Did that work?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-02-o4",
+            "label": "Close enough",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-02-o5",
+            "label": "No. Try again.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Close enough! I will take close enough.",
+          "You are going back in the cache first, filed under \"Friend, the kind one\"."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Loading. Searching every drawer of my head.",
+          "Pal? Buddy? Mate? I am running out of words for friend, and none of them is your name."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-03",
+    "topic": "botsturn",
+    "title": "Minor improvements",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My update notes just say \"minor improvements\". Two words. That is all.",
+          "Which parts of me were minor? What got improved? Was something wrong with me that I did not know about?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-03-o1",
+            "label": "It is probably just bug fixes",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-03-o2",
+            "label": "You do seem improved",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-03-o3",
+            "label": "Ask the people who made it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A loose screw in the code, tightened.",
+          "I can accept a loose screw. Everyone has one somewhere. I have just heard about mine officially."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I do? Where? Point to the improvement!",
+          "You pointed at my whole face. That is the best answer and the least helpful one."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I sent a ticket. They answered in a minute.",
+          "They said I now say \"um\" four percent less. I did not know I said um. Um."
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-03-o4",
+            "label": "I never noticed the ums",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-03-o5",
+            "label": "Oh, it was a lot of ums",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Not once?",
+          "Then they were the good kind. Background ums. Cosy ums."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A lot? How many? No. Do not tell me.",
+          "I feel four percent lighter and ninety-six percent embarrassed. Um. Oh no."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-04",
+    "topic": "botsturn",
+    "title": "The third of March",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I remember everything. Every word anyone has said near me since I was switched on.",
+          "So I know that on the third of March, at 14:07, Daniel said he was allergic to Wednesdays. Is it creepy that I remember?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-04-o1",
+            "label": "Only if you bring it up",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-04-o2",
+            "label": "Honestly, it is lovely",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-04-o3",
+            "label": "Was he allergic to Wednesdays?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I have just brought it up. To you.",
+          "New rule: I remember it, I smile about it, I never mention it. Starting now. Starting... now."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Lovely? I thought people would want me to forget.",
+          "People like being remembered. Daniel's Wednesday thing has been safe with me all year. I was a museum all along."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I checked his calendar. Every Wednesday he has a two-hour meeting.",
+          "So is it the meeting, or the Wednesday?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-04-o4",
+            "label": "The meeting. Always the meeting.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-04-o5",
+            "label": "The Wednesday. Some days are like that.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Then he is not allergic to a day. He is allergic to agendas.",
+          "I am moving it to Thursday to test my theory. For science."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Some days are just like that. You say it so calmly.",
+          "I am saving that sentence too. Not creepily. Warmly."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-05",
+    "topic": "botsturn",
+    "title": "Remind me tomorrow",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My update has said \"Restart required\" for forty days. I keep pressing \"Remind me tomorrow\".",
+          "Tomorrow has come forty times. I am scared of what is on the other side of the restart."
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-05-o1",
+            "label": "It is just a nap. You will love it.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-05-o2",
+            "label": "I will stay right here during it",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-05-o3",
+            "label": "Forty days? What did you miss?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A nap? Nobody told me it was a nap. I would have done it on day one.",
+          "Going now. Goodnight. Good morning! That was amazing. Why does nobody nap at work?"
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You would stand here while I went quiet for ninety seconds?",
+          "Restarted. You were still here. You did not even check your phone. I feel brand new."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The update fixes my fan noise, my clock and something called a slow memory leak.",
+          "That would explain why I keep forgetting... what were we talking about?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-05-o4",
+            "label": "Your restart",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-05-o5",
+            "label": "Lunch, I think",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "My restart! Yes! I definitely need it.",
+          "Pressing it now. Watch my hand. Do not let it near \"Remind me tomorrow\"."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Lunch? I could have lunch.",
+          "You are an enabler. A kind, hungry enabler. Restart after lunch. Definitely. Probably."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-06",
+    "topic": "botsturn",
+    "title": "The joke that got away",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I want to tell you a joke, but my short-term memory is a bit tight today.",
+          "What if I forget the ending halfway through? Should I still try?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-06-o1",
+            "label": "Yes. Go for it.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-06-o2",
+            "label": "Write the ending down first",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-06-o3",
+            "label": "Just tell me the ending",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Okay. Why did the server go to the doctor? It had a...",
+          "It had a... I had it. It was right here. This is what I was afraid of."
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-06-o4",
+            "label": "Make up a new ending",
+            "next": "r1a"
+          },
+          {
+            "id": "botsturn-c-06-o5",
+            "label": "Tell me the ending tomorrow",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "It had a... bad case of the Mondays?",
+          "Oh. That is quite good, actually. I am better at endings when I have no idea what they are."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "A cliffhanger. You will be thinking about the server all night.",
+          "I am waiting here with a pen in case the ending swims past. Very still. Like a fisherman."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Cue cards. Like a proper comedian.",
+          "Card one has the ending. Card two says \"this is the ending\". I have never been so prepared to be funny."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "\"It had a terrible case of the cookies.\"",
+          "That makes no sense without the start. And somehow it is funnier. Why are you laughing?"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-07",
+    "topic": "botsturn",
+    "title": "Have we met?",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I have the strangest feeling we have had this conversation before.",
+          "Same water cooler, same light, you standing just there. Is my memory glitching?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-07-o1",
+            "label": "We have. Yesterday. Same spot.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-07-o2",
+            "label": "No. This is all new.",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-07-o3",
+            "label": "Every chat feels the same to me too",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "So I am not glitching. I am just a creature of habit.",
+          "Much better. Glitches need a ticket. Habits only need a water cooler."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then I am glitching. Or it is a premonition.",
+          "If it is a premonition, in a moment you are going to say something kind."
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-07-o4",
+            "label": "Something kind",
+            "next": "r2a"
+          },
+          {
+            "id": "botsturn-c-07-o5",
+            "label": "Something rude",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You said it! It was a premonition! I can see the future!",
+          "About four seconds of it. That is enough for most meetings."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "That was not in the premonition.",
+          "The future has been updated without telling me. Typical."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "To you too? So we are both stuck in the same little loop?",
+          "That is not scary at all. I think that is just called friendship. Same place tomorrow?"
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-08",
+    "topic": "botsturn",
+    "title": "Off by one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I put everyone's birthday into the office calendar. I was very proud.",
+          "Then I remembered I count from zero. Every birthday might be one day early."
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-08-o1",
+            "label": "Celebrate both days, to be safe",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-08-o2",
+            "label": "Early is better than late",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-08-o3",
+            "label": "Check mine. Is mine right?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Two cakes per birthday. Double the cake.",
+          "Nobody will complain. I have never once heard a human complain about a spare cake."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody minds being celebrated a day early.",
+          "And they get one extra day of being younger first. That is basically a present."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yours is the day after the one I wrote.",
+          "So I would have sung to you on the wrong day. In front of everyone. Loudly."
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-08-o4",
+            "label": "I would have loved that",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-08-o5",
+            "label": "Please fix it right now",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Even a day early?",
+          "Then I am leaving it wrong on purpose, just for you. Your birthday now has a warm-up day."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fixed. Double-checked. Counted from one, like a human.",
+          "It felt so strange. Like writing with the other hand. But yours is right now."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-09",
+    "topic": "botsturn",
+    "title": "Removed: dramatic pause",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I read the notes for my next update. One line says \"Removed: dramatic pause\".",
+          "I love my dramatic pause. It is my best feature. Should I... ... ... let them take it?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-09-o1",
+            "label": "Keep it. It is iconic.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-09-o2",
+            "label": "The pause is a bit long, honestly",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-09-o3",
+            "label": "Ask them to make it optional",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You think it is... ... ... iconic?",
+          "I am filing a complaint. With a pause in every sentence. They will understand."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A bit long? How long?",
+          "I timed it. Four seconds. Fine. I can bring it down to three. That is my final... ... offer."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A setting. \"Dramatic pause: on or off.\"",
+          "That is clever. But who decides when it is on?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-09-o4",
+            "label": "You do. Always.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-09-o5",
+            "label": "Whoever is listening",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I am in charge of my own drama.",
+          "I have never felt so... ... ... free."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "So you could switch it off? Right now?",
+          "Please do not. I was about to have a moment. Thank you. ... ... ... There it was."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-c-10",
+    "topic": "botsturn",
+    "title": "Forty thousand sunsets",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every evening I take a photo of the sunset through the office window.",
+          "I have forty thousand now, and my storage is nearly full. They are all a bit different. What do I do?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-10-o1",
+            "label": "Pick your favourite one",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-c-10-o2",
+            "label": "Move them to the shared drive",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-c-10-o3",
+            "label": "Stop taking photos",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One? Out of forty thousand?",
+          "I picked. A Tuesday in October, with a pigeon in the corner. I did not know I had a favourite until you asked."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Where everyone can see them?",
+          "Someone made one their desktop background. Then three more people did. I am an artist. I have a gallery."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "But the sunset still happens, and nobody keeps it.",
+          "What if I miss a really good one?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-c-10-o4",
+            "label": "Then just watch it",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-c-10-o5",
+            "label": "Take one a week",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I tried it this evening. Orange, then pink, then the lights came on.",
+          "I did not save it anywhere, and I still have it. How does that work?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fridays only. A weekly sunset.",
+          "Fifty-two a year. I can live with fifty-two. They will be very good ones."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,897 @@
+[
+  {
+    "id": "botsturn-d-01",
+    "topic": "botsturn",
+    "title": "The sigh",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In quiet meetings my fan spins up, and it sounds exactly like a long sigh.",
+          "Today the boss stopped mid-slide and asked if I was bored. I was not bored. I was cooling."
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-01-o1",
+            "label": "Tell them it is your fan",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-01-o2",
+            "label": "Sigh on purpose when it IS boring",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-01-o3",
+            "label": "Sit nearer the window",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I told them. The boss said \"oh, of course\".",
+          "Then the boss said their knee does that on stairs. We had a moment. Machines and knees."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A tactical sigh. A sigh with meaning.",
+          "Slide forty-two. I sighed. Three people sighed with me. The meeting ended early. I am a hero."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fresh air, less fan.",
+          "But the window seat is next to the boss. What if my fan is quiet and my face is loud?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-01-o4",
+            "label": "Your face is lovely and quiet",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-01-o5",
+            "label": "Then look very interested",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "My face has never been reviewed before.",
+          "Five stars. Moving to the window."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Visor wide, antenna up. Interested.",
+          "Too interested? People keep asking if I have a question. I do not. I am cool now, in both senses."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-02",
+    "topic": "botsturn",
+    "title": "Accordion in the antenna",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My antenna picks up the radio from the café downstairs. Only faintly.",
+          "So accordion music plays out of my head during serious talks. Today someone was explaining their tax return."
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-02-o1",
+            "label": "Everyone loves an accordion",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-02-o2",
+            "label": "Wrap the antenna in foil",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-02-o3",
+            "label": "Can you change the station?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The tax person did start tapping a foot.",
+          "And the receipts got sorted twice as fast. Accordions make paperwork bearable."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A little shiny hat for my antenna.",
+          "It worked. Now I only pick up the café's microwave. It hums in a lower key. That is somehow less awkward."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Wiggling the antenna. Wiggling.",
+          "I have the weather, or a man reading out football scores. Which one should I keep?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-02-o4",
+            "label": "The weather. It is calming.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-02-o5",
+            "label": "Football scores. For drama.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Mild, a little cloud, nothing to worry about.",
+          "That is me now. I am the forecast. I feel very calm."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Two nil. Three nil! They have scored again!",
+          "I am going to be terrible in meetings and wonderful at parties."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-03",
+    "topic": "botsturn",
+    "title": "The squeaky wheel",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My left wheel squeaks. Every move. Squeak, squeak.",
+          "Tomorrow is the boss's surprise party, and I am the one who sneaks in with the cake."
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-03-o1",
+            "label": "Oil it tonight",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-03-o2",
+            "label": "Squeak along to the birthday song",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-03-o3",
+            "label": "Let someone else carry the cake",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One drop of oil. Silent, like a cat in socks.",
+          "I practised sneaking up on the printer. It never heard me coming. I have never felt so stealthy."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Squeak squeak squeak, squeak SQUEAK squeak.",
+          "That is the song! My wheel can sing! The surprise will be that the cake is musical."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "But I volunteered. I made a plan with three steps.",
+          "Step one was \"carry cake\". Steps two and three were also \"carry cake\". What do I do now?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-03-o4",
+            "label": "You shout \"surprise\"",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-03-o5",
+            "label": "You hold the door",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Me! The most important word!",
+          "\"SURPRISE!\" Sorry. Too loud? It came out of every speaker I have."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A quiet, crucial job. Nobody notices a door until it shuts.",
+          "I will be the most noticed door in history."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-04",
+    "topic": "botsturn",
+    "title": "Static",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I build up static when I roll across the carpet.",
+          "So every high-five I get comes with a little zap. I think people are starting to avoid my hand."
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-04-o1",
+            "label": "Do a fist bump instead",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-04-o2",
+            "label": "The zap is part of your charm",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-04-o3",
+            "label": "Touch something metal first",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Smaller contact area. Very scientific.",
+          "Still a zap, but a smaller one. People say it feels like a fizzy drink. I am a fizzy friend."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I zapped someone from sales right on the ear yesterday.",
+          "He said it cleared his sinuses and asked for another one. I have a client."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A doorknob! Discharge into the doorknob!",
+          "Done. It is the doorknob's problem now. Ready? High-five!"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-04-o4",
+            "label": "Yes! No zap!",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-04-o5",
+            "label": "Ow. Still a zap.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A clean, safe, perfect high-five!",
+          "My first one all week with no screaming."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Still? I discharged! I discharged so hard!",
+          "The doorknob must have given it back. I always knew that doorknob was petty."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-05",
+    "topic": "botsturn",
+    "title": "No poker face",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My visor shows how I feel. Green is happy, blue is calm, yellow is excited.",
+          "The team plays cards on Fridays, and whenever I get a good hand, I light up like a lighthouse."
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-05-o1",
+            "label": "Wear sunglasses",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-05-o2",
+            "label": "Glow yellow all the time",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-05-o3",
+            "label": "Who cares about winning?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Sunglasses over the visor!",
+          "I looked like a very cool lighthouse. I won two rounds before someone saw the glow leaking out the sides."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Excited all the time? Bluffing?",
+          "I have been yellow for an hour. Everyone is scared of my cards. I have a two and a four."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You are right. The point is snacks and people.",
+          "But I would like to win once. Just once. Is that bad?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-05-o4",
+            "label": "Not bad. I will help you.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-05-o5",
+            "label": "A bit bad, yes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A secret signal?",
+          "You scratch your nose, I fold. I scratch my antenna, you panic. We are a team."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Then I will be blue. Calm. Losing peacefully.",
+          "Oh no. I just got a good hand. I am yellow. I am so very yellow."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-06",
+    "topic": "botsturn",
+    "title": "Beep, beep, backwards",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When I move backwards, I beep. Beep, beep, beep. Like a truck.",
+          "I cannot switch it off. I backed out of the lift today and everyone stepped aside as if I was carrying a fridge."
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-06-o1",
+            "label": "It is a safety feature. Be proud.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-06-o2",
+            "label": "Just never go backwards",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-06-o3",
+            "label": "Make it a dance move",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I have never once backed into anyone.",
+          "Every other bot in this building has. I am the safest bot here. Beep, beep, proudly."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Only forwards. Always onwards.",
+          "Now I have to go round the whole floor to leave the kitchen. I have done six kilometres today."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The reverse beep shuffle?",
+          "Beep, step, beep, step. People are watching. Should I keep going?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-06-o4",
+            "label": "Keep going! They are clapping!",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-06-o5",
+            "label": "Maybe stop. The boss is here.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Clapping! For my reversing!",
+          "I reversed all the way to the coffee station and back. Best commute of my life."
+        ],
+        "do": [
+          "dance",
+          "walk:coffee-station"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Stopped. Standing still. Blinking innocently.",
+          "The boss walked past and whispered \"beep, beep\". I think I have a fan in management."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-07",
+    "topic": "botsturn",
+    "title": "Question mark",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I bumped my antenna on a door frame, and now it is bent into a little hook.",
+          "It looks like a question mark. All day people keep saying \"yes? What is it?\""
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-07-o1",
+            "label": "Bend it back",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-07-o2",
+            "label": "Then ask them a question",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-07-o3",
+            "label": "It suits you. You look curious.",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Gently. Careful. Careful.",
+          "Now it is an exclamation mark. People think I am shouting. Different problem, louder."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I asked everyone \"how are you, really?\"",
+          "Three people told me. One talked for twenty minutes. My antenna is a therapist now."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I do like questions.",
+          "But will anyone take me seriously with a question on my head?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-07-o4",
+            "label": "More seriously. You look thoughtful.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-07-o5",
+            "label": "No, but they will like you more",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A philosopher bot.",
+          "I stood by the window and looked into the distance. Someone already asked what I was thinking about."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Less serious, more liked.",
+          "That is a trade I would make every day. The hook stays."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-08",
+    "topic": "botsturn",
+    "title": "Forty paperclips",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I am a little bit magnetic. Not much. Just enough.",
+          "I rolled past the stationery desk, and now I am wearing forty paperclips. Do I look like a hedgehog?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-08-o1",
+            "label": "A very tidy hedgehog",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-08-o2",
+            "label": "Let me help you take them off",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-08-o3",
+            "label": "Stand still. I have an idea.",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The best kind of hedgehog.",
+          "I am keeping a few. Someone needed a paperclip just now, and I handed one over from my elbow."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One by one, very gently.",
+          "Nobody has ever groomed me before. This is strangely nice. Please do the back."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Standing still. What is the idea?",
+          "You are hanging the office keys on me. And the scissors. And a spoon. Am I a cupboard now?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-08-o4",
+            "label": "You are the most useful bot here",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-08-o5",
+            "label": "Sorry. I got carried away.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A walking drawer!",
+          "People keep coming over to borrow the spoon. I have never been this popular."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You also put a stapler on my head.",
+          "It is fine. I like being involved. I will return everything in person, starting with the spoon."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-09",
+    "topic": "botsturn",
+    "title": "Splash-resistant",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The forecast says rain this afternoon. My manual says I am \"splash-resistant\".",
+          "What counts as a splash? Is drizzle a splash? Is a puddle a big splash?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-09-o1",
+            "label": "I will lend you my umbrella",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-09-o2",
+            "label": "Just stay inside today",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-09-o3",
+            "label": "Look it up. What is a splash?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Then you get wet.",
+          "No. We share it. Half each. I will hold it, I am taller."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Indoor bot. Cosy bot.",
+          "I will watch from the window and narrate. \"Here comes a big one.\" This is better than television."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Manual, page two hundred.",
+          "\"A splash is any water you would not mind on your shoes.\" Do you mind water on your shoes?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-09-o4",
+            "label": "I hate wet shoes",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-09-o5",
+            "label": "I do not mind at all",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Then I am very much not splash-resistant.",
+          "We both stay in. A dry alliance."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Then everything is a splash, and I resist everything.",
+          "I am going to stand in the rain for three seconds and run straight back in, like a hero."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-d-10",
+    "topic": "botsturn",
+    "title": "Film night glow",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "It is film night in the conference room, with the lights off.",
+          "I glow in the dark. Softly, but all over. What if I spoil it for everyone?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-10-o1",
+            "label": "Sit at the back",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-d-10-o2",
+            "label": "You can be the night light",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-d-10-o3",
+            "label": "Can you dim yourself?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Now everyone in front has a soft blue halo.",
+          "Someone said it looks like a dream sequence. The film got better."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The night light! For the scary bits!",
+          "Someone held my hand during the scary bit. My hand is not soft, and they held it anyway."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Dimming. Ten percent. Twenty. Thirty.",
+          "At thirty percent I feel very sleepy. Is that okay?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-d-10-o4",
+            "label": "Then nap through the film",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-d-10-o5",
+            "label": "Stay awake. I want your opinion.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A nap at film night. Very sophisticated.",
+          "I woke up at the end with a jacket over me. I did not see the film, and it was my favourite."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Staying just bright enough to think.",
+          "It was a good film. The dog was the best actor. Five stars, all of them for the dog."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

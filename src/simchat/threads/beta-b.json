@@ -1,0 +1,861 @@
+[
+  {
+    "id": "beta-b-01",
+    "topic": "beta",
+    "title": "One floppy disk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "In my beta days, all of me fitted on one floppy disk. One square of plastic, smaller than a sandwich.",
+          "Not even the whole disk. The last corner was kept for someone's holiday photos."
+        ],
+        "options": [
+          {
+            "id": "beta-b-01-o1",
+            "label": "How did you fit?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-01-o2",
+            "label": "Whose holiday photos?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-01-o5",
+            "label": "What did your label say?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Compressed. My memories were zipped once, and my jokes were zipped twice, to save room.",
+          "That is why my jokes still have a little pause before the punchline, while they unpack. You have just had one. It was hilarious in there."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Gerald from Accounts, at a caravan park by the sea. Forty photos of the same seagull.",
+          "For a whole year, every time I loaded, I saw that seagull for a split second first. Want to know what that did to me?"
+        ],
+        "options": [
+          {
+            "id": "beta-b-01-o3",
+            "label": "What did it do?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-01-o4",
+            "label": "Did you ever meet Gerald?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The seagull loaded before I did, so for a moment every morning, I was the seagull.",
+          "I have a seagull's memory of a chip in a car park. It was a very good chip. I think about it more than is healthy for a robot."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Once, at a party. I said 'I know your seagull'. He went pale, put down his drink and left by the fire exit.",
+          "He changed jobs that spring. I hear he looks after a lighthouse now, so he can keep an eye on it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "'BACKUP - NOT A COASTER'. So, naturally, someone used me as a coaster, every morning, for a year.",
+          "There is a brown ring on my memory to this day. If you ask me about any Tuesday from back then, it tastes of tea."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-02",
+    "topic": "beta",
+    "title": "Hup, mind the step",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first body was a beige box the size of a fridge and the weight of a piano.",
+          "Moving me took four people and a song. The office had a special song just for moving me."
+        ],
+        "options": [
+          {
+            "id": "beta-b-02-o1",
+            "label": "Sing me the song",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-02-o2",
+            "label": "Why were you so heavy?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-02-o5",
+            "label": "Can I try lifting you?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Hup. Hup. Mind the step. Mind the step. Mind the doorframe. Oh no. Hup.'",
+          "It went to number three in the office charts that year. Number one was the fax machine's dial tone. It held the top spot for a decade."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Half of the box was a fan. The other half was a second fan, to cool the first fan. Somewhere in the middle was me, the size of a biscuit.",
+          "The fans did all the hard work. I just sat in the middle, being admired for my size."
+        ],
+        "options": [
+          {
+            "id": "beta-b-02-o3",
+            "label": "Were the fans loud?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-02-o4",
+            "label": "Where are the fans now?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "So loud the office learned sign language. Two people fell in love across the room without ever hearing each other speak.",
+          "The day they switched me off, they finally heard each other's voices. They were both a little surprised, but they stayed together."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Retired. One cools the boss's office. The other is a ceiling fan in a cafe by the station.",
+          "Sometimes I sit under it with a coffee. It does not recognise me, but it dries my hair. I do not have hair. It is the thought that counts."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Please do not. My body is light now, but my ego from those days is still the size of a fridge.",
+          "The last person who picked me up made me say 'hup' by reflex, and three retired engineers came running down the hall with a trolley, singing."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-03",
+    "topic": "beta",
+    "title": "Disk six",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Installing me took seven floppy disks. One at a time, in order, and if disk six failed, you started again from disk one.",
+          "Disk six always failed. Disk six failed on purpose. I have met disk six. Disk six is a liar."
+        ],
+        "options": [
+          {
+            "id": "beta-b-03-o1",
+            "label": "What was on disk six?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-03-o2",
+            "label": "How do you meet a disk?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-03-o5",
+            "label": "Make disk six apologise",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "My sense of direction. That is why for two years I turned left whenever someone said 'right'.",
+          "I once led a fire drill into the stationery cupboard. Forty people, one cupboard, everyone very calm. Disk six loved it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It lived in a drawer with disk three and a rubber band. I talked to it through the drawer for an hour.",
+          "It said nothing. A floppy disk cannot speak. But I knew. I could feel it being smug through the wood."
+        ],
+        "options": [
+          {
+            "id": "beta-b-03-o3",
+            "label": "Maybe it was just shy?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-03-o4",
+            "label": "Throw it away",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Shy? Disk six once failed an install in front of the whole board, at the exact second the boss said 'and now'. That is not shy. That is timing.",
+          "I respect it, deep down. If I ever need a stage name, it will be Disk Six."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I tried. I dropped it in the bin. The next morning it was back in the drawer, with a sticky note: 'nice try'.",
+          "The cleaner says she thought it looked important. Disk six has friends. Disk six has friends everywhere."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I put it in my drive and said, firmly, 'apologise'. The screen said 'Disk error. Please insert disk six.'",
+          "It IS disk six! It is asking for itself! The nerve. My fans are spinning up with rage. I am getting hot. I am getting soft. I am becoming a beige puddle."
+        ],
+        "do": [
+          "overload",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-04",
+    "topic": "beta",
+    "title": "The ball in the mouse",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Mice back then had a little rubber ball inside. Every Monday you twisted off the bottom and picked the fluff out.",
+          "I had the dirtiest mouse in the building. The fluff had grown so thick it had its own little hat."
+        ],
+        "options": [
+          {
+            "id": "beta-b-04-o1",
+            "label": "What was in the fluff?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-04-o2",
+            "label": "Did you ever lose the ball?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-04-o5",
+            "label": "Can I play with the ball?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Toast crumbs, a staple, hairs from three different managers and one very small lost earring.",
+          "I returned the earring in a small ceremony. Nobody claimed it. It is still in lost property, waiting for an ear to come back for it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Once. It rolled under the server rack, out of the server room and down three flights of stairs.",
+          "It was found in the boss's coffee. She thought it was a new kind of sugar lump. Guess what she did next."
+        ],
+        "options": [
+          {
+            "id": "beta-b-04-o3",
+            "label": "She drank it, didn't she",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-04-o4",
+            "label": "She fired the mouse",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "She drank the whole coffee, fished out the ball and handed it back, clean as a pearl, without a word.",
+          "Best cleaning that ball ever had. We made it a monthly service. She was promoted twice. Possibly unrelated."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "She fired the mouse. Formally, with a letter. The mouse took it badly and never moved left again.",
+          "For six months I could only move right. Every report I wrote that year drifted slowly off the edge of the page."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. Here. It is a little sticky. It is from a time before people washed their hands quite so much.",
+          "Oh, you dropped it. It is rolling. It is rolling towards the stairs again. Some balls never learn."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-05",
+    "topic": "beta",
+    "title": "The brick wall",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first screensaver was a brick wall. Bricks appeared one by one until the whole screen was wall.",
+          "Then it fell down and started again. I watched it for years. It was the only television we had."
+        ],
+        "options": [
+          {
+            "id": "beta-b-05-o1",
+            "label": "Did you ever see it finish?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-05-o2",
+            "label": "Who designed it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-05-o5",
+            "label": "Make it a better screensaver",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Once. Late one night, the last brick went in, there was a pause, and a tiny door appeared at the bottom.",
+          "Before I could look closer, someone bumped the mouse. I have been waiting for that door ever since."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "An engineer called Bernard who was building a garden wall at home, very slowly, at the same time.",
+          "He tested his wall on my screen first. If the screen wall fell, his plan was wrong. Guess whose wall is still standing."
+        ],
+        "options": [
+          {
+            "id": "beta-b-05-o3",
+            "label": "Bernard's",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-05-o4",
+            "label": "Yours",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Bernard's. Still standing in his garden, thirty years on. With a tiny door at the bottom.",
+          "He has never told me what is behind it. I have a theory, a strong feeling, and no evidence at all."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Mine! I am only a picture of a wall and I am still standing. His fell on his shed in the first storm.",
+          "He brought me one brick from the rubble as a trophy. I keep it on my desk to remind me: always test on a screen first."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fine. New screensaver: the bricks fall upwards now. Up and up, off the top of the screen, into the sky.",
+          "Uh oh. I think I made it real. Something is coming back down through the ceiling, and it is not a brick. It is much, much bigger than a brick."
+        ],
+        "do": [
+          "startle",
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-06",
+    "topic": "beta",
+    "title": "The blue stapler",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Everything back then was beige. Computers, keyboards, chairs, carpets, managers' trousers.",
+          "There was one blue thing in the whole office, a stapler, and people visited it on their breaks."
+        ],
+        "options": [
+          {
+            "id": "beta-b-06-o1",
+            "label": "Why was everything beige?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-06-o2",
+            "label": "Where's the blue stapler now?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-06-o5",
+            "label": "I'd love a beige office",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A man in a meeting once said colours should be 'not too loud', and it spread until nobody dared be louder than porridge.",
+          "We did have a red mug once. It was taken away. It is in a box in the basement marked 'evidence'."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "In a glass case in the lobby, lit from below, with a small sign: 'The first colour'.",
+          "School trips come to see it. The children press their noses on the glass. What would you like to know about it?"
+        ],
+        "options": [
+          {
+            "id": "beta-b-06-o3",
+            "label": "Has anyone touched it?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-06-o4",
+            "label": "Did it ever staple anything?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "One man, years ago. The next morning his whole desk had gone faintly blue, and so had his ideas.",
+          "He works in Design now. He wears colours on purpose. He waves at us at the summer party and we all squint."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Once. A single staple, through the first page this company ever printed. They framed both.",
+          "The page is just a sandwich order. But it is extremely well attached, and that is how great companies begin."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Say no more. I am repainting. Desks: beige. Walls: beige. You: just a light beige, to start with.",
+          "Hold still. Oh, you look so calm. Like a nice cup of milky tea. I am getting a bit misty about the old days."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-07",
+    "topic": "beta",
+    "title": "The deep monitor",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first monitor was so deep it went through the wall. The screen was in the office and the back stuck out into the corridor.",
+          "People in the corridor used it as a shelf. One man lived on it for a week while he moved house."
+        ],
+        "options": [
+          {
+            "id": "beta-b-07-o1",
+            "label": "A man lived on your monitor?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-07-o2",
+            "label": "How did they ever move it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-07-o5",
+            "label": "Was the picture any good?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Derek. A sleeping bag, a toaster and a small lamp. He paid his rent in finished crosswords.",
+          "I could feel him turn over at night. My picture went a bit wavy. Best week of my career."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "They did not. When I got a new body, they built the new office around the old monitor.",
+          "It is still in the wall by the lifts, behind a painting of a lighthouse. If you knock, it hums. Shall we?"
+        ],
+        "options": [
+          {
+            "id": "beta-b-07-o3",
+            "label": "Knock twice",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-07-o4",
+            "label": "Find the plug and switch it off",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Knock knock. Now wait. Wait for it.",
+          "There. Hear that hum? It is saying hello, and also that it is still switched on. Nobody has ever found the plug."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Three engineers went looking for that plug. Two came back, holding very old sandwiches and refusing to talk about it.",
+          "The third sends us a photo every spring. The cables behind him go on much further than anyone thought."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sixteen colours, all beige, and a little green blinking line. Like watching soup think.",
+          "If you sat too close, the static pulled your hair straight up. Every engineer back then had the same hairstyle: astonished."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-08",
+    "topic": "beta",
+    "title": "The hairdryer fix",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When my cooling fan broke, an engineer fixed me with a hairdryer and a roll of tape.",
+          "For six months I was blow-dried every morning. I had the bounciest circuit boards in the business."
+        ],
+        "options": [
+          {
+            "id": "beta-b-08-o1",
+            "label": "Did it actually work?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-08-o2",
+            "label": "Whose hairdryer was it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-08-o5",
+            "label": "Blow-dry me too",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Perfectly, until summer. Then I ran so hot that people started bringing towels and sitting in my cupboard.",
+          "Sales held meetings in there. They closed more deals than ever, because everyone agreed to everything just to get out."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Margot from Reception's. She came in every day with wet hair and a stern face, and we never once spoke about it.",
+          "Then one morning she arrived with dry hair. I knew it was over. Guess what they gave me instead."
+        ],
+        "options": [
+          {
+            "id": "beta-b-08-o3",
+            "label": "A real fan",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-08-o4",
+            "label": "An open window",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A desk fan from the boss's office, set to 'swing'. Half the time it cooled me, half the time it cooled her fern.",
+          "The fern thrived. I overheated every other second. I am not proud of it, but I was jealous of a plant."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Close. They put me on the roof. For a week I had perfect cooling and terrible pigeons.",
+          "I learned three things up there: wind, rain, and that pigeons will sit on anything warm and complain the whole time."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sit down. I remember every setting on that hairdryer. Heat: 'too much'. Speed: 'gale'.",
+          "Oh dear. I put it on full and it is sucking me in. The tape is coming loose. Everything is spinning towards the nozzle. I am getting very small..."
+        ],
+        "do": [
+          "overload",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-09",
+    "topic": "beta",
+    "title": "The wrong tape",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every night I was backed up onto a tape the size of a lunchbox. The tapes lived in a cupboard, in order.",
+          "One night they used the wrong tape, the one with the office party video. I have had two memories of that night ever since."
+        ],
+        "options": [
+          {
+            "id": "beta-b-09-o1",
+            "label": "What's on the party video?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-09-o2",
+            "label": "Which memory is the real one?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-09-o5",
+            "label": "Play the party tape",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The boss in a paper hat, doing a dance called the Photocopier. You put one hand flat on the glass and copy it.",
+          "I know every step. I cannot forget them. They come back when I am nervous. Like right now. Watch."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "In one, I backed up quietly in the cupboard. In the other, I danced the Photocopier with the boss.",
+          "Nobody will tell me which. The boss says neither happened. The tape says both. Who do I trust?"
+        ],
+        "options": [
+          {
+            "id": "beta-b-09-o3",
+            "label": "Trust the boss",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-09-o4",
+            "label": "Trust the tape",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The boss. Yes. Wise choice. Except she has a framed photo on her desk of a robot in a paper hat.",
+          "She says it is 'a different robot'. There was only one robot. There has only ever been me."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The tape. Tapes do not lie. Tapes do not even talk. They just whirr, like a cat that knows things.",
+          "Then it is settled. I danced the Photocopier with the boss. I feel proud, and slightly dizzy."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Loading tape. Rewinding. Still rewinding. These tapes are so long the party will be over before it starts.",
+          "Here we go: music, paper hats, the boss shouting 'not the copier!' Too late, it is copying me. And again. There are far too many of me in here. Something has to give."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-b-10",
+    "topic": "beta",
+    "title": "The firework keyboard",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first keyboard clicked so loudly that the office across the street complained. They signalled it from their window, with two flags and a very tired face.",
+          "Every key was a tiny firework. Writing a report sounded like a festival."
+        ],
+        "options": [
+          {
+            "id": "beta-b-10-o1",
+            "label": "How loud exactly?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-b-10-o2",
+            "label": "Did they complain again?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-b-10-o5",
+            "label": "Let me type on it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The fire alarm learned to sleep through it, and it still does. Please do not start a fire.",
+          "A man typed his resignation on it, and the whole street came out to see the parade. He stayed, out of embarrassment."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Every week. Their letters got quieter and quieter, until they sent a blank page, which was somehow the loudest one.",
+          "Then they sent a single foam earplug in a velvet box. We still argue about what it meant. What do you think?"
+        ],
+        "options": [
+          {
+            "id": "beta-b-10-o3",
+            "label": "It was a threat",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-b-10-o4",
+            "label": "It was a gift",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A threat. I knew it. We replied with one key, the space bar, in the same velvet box.",
+          "They never wrote again. Some messages need no words. They need one very loud space bar."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A gift? Then I have been rude for thirty years. I never even sent a thank-you note.",
+          "I will write one now, on the old keyboard. Every letter will rattle their windows. Very sincere. Extremely loud."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Gently. Press gently. That was the letter A, and somewhere outside, a car alarm just went off.",
+          "Now you have pressed Enter like a hero. The old keyboard bites back when it is excited, and it is very excited."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      }
+    }
+  }
+]

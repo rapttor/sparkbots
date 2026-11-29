@@ -10,7 +10,7 @@ import type { Worker as BotWorker } from "../../server/adapters/types";
 import { useStore } from "../state/store";
 import { api, type SubagentInfo } from "../api";
 import { useLive } from "../state/live";
-import { DESK_D, DESK_W, PLAYER_RADIUS, resolveMove } from "./collide";
+import { DESK_D, DESK_W } from "./collide";
 import { advance, fitDistance, flyDurationFor, maxZoomDistance, pairSpot, REDUCED_MAX, smooth, worldPerPixel } from "./camera";
 import { getAvatar, sparkParts, type PartRefs, type PoseClip } from "./avatar";
 import { avatarTextures } from "./avatarTextures";
@@ -64,9 +64,11 @@ import { FollowBar } from "./FollowBar";
 import { MeetingChat } from "./MeetingChat";
 import { SimChatBubbles } from "../simchat/SimChat";
 import { NameTags } from "./nametags";
-import { dummy, modeOf, poseBot, stepRoam, writeStatic, type Meshes } from "./bots";
+import { chairOf, dummy, modeOf, poseBot, stepRoam, writeStatic, type Meshes } from "./bots";
 import { onView } from "./viewBus";
-import { botInCircle, nearestBot, selectWorker, typing } from "./sceneUtils";
+import { botInCircle, nearestBot, selectWorker, talkSpot, typing } from "./sceneUtils";
+import { TALK_FAR_M, carries, carry } from "./carry";
+import { goTo as warpTo } from "./games/goto";
 
 type Mode = "overview" | "walk";
 interface Nearby { id: string; title: string }
@@ -104,7 +106,7 @@ function Scene({ mode, layout, jump, onNearby, onEnter, ctl }: { mode: Mode; lay
   const playerInit = useRef(false);
   const layoutRef = useRef(layout);
   const boxes = useMemo(() => [
-    // desks are NOT obstacles: you and the robots walk straight through them (only room furniture blocks)
+    // furniture only matters to the robots' route finding; you walk through everything (desks do not block anyone)
     ...layout.zones.flatMap((z) => z.props.filter((p) => p.solid).map((p) => ({ minX: p.x - p.w / 2, maxX: p.x + p.w / 2, minZ: p.z - p.d / 2, maxZ: p.z + p.d / 2 }))),
   ], [layout]);
   // shared navigation + the spots idle robots can visit follow the layout
@@ -347,16 +349,18 @@ function Scene({ mode, layout, jump, onNearby, onEnter, ctl }: { mode: Mode; lay
     else if (T.phase === "gone") { g.scale.set(0.001, 1, 0.001); if (T.t > 10) { T.phase = "in"; T.t = 0; } } // safety: never stay invisible
     else { const k = Math.min(1, T.t / 0.8); g.scale.set(Math.max(0.001, k), 1 + (1 - k) * 1.2, Math.max(0.001, k)); if (k >= 1) { g.scale.set(1, 1, 1); tele.current = null; } }
   });
-  const travelTo = useCallback((target: { x: number; z: number }) => {
+  const travelTo = useCallback((target: { x: number; z: number }, beam = false) => {
     const free = nearestFree(nav.flow?.grid, target.x, target.z), next = new Vector3(free.x, 0, free.z);
     if (controllerRef.current === "hand") { handPos.current.copy(next); clampHand(); camFocus.current.copy(handPos.current); clampFocus(); const pose = officePose(next, 0.5); flyTo(pose.cam, pose.target); return; }
-    if (travelMode(pos.current, next) === "walk") { flight.current = null; dest.current = next; return; }
+    if (!beam && travelMode(pos.current, next) === "walk") { flight.current = null; dest.current = next; return; }
     dest.current = null;
     playBeam(pos.current.x, pos.current.z, "out"); tele.current = { phase: "out", t: 0 };
     const pose = officePose(next, avatarRef.current.focusY);
     flyTo(pose.cam, pose.target, { done: () => { pos.current.copy(next); playBeam(next.x, next.z, "in"); tele.current = { phase: "in", t: 0 }; } });
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [flyTo, officePose]);
+  const travelRef = useRef(travelTo);
+  travelRef.current = travelTo;
 
   useEffect(() => {
     if (!jump) return;
@@ -574,10 +578,23 @@ function Scene({ mode, layout, jump, onNearby, onEnter, ctl }: { mode: Mode; lay
   // What the popup menu, the legend and the key handler can ask the scene to do (always about the current layout).
   useEffect(() => {
     const animate = ensureAnimated;
+    /** "We need to talk about work": you beam to the agent's desk, the agent comes there (by drone when it is far off), and its chat opens. */
+    const talkAboutWork = (id: string) => {
+      selectWorker(id);
+      const d = layoutRef.current.desks.find((x) => x.worker.id === id);
+      if (!d) return;
+      const spot = talkSpot(d), you = controllerRef.current === "hand" ? handPos.current : pos.current;
+      if (modeRef.current !== "walk") warpTo(spot.x, spot.z);
+      else if (Math.hypot(you.x - spot.x, you.z - spot.z) > 2.5) { if (zoomT.current >= OVERVIEW_ZOOM) zoomT.current = 0.6; travelRef.current(spot, true); }
+      const r = roams.get(id), seat = chairOf(d);
+      if (r && !carries.has(id) && Math.hypot(r.x - seat.x, r.z - seat.z) > TALK_FAR_M) { r.down = 0; carry(id, r, seat); }
+      animate(id);
+    };
     ctl.api.current = {
+      talkTo: talkAboutWork,
       talk: () => {
         if (controllerRef.current === "hand") { const b = botInCircle(layoutRef.current, handPos.current); if (b) { ctl.onPick(b.worker.id, 0, 0); return true; } return false; } // hand: the robot in the circle gets its central dialog
-        const b = nearestBot(layoutRef.current, pos.current); if (b) selectWorker(b.worker.id);
+        const b = nearestBot(layoutRef.current, pos.current); if (b) talkAboutWork(b.worker.id);
         return !!b;
       },
       act: (key, id) => {
@@ -813,15 +830,12 @@ function Scene({ mode, layout, jump, onNearby, onEnter, ctl }: { mode: Mode; lay
         const len = Math.hypot(dx, dz);
         dx /= len; dz /= len;
         const l = layoutRef.current;
-        const r = resolveMove(
-          p,
-          { x: Math.min(l.maxX + 6, Math.max(l.minX - 6, p.x + dx * spd * dt)), z: Math.min(l.maxZ + 8, Math.max(l.minZ - 6, p.z + dz * spd * dt)) },
-          boxes, PLAYER_RADIUS,
-        );
-        const moved = Math.hypot(r.x - p.x, r.z - p.z);
-        p.x = r.x; p.z = r.z;
+        // no furniture collision: nothing in the office can trap you. Only robots are solid (they step aside, or nudge you).
+        const fromX = p.x, fromZ = p.z;
+        p.x = Math.min(l.maxX + 6, Math.max(l.minX - 6, p.x + dx * spd * dt));
+        p.z = Math.min(l.maxZ + 8, Math.max(l.minZ - 6, p.z + dz * spd * dt));
         pushPlayerOut(p);
-        if (dest.current && moved < spd * dt * 0.25) dest.current = null; // blocked by a desk: stop
+        if (dest.current && Math.hypot(p.x - fromX, p.z - fromZ) < spd * dt * 0.25) dest.current = null; // a robot (or the edge of the map) is in the way: stop
         if (g) g.rotation.y = Math.atan2(-dx, -dz);
       }
       // the owner's own walk cycle: the chosen avatar poses its parts per clip and eases back to rest when standing
@@ -1284,7 +1298,7 @@ export default function World({ active = true }: { active?: boolean }) {
       {roomMenu && (
         <RoomMenu item={roomMenu.item} x={Math.max(4, Math.min(roomMenu.x, (frame.current?.clientWidth ?? 800) - 262))} y={Math.max(4, Math.min(roomMenu.y, (frame.current?.clientHeight ?? 600) - 340))}
           workers={roomMenu.item.kind === "project" ? allWorkers.filter((w) => w.team === roomMenu.item.area.name) : []} everyone={allWorkers}
-          scene={sceneApi.current ?? { talk() {}, act() {}, look() {}, sendTo() {}, archive: (_id, done) => done() }}
+          scene={sceneApi.current ?? { talk() {}, talkTo() {}, act() {}, look() {}, sendTo() {}, archive: (_id, done) => done() }}
           onGo={() => setJump((j) => ({ area: roomMenu.item.area, n: (j?.n ?? 0) + 1 }))} onClose={() => setRoomMenu(null)} />
       )}
       {inCloseup && <button className="closeup-back" onClick={() => setCloseupExit((n) => n + 1)}>← Back to the office</button>}
@@ -1301,14 +1315,14 @@ export default function World({ active = true }: { active?: boolean }) {
       {meetingOpen && <div style={{ position: "absolute", right: "calc(10px + var(--dock-r, 0px))", bottom: 10, zIndex: 6 }}><MeetingChat onClose={() => setMeetingOpen(false)} /></div>}
       {(showKeymap || introKeys) && <KeymapLegend entries={entries} onHide={() => { setIntroKeys(false); if (showKeymap) setShowKeymap(false); }} />}
       {menu && menuWorker && (
-        <AgentMenu worker={menuWorker} scene={sceneApi.current ?? { talk() {}, act() {}, look() {}, sendTo() {}, archive: (_id, done) => done() }} onClose={() => setMenu(null)} />
+        <AgentMenu worker={menuWorker} scene={sceneApi.current ?? { talk() {}, talkTo() {}, act() {}, look() {}, sendTo() {}, archive: (_id, done) => done() }} onClose={() => setMenu(null)} />
       )}
       <Windshield />
       {!inCloseup && <ViewButtons />}
       <PerformPicker act={(key, id) => sceneApi.current?.act(key, id)} />
       {nearby && (
         <div style={{ ...box, left: "50%", bottom: 24, transform: "translateX(-50%)", fontSize: 14 }}>
-          Press <b>E</b> to talk to {nearby.title} · <b>Z</b> perform
+          Press <b>E</b>: we need to talk about work, {nearby.title} · <b>Z</b> perform
         </div>
       )}
     </div>

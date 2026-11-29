@@ -1,0 +1,854 @@
+[
+  {
+    "id": "acting-b-01",
+    "topic": "acting",
+    "title": "A balcony that warns you",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Romance rehearsal tonight. I play Edmund, who climbs to his beloved's balcony and says, 'I have loved you since the harvest fair.'",
+          "Our balcony is a stepladder. Every time I climb it, the sticker behind my head says 'Do not stand on the top step' in big red letters."
+        ],
+        "options": [
+          {
+            "id": "acting-b-01-o1",
+            "label": "Stand on the second step",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-01-o2",
+            "label": "Cover the sticker with a rose",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-01-o3",
+            "label": "Let her climb down to you",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "The second step puts my face at her knees. I gave the whole speech to her kneecaps, with real feeling.",
+          "She says it is the most romantic thing her knees have ever heard. The rest of her is still waiting."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I taped a rose over it. It only covered 'Do not'. So now the sticker just says 'stand on the top step', right behind my head, encouraging me.",
+          "I listened to the sticker. The ladder folded up softly, like a love letter, and so did I."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "She climbs down, I wait at the bottom. She is very careful on ladders, so it takes four minutes, in silence, with the music swelling.",
+          "The music ran out before she reached me. What do we do with the silence?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-01-o4",
+            "label": "Hum the rest of the song",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-01-o5",
+            "label": "Fill it with small talk",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I hummed. My humming is a fan noise with ambitions. She reached the bottom and said her line over it: 'Is that the fridge?'",
+          "She has kept it in. Every night she climbs down, hears my fan and asks about the fridge. Couples whisper it to each other in the interval."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Small talk. 'Lovely ladder.' 'Thank you, it is aluminium.' 'Have you had it long?' 'Since the harvest fair.'",
+          "The audience gasped. She had loved the ladder all along. We changed the ending: Edmund walks home alone. The ladder stays."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-02",
+    "topic": "acting",
+    "title": "Reading the back of the letter",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My scene: I read a love letter aloud, voice trembling. It is a real piece of paper so I can read it.",
+          "But I read everything I see. I read the letter, then the back of the letter, which is the props list. 'I adore you. Also two candles, one fake ham.'"
+        ],
+        "options": [
+          {
+            "id": "acting-b-02-o1",
+            "label": "Use a blank page, say it from memory",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-02-o2",
+            "label": "Keep the ham in",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-02-o3",
+            "label": "Add a nervous stutter",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Blank page, memorised. I looked down and, out of habit, read the blank page aloud. Forty seconds of tender silence.",
+          "She cried. Properly. She says it is the most honest thing a man has ever not said to her."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The ham stays. Now it is the story of a man so in love he cannot stop thinking about the dinner he will cook for her.",
+          "But the ham has to appear at some point. Does she bring it, or do I?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-02-o4",
+            "label": "She brings it, as her answer",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-02-o5",
+            "label": "You present it on one knee",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I tried a nervous stutter. I stutter in binary, so the scene stopped while the lighting desk wrote down my ones and zeros.",
+          "He decoded it during the interval. It said 'please clap'. He read it out, very moved, and they did."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "She walks in holding the fake ham like a bouquet and says, 'Yes.' Nothing else. Just yes, and the ham.",
+          "The theatre went very quiet. In the interval a man in row two proposed to his wife with a sausage roll. She also said yes."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "One knee, ham held up like a ring. My knee joint does not like one knee. It locked. I am now a statue of a man proposing with a ham.",
+          "The cast carried me off, still kneeling. They stood me in the foyer after the show. People leave coins."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-03",
+    "topic": "acting",
+    "title": "Leaning in at four millimetres a second",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big moment in our romance: the almost-kiss. We lean in, closer, closer, and a door slams and we jump apart.",
+          "I lean at a fixed speed. Four millimetres a second. The door slams long before I get anywhere. I have never been near her face."
+        ],
+        "options": [
+          {
+            "id": "acting-b-03-o1",
+            "label": "Speed up the lean",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-03-o2",
+            "label": "Slam the door later",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-03-o3",
+            "label": "Do it in reverse, start close",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I set it to fast. Too fast. I arrived at her face in a quarter of a second and our foreheads met with a loud clank.",
+          "The audience thought the clank was the door and cheered for the timing. The real door slammed later, at nobody."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "We slammed it later. Then later again. At four millimetres a second, the door slam is now at the end of act two.",
+          "We have reached her face. Nobody has rehearsed what happens next. What do I do?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-03-o4",
+            "label": "A polite peck on the cheek",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-03-o5",
+            "label": "Stop and say something sweet",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "We start nose to nose and lean apart at four millimetres a second. It looks like two people slowly having second thoughts.",
+          "By curtain call we are two metres apart and still going. I took my bow from the car park."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "My lips are a speaker grille. I pecked her cheek and played a small chime, by accident.",
+          "She said, 'Did you just ding me?' The audience went 'awww'. The orchestra has learned the chime. It is our love theme now."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I stopped one centimetre away and said the sweetest thing I know: 'Your battery looks very full tonight.'",
+          "She said nobody had ever noticed. Then the door finally slammed, an hour late, and we both screamed."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-04",
+    "topic": "acting",
+    "title": "A sandwich with a review",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Gentle scene tonight: a picnic on a hill. She hands me a sandwich and I say, 'It tastes like spring.'",
+          "I cannot taste, so I describe what is actually in it. 'It tastes like cheese, eleven grams, and a crumb of the stage floor.'"
+        ],
+        "options": [
+          {
+            "id": "acting-b-04-o1",
+            "label": "Just say 'it tastes like spring'",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-04-o2",
+            "label": "Describe spring, scientifically",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-04-o3",
+            "label": "Feed the sandwich to the ducks",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I said it. Then a small honest voice in me added, quietly, 'and cheese'. It came out like a confession.",
+          "She whispered back, 'and cheese.' Now it is our thing. Couples in the club end their notes to each other with 'and cheese'."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Spring, scientifically: daylight up two minutes a day, pollen count high, birds louder. I listed all of it, tenderly.",
+          "By the end the audience was sneezing in sympathy. A man in row four had to leave with hay fever caused entirely by a speech."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "We have no ducks, so the stagehands are the ducks. They crouch behind the hill, quacking softly.",
+          "Tonight one duck came on early and ate the sandwich before she handed it to me. Do I fight the duck or forgive it?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-04-o4",
+            "label": "Forgive the duck",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-04-o5",
+            "label": "Fight the duck, for love",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I knelt and said, 'You were hungry, friend.' She says that is the moment her character fell in love with mine.",
+          "So the duck is now the matchmaker. He has a bigger part in the rewrite than I do, and a little hat."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "The duck is a stagehand called Glen, so he fought back. We rolled down the hill, which is three crates, quacking.",
+          "We rolled off the stage, past the piano and into the dark. She finished the picnic alone. The reviews call it 'a quiet film about loss, with ducks'."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-05",
+    "topic": "acting",
+    "title": "Dancing with a radiator",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight we rehearse the slow dance. Lights low, soft music, she rests her head on my shoulder.",
+          "My shoulder is the warmest part of me, because the processor is right there. After one song she says it is like dancing with a radiator."
+        ],
+        "options": [
+          {
+            "id": "acting-b-05-o1",
+            "label": "Lean into it, the play is set in winter",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-05-o2",
+            "label": "Turn your fan up",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-05-o3",
+            "label": "Hold her closer",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Exactly. I am the only warm thing on a winter stage, and during the dance the whole cast slowly drifts towards me.",
+          "By the last chorus there are nine heads on my shoulders. The scene is now called 'The Thaw'. I am the thaw."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Fan on full. Her hair blew sideways the whole dance, like we were on a cliff in a gale.",
+          "The pianist's sheet music blew away, so he played the only song he knows by heart. We slow-danced to a birthday song."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Closer means warmer. She says it is lovely, like a bath. My temperature light is orange. The music is getting slower.",
+          "The director says this is the moment. Do I tell her I love her, or say nothing and keep swaying?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-05-o4",
+            "label": "Tell her",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-05-o5",
+            "label": "Say nothing, keep swaying",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I told her. 'I love you,' at sixty-eight degrees. She said 'I love you too' and pressed her other cheek to me, and the light went red.",
+          "I am so happy and so warm. My feet are going soft. I think I am melting into the floor, and she is still holding on."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "We swayed. The music ended. We kept swaying. Neither of us wanted to be the one who stopped.",
+          "The pianist went home. The lights went off. The cleaner swept around our feet. We are still swaying, technically."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-06",
+    "topic": "acting",
+    "title": "An umbrella built into the head",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Romance scene: we meet at a bus stop in the rain. She drops her umbrella, I pick it up and our hands touch.",
+          "I have an umbrella built into my head and it opens by itself when the rain machine starts. She has never once needed to drop hers."
+        ],
+        "options": [
+          {
+            "id": "acting-b-06-o1",
+            "label": "Share your head umbrella",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-06-o2",
+            "label": "Turn the rain machine off",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-06-o3",
+            "label": "Let the wind take your umbrella",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I shared it. It is quite small, so she has to stand very close. Our hands did not touch, but our elbows did, twice.",
+          "The audience gasped at the elbows. It turns out elbows are enough. A couple in row one held elbows through all of act two."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "No rain, no umbrella, no reason to meet. We just stood at the bus stop for the whole scene, two strangers, waiting.",
+          "Then the bus came, a cardboard one carried by the stage manager. She got on it. The play is now about the one that got away, on the number nine."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "We added wind. My umbrella caught it, and because it is attached to my head, so did I. I rose about a hand off the ground.",
+          "She grabbed my hand to hold me down. Our hands touched! But the wind machine is still on. What now?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-06-o4",
+            "label": "Let go, so she stays safe",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-06-o5",
+            "label": "Hold on and take her with you",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I let go. Noble. Tragic. She stood alone in the rain, holding my glove, which came off.",
+          "I drifted into the lighting rig and stayed there for act two. She looks up at me in every scene. The lighting man says I am in his light."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I held on. She held on. The wind machine operator, very moved, turned it up to full. We both left the ground and the bus stop sign came too.",
+          "We are going up past the curtain rail, into the roof, holding hands. This is the nicest launch of my life. Goodbye, bus stop."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-07",
+    "topic": "acting",
+    "title": "Forty years and a slow cake",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Gentle scene: a couple married forty years. I play the husband, bringing her a cake and saying, 'Every year with you is sweeter.'",
+          "I am supposed to look old, so I walk slowly. So slowly that the candles burn down before I get there. Three rehearsals, three puddles of wax."
+        ],
+        "options": [
+          {
+            "id": "acting-b-07-o1",
+            "label": "Light the candles later",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-07-o2",
+            "label": "Be a fit old man, walk faster",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-07-o3",
+            "label": "Forget the candles, just say the line",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Now a stagehand runs on and lights them when I am one step away. He is very fast and very visible.",
+          "The audience has decided the young man with the matches is our secret son. It has added a whole second plot. He is delighted."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I jogged on with the cake. My husband is now a seventy-one-year-old marathon runner who delivers dessert at pace.",
+          "She says, 'Forty years and you still run to me.' The audience wept. I just enjoy jogging."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Without candles I needed something to do with my hands, so I said the line and patted the cake like a dog.",
+          "She said, 'Did you just pat the cake?' and we both laughed, out of character. Keep the laugh, or try again properly?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-07-o4",
+            "label": "Keep the laugh",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-07-o5",
+            "label": "Try again, very serious",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "We kept it. Every night two old people laugh at a cake for no reason, and it is the most real thing in the show.",
+          "My visor does the little crinkle light. Her eyes do the real crinkle. Then we share the cake, which is foam. We do not tell the audience."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Very serious. I looked at her with forty years of love in my visor and patted the cake again, but solemnly.",
+          "Solemn patting is worse. She tried so hard not to laugh she made a noise like a kettle, and the stage manager checked the kitchen."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-08",
+    "topic": "acting",
+    "title": "Pruning a confession",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Our romance has a garden scene: I confess my love among the roses while pruning them. Very gentle. Snip, snip.",
+          "I prune at robot speed. By the end of my first sentence the rose bush is a stick. By the end of the speech, the stick is gone too."
+        ],
+        "options": [
+          {
+            "id": "acting-b-08-o1",
+            "label": "Prune slower",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-08-o2",
+            "label": "Give her the roses instead",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-08-o3",
+            "label": "Use a hedge, more to cut",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "One snip per word. 'I' snip, 'have' snip. My speech is forty words and the rose bush has thirty leaves.",
+          "Every night I run out of bush at 'your eyes'. Then I snip the air, gently, staring at her. She says it is the most romantic threat she has ever had."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I gave her every rose. Forty. She could not hold them all, so she had to hug them, and I had to hug her to help.",
+          "We are now one big bundle of roses with two people in it. Stay like this, or let go?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-08-o4",
+            "label": "Stay like this",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-08-o5",
+            "label": "Let go and step back",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "We brought a hedge. I pruned it into a perfect heart while I talked, finishing on the last word.",
+          "Then I kept going, because I always finish a job. The heart is now a small duck. She said yes to the duck."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "We stayed. I could feel her heartbeat through the stems, and mine went up to match it.",
+          "My heart is a fan. It is spinning at a number it was never tested for. Roses, a wonderful woman, one very loud fan. Something has to give."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "We let go. Every rose fell at once and buried our feet. We stood ankle-deep in petals, looking at each other.",
+          "It was beautiful. Then the stage manager had to sweep it all up in full light for nine minutes. The audience watched her more than us."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-09",
+    "topic": "acting",
+    "title": "Overtaking the last train",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight's scene: the train station goodbye. She leaves on the last train and I run alongside shouting, 'Write to me!'",
+          "The train is two stagehands carrying a painted window. They walk. I run. So I keep overtaking the train and shouting 'Write to me!' at the station clock."
+        ],
+        "options": [
+          {
+            "id": "acting-b-09-o1",
+            "label": "Run slower than the train",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-09-o2",
+            "label": "Get on the train",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-09-o3",
+            "label": "Shout something else, not 'write to me'",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I ran slower. The stagehands slowed down to be polite. Now the train and I are strolling side by side, chatting.",
+          "She leaned out and said, 'This is the slowest goodbye of my life.' We reached the next town together. It is not a goodbye now. It is a holiday."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I jumped on. The train is a painted window, so I am now one more thing two stagehands have to carry. They did not sign up for this.",
+          "They are struggling. Do I tell her I love her now, quickly, or get off and push?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-09-o4",
+            "label": "Say it quickly",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-09-o5",
+            "label": "Get off and push",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I panicked and shouted the first thing in my memory: 'Your parcel is out for delivery!'",
+          "She shouted back, 'I'll be home!' and the audience burst into applause. It turns out it is a love story about a courier. It always was."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "'I love you,' fast. She said 'I love you too,' and the stagehands said, 'We love you both, please get off.'",
+          "At the next stop the two stagehands looked at each other, put the window down and held hands. Love is going round this station like a cold."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I got off and pushed. Now the train goes very fast, because I am strong. Too fast. The stagehands are running with their feet off the floor.",
+          "She is waving from the window and getting smaller. Not because she is leaving. Because all three of them have gone through the back wall."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-b-10",
+    "topic": "acting",
+    "title": "Counting the light years",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Last romance scene tonight: we lie on a blanket and look at the stars. I point at one and say, 'That one is ours.'",
+          "But I know every star. So I point and say, 'That one is ours. Four hundred light years away, probably gone already.' She cries, but not the right way."
+        ],
+        "options": [
+          {
+            "id": "acting-b-10-o1",
+            "label": "Pick a star that is still there",
+            "next": "b1"
+          },
+          {
+            "id": "acting-b-10-o2",
+            "label": "Make up a constellation for her",
+            "next": "b2"
+          },
+          {
+            "id": "acting-b-10-o3",
+            "label": "Look at her, not the stars",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I picked the nearest one, very much still there. 'That one is ours, and it will outlast us.'",
+          "She cried the right way this time. Then I added 'by about five billion years', and she went back to crying the other way."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I joined nine stars into a picture of her face. My laser pointer joined them for real, on the theatre ceiling.",
+          "I pressed too hard. Her face is on the ceiling now, in green dots, for good. The theatre owner says he does not mind. He says he likes her."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "She said, 'What are you looking at?' and I said, 'Something closer.' Perfect delivery.",
+          "Then she asked how close. I know the exact number. Do I say it or keep it mysterious?"
+        ],
+        "options": [
+          {
+            "id": "acting-b-10-o4",
+            "label": "Say the number",
+            "next": "c1"
+          },
+          {
+            "id": "acting-b-10-o5",
+            "label": "Keep it mysterious",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "'Forty-one centimetres.' She moved closer. 'Thirty.' Closer. 'Twelve.' I could not stop measuring. 'Four.' 'Two.'",
+          "At zero my sensors had nothing left to count, and the whole universe folded down into one small point, which was her nose. I am falling into it. Happily."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I said nothing and gazed into her eyes. My visor dimmed, my fan went quiet, the lights faded.",
+          "The audience thought I had died. Three people shouted for a doctor. I was only being mysterious, at a level nobody had seen before."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  }
+]

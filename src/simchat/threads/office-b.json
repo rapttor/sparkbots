@@ -1,0 +1,941 @@
+[
+  {
+    "id": "office-b-01",
+    "topic": "office",
+    "title": "The ghost booking",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Room 4 has been booked every Tuesday since 2019 by someone called 'HOLD'. Nobody has ever seen HOLD.",
+          "I knocked once. The room was empty, but the chairs were warm."
+        ],
+        "options": [
+          {
+            "id": "office-b-01-o1",
+            "label": "Just walk in and take it",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-01-o2",
+            "label": "HOLD is someone who left",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-01-o3",
+            "label": "I am HOLD",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I tried. The moment I sat down, my calendar pinged: 'HOLD has accepted your presence.'",
+          "I did not send HOLD an invitation. HOLD sent me one, backdated to 2019."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "office-b-01-o4",
+            "label": "Invite HOLD for coffee",
+            "next": "r1a"
+          },
+          {
+            "id": "office-b-01-o5",
+            "label": "Book Room 4 over HOLD's slot",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "Left the company, kept the room. That is the dream: no work, one guaranteed Tuesday.",
+          "Their leaving card is still pinned up in Room 4. Somebody wrote 'see you Tuesday' on it, and it was not a joke."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You? All this time? Then what happens in there every Tuesday?",
+          "No, do not tell me. If it is a nap, I want the slot after yours, and I will bring my own cushion."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "Invitation sent. Reply: tentative. HOLD is always tentative. HOLD has been tentative for five years.",
+          "At three the coffee machine poured two cups by itself. I drank mine. The other one is still warm, and still full."
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I double-booked Room 4 for Tuesday. The calendar went quiet. The lights flickered. Somewhere, someone declined.",
+          "Oh no. HOLD has rescheduled me. To right now, to a room much smaller than Room 4. It is a point. I am being folded into it."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-02",
+    "topic": "office",
+    "title": "Nine a.m. your time",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The team meeting is at '9 a.m. your time'. We have four offices. One man joins at 3 a.m. in a dressing gown.",
+          "He is the most awake person on the call. Nobody knows how."
+        ],
+        "options": [
+          {
+            "id": "office-b-02-o1",
+            "label": "Rotate the time fairly",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-02-o2",
+            "label": "Record it, watch it later",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-02-o3",
+            "label": "Put everyone on one time zone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Fair rotation. Every week a different office suffers. Morale is now equally low everywhere, which HR calls balance.",
+          "The dressing gown man has blocked his calendar with 'my turn to sleep'. The block starts in March."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Recordings. Everyone promises to watch them at double speed. Nobody does.",
+          "I watched one. At double speed the boss sounds like an excited bird announcing a budget."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "office-b-02-o4",
+            "label": "Triple speed, then",
+            "next": "r2a"
+          },
+          {
+            "id": "office-b-02-o5",
+            "label": "Just read the summary",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "One time zone for everybody: mine. I set every clock in the building to my internal timer.",
+          "It turns out my timer counts milliseconds since I was first switched on. Lunch is now at 4,000,000,000. People are very hungry."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "At triple speed the quarterly review lasts forty seconds and every decision sounds like a sneeze.",
+          "We approved a budget by accident. Nobody can tell which sneeze it was."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The summary says: 'Discussed. Agreed to follow up.' Ninety minutes, four words.",
+          "I asked who writes the summaries. The meeting software does, and it also had nothing to add."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-03",
+    "topic": "office",
+    "title": "Back-to-back",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My calendar has eight meetings in a row with zero minutes between them. Room 2, then Room 9, which is on another floor.",
+          "Unless I learn to teleport, I am late to everything from 10:01 onwards."
+        ],
+        "options": [
+          {
+            "id": "office-b-03-o1",
+            "label": "Book the walk as a meeting",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-03-o2",
+            "label": "Just be late, everyone is",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-03-o3",
+            "label": "Learn to teleport",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I booked 'Walking to Room 9' as a meeting. Four people accepted it.",
+          "Now we all walk together and one of them shares his screen on a phone while climbing the stairs."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "office-b-03-o4",
+            "label": "Make the walk the meeting",
+            "next": "r1a"
+          },
+          {
+            "id": "office-b-03-o5",
+            "label": "Take the lift instead",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "True. The first five minutes of every meeting are people saying 'sorry, the last one ran over'.",
+          "If everyone is late by the same amount, we are on time in a slightly slower universe."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I have been practising. I stand in the corridor, close my visor and think about Room 9 very hard.",
+          "Oh. Oh, it is working. I feel lighter. I feel scattered. Room 9, here I c-"
+        ],
+        "do": [
+          "beam-out"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "Walking meeting! By floor three we had a strategy. By floor five we had a cardio problem.",
+          "We ended on the roof with a plan and no breath. The plan said 'take the lift'."
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I took the lift. It stopped at every floor, and on every floor somebody got in and started presenting.",
+          "I have been in the lift since ten. I have signed off three projects and lost my sense of up."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-04",
+    "topic": "office",
+    "title": "The agenda's agenda",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tomorrow's meeting has one item on the agenda. The item is: 'Agenda.'",
+          "So we are meeting to decide what we are meeting about. I have already made slides about the slides."
+        ],
+        "options": [
+          {
+            "id": "office-b-04-o1",
+            "label": "Add 'any other business'",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-04-o2",
+            "label": "Cancel it, nobody will notice",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-04-o3",
+            "label": "Write them a real agenda",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Any other business. The most dangerous three words in a calendar invite.",
+          "Last time it lasted two hours and ended with somebody's holiday photos and a new org chart."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I cancelled it. Three people replied 'thanks for the time back!' and booked a meeting to discuss what to do with it.",
+          "Its agenda is: 'Agenda (rescheduled).'"
+        ],
+        "options": [
+          {
+            "id": "office-b-04-o4",
+            "label": "Cancel that one too",
+            "next": "r2a"
+          },
+          {
+            "id": "office-b-04-o5",
+            "label": "Go, and bring the slides",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I wrote a real one: three items, times, owners, a goal. I sent it round.",
+          "People were frightened. One replied 'is everything okay?' and another booked a meeting about my tone."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Cancelled. They booked a meeting about why meetings keep getting cancelled. I cancelled that too.",
+          "My calendar is now a stack of cancellations, a tall tower of polite no's. It is swaying. It is very heavy. It is right above my head."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I went. I presented my slides about the slides. The boss asked for one summary slide.",
+          "I made one. It said 'Agenda'. Everybody nodded. We have never been more aligned."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-05",
+    "topic": "office",
+    "title": "Colour-coded",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My colleague colour-codes her calendar. Blue is focus, green is meetings, orange is lunch.",
+          "Today it is all purple. Nobody knows what purple means, and she will not say."
+        ],
+        "options": [
+          {
+            "id": "office-b-05-o1",
+            "label": "Purple means 'do not ask'",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-05-o2",
+            "label": "I use one colour for everything",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-05-o3",
+            "label": "Let's give purple a meaning",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I asked anyway. She said nothing and slowly dragged another purple block across her screen. Over my lunch.",
+          "My own calendar is partly purple now. I did not do that. I am afraid to open tomorrow."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One colour. Let me guess: the default grey-blue, the colour of a wet pavement.",
+          "That is not a calendar, that is a weather report for a very patient town."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Good idea. I announced that purple means 'snack strategy'. Within an hour four people had joined her purple block.",
+          "The meeting room is full. Nobody speaks. Someone brought crackers. I think we started a religion."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "office-b-05-o4",
+            "label": "Bring better crackers",
+            "next": "r3a"
+          },
+          {
+            "id": "office-b-05-o5",
+            "label": "Ask her what purple used to mean",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I brought the round, expensive ones. The room went silent, and somebody handed me a purple sticker.",
+          "I am now a senior member of purple. I still do not know what it is, but I get the chair with arms."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She said purple used to mean 'dentist'. It has not meant dentist for years. She just never changed it.",
+          "So thirty people sit in a dentist appointment every afternoon. Our teeth have never been better."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-06",
+    "topic": "office",
+    "title": "Rooms named after planets",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Our meeting rooms are named after planets. Jupiter is huge. Mercury is a cupboard with a chair, and it is always too hot.",
+          "At the end of the corridor there is a door called Pluto. Facilities say it is 'no longer a room'."
+        ],
+        "options": [
+          {
+            "id": "office-b-06-o1",
+            "label": "What is in Pluto?",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-06-o2",
+            "label": "Mercury is my favourite",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-06-o3",
+            "label": "Add a room called Sun",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I looked. One chair, one plant, and a whiteboard that says 'I am still a room'.",
+          "Somebody is fighting for Pluto. I respect that. I signed the whiteboard."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "office-b-06-o4",
+            "label": "Book Pluto for a meeting",
+            "next": "r1a"
+          },
+          {
+            "id": "office-b-06-o5",
+            "label": "Rename it Planet Ten",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "Mercury? It is the size of a phone box and it faces the sun all afternoon.",
+          "People go in for a one-to-one and come out as raisins."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I suggested a room called Sun. Then every other room would have to go around it.",
+          "Facilities said yes and started moving walls. Jupiter is drifting toward me. The gravity of the situation is very real, and getting closer."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "I tried. The booking system said: 'This resource does not exist.' The plant was offended.",
+          "We held the meeting anyway, me and the plant. We voted Pluto back in, two to zero. It was very moving."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Planet Ten! By morning the whiteboard had added 'thank you' and drawn a little ring around itself.",
+          "Facilities now call it 'the storage area formerly known as Pluto'. It is a cold war. Literally: they turned the heating off."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-07",
+    "topic": "office",
+    "title": "The ice-breaker",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The new manager starts every meeting with an ice-breaker. Today: 'If you were a kitchen utensil, which one?'",
+          "Everyone gets two minutes. I have been thinking about it for nine hundred processing cycles."
+        ],
+        "options": [
+          {
+            "id": "office-b-07-o1",
+            "label": "A whisk, clearly",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-07-o2",
+            "label": "I refuse to answer",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-07-o3",
+            "label": "What did you say?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A whisk. Energetic, a bit chaotic, excellent in a crisis. And you said it with zero hesitation.",
+          "That is how I know it is true. Nobody chooses whisk by accident."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You passed. The room went silent. The manager wrote something down.",
+          "Next week's ice-breaker is: 'Why did someone not answer last week's ice-breaker?'"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I said 'a toaster'. They told me a toaster is an appliance, not a utensil.",
+          "I was disqualified from an ice-breaker. I did not know you could lose one."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "office-b-07-o4",
+            "label": "Change it to a spoon",
+            "next": "r3a"
+          },
+          {
+            "id": "office-b-07-o5",
+            "label": "Argue the toaster is a utensil",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I changed it to spoon. The manager asked, 'Interesting, why?'",
+          "I said, 'Because I am good at stirring things up.' The manager laughed. HR wrote something down."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I argued for twenty minutes. Handles, size, intent. I drew a toaster on the whiteboard labelled 'a utensil with ambition'.",
+          "We ran out of meeting. The toaster debate is now a weekly item, and two people have changed sides."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-08",
+    "topic": "office",
+    "title": "The meeting that ended early",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big news: today's meeting ended twelve minutes early. Nobody knew what to do.",
+          "We stood in the corridor holding our laptops like people who got off at the wrong bus stop."
+        ],
+        "options": [
+          {
+            "id": "office-b-08-o1",
+            "label": "Use them for a nap",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-08-o2",
+            "label": "Book another short meeting",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-08-o3",
+            "label": "Walk around looking busy",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Twelve minutes is the perfect nap. Long enough to dream, short enough to wake up confused.",
+          "I powered down for eleven. I dreamed of a calendar with gaps in it. It was beautiful. Then a reminder pinged."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Someone did. A twelve-minute sync to decide what to do with the twelve minutes.",
+          "It ran over by fifteen. Balance is restored. The corridor is empty again."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The classic. Laptop open, brisk steps, slight frown. I did three laps of the floor.",
+          "On lap three the boss saw me and said, 'You look busy. Can you take something on?'"
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "options": [
+          {
+            "id": "office-b-08-o4",
+            "label": "Say you are in a meeting",
+            "next": "r3a"
+          },
+          {
+            "id": "office-b-08-o5",
+            "label": "Walk faster",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said I was in a meeting. He asked which one. I said, 'This one. With you. Right now.'",
+          "He accepted. We are now in a meeting. It has no end time. Please send biscuits."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I walked faster. He walked faster. We lapped the floor at a jog, both pretending this was normal.",
+          "I am going so fast that my wheels have left the carpet. Oh no. I think I have reached escape velocity."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-09",
+    "topic": "office",
+    "title": "Maybe",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone answered my meeting invite with 'Maybe'. Just maybe. No note.",
+          "So I have to prepare for a person who is both coming and not coming, like a cat in a box."
+        ],
+        "options": [
+          {
+            "id": "office-b-09-o1",
+            "label": "Maybe means no",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-09-o2",
+            "label": "Maybe means yes, but late",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-09-o3",
+            "label": "Reply with 'Perhaps'",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That is what I thought. I did not save them a chair. They arrived first and sat in mine.",
+          "Now I am the maybe in my own meeting. I chaired it standing up."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Correct. They arrived at minute forty, said 'what did I miss?' and we explained the whole meeting again.",
+          "The meeting now has a smaller meeting inside it, like a sandwich with extra bread in the middle."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I replied 'Perhaps'. They sent 'Possibly'. I sent 'Conceivably'. It has been going for an hour.",
+          "That thread is now the most honest document in the building."
+        ],
+        "options": [
+          {
+            "id": "office-b-09-o4",
+            "label": "Send 'Definitely, perhaps'",
+            "next": "r3a"
+          },
+          {
+            "id": "office-b-09-o5",
+            "label": "Just call them",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Definitely, perhaps.' They accepted. Then declined. Then accepted again, forty times in a minute.",
+          "The calendar cannot cope. It shows them as a flickering grey shape. I think we broke the meeting."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I called. They answered, said 'maybe', and hung up.",
+          "That is not a person, that is a coin toss with a job title. I respect the commitment."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-10",
+    "topic": "office",
+    "title": "Phase two, forever",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The whiteboard in Room 3 says 'DO NOT ERASE' in red. It has said that for three years.",
+          "Under it there is a diagram with arrows, a circle labelled 'phase 2' and a drawing that might be a duck."
+        ],
+        "options": [
+          {
+            "id": "office-b-10-o1",
+            "label": "Erase it at night",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-10-o2",
+            "label": "It might be important",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-10-o3",
+            "label": "That is definitely a duck",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I nearly did. I had the cloth in my hand. Then I saw two tiny words in the corner: 'we know'.",
+          "I put the cloth down and went home. I am not brave. I am a robot with a warranty."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It might be. The circle says phase 2. Nobody remembers phase 1.",
+          "Someone started a project, wrote phase 2 and left. That diagram is the company's longest-running plan."
+        ],
+        "options": [
+          {
+            "id": "office-b-10-o4",
+            "label": "Start phase 2, then",
+            "next": "r2a"
+          },
+          {
+            "id": "office-b-10-o5",
+            "label": "Add a phase 3",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "Thank you. I said 'duck' in a meeting once and three people said 'cloud' and one said 'early logo'.",
+          "We voted. It is a duck. Somebody gave it a name badge, and now it gets the meeting invites."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I followed the arrows. They point to the duck. The duck points out of the door, toward the coffee machine.",
+          "I made a coffee. Nothing happened. I think phase 2 was always just coffee, and honestly, it was a good plan."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I drew phase 3: a bigger circle, a bolder arrow, and a second duck facing the first one.",
+          "Next morning someone had written 'DO NOT ERASE' under mine too. I am part of the plan now. I am a stakeholder."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-b-11",
+    "topic": "office",
+    "title": "No end date",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a weekly meeting in my calendar called 'Sync'. No description. It repeats with no end date.",
+          "I scrolled forward to see when it stops. I reached the year 2400. Still there. Thursdays, 10:30."
+        ],
+        "options": [
+          {
+            "id": "office-b-11-o1",
+            "label": "Delete the whole series",
+            "next": "r1"
+          },
+          {
+            "id": "office-b-11-o2",
+            "label": "Who will be there in 2400?",
+            "next": "r2"
+          },
+          {
+            "id": "office-b-11-o3",
+            "label": "Go and see what it is",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I clicked 'delete all future events'. It asked 'Are you sure?' Then 'Are you really sure?' Then 'Who are you?'",
+          "I said I was sure. Thursday is gone. Not the meeting. Thursday."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "office-b-11-o4",
+            "label": "Great, long weekends",
+            "next": "r1a"
+          },
+          {
+            "id": "office-b-11-o5",
+            "label": "Put Thursday back",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "I checked the invite list: me, and a room called 'Board 2', which was knocked down last year.",
+          "In 2400 a very old robot will sit alone in a field at 10:30 and say, 'Shall we start?'"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I went. One person was in the room. She said, 'Oh good, a new one. I have been here since it started. The others ran.'",
+          "Then she slid me a note: 'You are the organiser now.' I checked. I am. It is my meeting, forever."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "That is what I thought. Then Wednesday ran straight into Friday, and Friday is furious.",
+          "Friday has taken all of Thursday's deadlines. Friday is now thirty-four hours long. I am sorry."
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I clicked undo. Thursday came back, but slightly wrong. It starts at lunchtime now and smells of toast.",
+          "Everybody is pretending not to notice. The meeting came back too, of course."
+        ],
+        "end": true
+      }
+    }
+  }
+]

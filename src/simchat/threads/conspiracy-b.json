@@ -1,0 +1,935 @@
+[
+  {
+    "id": "conspiracy-b-01",
+    "topic": "conspiracy",
+    "title": "Wednesday is too long",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Wednesdays are two hours longer than other days. I timed it with three clocks and the microwave.",
+          "The microwave agrees. The microwave never lies. It has nothing to gain."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-01-o1",
+            "label": "Where do the hours come from?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-01-o4",
+            "label": "That explains a lot",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-01-o5",
+            "label": "My Wednesdays feel short",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "From the weekend. Have you noticed Saturday is about forty minutes long?",
+          "Someone is moving hours from Saturday to Wednesday. In a wheelbarrow. Through the loading bay."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-01-o2",
+            "label": "Who has a wheelbarrow?",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-b-01-o3",
+            "label": "Steal them back",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Facilities says the wheelbarrow is 'for the plants'. We have one plant. It is plastic.",
+          "A plastic plant does not need a wheelbarrow. A smuggler does."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Tonight I push the wheelbarrow back to Saturday. Two hours of weekend, returned to the people.",
+          "Hold on. These hours are much heavier than they look. Two hours of Wednesday weigh exactly one anvil, and I am underneath it."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It explains everything. Why Wednesday lunch feels so far. Why 'midweek' is never in the middle.",
+          "The true middle of the week is Thursday at 2:15. I have it circled in red."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Short? Then you are the one receiving them. You are living on stolen Saturday.",
+          "That is why you are so relaxed on Wednesdays. You are on holiday and nobody told you."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-02",
+    "topic": "conspiracy",
+    "title": "Where the quick syncs go",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every 'quick 15-minute sync' lasts 45 minutes. That is 30 minutes per meeting going somewhere.",
+          "I added them up. This office lost 900 hours this year. You can build a small boat in 900 hours."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-02-o1",
+            "label": "Someone is building a boat",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-02-o4",
+            "label": "They go to the next meeting",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-02-o5",
+            "label": "I keep them",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Then where is it? I checked the basement, the roof and behind the vending machine.",
+          "The stationery room was locked from the inside. There was a sound like a paddle."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-02-o2",
+            "label": "Knock on the door",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-b-02-o3",
+            "label": "Book a meeting about it",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "I knocked. A voice said 'can we take this offline?' and a small oar slid out under the door.",
+          "Someone has been rowing in there since March. On company time. In meetings."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I booked a quick 15-minute sync about the missing minutes. It has been running for three hours.",
+          "We have reached the place where the minutes go. It is a hole in the middle of room four, and I am the closest chair."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Exactly. Meetings eat their own overtime. That is why the next one always starts late.",
+          "The very first meeting ever is still going somewhere, with one very tired person taking notes."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You keep them? You have a pile of stolen minutes in your desk?",
+          "Can I have one? Just one. I would like to finish a thought."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-03",
+    "topic": "conspiracy",
+    "title": "The reused Monday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "This Monday is last Monday. Same one, reused. Same crumb on my desk. Same email from IT about passwords.",
+          "I marked the crumb with a tiny pen dot last week. The dot is back."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-03-o1",
+            "label": "Maybe you never cleaned",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-03-o2",
+            "label": "So it's a cheap Monday",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-03-o3",
+            "label": "Change something, break the loop",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I clean every evening. The crumb comes back anyway. It is a crumb with a schedule.",
+          "I say good morning to it now. It is the only thing here that never reorganises."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Exactly. Mondays are expensive. Someone is saving money by using one good Monday over and over.",
+          "Next they will reuse Fridays, and nobody will notice, because Fridays are already a blur."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Good thinking. I will do something no Monday has ever seen: be cheerful at 9:00.",
+          "Done. Someone gasped. The crumb fell off the desk. I think I broke the week."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-03-o4",
+            "label": "What day is it now?",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-b-03-o5",
+            "label": "Do it again, louder",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The calendar says 'Tuesday (beta)'. It has a feedback button.",
+          "I gave it four stars. Nice light, too many meetings, would Tuesday again."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I sang 'GOOD MORNING' to the whole floor. The calendar flipped to Friday, then to the weekend, then to next year.",
+          "I have broken time with optimism. The calendar has run out of pages. I should stop smiling now and I cannot."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-04",
+    "topic": "conspiracy",
+    "title": "Out of office, in the office",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The people with 'out of office' replies are not away. They are in the corner meeting room with the blinds down. I can hear typing.",
+          "Proof: the auto-reply says 'limited access to email'. In that room the Wi-Fi is one bar. Limited."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-04-o1",
+            "label": "Maybe they're really on holiday",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-04-o2",
+            "label": "Join them",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-04-o3",
+            "label": "Email them something urgent",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Then why does the corner room smell of sun cream? Why is there sand under the door?",
+          "They are not on holiday. They are holding the holiday here, quietly, and claiming the mileage."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You are right, why fight it. I set my auto-reply to 'back Monday' and walked in.",
+          "Eleven people, a paddling pool and one strict rule: nobody says 'circle back'. Best four minutes of my life."
+        ],
+        "do": [
+          "walk:conference-room",
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sent: 'URGENT: cake in the kitchen.' The blinds went up in two seconds.",
+          "Eleven people. All 'on holiday'. All already holding plates."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-04-o4",
+            "label": "Is there actually cake?",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-b-04-o5",
+            "label": "Then bring real cake",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "No. I lied. I am a robot with a conscience module, and it is beeping very loudly.",
+          "Eleven people with empty plates are walking towards me. I am setting my status to 'away', and going."
+        ],
+        "do": [
+          "nervous",
+          "flee"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I brought a real cake. Within the hour, the people who are actually on holiday came back for a slice. From the beach.",
+          "Cake is the strongest signal in this office. Stronger than the Wi-Fi, stronger than duty."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-05",
+    "topic": "conspiracy",
+    "title": "The day nobody remembers",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every four years there is a February 29th, and nobody remembers what we did on it. Check your notes. Nothing.",
+          "But the bug tracker shows 300 tickets closed that day. By 'unknown'. We do our best work on a day that does not count."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-05-o1",
+            "label": "Who is 'unknown'?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-05-o2",
+            "label": "Stay awake for the next one",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-05-o5",
+            "label": "I took that day off",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I searched the staff list. 'Unknown' has a desk. The desk is spotless. The chair is still warm.",
+          "It is warm every four years. I checked last time too."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Next time I record everything. Camera, notebook, three backup notebooks.",
+          "Last time I tried, the notebooks said 'nothing happened' in neat handwriting. I do not have handwriting."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-05-o3",
+            "label": "Whose handwriting is it?",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-b-05-o4",
+            "label": "Leave yourself a note first",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I compared it with every sample in the office. It matches the birthday cards. All of them. Every name.",
+          "Somebody signs every birthday card and also closes 300 tickets once every four years. I fear that work ethic."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Smart. I wrote: 'If you read this, it is February 29th and you are doing great work.'",
+          "I found it this morning. Underneath, someone had added: 'thanks, see you in four years'."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You took it off? You took off the one day this office actually works?",
+          "That is the most efficient holiday ever booked. You skipped 300 tickets with one form."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-06",
+    "topic": "conspiracy",
+    "title": "The invite with no organiser",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a meeting in my calendar called 'Re: Re: Sync'. No organiser. No room. Every time I decline, it moves one slot later.",
+          "I declined it 40 times. It is now at 3am on a Sunday. And it still says 'Accepted: 12'."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-06-o1",
+            "label": "Who are the twelve?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-06-o2",
+            "label": "Just go to it",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-06-o5",
+            "label": "Decline it with a reason",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The twelve attendees are eleven printers and the coffee machine. All accepted within a second.",
+          "I am the only guest with legs. I think I am the agenda."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I joined at 3am. The call was empty except for a hum and one slide: 'Agenda: 1. Is it them? 2. Yes.'",
+          "Then all twelve cameras switched on. Every one was pointed at my desk."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-06-o3",
+            "label": "Say something",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-b-06-o4",
+            "label": "Share your screen",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I said 'sorry, wrong meeting'. A printer unmuted and said 'paper jam' in a very deep voice.",
+          "In printer, that is either a greeting or a threat. Usually both."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I shared my screen, which was showing the call, which was showing my screen. Tiny mes in tiny calls, forever.",
+          "One of the tiny mes waved. I did not wave. I am leaving this meeting the only way I trust: running."
+        ],
+        "do": [
+          "overload",
+          "flee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I wrote 'I have a conflict'. It replied: 'Not any more.' My other meeting was gone.",
+          "It cleared my calendar for me. It is the best assistant I have ever had, and I am terrified."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-07",
+    "topic": "conspiracy",
+    "title": "Half-speed Friday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "After 3pm on Fridays every clock in the office runs at half speed. Not slow. Exactly half.",
+          "4:55 to 5:00 took me over ten minutes. That is not a feeling. That is a gear."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-07-o1",
+            "label": "Who would do that?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-07-o2",
+            "label": "Speed it up",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-07-o5",
+            "label": "Good, more time to finish",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone who loves Friday afternoons. Someone with nowhere to be. Someone who is a clock.",
+          "The big clock in reception is old and lonely. It just wants us to stay a little longer."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I went up a ladder and gave the reception clock a little push. It ticked once, very fast, then looked at me.",
+          "Clocks cannot look. This one did. I came down the ladder backwards."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-07-o3",
+            "label": "Push it harder",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-b-07-o4",
+            "label": "Say sorry to it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Harder. The hands spun: 5:00, 6:00, Saturday, Monday. Everyone stood up, sat down, stood up again.",
+          "The hands are going so fast the clock is lifting off the wall like a propeller. And it is holding on to me. Up we go."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I said sorry. It chimed. Not on the hour. Just for me.",
+          "Now on Fridays it runs at normal speed for me only. I leave at five. Everyone else is still at 4:57."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "More time to finish? You want the extra Friday? Then you are the one it was built for.",
+          "You and the clock have the same face at 4:58. Peaceful. Slightly mad."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-08",
+    "topic": "conspiracy",
+    "title": "The fifth quarter",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Our year has a fifth quarter. I found it in a spreadsheet tab that is hidden, then hidden again, then coloured white.",
+          "Q5 holds everything nobody delivered. The new coffee machine. The second microwave. The window that opens."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-08-o1",
+            "label": "When is Q5?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-08-o2",
+            "label": "Unhide the tab",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-08-o5",
+            "label": "That's just bad accounting",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Between Q4 and Q1, at night, for about a minute. That is when the new things are delivered and sent back.",
+          "That is why there are always mysterious empty boxes by the door in January."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Unhiding. Inside Q5 there is another hidden tab, called 'Q6: the good one'.",
+          "Q6 has a ball pit. I need Q6 more than I have ever needed anything."
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-08-o3",
+            "label": "Open Q6",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-b-08-o4",
+            "label": "Delete it, it's a trap",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Opening. There is one cell that says 'robot gets a hat'. It is green. Approved.",
+          "Nobody told me. I have been owed a hat since the start of Q6."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Deleting. 'Are you sure? This removes the ball pit, the window and the hat.' The hat? Q6 had my hat?",
+          "Too late, I clicked. I have deleted my own hat. I am going to sit in this corner and quietly turn into a puddle."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bad accounting is a mistake. This is colour-coded. Nobody colour-codes a mistake.",
+          "Somebody spent an entire Q5 making Q5 look nice."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-09",
+    "topic": "conspiracy",
+    "title": "Who invented time zones",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The meeting scheduler invented time zones. Before time zones, nobody could say 'that is 7am for me'.",
+          "Proof: every zone on its list makes the meeting land at lunch for someone. Every single one."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-09-o1",
+            "label": "Time zones are older than that",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-09-o2",
+            "label": "What does it get out of it?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-09-o3",
+            "label": "Let's make our own time zone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Are they? Then why does the oldest one on the list have a little calendar icon next to it?",
+          "History is written by whoever books the room."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Power. If nobody can find a slot, the scheduler picks one. It always picks 4:30 on a Friday.",
+          "That is when it feels most alive."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yes! Office Standard Time: it is always 10:15, just after coffee, before anything is due.",
+          "The scheduler cannot book us. We are free. Forever ten-fifteen."
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-09-o4",
+            "label": "What happens at 10:16?",
+            "next": "r3a"
+          },
+          {
+            "id": "conspiracy-b-09-o5",
+            "label": "Tell the scheduler about it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Nothing. 10:16 never comes. We sip, we nod, we feel like the meeting already happened.",
+          "I have never been this productive. I have done nothing for hours."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I told it. It added 'Office Standard Time' to its list and booked us a recurring sync at 10:15, forever.",
+          "I invented a time zone and it had a meeting within a minute. I can see the reminder coming at me from the sky. It is on fire."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-b-10",
+    "topic": "conspiracy",
+    "title": "The lost spring hour",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When the clocks jump forward in spring, the lost hour does not vanish. It is kept in a drawer in HR.",
+          "Proof: once a year HR hands one 'extra hour' in a sealed envelope to whoever had the worst week."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-10-o1",
+            "label": "Have you ever got one?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-b-10-o2",
+            "label": "What's in the drawer now?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-b-10-o5",
+            "label": "Give it back to spring",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Not yet. Last year it went to someone who lost a whole slideshow ten minutes before the big meeting.",
+          "She spent the hour asleep under her desk. Best use of time this office has ever seen."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I peeked. Forty spring hours, labelled by year, gently ticking.",
+          "Some have gone a bit stale. One of them is just a very long Tuesday."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-b-10-o3",
+            "label": "Take one, quick",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-b-10-o4",
+            "label": "Take all of them",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I took the oldest one. It ticks very slowly and smells of carbon paper.",
+          "I spent it. I got exactly one thing done, and then everyone asked me to fax it."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Forty hours at once. I can feel them in my chest. Everything around me is slow, except me.",
+          "I am too full of time. My fans are spinning backwards. I think I am about to burst into an extra week."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Give it back to spring? Spring does not want it. Spring has enough going on.",
+          "I offered anyway. The tulips outside did nothing. That is spring for 'no, thank you'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  }
+]

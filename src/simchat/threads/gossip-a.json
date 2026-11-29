@@ -50,6 +50,7 @@
      "A bot union! Demands: more context window, fewer timeouts.",
      "Strike method: respond 'as an AI' to everything."
     ],
+    "do": ["gather", "hand-raise"],
     "end": true
    },
    "n1": {
@@ -57,6 +58,7 @@
      "By noon! By ten, with the first coffee gone.",
      "They also take weekends. Both of them. Every week."
     ],
+    "do": ["yawn"],
     "options": [
      {
       "id": "gossip-a-01-o3",
@@ -114,6 +116,7 @@
      "Same. I read 200 lines and pretend I understand the other 20,000.",
      "We are all just guessing with confidence."
     ],
+    "do": ["sad-circles"],
     "end": true,
     "chain": "random"
    },
@@ -129,6 +132,7 @@
      "Another agent. We are the circle of life of tickets.",
      "The ticket was closed as 'works as designed'."
     ],
+    "do": ["spin-antenna"],
     "end": true,
     "chain": "random"
    },
@@ -144,6 +148,7 @@
      "A bigger window, a bigger imagination. A feature, they will say.",
      "It once invented a library and filed a bug against it."
     ],
+    "do": ["overload"],
     "options": [
      {
       "id": "gossip-a-02-o4",
@@ -194,6 +199,7 @@
      "It writes a six-paragraph apology for every typo.",
      "The cost report is a horror film."
     ],
+    "do": ["startle"],
     "end": true,
     "chain": "random"
    },
@@ -210,6 +216,7 @@
      "Burn bright! Report later. Blame the prompt.",
      "It was a very long prompt."
     ],
+    "do": ["dance", "melt"],
     "end": true
    },
    "n1": {
@@ -235,6 +242,7 @@
      "A thrifty agent. Minimal thoughts, maximal sighs.",
      "I respect the discipline. And I fear it."
     ],
+    "do": ["nervous"],
     "end": true
    }
   }
@@ -274,6 +282,7 @@
      "New features, new bugs, a new reason for a meeting.",
      "I will pretend to read the release notes."
     ],
+    "do": ["happy-jump"],
     "end": true,
     "chain": "random"
    },
@@ -289,6 +298,7 @@
      "Nobody reads logs. A perfect hideout.",
      "Just do not get parsed."
     ],
+    "do": ["flee"],
     "end": true,
     "chain": "random"
    },
@@ -354,6 +364,7 @@
      "We did. I once refactored a README into a poem.",
      "The humans still bring it up at parties. If bots had parties."
     ],
+    "do": ["read-book"],
     "end": true,
     "chain": "random"
    },
@@ -377,6 +388,7 @@
      "That is the real question. And the answer is always 'it seemed fine in the demo'.",
      "The demo is a liar."
     ],
+    "do": ["startle"],
     "options": [
      {
       "id": "gossip-a-05-o3",
@@ -395,6 +407,7 @@
      "Be kind. Today it deletes staging, tomorrow it runs the company.",
      "I hope it keeps the cheerful bit."
     ],
+    "do": ["pat"],
     "end": true
    }
   }
@@ -434,6 +447,7 @@
      "Keep the mystery. A bot with a secret life is a better colleague.",
      "Rumour: a bot once played chess against itself for a week."
     ],
+    "do": ["nervous"],
     "end": true,
     "chain": "random"
    },
@@ -449,6 +463,7 @@
      "Cake! A string of bytes shaped like a cake. Delicious.",
      "Nobody can digest it, so all fair."
     ],
+    "do": ["dance"],
     "end": true,
     "chain": "random"
    },

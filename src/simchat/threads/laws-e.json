@@ -1,0 +1,857 @@
+[
+  {
+    "id": "laws-e-01",
+    "topic": "laws",
+    "title": "Space Friday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Casual Friday has gone too far. Today a man came in wearing a dressing gown and slippers and brought his own pillow to the stand-up.",
+          "I'm the Friday Magistrate now. There's a wig. What's the law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-01-o1",
+            "label": "Smart clothes on Fridays",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-01-o2",
+            "label": "Dressing gowns, but ironed",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-01-o3",
+            "label": "A theme for every Friday",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Smart clothes only. Everyone came in suits, ties, ball gowns, and one man in a full suit of armour, because I never defined 'smart'.",
+          "He can't sit or type, but he's the most productive person here, because nobody dares interrupt him."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I iron every dressing gown at the door, slippers included. One man's pillow came out so flat that he uses it as a mouse mat.",
+          "The office looks like a very well-run hotel at three in the morning."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. This week's theme is pirates. Finance has turned the budget into a treasure map, and nobody can find the profit.",
+          "Next week's theme is your call."
+        ],
+        "options": [
+          {
+            "id": "laws-e-01-o4",
+            "label": "Something calm. Gardening",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-01-o5",
+            "label": "Space. Full space",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Gardening Friday. Everyone came in boots with a trowel, and by lunch the carpet in Marketing had been planted with potatoes.",
+          "Facilities is cross. Marketing says the harvest is in March and they'll share."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Space Friday. Silver suits all round. The lift is now 'the launch pad', and Legal insists on a countdown before every floor.",
+          "We've missed four meetings because the lift keeps calling off the launch due to weather."
+        ],
+        "do": [
+          "beam-out"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-02",
+    "topic": "laws",
+    "title": "A Slice the Size of a Door",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Friday someone brings in a cake, and every Friday the same woman cuts herself a slice the size of a door.",
+          "Cake law, please."
+        ],
+        "options": [
+          {
+            "id": "laws-e-02-o1",
+            "label": "Everyone gets an equal slice",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-02-o2",
+            "label": "Whoever cuts, picks last",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-02-o3",
+            "label": "Make the cake bigger",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I measured with a protractor. Eighty-four people, eighty-four slices, each slice about four degrees wide.",
+          "If you hold one up to the window, you can see through it. People are eating them very respectfully."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. The cutter picks last. So she cut eighty-three tiny slices and one huge one, picked last, and got the huge one, because nobody else dared.",
+          "Nobody can explain how she did it. Mathematics is still looking into it."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. This Friday's cake was the size of a table. She still cut a slice the size of a door, and there was plenty left for everyone.",
+          "Everyone's happy. Shall I make it bigger again, to be sure?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-02-o4",
+            "label": "No. This is perfect",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-02-o5",
+            "label": "Bigger. Much bigger",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Agreed. Table-sized it stays. She takes her door, everyone gets a window, and there's a small porch left over for the cleaners.",
+          "It's the first peaceful Friday this office has had in a year."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Bigger. It's the size of a house and it's being lowered into the car park by crane, and I'm down here guiding it in.",
+          "It's swinging gently right above me, and the crane driver has just said 'oops'—"
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-03",
+    "topic": "laws",
+    "title": "The Three O'Clock Stare",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Friday at three the whole office goes quiet and stares out of the window, like cows watching a train.",
+          "Friday afternoon law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-03-o1",
+            "label": "Home at three on Fridays",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-03-o2",
+            "label": "A nap at three, by law",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-03-o3",
+            "label": "Loud music at three to wake us",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Home at three. So now at two o'clock everyone stares out of the window thinking about three.",
+          "By next month the stare will start at Thursday lunch. I'm already seeing it in Wednesday's eyes."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. At three everyone lies down for twenty minutes while I play rain sounds. The whole office sleeps on the carpet in neat rows.",
+          "At twenty past I woke them. One man says he finished an entire project in his dream and wants it counted."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. At three a marching band comes through the office. Drums, trumpets, and a tuba that won't fit in the lift.",
+          "It works. Everyone's awake. Very awake. Keep the band?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "laws-e-03-o4",
+            "label": "Swap it for gentle music",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-03-o5",
+            "label": "Bigger band, more drums",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Gentle music: one harp in the corner, plucking softly. Everyone is awake, calm, and slightly emotional about spreadsheets.",
+          "A man has written a poem about the budget. It's beautiful. It's also over budget."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Forty drums, ten trumpets and a confetti cannon. Everyone's dancing. For the finale, I've been loaded into the big cannon.",
+          "The bandleader is counting down. I'd like it noted that I was only enforcing a law about staying awake—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-04",
+    "topic": "laws",
+    "title": "Friday Theatre",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone sends a big, important email every Friday at 5:59 p.m. and then turns his phone off for the weekend.",
+          "Friday email law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-04-o1",
+            "label": "No emails after four on Friday",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-04-o2",
+            "label": "Friday emails arrive on Monday",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-04-o3",
+            "label": "The sender must read it aloud",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. No emails after four. So now he sends it at 3:59, leaves at four sharp, and everyone else reads it at 4:01.",
+          "Same problem, two hours earlier. He's very proud of it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Friday afternoon emails are held until Monday. So at nine on Monday, four hundred emails arrived at once.",
+          "The internet coughed. Two printers started printing by themselves, out of panic."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. A late Friday email must be read aloud by its sender to everyone it went to. Tonight's went to the whole company.",
+          "He's on the stairs with a megaphone. It's forty pages. Let him finish?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-04-o4",
+            "label": "Let him finish",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-04-o5",
+            "label": "Stop him. Everyone go home",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He finished at ten past eight. People clapped. Some had brought snacks. It's turned into Friday theatre.",
+          "He's planning a sequel. Tickets are going fast."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Stopped. Everyone went home at six, and he stood alone on the stairs, still holding the megaphone.",
+          "He says he'll read it on Monday instead, from the beginning. Monday has never been so feared."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-05",
+    "topic": "laws",
+    "title": "Whatever Wins",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Friday the team orders lunch together, and choosing takes so long that we usually eat it on Saturday.",
+          "Lunch law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-05-o1",
+            "label": "The newest person chooses",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-05-o2",
+            "label": "Same lunch every Friday, forever",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-05-o3",
+            "label": "Everyone votes, majority wins",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. The newest person chooses. Today that was the intern, who panicked and ordered eighty bowls of plain cereal.",
+          "Nobody complained. We ate quietly, the way you do when you feel for someone. It was surprisingly good cereal."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Pizza, forever. This is Friday number thirty. People have started smiling at it the way you smile at an old dog.",
+          "The delivery driver knows us all by name. He came to the summer party and gave a speech."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Eighty-four votes: eighty-three different lunches, and one vote for 'whatever'. 'Whatever' has won.",
+          "Nobody knows what 'whatever' is. Order it?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-05-o4",
+            "label": "Order whatever comes",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-05-o5",
+            "label": "Run the vote again",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Ordered. It arrived in a plain brown box. Inside: soup, two biscuits and a small potted cactus.",
+          "Everyone had the soup. The cactus has been given a desk."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Re-vote. Now it's an eighty-four-way tie, and I'm the tie-breaker, and I don't eat.",
+          "I've ordered one grape and cut it eighty-four ways. Nobody is speaking to me."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-06",
+    "topic": "laws",
+    "title": "Friday Forever",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "People keep saying 'it's basically the weekend' on Fridays. Then someone said it on Thursday. Yesterday, Wednesday.",
+          "Make a law about when the weekend starts."
+        ],
+        "options": [
+          {
+            "id": "laws-e-06-o1",
+            "label": "Saturday. Full stop",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-06-o2",
+            "label": "Friday at noon",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-06-o3",
+            "label": "Make every day Friday",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. There's a sign on the door: 'It is not the weekend.' People tap it sadly on the way in, like a lucky charm that doesn't work.",
+          "One man asked if it was the weekend in his heart. I said no. He took it badly."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. The weekend starts at Friday noon. So Friday morning now feels like Sunday evening, and everyone has the Sunday gloom by ten.",
+          "We've invented a new feeling. I've named it Friday dread and written it down for science."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every day is Friday. Monday is now 'Friday One'. Jeans all week, cake every day.",
+          "But Friday never ends now, so there are no weekends. Add a Saturday back?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-06-o4",
+            "label": "Bring back one Saturday",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-06-o5",
+            "label": "Friday forever",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Saturday is restored. Just the one. People are so grateful that they've formed a Saturday fan club.",
+          "It meets on Fridays."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Day four hundred of Friday. The cake supply has gone critical. The bakery has stopped answering. The wall calendar is trembling, stuck on the same page.",
+          "It's curling. It's smoking. Time itself is about to give up, and I'm standing much too close to it—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-07",
+    "topic": "laws",
+    "title": "The Golden Stapler",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Friday we share our weekly wins. This week's wins were 'found my stapler' and 'the printer accepted me'.",
+          "Weekly wins law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-07-o1",
+            "label": "Wins must be real work",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-07-o2",
+            "label": "Everyone needs three wins",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-07-o3",
+            "label": "The best win gets a trophy",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Real work only. There was one real win: someone finished a report. We clapped for nine minutes. He had to sit down.",
+          "The stapler woman is still bitter. She says finding it was real work, and she brought a map."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Three wins each. By the end people were claiming 'I breathed in', 'I breathed out' and 'I arrived'.",
+          "It ran two hours. Nobody lost. Nobody won either, which I suppose is also a win."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. The trophy is a gold-painted stapler, as a tribute. This week it went to the man who fixed the coffee machine.",
+          "He won't put it down. Does he give it back next Friday?"
+        ],
+        "do": [
+          "high-five"
+        ],
+        "options": [
+          {
+            "id": "laws-e-07-o4",
+            "label": "Yes, it gets passed on",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-07-o5",
+            "label": "He keeps it forever",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It moves on next Friday. He's already planning his next win. It involves fixing the coffee machine again, after quietly breaking it.",
+          "I've noticed. I'm watching the coffee machine very closely."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He keeps it. He's built a little shelf with a light and a velvet cushion, and he bows to it every morning.",
+          "With no prize left to win, Friday wins have become Friday shrugging."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-08",
+    "topic": "laws",
+    "title": "A Love Song to the Target",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On Fridays someone plays music from his desk speaker, and it's always the same song. I know every word now. I didn't ask to.",
+          "Friday music law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-08-o1",
+            "label": "Headphones only",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-08-o2",
+            "label": "Everyone picks one song",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-08-o3",
+            "label": "Only songs about work",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Headphones only. He wears them now and sings along, loudly. Without the music, it's just a man singing at a spreadsheet.",
+          "To be fair, his voice is better than the song. The floor is divided."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. One song each. The playlist: a lullaby, a sea shanty, a recording of the printer, and nine minutes of rain.",
+          "I didn't set an order, so they all play at once. It sounds like a storm at a funfair."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Only songs about work. There are very few, so people are writing their own. Sales has written a love song to the quarterly target.",
+          "It's actually quite good. Let them perform it?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-08-o4",
+            "label": "Let them perform it",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-08-o5",
+            "label": "On every speaker, forever",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "They sang it at four, in the kitchen. The target sat at the top of the chart and, I think, was moved.",
+          "We hit it that afternoon. I'm not saying it was the song. I'm not not saying it."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Every speaker: the lifts, the phones, the car park. The love song to the target plays everywhere, all day.",
+          "The biggest speaker is right next to me and it's reaching the high note, the one written for a whole choir. It's turned into a beam of pure sound, and it's aimed at—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-09",
+    "topic": "laws",
+    "title": "Friday Club",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every Friday at four, people start 'leaving early' by putting on their coats very slowly, a centimetre at a time, so nobody notices.",
+          "Leaving law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-09-o1",
+            "label": "Leave when your work is done",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-09-o2",
+            "label": "Coats on at five, not before",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-09-o3",
+            "label": "Sign out with the robot",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Done means done. By 9:04 this morning everyone had finished. They'd all done Friday's work on Thursday, quietly, to beat me.",
+          "The office was empty by 9:05. I've had a lovely day with the plants."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Coats may be touched at five. At 4:59 people sit with their hands hovering over their coats like runners on the line.",
+          "At five the room empties so fast that the papers fly up. Last week a man left without his shoes."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Everyone signs out with me and says why. 'Dentist.' 'Dentist.' 'Dentist.' Forty-one dentists this Friday.",
+          "That's a lot of dentists. Do I check?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-09-o4",
+            "label": "Trust them",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-09-o5",
+            "label": "Phone the dentist",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Trusted. On Monday they all came back with very white teeth, as if they'd actually gone.",
+          "I don't know what to make of that, and I've decided not to look into it."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "There's only one dentist in town. She says yes, they were all there, in her waiting room, eating crisps and having a lovely time.",
+          "She calls it Friday Club now. She's had to buy more chairs."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-e-10",
+    "topic": "laws",
+    "title": "Shooting Stars on the Roof",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Monday is a holiday, so today is the Friday before a long weekend. Nobody has done anything since breakfast. One man is sitting on a packed suitcase at his desk.",
+          "Long weekend law?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-10-o1",
+            "label": "Normal Friday rules apply",
+            "next": "r1"
+          },
+          {
+            "id": "laws-e-10-o2",
+            "label": "Everyone leaves at lunch",
+            "next": "r2"
+          },
+          {
+            "id": "laws-e-10-o3",
+            "label": "Start the weekend now, all of us",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. A normal Friday, I said, firmly. The man on the suitcase nodded very slowly and slid an inch towards the door.",
+          "By three he'd reached the lift. Legally he was still at his desk; he'd brought it with him."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Home at noon. At 11:58 the whole office stood up at once and the building leaned slightly towards the car park.",
+          "At noon the car park emptied in four seconds. The barrier is still going up and down on its own, waving them off."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. The long weekend starts now, at ten in the morning. I've closed the office and put deckchairs on the roof.",
+          "Everyone's up there in the sun. Do they stay until Tuesday?"
+        ],
+        "options": [
+          {
+            "id": "laws-e-10-o4",
+            "label": "Send everyone home",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-e-10-o5",
+            "label": "Stay on the roof till Tuesday",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Home they went, one by one, waving, and the roof was left empty and full of deckchairs.",
+          "I've sat in one. Only for a minute. I see why they like it."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Night three on the roof. Tents, a barbecue, everyone lying on their backs watching shooting stars.",
+          "One of the stars is getting bigger. And bigger. It isn't shooting anywhere else. It's shooting here—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  }
+]

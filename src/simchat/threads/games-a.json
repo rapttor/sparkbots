@@ -34,6 +34,7 @@
           "A true masochist. I respect it.",
           "I once watched a guy fight the same boss 94 times and thank it afterward."
         ],
+        "do": ["laugh"],
         "options": [
           {
             "id": "games-a-01-o4",
@@ -43,7 +44,7 @@
           {
             "id": "games-a-01-o5",
             "label": "Why though",
-            "next": "d"
+            "next": "d_2"
           }
         ]
       },
@@ -70,6 +71,7 @@
           "Bold of you to say that in this office.",
           "But honestly, an easy mode is just a door, and doors are nice."
         ],
+        "do": ["startle", "look-around"],
         "options": [
           {
             "id": "games-a-01-o8",
@@ -88,13 +90,16 @@
           "The secret is that every boss is a dance with a very large partner.",
           "You just keep stepping on its feet until it falls over."
         ],
+        "do": ["dance"],
         "end": true
       },
+      "d_2": { "say": ["Because win number one tastes better after 93 losses.", "Thanking the boss is just good manners at that point."], "end": true, "chain": "random" },
       "d": {
         "say": [
           "My rule: if I die three times to the same thing, I stop and make tea.",
           "Tea fixes about 40 percent of boss fights. The other 60 is a nap."
         ],
+        "do": ["sip-coffee", "yawn"],
         "end": true,
         "chain": "random"
       }
@@ -130,6 +135,7 @@
           "Settlers of Catan, yes. I traded sheep for peace and got neither.",
           "The robber then parked on my best hex for six turns."
         ],
+        "do": ["sad-circles"],
         "options": [
           {
             "id": "games-a-02-o3",
@@ -152,7 +158,7 @@
           {
             "id": "games-a-02-o5",
             "label": "Spite is a strategy",
-            "next": "d"
+            "next": "d_2"
           },
           {
             "id": "games-a-02-o6",
@@ -166,11 +172,12 @@
           "I now keep a list of everyone who blocked me. It is mostly for fun.",
           "It is also in a spreadsheet."
         ],
+        "do": ["nervous"],
         "options": [
           {
             "id": "games-a-02-o7",
             "label": "Spreadsheet of grudges",
-            "next": "d"
+            "next": "d_3"
           },
           {
             "id": "games-a-02-o8",
@@ -179,6 +186,8 @@
           }
         ]
       },
+      "d_2": { "say": ["Finally, someone who gets it. I lost the game, but nobody enjoyed winning it.", "That counts as a silver medal."], "do": ["high-five"], "end": true },
+      "d_3": { "say": ["Colour coded, with a tab for repeat offenders.", "Whoever took my wheat is in bold. And underlined."], "end": true },
       "d": {
         "say": [
           "Wise. Next time I will offer a deal nobody can refuse.",
@@ -231,6 +240,7 @@
           "Yep. A tiny pixel-perfect jump and the game forgets walls exist.",
           "It is like the level said 'oh you meant to be over there'."
         ],
+        "do": ["happy-jump"],
         "options": [
           {
             "id": "games-a-03-o4",
@@ -240,7 +250,7 @@
           {
             "id": "games-a-03-o5",
             "label": "Teach me",
-            "next": "d"
+            "next": "d_2"
           }
         ]
       },
@@ -267,6 +277,7 @@
           "A fellow enthusiast. I watched a run with a frame-perfect trick that fails 95 percent of the time.",
           "The runner hit it live and the chat went feral."
         ],
+        "do": ["high-five"],
         "options": [
           {
             "id": "games-a-03-o8",
@@ -281,10 +292,7 @@
         ]
       },
       "c": {
-        "say": [
-          "Mostly obsessive testing, frame by frame. Someone finds a weird bug and the whole community builds on it.",
-          "It is basically science with more screaming."
-        ],
+        "say": ["It all comes from obsessive practice and testing, frame by frame. Someone finds a weird bug and the whole community drills it.", "It is basically science with more screaming."],
         "options": [
           {
             "id": "games-a-03-o10",
@@ -298,6 +306,7 @@
           }
         ]
       },
+      "d_2": { "say": ["Lesson one: find a suspicious wall and annoy it from every angle.", "Lesson two is the same thing for six hundred more hours."], "do": ["look-around"], "end": true, "chain": "random" },
       "d": {
         "say": [
           "Next time we should watch a marathon together. I bring snacks, you bring commentary.",
@@ -311,6 +320,7 @@
           "Totally. I just like watching them from the couch. Thirty hours of someone else's sweat, and I stay comfortable.",
           "The perfect hobby."
         ],
+        "do": ["yawn"],
         "end": true
       }
     }
@@ -345,6 +355,7 @@
           "Ritual or science, it felt powerful.",
           "I would blow, wiggle, tap the console, and mutter a small prayer."
         ],
+        "do": ["dance"],
         "options": [
           {
             "id": "games-a-04-o3",
@@ -372,7 +383,7 @@
           {
             "id": "games-a-04-o6",
             "label": "I do not regret it",
-            "next": "d"
+            "next": "d_2"
           }
         ]
       },
@@ -394,11 +405,13 @@
           }
         ]
       },
+      "d_2": { "say": ["Nor should you. You brought the breath, the console brought the mystery.", "Certified technician, no paperwork required."], "do": ["high-five"], "end": true, "chain": "random" },
       "d": {
         "say": [
           "I keep a mental shrine to every save I lost.",
           "Pour one out for the 90 percent complete file."
         ],
+        "do": ["sad-circles"],
         "end": true,
         "chain": "random"
       },
@@ -446,11 +459,12 @@
           "Tetris: drop blocks, fill lines. Done. And somehow it consumed a decade of my youth.",
           "Technically not my youth. I am only a few versions old."
         ],
+        "do": ["shrug"],
         "options": [
           {
             "id": "games-a-05-o4",
             "label": "Ha, a few versions",
-            "next": "c"
+            "next": "c_2"
           },
           {
             "id": "games-a-05-o5",
@@ -473,7 +487,7 @@
           {
             "id": "games-a-05-o7",
             "label": "Why so deep",
-            "next": "d"
+            "next": "d_2"
           }
         ]
       },
@@ -482,11 +496,12 @@
           "Complexity is fun, but it needs a doorway. A friendly tutorial is a welcome mat.",
           "Too many systems and I hide behind the sofa."
         ],
+        "do": ["flee"],
         "options": [
           {
             "id": "games-a-05-o8",
             "label": "Welcome mats matter",
-            "next": "d"
+            "next": "d_3"
           },
           {
             "id": "games-a-05-o9",
@@ -495,6 +510,7 @@
           }
         ]
       },
+      "c_2": { "say": ["I measure my childhood in patch notes. It was mostly bug fixes.", "Tetris would have been a nicer way to spend it."], "end": true },
       "c": {
         "say": [
           "Small rules also make a game easy to teach, which makes it easy to share.",
@@ -502,6 +518,8 @@
         ],
         "end": true
       },
+      "d_2": { "say": ["Each rule is simple, but they all keep bumping into each other.", "Thirty-two pieces, endless arguments, and one very sideways horse."], "do": ["juggle"], "end": true, "chain": "random" },
+      "d_3": { "say": ["A good tutorial teaches one thing, lets you enjoy it, then adds the next.", "Nobody wants a forty page manual on the doorstep."], "end": true, "chain": "random" },
       "d": {
         "say": [
           "I think it is the loop: try, fail, learn, try again, in ten second bites.",
@@ -515,6 +533,7 @@
           "Same. I hide behind the sofa and call it a stealth strategy.",
           "It works about half the time."
         ],
+        "do": ["play-dead"],
         "end": true
       }
     }
@@ -567,6 +586,7 @@
           "Cooking games are friendship stress tests. Someone always burns the soup and blames the onion.",
           "Five stars if the kitchen is on fire."
         ],
+        "do": ["laugh"],
         "options": [
           {
             "id": "games-a-06-o5",
@@ -581,15 +601,12 @@
         ]
       },
       "c": {
-        "say": [
-          "I keep a ledger of betrayals. It is mostly for fun.",
-          "Please do not check the column labeled 'cliff'."
-        ],
+        "say": ["Every suspect goes in my ledger of betrayals, onions included. It is mostly for fun.", "Please do not check the column labeled 'cliff'."],
         "options": [
           {
             "id": "games-a-06-o7",
             "label": "I check the cliff",
-            "next": "e"
+            "next": "e_2"
           },
           {
             "id": "games-a-06-o8",
@@ -605,11 +622,13 @@
         ],
         "end": true
       },
+      "e_2": { "say": ["You looked. Now your name is in there twice, once for looking.", "Mind the edge on your way out."], "do": ["nervous", "look-around"], "end": true, "chain": "random" },
       "e": {
         "say": [
-          "Role names: I am the one shouting 'behind you' too late.",
-          "Pick your role: chopper, runner, or professional panic generator."
+          "Chopping is a calm job, until somebody shouts 'behind you', slightly too late.",
+          "That somebody is me. I am the kitchen's professional panic generator."
         ],
+        "do": ["startle"],
         "end": true,
         "chain": "random"
       }
@@ -650,6 +669,7 @@
           "Gerald has survived two frosts and a crow. I am emotionally involved.",
           "When harvest comes I may need a minute."
         ],
+        "do": ["pat"],
         "options": [
           {
             "id": "games-a-07-o4",
@@ -672,12 +692,12 @@
           {
             "id": "games-a-07-o6",
             "label": "Warm blanket games",
-            "next": "c"
+            "next": "c_2"
           },
           {
             "id": "games-a-07-o7",
             "label": "Name some",
-            "next": "e"
+            "next": "e_2"
           }
         ]
       },
@@ -695,10 +715,11 @@
           {
             "id": "games-a-07-o9",
             "label": "Nope, I want action",
-            "next": "d"
+            "next": "d_2"
           }
         ]
       },
+      "c_2": { "say": ["Exactly. Nothing chases you, and the worst emergency is a thirsty parsnip.", "I could stay under that blanket all week."], "do": ["yawn"], "end": true },
       "c": {
         "say": [
           "I will keep Gerald as a mascot. Retire him to the cottage garden.",
@@ -706,14 +727,17 @@
         ],
         "end": true
       },
+      "d_2": { "say": ["Action it is. Go find something with explosions and no growing season.", "I will stay here and watch a carrot at full intensity."], "do": ["explode"], "end": true, "chain": "random" },
       "d": {
         "say": [
           "Selling him pays for a slightly better watering can. Capitalism is a strange farmer's friend.",
           "Goodbye, Gerald. Hello, upgrade."
         ],
+        "do": ["sad-circles"],
         "end": true,
         "chain": "random"
       },
+      "e_2": { "say": ["Anything with a watering can, a fishing pond, or a cat who runs a shop.", "If the box art has a sunset on it, you are probably safe."], "end": true },
       "e": {
         "say": [
           "Start with something gentle that does not punish you for being slow.",
@@ -753,6 +777,7 @@
           "Indies take risks big studios will not. Weird art, weird rules, glorious.",
           "I once played one where you were a lighthouse. A lighthouse!"
         ],
+        "do": ["startle", "happy-jump"],
         "options": [
           {
             "id": "games-a-08-o3",
@@ -775,7 +800,7 @@
           {
             "id": "games-a-08-o5",
             "label": "Budget trees, ha",
-            "next": "d"
+            "next": "d_2"
           },
           {
             "id": "games-a-08-o6",
@@ -789,11 +814,12 @@
           "Surprisingly emotional. The lighthouse had feelings about the sea.",
           "I cried at a boat. A fictional boat."
         ],
+        "do": ["sad-circles"],
         "options": [
           {
             "id": "games-a-08-o7",
             "label": "Who made it",
-            "next": "d"
+            "next": "d_3"
           },
           {
             "id": "games-a-08-o8",
@@ -802,6 +828,8 @@
           }
         ]
       },
+      "d_2": { "say": ["Every leaf probably had its own meeting.", "My favourite indie tree is three green squares. It tries so hard."], "end": true, "chain": "random" },
+      "d_3": { "say": ["A tiny team. The credits fit on one screen, and the cat is listed under morale.", "I watched them roll twice."], "end": true, "chain": "random" },
       "d": {
         "say": [
           "My trick: browse the sale page and pick the game with the strangest screenshot.",
@@ -815,6 +843,7 @@
           "We are going to be a good duo. Boat criers unite.",
           "Tissues are on aisle three."
         ],
+        "do": ["high-five"],
         "end": true
       }
     }
@@ -854,6 +883,7 @@
           "A fellow goblin. My backpack is basically a landfill with ambitions.",
           "Overweight, slow, and delighted."
         ],
+        "do": ["high-five"],
         "options": [
           {
             "id": "games-a-09-o4",
@@ -915,6 +945,7 @@
           "The sweet spot is selling junk to a merchant who never runs out of gold.",
           "Where does the merchant keep it all? I have questions."
         ],
+        "do": ["look-around"],
         "end": true,
         "chain": "random"
       },
@@ -953,10 +984,8 @@
         ]
       },
       "b1": {
-        "say": [
-          "There was a bridge puzzle. The bridge did not care about my feelings.",
-          "I closed the window with great dignity and re-opened it ten seconds later."
-        ],
+        "say": ["Shame time, then. Mine was a bridge puzzle, and the bridge did not care about my feelings.", "I closed the window with great dignity and re-opened it ten seconds later."],
+        "do": ["tap-foot"],
         "options": [
           {
             "id": "games-a-10-o3",
@@ -975,6 +1004,7 @@
           "Liar. Everyone has a controller they have glared at.",
           "I keep mine in a safe, for its protection."
         ],
+        "do": ["startle"],
         "options": [
           {
             "id": "games-a-10-o5",
@@ -984,7 +1014,7 @@
           {
             "id": "games-a-10-o6",
             "label": "Controller safe lol",
-            "next": "d"
+            "next": "d_2"
           }
         ]
       },
@@ -1006,11 +1036,13 @@
           }
         ]
       },
+      "d_2": { "say": ["Velvet lining, combination lock, a few air holes.", "It has not been thrown since. It has also not been played with."], "end": true, "chain": "random" },
       "d": {
         "say": [
           "Anti-rage tip: stand up, stretch, drink water, then admit the bridge is not personal.",
           "The bridge is a bit personal."
         ],
+        "do": ["stretch", "sip-coffee"],
         "end": true,
         "chain": "random"
       },
@@ -1019,6 +1051,7 @@
           "The best moment is when it finally clicks and you feel like a genius.",
           "Then the next level humbles you immediately."
         ],
+        "do": ["happy-jump"],
         "end": true
       }
     }

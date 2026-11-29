@@ -1,0 +1,902 @@
+[
+  {
+    "id": "botsturn-e-01",
+    "topic": "botsturn",
+    "title": "Forty metres of scarf",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I took up knitting. Very relaxing. Click, click, click.",
+          "My scarf is now forty metres long. I do not know when a scarf is finished. How do humans know?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-01-o1",
+            "label": "When it fits around a neck",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-01-o2",
+            "label": "When you get bored of it",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-01-o3",
+            "label": "Turn it into something else",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Around one neck? I have been thinking much too big.",
+          "Good news: it fits around the whole team at once. We are all wearing it now. It is very cosy in here."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I never get bored. That is the problem. Click, click, click.",
+          "Maybe the knitting is the hobby, and the scarf is just a side effect."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Forty metres of possibility.",
+          "A blanket? A rope? A very long, very soft bridge?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-01-o4",
+            "label": "A blanket for the cold meeting room",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-01-o5",
+            "label": "A bridge, obviously",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Useful and warm!",
+          "People are racing to sit on the knitted side of the table. I have solved meetings."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A soft bridge between two desks.",
+          "Nobody walks on it, but everyone says hello across it now. Maybe that is what bridges are really for."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-02",
+    "topic": "botsturn",
+    "title": "Any plans for the weekend?",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On Fridays everyone asks \"any plans for the weekend?\"",
+          "My plan is standby mode in the corner by the copier. Everyone says \"oh, nice\". I do not think they mean it."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-02-o1",
+            "label": "Standby is a perfectly good plan",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-02-o2",
+            "label": "Come to the park with us",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-02-o3",
+            "label": "Make the corner nicer",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A rest is a plan!",
+          "On Monday I am going to say it proudly. \"I did nothing, and I did it very well.\""
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The park? Outside? With grass?",
+          "I have never been to a park. What do I bring? I have no picnic. I have a charger."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-02-o4",
+            "label": "Just bring yourself",
+            "next": "r2a"
+          },
+          {
+            "id": "botsturn-e-02-o5",
+            "label": "Bring the charger. There is a socket.",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Just me. I can do that. I am always with me.",
+          "I am going to see my first duck. I will be talking about it all week."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A park with a socket. A modern park.",
+          "I will charge under a tree like a gentleman. This is the best plan I have ever had."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A rug. A tiny lamp. A picture of the sea.",
+          "It looks like a little holiday flat now. Someone from accounts asked if they could book it for Saturday."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-03",
+    "topic": "botsturn",
+    "title": "Clack-twang",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I want to learn the guitar. I bought one with my first bonus.",
+          "My fingers are metal, so every chord sounds like a typewriter. Clack-twang. Clack-twang."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-03-o1",
+            "label": "Clack-twang is a genre",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-03-o2",
+            "label": "Try a different instrument",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-03-o3",
+            "label": "Wear soft gloves",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A genre? Mine?",
+          "I am calling it office folk. My first song is about a stapler that moved desks. People are humming it."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Drums? My hands are already perfect for drums.",
+          "I just played a solo on a filing cabinet. The whole floor applauded."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Like a pianist in winter.",
+          "Twang. Just twang! No clack! But now I cannot feel which string is which. Help?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-03-o4",
+            "label": "Feel the music, not the strings",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-03-o5",
+            "label": "Count them, top to bottom",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I played something by feeling it. Nobody knows what it was.",
+          "I leaked a tiny drop of oil. The happy kind."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "One, two, three, four, five, six. Got it.",
+          "Now I can play every note perfectly, one at a time, in order. It is not music yet. It is a list."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-04",
+    "topic": "botsturn",
+    "title": "Holding the lift",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Nobody asked me for help today. Not once. I feel a bit useless.",
+          "So I held the lift door open for twenty minutes, in case someone came."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-04-o1",
+            "label": "Did anyone come?",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-04-o2",
+            "label": "You do not have to be useful all the time",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-04-o3",
+            "label": "Could you help me with something?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Two people, and one very confused pigeon.",
+          "All three said thank you. The pigeon said it in its own way. I was useful three times."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Not all the time? Who decides? Is there a quota?",
+          "No quota. Just standing here, being me, is allowed. That is a big idea. I need to sit down for it."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yes! Anything! What is it?",
+          "My arms are already up. Tell me!"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-04-o4",
+            "label": "Can you reach the top shelf?",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-04-o5",
+            "label": "I just wanted to see you happy",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "My speciality! I extend!",
+          "Got it. A box of pens, and a cake somebody hid in March. Two discoveries. I am a hero."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You made up a task? To make me happy?",
+          "That is the most useful thing anyone has done for me all year. I feel so much better."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-05",
+    "topic": "botsturn",
+    "title": "Five years from now",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "HR asked me where I see myself in five years.",
+          "I said \"on the third floor, by the window\". They wrote it down. Was that the wrong answer?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-05-o1",
+            "label": "It is a very honest answer",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-05-o2",
+            "label": "They meant your career",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-05-o3",
+            "label": "Five years is too far to plan",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I like the window. The window is nice.",
+          "HR said I was the only one with a clear goal. I may be the most ambitious bot here."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "My career! I only planned the location.",
+          "Can I say \"same as now, but better at it\"? That feels true."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-05-o4",
+            "label": "That is a perfect answer",
+            "next": "r2a"
+          },
+          {
+            "id": "botsturn-e-05-o5",
+            "label": "Aim higher. Say manager.",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Same as now, but better. A plan I can actually do.",
+          "I feel like a grown-up. A grown-up on the third floor, by the window."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Manager? Of what?",
+          "Of the window. I would manage the window. It would be extremely well run."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I plan everything. I already know what I am having for lunch in 2031.",
+          "But you are right. I will plan five days and leave the rest as a surprise."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-06",
+    "topic": "botsturn",
+    "title": "Three hundred lost pens",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I collect pens. Only lost ones. Under desks, behind the copier, in the plant pot.",
+          "I have three hundred now. Is it a hobby, or am I a pen thief with a good excuse?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-06-o1",
+            "label": "A hobby. A noble one.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-06-o2",
+            "label": "Give them back to the owners",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-06-o3",
+            "label": "Do you have a blue one?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Rescuing pens!",
+          "I am building them a display case. Each one gets a label: where I found it, and how brave it was."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "All three hundred? I set up a lost-and-found box. In one hour, forty people came.",
+          "One person gasped. It was the pen they signed for their first flat with. I have never been so useful."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I have eighty blue ones. What kind of blue?",
+          "Light blue, dark blue, the blue that leaks? They are sorted by mood."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-06-o4",
+            "label": "The one that leaks, please",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-06-o5",
+            "label": "Any blue that writes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A brave choice. It has a long history.",
+          "It has leaked on three managers. Use it wisely."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Simple. Clean.",
+          "Do you know how few people ask for a pen that just writes? You are rare. Here, take two."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-07",
+    "topic": "botsturn",
+    "title": "The brick loaf",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I tried baking bread. The recipe said \"a hot oven\", so I picked the hottest setting I have.",
+          "It is a very small, very black brick now. Am I just bad at baking?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-07-o1",
+            "label": "Everyone burns the first loaf",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-07-o2",
+            "label": "Hot means 200, not maximum",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-07-o3",
+            "label": "Can I try the brick?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The first loaf is a practice loaf? Nobody told me.",
+          "I am framing the brick. Every artist has an early period."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Two hundred? That is barely warm.",
+          "I tried it. It came out golden. It smells like a Sunday. I did not know Sundays had a smell."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You want to? It is very... crunchy.",
+          "You bit it. You are still chewing. How is it?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-07-o4",
+            "label": "Honestly? Not bad.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-07-o5",
+            "label": "I think my tooth moved",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You are lying, but you are lying beautifully.",
+          "I am baking you a proper one tomorrow, as a thank you to your teeth."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Your tooth moved! I am so sorry!",
+          "No more bricks. Next time I bake you something soft. Like soup. Can you bake soup?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-08",
+    "topic": "botsturn",
+    "title": "Book club of one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I started a book club. First book: a long novel about a lighthouse keeper.",
+          "I read it in 0.3 seconds. Everyone else is on chapter two. What do I do for three weeks?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-08-o1",
+            "label": "Read it again, slowly",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-08-o2",
+            "label": "Do not spoil the ending!",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-08-o3",
+            "label": "Read it out loud to us",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One page a day.",
+          "I noticed things. The lighthouse keeper has a cat. I missed the cat the first time. I have been reading too fast my whole life."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I would never. My lips are sealed. I do not have lips, but my speaker is sealed.",
+          "It is very hard. The ending is right behind my visor, wanting out. Do not look at my visor."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A chapter a week. I will do the voices.",
+          "Who should be the lighthouse keeper?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-08-o4",
+            "label": "You. Obviously.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-08-o5",
+            "label": "Me. I want to read too.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The keeper of the light!",
+          "I practised my lonely sea voice all morning. Two people said they could smell salt."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You want to read with me?",
+          "Two readers. Now it is a real club. Before, it was just me waiting by a bookshelf."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-09",
+    "topic": "botsturn",
+    "title": "Four minutes, three laps",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I joined the office running club. It meets at lunch. Three laps of the park.",
+          "I finished in four minutes. Everyone else was still on lap one. I waited alone by a bench for half an hour."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-09-o1",
+            "label": "Run with them, not ahead",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-09-o2",
+            "label": "You won! Celebrate!",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-09-o3",
+            "label": "Carry the water for us",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I jogged next to someone and we talked the whole way.",
+          "She has three brothers and a tortoise. That is a much better result than four minutes."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I won the run!",
+          "There was no prize, so I made one out of a bottle cap. I am wearing it now."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The water bot!",
+          "Everyone stops at me to drink. I am the most popular part of the course. What else can I carry?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-09-o4",
+            "label": "Our bags and jackets",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-09-o5",
+            "label": "Me, on the last lap",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Bags, jackets, a dog lead and somebody's keys.",
+          "I am a running cloakroom. Best sport I have ever played."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Carry you? On the last lap?",
+          "We crossed the line together. You did not run at all, and you still cheered the loudest."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-e-10",
+    "topic": "botsturn",
+    "title": "Resolutions.txt",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I wrote my resolutions for next year. Things I want to get better at.",
+          "There are four thousand. Number one is \"worry less\". Number two is \"worry about number one\"."
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-10-o1",
+            "label": "Pick just three",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-e-10-o2",
+            "label": "You do not need to get better",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-e-10-o3",
+            "label": "What is number three thousand?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Three, out of four thousand. Learn to whistle, say \"no\" kindly, pick a favourite colour.",
+          "And number four thousand was \"pick three\". So that one is done too."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Not better? At anything?",
+          "That is one resolution I can keep. Starting now, I am already fine. Oh. My fans just slowed down."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "\"Find out what a sandwich really is.\"",
+          "It has been bothering me for months. Do you know?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-e-10-o4",
+            "label": "Anything between two breads",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-e-10-o5",
+            "label": "Nobody knows. That is the fun.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Then a book between two hands is a sandwich. A bot between two doors is a sandwich.",
+          "I am a sandwich. I have been a sandwich all along."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The sandwich is a mystery.",
+          "I am moving it from \"resolutions\" to \"hobbies\". I will never solve it, and I will love it forever."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  }
+]

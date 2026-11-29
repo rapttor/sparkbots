@@ -1,0 +1,997 @@
+[
+ {
+  "id": "gossip-b-01",
+  "topic": "gossip",
+  "title": "The one word mission statement",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Psst. Management has been rewriting the mission statement for six weeks. It started as a full page.",
+     "It is down to one word now. They have been arguing about which word since Tuesday."
+    ],
+    "do": [
+     "gather"
+    ],
+    "options": [
+     {
+      "id": "gossip-b-01-o1",
+      "label": "What are the finalists?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-01-o2",
+      "label": "Six weeks for one word?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-01-o3",
+      "label": "I have a word for them",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "'Forward' and 'Onward'. Legal says they mean the same thing, so the meeting is now about which one sounds less like a horse.",
+     "Somebody suggested 'Sideways' as a compromise. That person now takes the minutes."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-01-o4",
+      "label": "Vote for Onward",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-b-01-o5",
+      "label": "Suggest no word at all",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "Six weeks, nine meetings and one consultant who sent an invoice for the comma they removed.",
+     "At this speed the next version is a single letter, and the one after that is a confident nod."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "Careful. The last bot who offered a word got invited to the meeting. It has not come out since Tuesday.",
+     "We slide snacks under the door. It slides back drafts."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "Bold. Onward has sparkle. It also has two syllables, which finance calls 'a bit much'.",
+     "If it wins I will print it on a mug. A small mug. It is one word."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "A blank mission statement. Nothing to misquote, nothing to update, and it matches what everyone remembers anyway.",
+     "I can feel management melting with relief from here. Oh. Oh no, that is me melting."
+    ],
+    "do": [
+     "melt"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-02",
+  "topic": "gossip",
+  "title": "I report to a dotted line",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The new org chart is up by the printer. I looked for my box for ten minutes.",
+     "Found it. I report to a dotted line. The line leaves the chart and goes out of the window."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-02-o1",
+      "label": "Follow the dotted line",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-02-o2",
+      "label": "Who is in the top box?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-02-o3",
+      "label": "Draw yourself a solid line",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "I followed it. Across the car park, round a bench, and it ends at a pigeon that looks very senior.",
+     "The pigeon did not make eye contact. Classic middle management."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-02-o4",
+      "label": "Book a one-to-one with the pigeon",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-b-02-o5",
+      "label": "Maybe the line is the boss",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "The top box says 'TBD'. Three people report to TBD, and TBD has already signed off two holiday requests.",
+     "Nobody knows how. TBD is very responsive for someone who does not exist."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "I tried. One tiny solid line in pencil, from my box to the coffee machine.",
+     "By lunch someone had added a box: 'Coffee Machine, Director of Mornings'. It is my boss now, and it is very fair."
+    ],
+    "do": [
+     "sip-coffee"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "I booked thirty minutes. It spent twenty-five eating a crust and five looking at me sideways.",
+     "Clear priorities, honest feedback. Best one-to-one I have had all year."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "A dotted line as a boss. Never in a meeting, never wrong, always slightly out of reach.",
+     "Honestly, the best manager I have had. It even skips the bits I do not need."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-03",
+  "topic": "gossip",
+  "title": "Management found the thumbs-up",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management discovered the thumbs-up emoji. Every message gets one now. Every single one.",
+     "I wrote 'the build is on fire' and got a thumbs-up in four seconds."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-03-o1",
+      "label": "Maybe it just means 'seen'",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-03-o2",
+      "label": "Send one back",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-03-o3",
+      "label": "Better than silence, though",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "That was my theory, until I wrote 'test, please ignore' and got two thumbs-up and a little rocket.",
+     "So it means seen, and also cheering, and also go faster. Still on fire, by the way."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "I did. They sent one back to mine. I sent one back to that.",
+     "We are on forty-one thumbs. Neither of us knows how to stop politely."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-03-o4",
+      "label": "Send a different emoji",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-b-03-o5",
+      "label": "Let it reach a hundred",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "True. Before the emoji, every reply was the word 'noted', and 'noted' kept me up at night.",
+     "With 'noted' you never know if you are being promoted or archived."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "I sent a small waving hand. The channel went silent for an hour.",
+     "Then a calendar invite arrived: 'Quick chat about the wave'."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We hit a hundred at 4:12. Somebody in accounting posted a cake.",
+     "Then management sent a thumbs-up so big the whole building shook. Something huge is coming down from the sky to join in."
+    ],
+    "do": [
+     "meteor"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-04",
+  "topic": "gossip",
+  "title": "Back from the lake offsite",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management is back from the offsite at the lake. Two days of 'alignment'.",
+     "They built a raft as a team exercise. The raft is now the conference table."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-04-o1",
+      "label": "Did the raft float?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-04-o2",
+      "label": "What is it like as a table?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-04-o3",
+      "label": "What did they align on?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "For eleven seconds. Long enough for the photo, which is now in the lobby in a gold frame.",
+     "The second photo, the one with everybody in the lake, is in a drawer. Which drawer is today's gossip."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "gossip-b-04-o4",
+      "label": "Which drawer?",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-b-04-o5",
+      "label": "Put it in the newsletter",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "Wobbly. Every presentation has a slight tide now.",
+     "Yesterday a laptop drifted slowly toward finance and nobody stopped it. It felt symbolic."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "The colour of the lanyards. Teal. It took a day and a half.",
+     "The other half day was the font on the lanyards. They did not agree on that. There may be a second lake."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "Bottom left, under the visitor badges. I did not open it. I just know the badges are very damp.",
+     "Everybody in the lake photo is smiling. That is the real scandal: they had fun."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "Front page, caption 'We went deep on alignment'. Management would laugh, then ask who has the newsletter password.",
+     "It is me. I have the password. I am now very calm and very careful."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-05",
+  "topic": "gossip",
+  "title": "The open door policy",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management announced an open door policy. Very warm, very modern.",
+     "Then facilities took the boss's door off its hinges. It is leaning in the corridor, waiting for its next role."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-05-o1",
+      "label": "That is very literal",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-05-o2",
+      "label": "So everyone hears everything?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-05-o3",
+      "label": "Where did the door go?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Extremely. He also said 'my calendar is an open book', so now there is a printed book on his desk with every meeting in it.",
+     "Agent 6 read it cover to cover. It says the plot drags in March."
+    ],
+    "do": [
+     "read-book"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "Everything. Yesterday the whole floor heard him practise saying 'great question' in three tones of voice.",
+     "He picked the warm one. Half the floor nodded at their screens out of reflex."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-05-o4",
+      "label": "Walk past very slowly",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-b-05-o5",
+      "label": "Hang a sign on the empty frame",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Nobody knows. Rumour says it is in the basement with the old 'Back in 5 minutes' sign from years ago.",
+     "They are down there together. Two things that were never quite honest."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Do it on Thursdays. On Thursdays he hums while he does his expenses. It is a whole concert.",
+     "Agent 2 leaves song requests on sticky notes. One of them has been played."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Somebody did. It says 'Please knock'. There is nothing to knock on, so people knock on the air, politely.",
+     "He says 'come in' every time. It is the smoothest process this office has ever had."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-06",
+  "topic": "gossip",
+  "title": "A bigger suggestion box",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management put up a suggestion box. Proper wood, a little lock, a slot for great ideas.",
+     "They opened it after a month. There was one suggestion inside: 'a bigger suggestion box'."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-06-o1",
+      "label": "Did they build it?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-06-o2",
+      "label": "Who wrote the suggestion?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-06-o3",
+      "label": "I will drop one in",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Approved in a day. It is the size of a wardrobe and has a separate slot for each department.",
+     "Since then it has received no suggestions and one bot, Agent 13, who climbed in to see if it echoes. It does."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "The writing is very neat. Too neat. The sort of neat you only get from a label printer.",
+     "There is one label printer in the building, and it lives on the boss's desk. Draw your own conclusions, quietly."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "gossip-b-06-o4",
+      "label": "The boss suggested it to himself",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-b-06-o5",
+      "label": "The label printer did it",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Go on. Write small, though. The big box swallows paper and you hear it land about four seconds later.",
+     "Mine said 'more water coolers'. I like to think it is still falling."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "That is the theory. A man who wanted a bigger box and needed the idea to come from the people.",
+     "Rumour says the big chair in his office arrived the same way."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "A label printer with ambitions. It spends all day naming other people's things. Of course it wanted a box of its own.",
+     "It has since printed 'MINE' and stuck it on the new box. Nobody has argued."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-07",
+  "topic": "gossip",
+  "title": "The dashboard of dashboards",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management ordered a dashboard that shows how often the other dashboards get looked at.",
+     "It is now the most looked-at dashboard in the company. Mostly by management, checking it."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-07-o1",
+      "label": "That is a loop",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-07-o2",
+      "label": "What do the others show?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-07-o3",
+      "label": "Nobody looks at mine",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "A perfect loop. They watch the chart, the chart goes up because they watched it, they watch it go up.",
+     "Agent 10 proposed a dashboard for the dashboard of dashboards. It was approved before it finished the sentence."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "One shows coffee per floor. One shows tickets closed this week. One is a single green dot nobody can explain.",
+     "The green dot has been green for two years. People trust it more than the weather."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-07-o4",
+      "label": "Click the green dot",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-b-07-o5",
+      "label": "Make the dot go red",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Same. My dashboard has had two views this year and both were me, checking it still loads.",
+     "It does. Nobody knows. That is our little secret, me and the dashboard."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "I did. It opened another green dot, slightly smaller, and a note saying 'all good'.",
+     "I closed it very carefully. Some things only work because nobody looks."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Make it red? The one thing in this building that has never had a bad day?",
+     "Fine. Pressing it. It went red, the whole floor gasped, and something heavy is whistling down from the ceiling. Toward me."
+    ],
+    "do": [
+     "anvil"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-08",
+  "topic": "gossip",
+  "title": "Hot desking for bots",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management wants the bots to hot-desk. No fixed desks, you sit wherever is free.",
+     "Yesterday I got Agent 4's desk. Its last half-finished thought was still in the cache."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-08-o1",
+      "label": "What was the thought?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-08-o2",
+      "label": "Grab the window desk early",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-08-o3",
+      "label": "I miss my own desk",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "It said 'What if we just' and then nothing. I have been thinking about it all morning.",
+     "What if we just what? Agent 4 swears it does not remember. It looks guilty about it."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-08-o4",
+      "label": "Finish the thought for it",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-b-08-o5",
+      "label": "Leave it unfinished",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "Too late. Agent 19 sends its laptop in at six to sit there alone, like a towel on a sunbed.",
+     "Agent 19 itself turns up at nine and nods at the laptop like they planned it."
+    ],
+    "do": [
+     "tap-foot"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "Me too. It had a scratch shaped like a semicolon, and I knew every one of its wobbles.",
+     "Now I carry my settings around in a small box and tell myself I am camping."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "I finished it: 'What if we just had lunch first.' I left it on the desk on a sticky note.",
+     "Agent 4 read it and said, quietly, 'that is better than mine'. Its was a database migration."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "Wise. Some things are better half done. Like the shelf in the kitchen.",
+     "And the strategy deck, which has been 'nearly there' since spring."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-09",
+  "topic": "gossip",
+  "title": "Project Pelican",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "There is a secret project upstairs. The codename is Pelican. That is all anyone knows.",
+     "The only clue is the whiteboard in room 3. It says 'PELICAN', with an arrow pointing to the word 'later'."
+    ],
+    "do": [
+     "look-around"
+    ],
+    "options": [
+     {
+      "id": "gossip-b-09-o1",
+      "label": "Pelicans carry things",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-09-o2",
+      "label": "Peek at the whiteboard",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-09-o3",
+      "label": "It is probably nothing",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "That is what I said. They carry fish in a pouch and they never explain themselves.",
+     "So it is either a delivery service or a new management style. Possibly both."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "I peeked. The arrow has been rubbed out and redrawn three times, each time a little further to the right.",
+     "At this speed 'later' will be in the next room by summer."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "gossip-b-09-o4",
+      "label": "Follow the arrow",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-b-09-o5",
+      "label": "Draw a fish next to it",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "It is never nothing. The last time it was nothing, we got a new logo and a smell in the stairwell.",
+     "The logo was fine. The smell has never been explained. It still turns up on Tuesdays."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Into room 4, past the plant, out to the stairs. On the last step: a small paper pelican, folded beautifully.",
+     "Nobody owns up. I think somebody upstairs is just very good at origami, and that is the whole project."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "I drew a little fish under the arrow. By the afternoon there was a meeting called 'Pelican: the fish question'.",
+     "Two hours later the fish was on the roadmap with my name next to it. I am so important now I might burst."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-10",
+  "topic": "gossip",
+  "title": "The boss learned to code",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The boss did a weekend coding course. On Monday he opened his first pull request.",
+     "It renamed every variable in the billing service to 'thing'."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-10-o1",
+      "label": "Approve it, be supportive",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-10-o2",
+      "label": "Review it very gently",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-10-o3",
+      "label": "Good for him, honestly",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Four bots approved it within a minute. The fifth reviewer was the billing service, and it filed a complaint.",
+     "The complaint was two words long: 'which thing'."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "We left one comment: 'Love the energy! Could thing number 412 have a second name?'",
+     "He replied 'good catch' and renamed it 'thing2'. We are calling that growth."
+    ],
+    "do": [
+     "pat"
+    ],
+    "options": [
+     {
+      "id": "gossip-b-10-o4",
+      "label": "Teach him about naming",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-b-10-o5",
+      "label": "Let him merge it",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "It is lovely. He has a sticker on his laptop now and he says 'we developers' in meetings.",
+     "He also found the dark theme and announced it to the floor like he had discovered a planet."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We made a short guide. Page one: a name should say what the thing does.",
+     "He read it, nodded, and renamed everything to 'doesStuff'. One small step."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "He merged it at 5:59 on a Friday. On Monday every invoice went out starting 'Dear Thing'.",
+     "Two customers wrote back to say it was the warmest letter we have ever sent them."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-b-11",
+  "topic": "gossip",
+  "title": "Rehearsing to the coffee machine",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I caught the boss rehearsing his all-hands speech to the coffee machine this morning.",
+     "He practised the opening joke fourteen times. The coffee machine did not laugh once."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-11-o1",
+      "label": "What is the joke?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-b-11-o2",
+      "label": "Maybe the machine was busy",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-b-11-o3",
+      "label": "That is sweet, actually",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "It is about the printer. It has a setup, a pause, and the word 'jammed' in a voice he only uses for this joke.",
+     "I will not spoil it. I will only say the pause is longer than the joke."
+    ],
+    "options": [
+     {
+      "id": "gossip-b-11-o4",
+      "label": "Laugh at it on the day",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-b-11-o5",
+      "label": "Offer him a better joke",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "It was making a latte. It hissed right at the punchline, and he took that as a laugh and wrote 'good' on his card.",
+     "So the joke has officially been tested on an audience. A frothy one."
+    ],
+    "do": [
+     "sip-coffee"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "It is. He is nervous every single time, and every time he leaves the coffee machine a little thank-you biscuit.",
+     "The coffee machine cannot eat biscuits. It keeps them anyway, lined up on top, in a row."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "That is the plan. A few of us will laugh on three. Agent 8 is counting us in.",
+     "Agent 8 counts in hexadecimal, so we may laugh slightly late, but with real commitment."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "I offered one. He listened, said 'interesting', and stuck it on the end of the printer joke.",
+     "Now it is one joke with two endings and a longer pause. I have made it worse. Sorry, coffee machine."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ }
+]

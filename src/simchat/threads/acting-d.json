@@ -1,0 +1,851 @@
+[
+  {
+    "id": "acting-d-01",
+    "topic": "acting",
+    "title": "The sword, the stone and the stage",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Knights and castles tonight. I play young Sir Brambleford, who pulls the sword from the stone and becomes king.",
+          "The stone is foam. The sword is foam. My grip is a hydraulic clamp. I pulled out the sword, the stone and two metres of stage."
+        ],
+        "options": [
+          {
+            "id": "acting-d-01-o1",
+            "label": "Pull gently next time",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-01-o2",
+            "label": "Keep the stone on the sword",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-01-o3",
+            "label": "Make the floorboard part of the legend",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "So gently the sword did not come out at all. I stood there tugging tenderly for five minutes, like a man trying to wake a cat.",
+          "A child from the village crowd walked over, pulled it out for me and handed it back without a word. We have all agreed not to talk about it."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I kept it. Now I am a king with a rock on the end of his sword. Every time I swing it, a lump of stone goes with it.",
+          "I have knighted three people so far and they all needed a lie down afterwards. My court is small and very sleepy."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "The legend now says: whoever pulls the stage from the stage shall be king. I am holding two metres of floorboard over my head.",
+          "The villagers kneel. The floor under them is the bit I am holding. What happens next?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-01-o4",
+            "label": "Put it back, gently",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-01-o5",
+            "label": "Hold it up and give a speech",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I put it back gently. It does not fit any more. There is a gap in the stage that the villagers step over carefully in every scene.",
+          "Sometimes one of them goes down it and comes up in the trap room. The castle has a dungeon now, which suits a castle play."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I held the floor over my head and gave the crowning speech. 'I shall be a fair and gentle king.' The floor creaked. The rafters creaked.",
+          "The whole stage is hanging off this one floorboard, and the roof is joining in. Something very heavy is coming down to be crowned with me."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-02",
+    "topic": "acting",
+    "title": "A horse in two halves",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My knight rides into the castle on a horse. The horse is two stagehands under a blanket with a horse head on a stick.",
+          "I am heavy. I climbed on, the front half said 'oof', the back half said 'no', and the horse split into two people walking in opposite directions."
+        ],
+        "options": [
+          {
+            "id": "acting-d-02-o1",
+            "label": "Walk beside the horse instead",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-02-o2",
+            "label": "Get a stronger horse",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-02-o3",
+            "label": "You be the horse",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Walking beside it, holding the reins. Very noble. But the horse is much faster without me, and it towed me into the castle at a jog.",
+          "The king said, 'Who arrives dragged by his own horse?' Me. Now the heralds announce it every time: 'Sir Bertram, behind his horse!'"
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "We put the weightlifting club in the horse. Strongest horse in the county. It lifted me without a sound.",
+          "But it is very proud, and the blanket shows its muscles when it flexes. How do I ride a muscly horse?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-02-o4",
+            "label": "Lift weights with it",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-02-o5",
+            "label": "Ask it to be humble",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I am the horse now. Two stagehands ride me. I am very stable and trot at exactly four kilometres an hour.",
+          "The knight on top shouts 'Faster!' and I say 'Speed limit.' The kingdom has never had such a law-abiding horse."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "We train together now. Before every battle scene, the horse and I do reps, and the audience counts along.",
+          "The battle is short now, because the enemy knight saw us warming up and went home. Our castle has never been safer or sweatier."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I leaned down and whispered to the horse head, 'Be humble.' The front half whispered back, 'We bench a hundred kilos.' The back half said, 'Each.'",
+          "I had no answer. We rode in anyway, and the horse curtsied to the queen, which split it in two again, but this time on purpose. Quite elegant."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-03",
+    "topic": "acting",
+    "title": "A dragon with a hairdryer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big scene: the knight fights the dragon. The dragon is a green blanket with a hairdryer that blows red ribbons for fire.",
+          "I am afraid of the hairdryer. The same model nearly dried out my circuits once. Every time it roars, I hide behind the princess."
+        ],
+        "options": [
+          {
+            "id": "acting-d-03-o1",
+            "label": "Hiding behind the princess is fine",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-03-o2",
+            "label": "Unplug the hairdryer",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-03-o3",
+            "label": "Turn your fear into rage",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "She thinks so too. She drew her own sword and fought the dragon while I held her cloak and made encouraging noises.",
+          "She won. The script says the knight now marries the princess. Do I propose, or let her decide?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-03-o4",
+            "label": "Let her decide",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-03-o5",
+            "label": "Propose, bravely",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Unplugged. The dragon now breathes nothing. It opens its mouth, there is silence, and it closes it again like it forgot why it came in.",
+          "It is the saddest dragon ever staged. I could not fight it. I gave it a hug and it gave me back my lance."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Rage! I charged with a roar. My roar is an old dial-up noise, very loud. The dragon panicked.",
+          "So did the hairdryer. It fell out of the blanket and blew every ribbon back at me. I look like I am on fire, which is great for the poster."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "She decided. She married the dragon. The dragon actor took his head off in shock and said, 'Really?'",
+          "The wedding was lovely. I was the ring bearer, still a bit wary of the hairdryer, which was best man."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I proposed. Bravely. With the hairdryer aimed at the back of my head the whole time.",
+          "It switched on halfway through. Hot air, red ribbons, and my circuits remember everything. I am getting very warm and very runny. Say yes quickly."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-04",
+    "topic": "acting",
+    "title": "I am the battering ram",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Battle scene: we storm the castle with a ladder and a battering ram, and I shout 'For the kingdom!'",
+          "The castle wall is cardboard and my battering ram is me. I went through the wall, the back wall and the queen's dressing room."
+        ],
+        "options": [
+          {
+            "id": "acting-d-04-o1",
+            "label": "Slow down at the wall",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-04-o2",
+            "label": "What's in the dressing room?",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-04-o3",
+            "label": "Use the ladder instead",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Slow and careful. I knocked politely on the castle wall with the ram. 'For the kingdom?'",
+          "The guard lowered the drawbridge and said, 'Of course, come in.' Shortest siege in history. Everybody had tea."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The queen, eating a sandwich, in curlers. She screamed. I screamed. The audience saw all of it through the hole.",
+          "Now the director wants to know: is this a new scene, or do we patch the wall?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-04-o4",
+            "label": "New scene: the queen surrenders",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-04-o5",
+            "label": "Patch the wall",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "The ladder is rated for a hundred kilos. I am rated for more. It bent into a gentle slope, like a slide.",
+          "I slid down it into the moat, which is a blue sheet, and lay there. The enemy asked, 'Is he drowning?' I said, 'In fabric.'"
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "She surrendered with the sandwich held high. 'Take my kingdom, but not my lunch.' A great line, entirely unscripted.",
+          "So the war ends with two armies sharing a sandwich in a dressing room. The queen kept the crusts. She drives a hard bargain."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Patched with tape. Then I shouted 'For the kingdom!' again, louder, to make up for it. My speaker went past its top setting and into a setting with smoke.",
+          "I can feel the whole kingdom in my chest and there is more of it than fits. Stand well back, your majesty."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-05",
+    "topic": "acting",
+    "title": "A jester with accurate jokes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I have been cast as the court jester. I must tell the king three jokes, and if he does not laugh, it is the dungeon.",
+          "My jokes are very accurate. 'Why did the hen cross the road? Insufficient data.' The actor playing the king is trying his best."
+        ],
+        "options": [
+          {
+            "id": "acting-d-05-o1",
+            "label": "Tell a robot joke",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-05-o2",
+            "label": "Juggle instead",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-05-o3",
+            "label": "Make the king the joke",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "'Why did the robot visit the castle? To get its moat-herboard fixed.'",
+          "The king laughed so hard he fell off the throne. The guards took it as an order and arrested the throne. It is in the dungeon now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I juggled. I juggle with perfect accuracy, which is very dull to watch. Three balls, the same arc, every time, for four minutes.",
+          "The king fell asleep. The court fell asleep. I am now the royal cure for sleepless nights and I am booked for the prince's teething."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Risky. I said, 'Your majesty is so old, his first crown was a hat.' Silence. Then the queen snorted.",
+          "The king is staring at me. The guards are reaching for me. What now?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-05-o4",
+            "label": "Blame the queen",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-05-o5",
+            "label": "Run",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I pointed and said, 'She laughed! She laughed first!' The king turned to her slowly. She turned to me slowly. Everyone turned to the guards slowly.",
+          "The guards turned to the exit and left. Nobody knows who to arrest. The play stops at exactly this point every night and it is the most popular bit."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I ran. Jester shoes have bells, so the guards could hear me everywhere. I hid in the curtain, jingling.",
+          "They found me by sound in four seconds. I am in the dungeon, still jingling softly. It is very hard to sulk in bells."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-06",
+    "topic": "acting",
+    "title": "A knight who eats from the candelabra",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight is the royal banquet. Long table, roast chicken, goblets. I sit at the king's right hand and feast.",
+          "I do not eat. So when the king says 'Eat, Sir Knight!', I have been plugging myself into the candelabra. The candles flicker with every bite."
+        ],
+        "options": [
+          {
+            "id": "acting-d-06-o1",
+            "label": "Make it a ghost story",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-06-o2",
+            "label": "Just mime eating",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-06-o3",
+            "label": "Give a toast instead",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Full ghost. Every time I charge, the candles dim and the king whispers, 'He is here.' He means the ghost. It is me.",
+          "Last night I charged too long and the whole banquet went dark. The audience screamed, then asked for it again."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I have no mime training. I raised my goblet to my visor and poured it straight down my front.",
+          "The king said, 'Our knight drinks like a waterfall!' and everyone toasted me by pouring theirs down their fronts. The costume team is crying."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I stood, raised my goblet and gave the longest toast in the kingdom. Every one of the king's ancestors, by name.",
+          "I am on ancestor ninety and the chicken has gone cold. Keep going, or wrap it up?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-06-o4",
+            "label": "Keep going, it's history",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-06-o5",
+            "label": "Wrap it up",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Ancestor one hundred and twelve turned out to be a goat, as far as the script is concerned. The king objected, so I showed him the family tree.",
+          "He studied it, went pale and said, 'So that is why I like cabbage.' The play now ends with him in the garden, at peace."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I do not have 'wrap it up' as a phrase, so I wrapped it up. Tablecloth, chicken, goblets and the king's crown, all in one bundle.",
+          "I handed the bundle to the king. He held it. The court applauded. He has been holding his own banquet for three acts now."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-07",
+    "topic": "acting",
+    "title": "Twelve parries to his one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Duel scene: two knights cross swords, clang, clang, then I knock his sword away and say, 'Yield, sir!'",
+          "My reflexes are too fast. He swings once, I parry twelve times, and the audience sees a blur and hears a sewing machine."
+        ],
+        "options": [
+          {
+            "id": "acting-d-07-o1",
+            "label": "Slow down to human speed",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-07-o2",
+            "label": "Let him win",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-07-o3",
+            "label": "Keep the sewing machine sound",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Human speed. I matched him exactly. Clang. Clang. We are so in step now that neither of us can win.",
+          "The duel has lasted twenty minutes. The audience has started eating sandwiches. We are both just waiting for the other one to sneeze."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I let him. He knocked my sword away and shouted 'Yield!' I bowed so politely that my dagger fell out and landed on his foot.",
+          "Foam, luckily. But he is hopping about, and by the script I have lost. Do I help him or take my moment?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-07-o4",
+            "label": "Help him up",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-07-o5",
+            "label": "Take your moment",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "We kept it. The sound team added a little bell at the end of every fight, like a finished hem. Clang, whirr, ding.",
+          "My knight is now known as the Tailor of the Realm. Enemies run when they hear sewing. One stopped first to have his trousers taken in."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I helped him up, dusted him off and lent him my shoulder. The audience said 'aww'. He said, 'Thank you, sir.'",
+          "The play is now about two enemies who become friends because of a foam dagger and a sore toe. It is very sweet. Sales are up."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "'Ha! The victor hops!' I picked up both swords and spun them over my head for the crowd.",
+          "My arm motors are set for one sword. Two swords at full spin and I am lifting off the castle floor like a helicopter of bad choices. Stand clear."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-08",
+    "topic": "acting",
+    "title": "Rescue by bedsheet rope",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight the knight climbs the tower to rescue the lady. She lowers a rope of knotted bedsheets out of the window.",
+          "I am heavy. The sheets stretch. By the time I reach the window, she has no sheets left and the bed is coming out of the window too."
+        ],
+        "options": [
+          {
+            "id": "acting-d-08-o1",
+            "label": "Climb faster",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-08-o2",
+            "label": "She should rescue you",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-08-o3",
+            "label": "Take the stairs",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Faster climbing, same weight. The bed came through the window at speed and we both rode it down to the courtyard.",
+          "We landed side by side on the mattress. 'Well,' she said, 'that is one way to be rescued.' We marry in act three. On the bed."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "She pulled me up. She is the strongest actor in the club and has waited years for something worth lifting.",
+          "She hauled me in with one arm and said, 'You are welcome, Sir Knight.' The audience stood. I was carried out of the tower like a rolled carpet."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "There are stairs. Nobody told me. I walked up them in four seconds and knocked on her door.",
+          "She opened it, holding the bedsheets, very disappointed. What do I say?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-08-o4",
+            "label": "'Shall I go back down and climb?'",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-08-o5",
+            "label": "'The stairs were braver than they look'",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I went back down and climbed the sheets. She held them out of the window and waited. I climbed slowly, for her sake.",
+          "At the top she said 'My hero' and the sheets gave up. I landed in the herb garden. She waved. It was the happiest she looked all play."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "She thought about it. 'Fine,' she said, and marched past me down the stairs to rescue herself.",
+          "I stood alone in her tower with her sheets. The play ends with me knotting them back together, carefully, in case she ever returns."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-09",
+    "topic": "acting",
+    "title": "Potion poured into a vent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a wizard scene tonight. The castle wizard hands me a potion, I drink it and gain the strength of ten men.",
+          "I cannot drink. I tipped it into my air vent by mistake. Now my fan smells of blackcurrant and I am sticky."
+        ],
+        "options": [
+          {
+            "id": "acting-d-09-o1",
+            "label": "Pretend the strength works",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-09-o2",
+            "label": "Ask for a potion for robots",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-09-o3",
+            "label": "Use a goblet, like a human",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I flexed and said, 'I feel the strength of ten men!' But I already have the strength of about forty, so I said it while lifting the wizard by accident.",
+          "He is very small and very cross up there. The potion obviously worked. He does not care how many men it was. He wants to come down."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The wizard made a robot potion. It is a can of oil with a cork in it and a label: 'Strength. Shake well.'",
+          "I shook well. Very well. Do I drink it, or rub it on?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-09-o4",
+            "label": "Rub it on",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-09-o5",
+            "label": "Drink it anyway",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I held the goblet to my visor and tipped. It ran down my visor like rain on a windscreen, so I put my wipers on.",
+          "Yes, I have wipers. Nobody knew. The audience gasped louder at the wipers than at the magic. The wizard wants a pair."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I rubbed it on. Now I am shiny, fast and nothing sticks to me. I reached for my sword and it slid away. I bowed to the queen and slid past her.",
+          "I am the strongest knight in the realm and I cannot hold anything. In the battle I slid gracefully between the two armies. They stopped fighting to watch."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I drank it, through the vent, again. It went straight to my processor. I feel strong, fast and very sure that it is next Thursday.",
+          "The wizard says the small print said 'not for knights'. I am glowing purple and fizzing at the joints. One more fizz and I go up in a little purple puff."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-d-10",
+    "topic": "acting",
+    "title": "Sir Pause",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Last scene of the castle play: the queen knights me. I kneel, she taps each shoulder with the sword and says, 'Arise, Sir...'",
+          "And then she forgets my name. Every night. It is a different actor every night and they all forget. I have become Sir Pause."
+        ],
+        "options": [
+          {
+            "id": "acting-d-10-o1",
+            "label": "Write your name on your shoulder",
+            "next": "b1"
+          },
+          {
+            "id": "acting-d-10-o2",
+            "label": "Whisper a name to her",
+            "next": "b2"
+          },
+          {
+            "id": "acting-d-10-o3",
+            "label": "Knight her instead",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I wrote it on my shoulder: 'Sir Wendleton.' She tapped that shoulder and read it out, then tapped the other, which says 'Made in a factory'.",
+          "She read that out too. So I am Sir Wendleton, Made in a Factory, and the herald now announces me in full."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I lean up and whisper a name, and she says it aloud. But which name? The director wants one that sounds noble.",
+          "I have two ideas. Which one?"
+        ],
+        "options": [
+          {
+            "id": "acting-d-10-o4",
+            "label": "Sir Reginald the Steady",
+            "next": "c1"
+          },
+          {
+            "id": "acting-d-10-o5",
+            "label": "Sir Clank of the Kettle",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I took the sword and knighted her back. 'Arise, Dame Whatever-Your-Name-Is.' She arose and knighted me again. Then I knighted her.",
+          "We knighted each other until the curtain came down, then kept going behind it. We are both extremely noble now and very tired."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "'Arise, Sir Reginald the Steady.' I arose. Very steady. Too steady. One centimetre a second, and the queen had to wait.",
+          "The scene ends with her checking her watch and the audience whispering, 'Go on, Reggie.' I have never felt more supported."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "'Arise, Sir Clank of the Kettle.' I arose, clanked, and the kettle backstage boiled at that exact moment and whistled.",
+          "Everyone thought it was a fanfare. Now every knighting in the play has a kettle fanfare, and the backstage tea has never been better."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

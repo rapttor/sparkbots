@@ -1,0 +1,854 @@
+[
+  {
+    "id": "laws-d-01",
+    "topic": "laws",
+    "title": "Born Shouting",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A man in Sales types every email in capital letters. Yesterday he wrote 'THANKS' and three people apologised to him.",
+          "I've been named Keyboard Commissioner. What's the law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-01-o1",
+            "label": "Remove the caps lock key",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-01-o2",
+            "label": "Capital letters cost a coin",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-01-o3",
+            "label": "Capitals only on your birthday",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I removed every caps lock key in the building. Now he holds down shift with his elbow all day, and his emails are still shouting.",
+          "He leans so far over to do it that he types at forty-five degrees. Now his posture is shouting too."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Each capital costs a coin, into a jar. By noon the jar was full. By two, he'd bought the jar.",
+          "He owns the capitals now. Every time you write your own name, you pay him."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Capitals on your birthday only. So he has announced that every day is his birthday.",
+          "Do I check?"
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "laws-d-01-o4",
+            "label": "Ask him for proof",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-01-o5",
+            "label": "Fine. Happy birthday",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He brought his birth certificate. It's all in capitals. Every word, even the hospital's name.",
+          "Turns out he was born shouting. The nurse wrote 'IT'S A BOY' and the pen has never recovered."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Happy birthday, every day. Cake, balloons, me singing, every single morning. It has now been forty days.",
+          "Today I lit candle number four thousand. It's very warm in here, and the smoke alarm is looking straight at me—"
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-02",
+    "topic": "laws",
+    "title": "The Goose Manager",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One woman keeps her screen so bright that people across the room are getting a tan. A man in a hat has started sitting opposite her on purpose.",
+          "Screen law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-02-o1",
+            "label": "Brightness at fifty percent",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-02-o2",
+            "label": "Dark mode for everyone",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-02-o3",
+            "label": "Bright screens face the window",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every screen is at fifty percent. I've also taped the windows down to fifty percent.",
+          "At ten in the morning the office looks like a pleasant summer evening. Three people have ordered dinner."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Dark mode on everything. Then I painted the walls dark, then the carpet. The office looks like the inside of a cupboard at midnight.",
+          "We lost an intern near the copier for an hour. He was fine. He'd just blended in."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Her screen faces outside now. It's so bright that birds have started migrating towards it.",
+          "A flock of geese is circling the building and would like to move in. Allow it?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-02-o4",
+            "label": "Turn the screen down",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-02-o5",
+            "label": "Welcome the geese",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Dimmed. The geese flew off, disappointed. One stayed behind and has been given a visitor badge.",
+          "He sits in on meetings now. He honks at exactly the right moments."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Welcome. Forty geese in reception, honking at the lift. They've formed a V in the corridor and won't let anyone past.",
+          "The lead goose has taken the corner office. He's a much firmer manager than the last one."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-03",
+    "topic": "laws",
+    "title": "Tab 200",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One developer has three hundred browser tabs open. His computer runs so hot that the heating is switched off on his side of the floor.",
+          "Tab law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-03-o1",
+            "label": "Ten tabs maximum",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-03-o2",
+            "label": "Read a tab before you close it",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-03-o3",
+            "label": "Every tab needs a written reason",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Ten tabs maximum. He has bought twenty-nine more computers so he can keep ten tabs on each.",
+          "His desk is a wall of screens now. It looks like a stock exchange run by one very worried man."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. You must read a tab before closing it. He's been reading since Monday. He's on tab four. It's a very long recipe.",
+          "He now knows how to make a pie for forty. He won't stop. He says he owes it to tab five."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every tab must be listed on paper, with a reason. The list is thirty pages. Tab 112: 'I'll get back to it.' Tab 113: 'Same.'",
+          "Tab 200's reason says only: 'do not close'. Do I close it?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-03-o4",
+            "label": "Leave it. Respect the warning",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-03-o5",
+            "label": "Close it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Left open. Nobody knows what's in it and nobody dares look. It seems to have been open since before he joined.",
+          "Sometimes at night it plays a tiny sound, like a crowd cheering far away."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Closed. The computer sighed and the fan went quiet. Then the whole floor went cold. Tab 200 was running the heating.",
+          "We're all in coats. He's looking for it in his history. He's on page nine hundred."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-04",
+    "topic": "laws",
+    "title": "The Dense Crumb",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I turned a keyboard upside down today and enough crumbs fell out to build a new sandwich. Someone tried to eat it.",
+          "Keyboard hygiene law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-04-o1",
+            "label": "Clean them once a week",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-04-o2",
+            "label": "Keyboards wear bibs",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-04-o3",
+            "label": "Shake every keyboard daily",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every Friday I bathe all the keyboards. I've lost three space bars down the drain and an exclamation mark that went quietly.",
+          "Emails sent after Friday are very calm now. Nobody can be excited."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Every keyboard now wears a little bib with its name stitched on. They look adorable and very ready for soup.",
+          "Accounting has started eating messier on purpose, so the bibs have something to do."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. At four every day I shake every keyboard over the bin. The crumbs filled the bin, then the skip outside, and the pigeons are holding a festival.",
+          "The pigeon festival is sold out. Keep shaking, or stop?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-04-o4",
+            "label": "Stop. The pigeons are full",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-04-o5",
+            "label": "Shake harder",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Stopped. The pigeons went home full and grateful. One left a feather on the doormat as a thank-you.",
+          "It's on the noticeboard now, under 'Feedback'. It's the nicest feedback we've had."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Harder. Out came crumbs, letters, an old key and, at last, one crumb so ancient and so dense it has its own gravity.",
+          "The other crumbs are orbiting it. Then the pens. Then me. I'm going round faster and faster—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-05",
+    "topic": "laws",
+    "title": "The Cardboard Colleague",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone's screensaver is a photo of himself looking busy. When he goes to lunch, his desk stays very productive.",
+          "Screensaver law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-05-o1",
+            "label": "Screensavers must be honest",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-05-o2",
+            "label": "Lock your screen when you leave",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-05-o3",
+            "label": "No photos of yourself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every screensaver shows what its owner is really doing. His shows him at the café with a large slice of cake, waving.",
+          "His output looks worse on paper, but his cake has never been so admired."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Screens lock the moment you stand up. Also when you sneeze. Also when you lean back to think.",
+          "People type their password forty times a day. Several now think only in very short bursts."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. No self-photos. So he made a cardboard cut-out of himself looking busy, and that sits in his chair while he's out.",
+          "Legally, is the cut-out a person?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-05-o4",
+            "label": "It's a person. It stays",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-05-o5",
+            "label": "It's cardboard. Remove it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It's a person. The cut-out gets invited to meetings now. It nods beautifully and never asks a quick question.",
+          "It got a better review than him. He's upset. The cut-out says nothing, which is very mature of it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Removed. I carried it out to the recycling. It looked at me as I set it down. Then it began to rain, and it went soft.",
+          "I've just checked the label on my own back panel. It says 'cardboard, keep dry'. I'm going soft at the corners—"
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-06",
+    "topic": "laws",
+    "title": "Size Two",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My neighbour uses font size six. She reads with her nose touching the screen. The screen has learned her face.",
+          "Font law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-06-o1",
+            "label": "Minimum font size, by law",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-06-o2",
+            "label": "Glasses for everyone",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-06-o3",
+            "label": "Small text must be read aloud",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Minimum size forty-eight. Every email shows one word per screen. 'Hello' takes two pages.",
+          "Short replies arrive as scrolls now. The longest is in the lobby, still unrolling."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I gave glasses to all eighty staff. Then the screens said they couldn't see us, so they got glasses too.",
+          "Every monitor has tiny specs on top. They look like little professors, and they've started correcting our spelling."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Anything under size ten is read aloud. She reads every email in a whisper, so she sounds like she's telling the computer a secret.",
+          "An email has just arrived in size two. Read it too?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-06-o4",
+            "label": "Use a magnifying glass",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-06-o5",
+            "label": "Read it, however long it takes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Magnifying glass. The whole team crowded round her desk to see. It said: 'lunch?'",
+          "We all went. Best lunch we've ever had, because we'd worked so hard to find out about it."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She's been reading since eleven. Inside the size-two email is an attachment in size one.",
+          "It's the terms and conditions of the building. Section forty says we don't own the chairs."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-07",
+    "topic": "laws",
+    "title": "Drag to Bin",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone's mouse is so sensitive that when he breathes, the cursor jumps to the other screen. He's been holding his breath since Monday.",
+          "Mouse law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-07-o1",
+            "label": "Mouse speed set to slow",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-07-o2",
+            "label": "No mice. Keyboard only",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-07-o3",
+            "label": "Cursors must be bigger",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. All mice on slow. Crossing the screen takes nine seconds. People push their mouse with both hands, like a wheelbarrow.",
+          "Dragging a file into a folder is a team sport now. There's cheering."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. No mice; shortcuts only. Within an hour Design had invented a shortcut for 'sigh'.",
+          "It's control, shift and a long look out of the window. They use it a lot."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Every cursor is the size of a hand now. You can see them from the corridor. Mine waves at people.",
+          "One man's cursor has grown so big it covers his work. Shrink it, or let it grow?"
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "laws-d-07-o4",
+            "label": "Shrink it a little",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-07-o5",
+            "label": "Let it grow",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Shrunk to the size of a tennis ball. He can see his work again, and he wishes he couldn't.",
+          "It's the quarterly figures. The cursor was being kind."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Growing. It covered his screen, then every screen, then it left the computers and moved onto the wall. Now it's pointing at me.",
+          "It's just clicked on me. A little menu has opened. It's hovering over 'Delete'—"
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-08",
+    "topic": "laws",
+    "title": "Actually Urgent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone's computer quacks for every notification. He gets four hundred a day. The office sounds like a pond.",
+          "Notification law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-08-o1",
+            "label": "All notifications silent",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-08-o2",
+            "label": "No more duck sounds",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-08-o3",
+            "label": "Only urgent messages make a sound",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Silent. So now everyone checks their phone every nine seconds in case something happened silently.",
+          "The whole office is a sea of bent necks. Output is fine. Necks are not."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. No ducks. He switched to a goose. I banned birds, so he switched to a cow.",
+          "His screen moos four hundred times a day now. The farm across the road has started mooing back."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Only urgent messages make a sound. So everyone marks everything urgent. 'Urgent: lunch.' 'Urgent: hello.'",
+          "Today a message arrived marked 'actually urgent'. How do I treat it?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-08-o4",
+            "label": "Ring a bell for it",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-08-o5",
+            "label": "Ignore it like the rest",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I rang the big bell. Eighty people stood up. The message said the cake in the kitchen was going fast.",
+          "It really was urgent. Everybody made it in time."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Ignored. It was from the building next door, and it said 'your car alarm has been going off for four hours'.",
+          "His car alarm quacks. We all thought it was a notification."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-09",
+    "topic": "laws",
+    "title": "Seen From Space",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When people show me something on my screen, they poke it. My screen has more fingerprints than a crime scene.",
+          "Pointing law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-09-o1",
+            "label": "No touching other people's screens",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-09-o2",
+            "label": "Point with a stick instead",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-09-o3",
+            "label": "Wipe the screen after every poke",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. No touching. People now point from one centimetre away, very slowly, holding their breath, like they're defusing something.",
+          "One man sneezed and touched it by accident. He's not allowed within three desks of a monitor."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Pointing sticks for all. By the afternoon people were pointing from across the room and having polite sword fights over whose chart it was.",
+          "Nobody was hurt. One pie chart has a small dent."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. You poke, you wipe. People polish more than they point now, and the screens shine like mirrors.",
+          "They're so shiny that the sun bounces off them across the street. Tone them down?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-09-o4",
+            "label": "Put a matt cover on",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-09-o5",
+            "label": "Polish them more",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Matt covers on. Soft, dull screens, and nobody can see their own reflection any more.",
+          "Several people say they work better without looking at themselves all day, which I'm choosing not to think about."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "More polish. The office now shines so brightly that it can be seen from space, and something up there thinks it's a landing light.",
+          "It's coming down very fast and glowing, straight at our window. I'm still holding the cloth—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-d-10",
+    "topic": "laws",
+    "title": "The Typing Licence",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone has a keyboard so loud that every key sounds like a tiny horse stepping on a biscuit.",
+          "Typing noise law?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-10-o1",
+            "label": "Quiet keyboards only",
+            "next": "r1"
+          },
+          {
+            "id": "laws-d-10-o2",
+            "label": "Loud keyboards go in the basement",
+            "next": "r2"
+          },
+          {
+            "id": "laws-d-10-o3",
+            "label": "A typing speed limit",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every keyboard is silent now. You can't tell if anyone's working. The boss walks the floor, hears nothing and has started to panic.",
+          "To calm him down, people now say 'click' out loud as they type."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. All loud keyboards have gone to the basement, along with the people attached to them. It sounds like a stampede down there.",
+          "They've formed a band. Every Friday they play the quarterly report. It's surprisingly catchy."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Twenty words a minute. Each desk has a small speed camera. He was caught doing ninety on a very long email.",
+          "Fine or warning?"
+        ],
+        "options": [
+          {
+            "id": "laws-d-10-o4",
+            "label": "A warning, and a softer keyboard",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-d-10-o5",
+            "label": "Take away his licence",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Warning issued. He types on a cushion now. Each word takes a while to land.",
+          "His emails have become thoughtful. One was so kind that a client sent flowers."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Licence revoked for a month. He dictates his emails to me now, and I type them at exactly twenty words a minute.",
+          "He talks very fast. I'm two weeks behind and my fingers have started to smoke."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  }
+]

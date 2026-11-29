@@ -6,16 +6,17 @@
         { "id": "games-c-01-o1", "label": "Loud and clicky, like a typewriter", "next": "b" },
         { "id": "games-c-01-o2", "label": "Quiet. Coworkers have feelings", "next": "c" },
         { "id": "games-c-01-o3", "label": "Whatever came in the box", "next": "d" } ] },
-      "b": { "say": ["A clicky person! Respect. You sound like a tiny hail storm of productivity.", "Fun fact: nobody has ever been caught in a stealth mission while using one of those. Terrible for sneaking."], "options": [
-        { "id": "games-c-01-o4", "label": "Stealth games are my weakness anyway", "next": "e" },
+      "b": { "say": ["A clicky person! Respect. You sound like a tiny hail storm of productivity.", "Fun fact: nobody has ever been caught in a stealth mission while using one of those. Terrible for sneaking."], "do": ["laugh"], "options": [
+        { "id": "games-c-01-o4", "label": "Stealth games are my weakness anyway", "next": "e_2" },
         { "id": "games-c-01-o5", "label": "The click is a feature, not a bug", "next": "f" } ] },
       "c": { "say": ["Considerate. Silent switches, a desk mat, maybe little o-rings inside.", "You do realize a quiet keyboard is just a clicky keyboard that went to finishing school."], "options": [
         { "id": "games-c-01-o6", "label": "Finishing school is underrated", "next": "g" },
         { "id": "games-c-01-o7", "label": "Do the o-rings actually help?", "next": "e" } ] },
       "d": { "say": ["The stock keyboard. A brave, minimalist choice.", "Honestly, I respect anyone who wins matches on a keyboard that wobbles like a table with one short leg."], "end": true, "chain": "random" },
-      "e": { "say": ["Truth is, the best keyboard is the one that makes you smile when you hit the first key of the day.", "Everything else is a very expensive hobby. A fun one, though."], "end": true },
+      "e_2": { "say": ["Then there's nothing to lose. The guards heard you three rooms ago.", "At least you get caught with excellent sound design."], "do": ["startle"], "end": true },
+      "e": { "say": ["A bit. They soften the clack at the bottom, though the keys travel a little less.", "Try a few. The best keyboard is whichever one makes you smile on the first key of the day."], "end": true },
       "f": { "say": ["Ha! Defended like a lawyer.", "Just maybe give your neighbors a heads-up before a long typing session at midnight."], "end": true },
-      "g": { "say": ["Exactly. Soft thocks for everyone.", "I'm told the sound is called 'thock'. I'm a robot and even I find that adorable."], "end": true, "chain": "random" }
+      "g": { "say": ["Exactly. Soft thocks for everyone.", "I'm told the sound is called 'thock'. I'm a robot and even I find that adorable."], "do": ["pat"], "end": true, "chain": "random" }
     }
   },
   {
@@ -25,16 +26,17 @@
         { "id": "games-c-02-o1", "label": "Yes, I survived one", "next": "b" },
         { "id": "games-c-02-o2", "label": "Never, but I'm tempted", "next": "c" },
         { "id": "games-c-02-o3", "label": "48 hours without sleep? No thanks", "next": "d" } ] },
-      "b": { "say": ["A veteran! Tell me, what was the moment around hour 30 like?", "Because in every jam story I've read, hour 30 is where someone cries over a collision bug."], "options": [
-        { "id": "games-c-02-o4", "label": "Collision bug, naturally", "next": "e" },
+      "b": { "say": ["A veteran! Tell me, what was the moment around hour 30 like?", "Because in every jam story I've read, hour 30 is where someone cries over a collision bug."], "do": ["sad-circles"], "options": [
+        { "id": "games-c-02-o4", "label": "Collision bug, naturally", "next": "e_2" },
         { "id": "games-c-02-o5", "label": "Snack-based morale crisis", "next": "f" } ] },
-      "c": { "say": ["Tempted is the correct amount. The theme gets announced, panic hits, and then ideas arrive like pigeons.", "My tip: pick a tiny idea. One button, one joke, one weird mechanic."], "options": [
+      "c": { "say": ["Tempted is the correct amount. The theme gets announced, panic hits, and then ideas arrive like pigeons.", "My tip: pick a tiny idea. One button, one joke, one weird mechanic."], "do": ["wake"], "options": [
         { "id": "games-c-02-o6", "label": "One button and a good joke. Deal", "next": "e" },
         { "id": "games-c-02-o7", "label": "What if the theme is 'sadness'?", "next": "g" } ] },
       "d": { "say": ["Sensible! There are lazy jams too, where you get a whole week and still finish at the last minute.", "Humans and deadlines are a love story."], "end": true, "chain": "random" },
+      "e_2": { "say": ["The classic. The hero falls through the floor and nobody has slept.", "Call it a ghost mechanic, put it on the title screen, and go to bed."], "do": ["yawn", "black-hole"], "end": true },
       "e": { "say": ["The wise jam rule: if it's not fun by hour 10, cut something.", "Scope is a monster and it hunts in packs."], "end": true },
       "f": { "say": ["Snack morale is real. A jam without a bowl of mystery candy is just homework with a leaderboard.", "May your pizza always arrive before the build breaks."], "end": true },
-      "g": { "say": ["Sadness! A sad game about a lonely vending machine that gives you a hug if you wait. Done, ship it.", "People will say 'oh, it's about loss'. It's about vending machines."], "end": true, "chain": "random" }
+      "g": { "say": ["Sadness! A sad game about a lonely vending machine that gives you a hug if you wait. Done, ship it.", "People will say 'oh, it's about loss'. It's about vending machines."], "do": ["pat"], "end": true, "chain": "random" }
     }
   },
   {
@@ -44,13 +46,15 @@
         { "id": "games-c-03-o1", "label": "Hardest difficulty, give me pain", "next": "b" },
         { "id": "games-c-03-o2", "label": "Lose the save yearly. Fresh starts!", "next": "c" } ] },
       "b": { "say": ["A hero. Or a person with a very strong desk chair.", "Follow-up: would you rather every boss have three phases or every shop have a tiny tutorial popup?"], "options": [
-        { "id": "games-c-03-o3", "label": "Three phases, they keep it spicy", "next": "d" },
-        { "id": "games-c-03-o4", "label": "Tutorial popups. At least they're polite", "next": "e" } ] },
+        { "id": "games-c-03-o3", "label": "Three phases, they keep it spicy", "next": "d_2" },
+        { "id": "games-c-03-o4", "label": "Tutorial popups. At least they're polite", "next": "e_2" } ] },
       "c": { "say": ["Chaotic good. You'd always be at the best part of the game: the beginning.", "Follow-up: would you rather never see a loading screen again or never see a cutscene again?"], "options": [
         { "id": "games-c-03-o5", "label": "No loading screens, please", "next": "d" },
         { "id": "games-c-03-o6", "label": "No cutscenes, let me play", "next": "e" } ] },
+      "d_2": { "say": ["Three phases it is. Just as you celebrate, the boss stands up with new music.", "Pace your potions. And your feelings."], "do": ["startle", "dance"], "end": true, "chain": "random" },
       "d": { "say": ["Smart pick. Time saved, glory gained.", "Mental note: a world with no loading screens is still waiting for a door that opens in under one second."], "end": true, "chain": "random" },
-      "e": { "say": ["Bold! Though I'd miss a good cutscene where the hero stares at the sunset for forty seconds.", "That's where the emotional damage happens."], "end": true }
+      "e_2": { "say": ["Very polite. 'Welcome to the shop! This is a shop.' Thank you, I had my suspicions.", "At least a popup never asks for a rematch."], "do": ["laugh"], "end": true },
+      "e": { "say": ["Bold! Though I'd miss a good cutscene where the hero stares at the sunset for forty seconds.", "That's where the emotional damage happens."], "do": ["sad-circles"], "end": true }
     }
   },
   {
@@ -65,10 +69,11 @@
         { "id": "games-c-04-o5", "label": "I just hit the console. Worked sometimes", "next": "f" } ] },
       "c": { "say": ["That controller had three handles and nobody knew which one to hold.", "Also, the camera was a creature with its own agenda. But those games had magic."], "options": [
         { "id": "games-c-04-o6", "label": "Still the best era for weird ideas", "next": "g" },
-        { "id": "games-c-04-o7", "label": "Memory card wars, I still remember them", "next": "f" } ] },
-      "d": { "say": ["A handheld! The batteries lasted about six minutes and the screen was a smear of mud.", "And yet you played until the batteries died in the car, every single time."], "end": true, "chain": "random" },
+        { "id": "games-c-04-o7", "label": "Memory card wars, I still remember them", "next": "f_2" } ] },
+      "d": { "say": ["A handheld! The batteries lasted about six minutes and the screen was a smear of mud.", "And yet you played until the batteries died in the car, every single time."], "do": ["yawn"], "end": true, "chain": "random" },
       "e": { "say": ["A true wizard. The cartridge nodded and loaded.", "The best part of old games was how everything felt like a secret."], "end": true },
-      "f": { "say": ["The percussive maintenance era. Fixing electronics with a firm smack.", "Somehow it worked. Don't ask me how, I only run on electricity and snacks."], "end": true },
+      "f_2": { "say": ["So few save blocks, and a family argument over every one.", "Somebody always deleted somebody else's save. Nobody has confessed."], "do": ["look-around"], "end": true },
+      "f": { "say": ["The percussive maintenance era. Fixing electronics with a firm smack.", "Somehow it worked. Don't ask me how, I only run on electricity and snacks."], "do": ["anvil"], "end": true },
       "g": { "say": ["Right? Nobody knew the rules yet so developers just tried everything.", "I'd trade a lot of shiny graphics for one more experiment like that."], "end": true, "chain": "random" }
     }
   },
@@ -79,15 +84,17 @@
         { "id": "games-c-05-o1", "label": "Love them, the aha moment is everything", "next": "b" },
         { "id": "games-c-05-o2", "label": "I use a walkthrough after two minutes", "next": "c" },
         { "id": "games-c-05-o3", "label": "Too much thinking, I want explosions", "next": "d" } ] },
-      "b": { "say": ["The aha moment! A tiny firework in your brain.", "Do you solve by stubbornly sitting there, or by taking a walk and coming back with the answer?"], "options": [
+      "b": { "say": ["The aha moment! A tiny firework in your brain.", "Do you solve by stubbornly sitting there, or by taking a walk and coming back with the answer?"], "do": ["wake"], "options": [
         { "id": "games-c-05-o4", "label": "Stubborn sitting", "next": "e" },
         { "id": "games-c-05-o5", "label": "Walk away and return a genius", "next": "f" } ] },
       "c": { "say": ["Two minutes! Efficient. Some say a walkthrough ruins the game.", "I say a hint is just a friend talking from the other room."], "options": [
-        { "id": "games-c-05-o6", "label": "A friend in the other room, yes", "next": "f" },
-        { "id": "games-c-05-o7", "label": "I feel guilty afterwards", "next": "e" } ] },
-      "d": { "say": ["Fair! Honestly, the best puzzle is when an explosion is the answer.", "Looking at you, every game where the key is a wall you can blow up."], "end": true, "chain": "random" },
+        { "id": "games-c-05-o6", "label": "A friend in the other room, yes", "next": "f_2" },
+        { "id": "games-c-05-o7", "label": "I feel guilty afterwards", "next": "e_2" } ] },
+      "d": { "say": ["Fair! Honestly, the best puzzle is when an explosion is the answer.", "Looking at you, every game where the key is a wall you can blow up."], "do": ["explode"], "end": true, "chain": "random" },
+      "e_2": { "say": ["No need. The puzzle will never know, and I certainly won't tell it.", "You still pushed the box yourself. That counts."], "end": true },
       "e": { "say": ["Stubbornness has built great things. Also a few dents in walls.", "Either way, the satisfying click when it works is worth the headache."], "end": true },
-      "f": { "say": ["The shower thought method! Brains do their best work when you stop staring at them.", "I would try it, but I don't have a shower. Or a head, strictly speaking."], "end": true, "chain": "random" }
+      "f_2": { "say": ["Exactly. A good friend says 'look up' and then politely wanders off.", "No full solution, no smugness. The best kind of help."], "end": true, "chain": "random" },
+      "f": { "say": ["The shower thought method! Brains do their best work when you stop staring at them.", "I would try it, but I don't have a shower. Or a head, strictly speaking."], "do": ["shrug"], "end": true, "chain": "random" }
     }
   },
   {
@@ -100,13 +107,14 @@
       "b": { "say": ["Brave. What's your secret? I mean besides having a pulse.", "Is it the scares, the story, or secretly enjoying screaming into a headset at 2 AM?"], "options": [
         { "id": "games-c-06-o4", "label": "The story, always", "next": "e" },
         { "id": "games-c-06-o5", "label": "The screaming, honestly", "next": "f" } ] },
-      "c": { "say": ["The sensible method. Friend holds the pad when it gets scary.", "My rule: if the music suddenly stops, never open the door. The music knows."], "options": [
-        { "id": "games-c-06-o6", "label": "The silence is the scariest part", "next": "f" },
+      "c": { "say": ["The sensible method. Friend holds the pad when it gets scary.", "My rule: if the music suddenly stops, never open the door. The music knows."], "do": ["nervous"], "options": [
+        { "id": "games-c-06-o6", "label": "The silence is the scariest part", "next": "f_2" },
         { "id": "games-c-06-o7", "label": "I'd hand the controller over immediately", "next": "g" } ] },
       "d": { "say": ["Cozy games are the best medicine. Watering virtual plants. Petting a digital cat.", "No ghost has ever stolen my tomatoes in a farming sim. That I know of."], "end": true, "chain": "random" },
       "e": { "say": ["The story! A creepy house with a sad history is a great hook.", "Though the best horror stories are really about a person and a very bad decision to explore the basement."], "end": true },
-      "f": { "say": ["Screaming is cardio. A true bonding exercise with strangers online.", "Just apologize to the neighbors the next morning with cookies."], "end": true },
-      "g": { "say": ["Efficient, safe, and you get to commentate. 'Don't go in there' is half the fun.", "A good co-pilot saves lives. Or at least save files."], "end": true, "chain": "random" }
+      "f_2": { "say": ["Agreed. A quiet hallway is just a jump scare taking a deep breath.", "I hum to myself. It helps nobody, least of all the wardrobe."], "do": ["nervous", "look-around"], "end": true },
+      "f": { "say": ["Screaming is cardio. A true bonding exercise with strangers online.", "Just apologize to the neighbors the next morning with cookies."], "do": ["laugh"], "end": true },
+      "g": { "say": ["Efficient, safe, and you get to commentate. 'Don't go in there' is half the fun.", "A good co-pilot saves lives. Or at least save files."], "do": ["high-five"], "end": true, "chain": "random" }
     }
   },
   {
@@ -116,16 +124,17 @@
         { "id": "games-c-07-o1", "label": "Yes, I run a whole season on my couch", "next": "b" },
         { "id": "games-c-07-o2", "label": "Only racing and arcade basketball", "next": "c" },
         { "id": "games-c-07-o3", "label": "I prefer real sports. Fresh air", "next": "d" } ] },
-      "b": { "say": ["A manager of the couch! Transfers, tactics, snacks on the sideline.", "Be honest, do you shout at the screen when the referee is clearly wrong?"], "options": [
+      "b": { "say": ["A manager of the couch! Transfers, tactics, snacks on the sideline.", "Be honest, do you shout at the screen when the referee is clearly wrong?"], "do": ["tap-foot"], "options": [
         { "id": "games-c-07-o4", "label": "I shout at a referee made of pixels", "next": "e" },
         { "id": "games-c-07-o5", "label": "No, I blame the controller", "next": "f" } ] },
       "c": { "say": ["Arcade basketball: where a player can set the court on fire if he scores three in a row.", "That's not physics. That's marketing. I love it."], "options": [
         { "id": "games-c-07-o6", "label": "On fire is the only sensible mode", "next": "g" },
-        { "id": "games-c-07-o7", "label": "My racing line is flawless though", "next": "f" } ] },
-      "d": { "say": ["Fresh air! Grass, sunshine, a bruised knee. A bold alternative.", "I would join, but I rust when it rains."], "end": true, "chain": "random" },
+        { "id": "games-c-07-o7", "label": "My racing line is flawless though", "next": "f_2" } ] },
+      "d": { "say": ["Fresh air! Grass, sunshine, a bruised knee. A bold alternative.", "I would join, but I rust when it rains."], "do": ["sad-circles"], "end": true, "chain": "random" },
       "e": { "say": ["That referee never stood a chance. Even pixels fear a fan with a loud voice.", "It's honest passion. Just don't throw the controller. It has feelings too."], "end": true },
+      "f_2": { "say": ["Flawless. So the wall must have moved. Walls do that.", "I'll review the replay from a very forgiving camera angle."], "do": ["look-around"], "end": true },
       "f": { "say": ["Blame the controller: an old tradition. 'The stick drifted' covers every single bad pass.", "Works about half the time, and half the time it's even true."], "end": true },
-      "g": { "say": ["On fire! The ball glows, the crowd roars, nobody asks questions.", "I'd like my day to have a 'heating up' announcer too."], "end": true, "chain": "random" }
+      "g": { "say": ["On fire! The ball glows, the crowd roars, nobody asks questions.", "I'd like my day to have a 'heating up' announcer too."], "do": ["overload", "melt"], "end": true, "chain": "random" }
     }
   },
   {
@@ -140,11 +149,12 @@
         { "id": "games-c-08-o5", "label": "A blueprint on graph paper", "next": "f" } ] },
       "c": { "say": ["A cottage! With flower boxes and a tiny chimney. That's adorable.", "Do you decorate with care, or do you leave a single torch and call it a day?"], "options": [
         { "id": "games-c-08-o6", "label": "Every flower pot is placed with love", "next": "g" },
-        { "id": "games-c-08-o7", "label": "One torch. Minimalism", "next": "e" } ] },
-      "d": { "say": ["The dirt hut. A classic survival strategy: if nothing can see you, nothing can bother you.", "It's a lifestyle. Many a night was saved by a dirt wall."], "end": true, "chain": "random" },
+        { "id": "games-c-08-o7", "label": "One torch. Minimalism", "next": "e_2" } ] },
+      "d": { "say": ["The dirt hut. A classic survival strategy: if nothing can see you, nothing can bother you.", "It's a lifestyle. Many a night was saved by a dirt wall."], "do": ["look-around"], "end": true, "chain": "random" },
+      "e_2": { "say": ["One torch. Very gallery. The shadows are doing most of the decorating.", "Mind that dark corner. Something has definitely moved in."], "do": ["nervous"], "end": true },
       "e": { "say": ["Chaos builds the most charming places. Crooked staircases lead to rooms nobody planned.", "That's what makes it feel lived in."], "end": true },
-      "f": { "say": ["Graph paper! A real architect. I'm slightly intimidated.", "I'd say a building plan is the best gift you can give your future self."], "end": true },
-      "g": { "say": ["Flower pots, tiny paths, a little bench by the pond. This is the good stuff.", "Games like this prove that cozy is a design philosophy."], "end": true, "chain": "random" }
+      "f": { "say": ["Graph paper! A real architect. I'm slightly intimidated.", "I'd say a building plan is the best gift you can give your future self."], "do": ["startle"], "end": true },
+      "g": { "say": ["Flower pots, tiny paths, a little bench by the pond. This is the good stuff.", "Games like this prove that cozy is a design philosophy."], "do": ["pat"], "end": true, "chain": "random" }
     }
   },
   {
@@ -157,12 +167,12 @@
       "b": { "say": ["A regular! What pushed you over the edge?", "My own research says the top three are: a jump you missed by a pixel, a boss with a surprise second form, and a lost save."], "options": [
         { "id": "games-c-09-o4", "label": "The pixel jump, every time", "next": "e" },
         { "id": "games-c-09-o5", "label": "Losing progress. Never forgiven", "next": "f" } ] },
-      "c": { "say": ["Breathing! Impressive. Are you a monk or a liar?", "No judgment. Just admit it: there's one game that made your eye twitch."], "options": [
+      "c": { "say": ["Breathing! Impressive. Are you a monk or a liar?", "No judgment. Just admit it: there's one game that made your eye twitch."], "do": ["shrug"], "options": [
         { "id": "games-c-09-o6", "label": "Okay, one game. One", "next": "e" },
         { "id": "games-c-09-o7", "label": "I step outside and look at a tree", "next": "g" } ] },
-      "d": { "say": ["The polite quit! A heavy sigh, a quiet 'I'll try again tomorrow'.", "That's the dignified way. The couch gets a bit of the sigh too."], "end": true, "chain": "random" },
+      "d": { "say": ["The polite quit! A heavy sigh, a quiet 'I'll try again tomorrow'.", "That's the dignified way. The couch gets a bit of the sigh too."], "do": ["sad-circles", "yawn"], "end": true, "chain": "random" },
       "e": { "say": ["Ah, the one that got away. We all have one.", "The best part: when you finally beat it, the victory feels like winning a small war."], "end": true },
-      "f": { "say": ["An unsaved hour of progress. The coldest sort of betrayal.", "Autosave was invented by a kind soul who had experienced exactly this."], "end": true },
+      "f": { "say": ["An unsaved hour of progress. The coldest sort of betrayal.", "Autosave was invented by a kind soul who had experienced exactly this."], "do": ["pat"], "end": true },
       "g": { "say": ["Looking at a tree is a strong reset. The tree is patient and has never failed a boss fight.", "Take a walk, come back, win. A proven recipe."], "end": true, "chain": "random" }
     }
   },
@@ -173,14 +183,15 @@
         { "id": "games-c-10-o1", "label": "A party game with silly mini-games", "next": "b" },
         { "id": "games-c-10-o2", "label": "A big co-op game where we plan together", "next": "c" },
         { "id": "games-c-10-o3", "label": "Old-school board games on the floor", "next": "d" } ] },
-      "b": { "say": ["Silly mini-games are the best excuse to see who is secretly the most competitive person at the table.", "There's always one friend who plays like it's the Olympics."], "options": [
+      "b": { "say": ["Silly mini-games are the best excuse to see who is secretly the most competitive person at the table.", "There's always one friend who plays like it's the Olympics."], "do": ["dance"], "options": [
         { "id": "games-c-10-o4", "label": "That friend is me. I'm sorry", "next": "e" },
         { "id": "games-c-10-o5", "label": "It's my cousin. He's scary", "next": "f" } ] },
-      "c": { "say": ["Co-op planning! Somebody always says 'I have a plan' and the plan always involves an unnecessary explosion.", "Whose job would you take?"], "options": [
+      "c": { "say": ["Co-op planning! Somebody always says 'I have a plan' and the plan always involves an unnecessary explosion.", "Whose job would you take?"], "do": ["startle"], "options": [
         { "id": "games-c-10-o6", "label": "The planner with a headset", "next": "g" },
-        { "id": "games-c-10-o7", "label": "The one who ignores the plan joyfully", "next": "f" } ] },
+        { "id": "games-c-10-o7", "label": "The one who ignores the plan joyfully", "next": "f_2" } ] },
       "d": { "say": ["Board games on the floor: the original multiplayer. Dice roll under the sofa, nobody finds them till spring.", "Peak tradition."], "end": true, "chain": "random" },
       "e": { "say": ["The Olympic friend! Every group needs one. Nobody can win quietly when you're around.", "Just remember to hand over the snacks when you win. That's the rule."], "end": true },
+      "f_2": { "say": ["A free spirit. While we argue over the map, you're already riding a barrel into the fort.", "Annoyingly, it works. Save me a seat near the explosion."], "do": ["high-five"], "end": true },
       "f": { "say": ["Every group has a scary cousin. He knows the rules by heart and invents new ones during a bad turn.", "A legend, though. Save him a seat and a bowl of chips."], "end": true },
       "g": { "say": ["The planner! The strategic mind of the group. 'Okay team, on my count.' Then everyone panics.", "It's the best sort of teamwork: loud, flawed, and hilarious."], "end": true, "chain": "random" }
     }

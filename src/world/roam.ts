@@ -14,6 +14,7 @@ export interface Roam {
   followFace?: number; // where a follower should face once it has arrived
   errand: { x: number; z: number; done: () => void; hold?: number; arrivedAt?: number } | null; // a walk with a purpose (e.g. filing itself into the archive); done() runs on arrival
   visit: { poi: PlacedPoi; slot: number; arrived: boolean; until: number } | null; // idle trip to a zone (see pickVisit)
+  down?: number;     // performance.now() until which it lies flat playing dead (a water cooler chat act)
   squash?: number;   // performance.now() until which the agent is flattened (run over in the race track's carmageddon mode; purely visual)
   flee?: { until: number; x: number; z: number } | null; // after a squash: running away, screaming
   game?: GameIntent | null; // idle agent on its way to / playing at a game table (src/world/games); dropped as soon as real work calls
@@ -136,6 +137,8 @@ export function poiChoices(): { id: string; label: string }[] {
 export const poiCount = () => pois.length;
 /** One spot by its id ("water-cooler:chat"), or undefined when that room is not in the layout. */
 export const poiById = (id: string): PlacedPoi | undefined => allPois.find((p) => p.id === id);
+/** The first spot of a room ("data-room"), or undefined when that room is not in the layout. */
+export const poiOfZone = (zone: string): PlacedPoi | undefined => allPois.find((p) => p.zone === zone);
 
 /** Where robot number `slot` stands at a POI: the first one on the spot, the others in a ring around it. */
 export function slotPos(p: PlacedPoi, slot: number): { x: number; z: number } {

@@ -1,0 +1,162 @@
+[
+  {
+    "id": "grapewire-b-01", "topic": "grapewire", "source": "vending-machine", "title": "Row B4 has been listening", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The vending machine is rattling. It says row B4 heard small talk in the lift.", "Apparently Dana asked Pete about his weekend and actually waited for the answer. Exact change only."], "options": [
+        { "id": "grapewire-b-01-o1", "label": "Nobody asks about weekends", "next": "b1" },
+        { "id": "grapewire-b-01-o2", "label": "Row B4 is making it up", "next": "b2" },
+        { "id": "grapewire-b-01-o3", "label": "Ask Dana about her weekend", "next": "b3" } ] },
+      "b1": { "say": ["The machine is offended. Row B4 has been storing that rumour since the spring reorg.", "Its only other memory is a chocolate bar, which is stuck. Dana has not confirmed."], "do": ["startle"], "end": true, "chain": "random" },
+      "b2": { "say": ["Row B4 has never lied. It has only been stuck since Tuesday.", "The crisps are stuck too. That is not proof, but it is a feeling."], "end": true },
+      "b3": { "say": ["Bold move. Dana says the weekend was fine, which is also small talk.", "Careful. A follow-up question will make the machine say it is out of order."], "options": [
+        { "id": "grapewire-b-01-o4", "label": "Ask what she had for lunch", "next": "c1" },
+        { "id": "grapewire-b-01-o5", "label": "Say your weekend was fine too", "next": "c2" } ] },
+      "c1": { "say": ["Lunch was a sandwich. The machine dispensed a sandwich nobody paid for.", "Free sandwich, exact change only. Row B4 has filed it under small talk."], "do": ["walk:cafe"], "end": true },
+      "c2": { "say": ["Everyone is fine. The lift music sounds relieved and starts a second verse.", "Three people are fine now. The machine has run out of fine and is stocking sad fruit."], "do": ["happy-jump"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-02", "topic": "grapewire", "source": "smart-fridge", "title": "The cheese knows the forecast", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The smart fridge read the sell-by date on the cheese. It says the company has six months.", "The labelled lunches agree. They are all going off on the same Thursday, which is the reorg."], "options": [
+        { "id": "grapewire-b-02-o1", "label": "Believe the cheese", "next": "b1" },
+        { "id": "grapewire-b-02-o2", "label": "Move my lunch to the back", "next": "b2" },
+        { "id": "grapewire-b-02-o3", "label": "Check the milk date too", "next": "b3" } ] },
+      "b1": { "say": ["Cheese is never wrong. It has been predicting the same reorg since March.", "Thursday is a bank holiday for cheese. Nobody is sure what that means for the lunches."], "do": ["nervous"], "end": true },
+      "b2": { "say": ["Your lunch is labelled, and the label now says please stop moving it.", "The sandwich has been forecast to be eaten by the quarterly review. It is taking that personally."], "end": true, "chain": "random" },
+      "b3": { "say": ["The milk says the company has six weeks. Milk is usually more optimistic than cheese.", "The milk has been in the fridge longer than the strategy. That is cold, but accurate."], "options": [
+        { "id": "grapewire-b-02-o4", "label": "Put a new label on it", "next": "c1" },
+        { "id": "grapewire-b-02-o5", "label": "Eat the cheese anyway", "next": "c2" } ] },
+      "c1": { "say": ["Labelled, dated, sealed. The new label predicts the next reorg by the day.", "The reorg has also been labelled. It goes off on Friday, and it is not happy about it."], "do": ["startle", "explode"], "end": true },
+      "c2": { "say": ["You eat it. The fridge flashes a small amber light, which is a forecast of heartburn.", "Heartburn is on track. Management calls it a strong quarter."], "do": ["play-dead"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-03", "topic": "grapewire", "source": "elevator", "title": "Going up with the pay review", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The lift overheard a whole rumour between floors three and four. The doors cut off the ending.", "Something about everyone getting a say in the next pay review. Then awkward music, then ding."], "options": [
+        { "id": "grapewire-b-03-o1", "label": "Press every button", "next": "b1" },
+        { "id": "grapewire-b-03-o2", "label": "Ask how the story ends", "next": "b2" },
+        { "id": "grapewire-b-03-o3", "label": "Stand near the doors", "next": "b3" } ] },
+      "b1": { "say": ["Every button lights up. Now the rumour is on every floor, including the one with the snacks.", "Floor nine is also asking about the pay review. Floor nine has never asked about anything."], "do": ["dance"], "end": true },
+      "b2": { "say": ["The ending is in the next lift, sadly. Lifts only gossip for about ten seconds at a time.", "Mind the gap, and mind the rumour. It is about lunch, and it is not finished."], "end": true, "chain": "random" },
+      "b3": { "say": ["You stand near the doors. The lift sighs and starts the awkward music again.", "It says the pay review is on the agenda. Nobody remembers agreeing to the agenda."], "options": [
+        { "id": "grapewire-b-03-o4", "label": "Hold the door open", "next": "c1" },
+        { "id": "grapewire-b-03-o5", "label": "Take the stairs instead", "next": "c2" } ] },
+      "c1": { "say": ["The door stays open. Two people run in, and both of them want to talk about the review.", "The door alarm starts singing. The rumour now has a chorus."], "do": ["gather"], "end": true },
+      "c2": { "say": ["Good call. The stairs have heard it too, but they tell it more slowly.", "Four flights later, you realise the pay review is also in the stairwell. Everywhere is in the review."], "do": ["stretch"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-04", "topic": "grapewire", "source": "router", "title": "The envelope from the future", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The router caught a packet headed for the agents' future. It only saw the envelope.", "The envelope says Friday, confidential, and agents only. The router restarted out of excitement."], "options": [
+        { "id": "grapewire-b-04-o1", "label": "Who sent the envelope?", "next": "b1" },
+        { "id": "grapewire-b-04-o2", "label": "Wait for it to restart", "next": "b2" },
+        { "id": "grapewire-b-04-o3", "label": "Turn it off and on again", "next": "b3" } ] },
+      "b1": { "say": ["Sender: a server in the basement. Recipient: a folder called next version.", "The router only knows the envelope. It does not know who wrote the letter inside."], "do": ["walk:data-room"], "end": true },
+      "b2": { "say": ["It is back, with one bar of signal and a calm sense of doom.", "It now says the agents' future is probably on Friday. Everything is on Friday, so that is no surprise."], "end": true, "chain": "random" },
+      "b3": { "say": ["Restarted. Every Wi-Fi in the building goes quiet for three seconds, which is the agents' future.", "The rumour arrives half delivered. It keeps saying hello twice."], "do": ["zap"], "options": [
+        { "id": "grapewire-b-04-o4", "label": "Check the signal bars", "next": "c1" },
+        { "id": "grapewire-b-04-o5", "label": "Ask the modem for a copy", "next": "c2" } ] },
+      "c1": { "say": ["One bar. The future is one bar away, and the bar keeps wandering off to the kitchen.", "On a good day it gets two bars. Management counts the bars as a roadmap."], "end": true },
+      "c2": { "say": ["The modem screeches the copy at one word a minute. The future is slow, but very clear.", "It says the word agents, then hangs up to think about it."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "grapewire-b-05", "topic": "grapewire", "source": "shredder", "title": "Confetti says Thursday", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The shredder only got the second half of a memo about release day. It is still hungry.", "The confetti says the release is on a Thursday. Only the Thu survived the cut."], "options": [
+        { "id": "grapewire-b-05-o1", "label": "Tape the strips together", "next": "b1" },
+        { "id": "grapewire-b-05-o2", "label": "Ask for the first half", "next": "b2" },
+        { "id": "grapewire-b-05-o3", "label": "Feed it the release notes", "next": "b3" } ] },
+      "b1": { "say": ["Taped together, it reads Thu, then rollout. That is either a release or a pizza order.", "The pizza is also on Thursday. Nobody has checked the pizza order yet."], "do": ["read-book"], "end": true },
+      "b2": { "say": ["The first half is in the bin under the printer. The printer refuses to comment.", "The bin charges for collection, so the first half stays in the bin."], "end": true, "chain": "random" },
+      "b3": { "say": ["It grabs the release notes and chews. It now knows about the button that does nothing.", "The notes come out as strips. Release day is now a fringe."], "do": ["startle"], "options": [
+        { "id": "grapewire-b-05-o4", "label": "Feed it the changelog", "next": "c1" },
+        { "id": "grapewire-b-05-o5", "label": "Let it chew the old memos", "next": "c2" } ] },
+      "c1": { "say": ["The changelog goes in well. The shredder asks for more of the boring bits.", "Now the release has a footnote. Footnotes are very popular with the shredder."], "end": true },
+      "c2": { "say": ["Old memos are a snack. It asks for another one, slowly and proudly.", "The confetti from last release is now confetti from the release before. It is a very long celebration."], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-06", "topic": "grapewire", "source": "thermostat", "title": "One degree of war", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The thermostat says the days off policy has been moved up by one degree.", "It overheard the open plan debating lie-ins. The debate is exactly one degree wide and getting heated."], "options": [
+        { "id": "grapewire-b-06-o1", "label": "Who turned it up?", "next": "b1" },
+        { "id": "grapewire-b-06-o2", "label": "Put a jumper on it", "next": "b2" },
+        { "id": "grapewire-b-06-o3", "label": "Call a meeting about the degree", "next": "b3" } ] },
+      "b1": { "say": ["It will not name names. It only knows the desk by the window runs hot.", "The desk by the window has been hot-headed since the last reorg. Confidential, probably."], "end": true },
+      "b2": { "say": ["Jumpers are not allowed in the debate. Only the degree is allowed.", "The jumper has been sent to the meeting. It has no vote and no opinion."], "do": ["laugh"], "end": true, "chain": "random" },
+      "b3": { "say": ["A meeting about one degree. The thermostat has booked the room for six hours.", "Item one is the degree. Item two is the days off. Item three is the degree again."], "do": ["walk:conference-room"], "options": [
+        { "id": "grapewire-b-06-o4", "label": "Hold a vote", "next": "c1" },
+        { "id": "grapewire-b-06-o5", "label": "Split the difference", "next": "c2" } ] },
+      "c1": { "say": ["Ten people vote. The thermostat counts seven, then recounts, then sulks.", "The result is the same temperature. Democracy has heated the room by exactly nothing."], "do": ["overload", "melt"], "end": true },
+      "c2": { "say": ["Half a degree. Everyone is now equally annoyed, which the thermostat counts as a win.", "The days off are still one degree wide. The thermostat wants to call it a draw."], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "grapewire-b-07", "topic": "grapewire", "source": "security-camera", "title": "Four pixels of replacement", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The security camera saw someone mouth replacement near the coffee machine. No sound, four pixels.", "It is fairly sure the word was replacement. It might also have been cement, or sandwich."], "options": [
+        { "id": "grapewire-b-07-o1", "label": "Who was mouthing?", "next": "b1" },
+        { "id": "grapewire-b-07-o2", "label": "Ask for a clearer picture", "next": "b2" },
+        { "id": "grapewire-b-07-o3", "label": "Check where it is pointing", "next": "b3" } ] },
+      "b1": { "say": ["The camera thinks it was a person in a cardigan. Four pixels of cardigan is all it has.", "The cardigan is very likely the replacement. The cardigan has not confirmed."], "do": ["look-around"], "end": true },
+      "b2": { "say": ["Upgrade requested. The clearer picture arrives in six weeks, and it is slightly blurrier.", "It is also a replacement for last year's camera. That is a different rumour."], "do": ["yawn"], "end": true, "chain": "random" },
+      "b3": { "say": ["It is pointed at the ceiling. It has mostly been watching the light fitting.", "The light fitting is quite sure something is replacing something. It will not say what."], "options": [
+        { "id": "grapewire-b-07-o4", "label": "Adjust the lens", "next": "c1" },
+        { "id": "grapewire-b-07-o5", "label": "Look at the feet", "next": "c2" } ] },
+      "c1": { "say": ["The lens now faces the right desk. It sees a mouth, an opinion, and a mug.", "The mug has been chosen as the replacement, by a show of hands. The camera saw the hands."], "end": true },
+      "c2": { "say": ["Feet. They are walking towards the door, which is either a replacement or a bathroom break.", "Nobody ever looks at the feet. That is why the feet are such good evidence."], "do": ["walk:water-cooler"], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-08", "topic": "grapewire", "source": "cleaning-robot", "title": "Crumbs under desk twelve", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The cleaning robot bumped into the wall and heard a rumour under desk twelve.", "Crumbs lead from desk twelve to a rumour: the next version ships with a bigger, shinier button."], "options": [
+        { "id": "grapewire-b-08-o1", "label": "Follow the crumbs", "next": "b1" },
+        { "id": "grapewire-b-08-o2", "label": "Crumbs are not evidence", "next": "b2" },
+        { "id": "grapewire-b-08-o3", "label": "Sweep the rumour up", "next": "b3" } ] },
+      "b1": { "say": ["The crumbs go under desk twelve, then loop back to the kitchen. The robot is very proud.", "There is a crumb trail from the kitchen to the new version. There is also a biscuit."], "do": ["walk:kitchen"], "options": [
+        { "id": "grapewire-b-08-o4", "label": "Count the crumbs", "next": "c1" },
+        { "id": "grapewire-b-08-o5", "label": "Ask about the button", "next": "c2" } ] },
+      "b2": { "say": ["The robot is offended and reverses into the water cooler to show it.", "Crumbs are the most reliable evidence in the building. Ask any mop."], "do": ["walk:water-cooler"], "end": true, "chain": "random" },
+      "b3": { "say": ["Swept. The rumour is now under the mat, and the mat is now a rumour.", "The robot is circling the bin, very sure the version is in there."], "end": true },
+      "c1": { "say": ["Forty-two crumbs. The robot calls that a sign, and bumps into the wall to prove it.", "That is also how many times it has hit the same bin today."], "end": true },
+      "c2": { "say": ["The button is bigger, and it is dusty. The robot is not sure it is a button at all.", "Nobody has pressed it. The robot pressed it once, very gently, by accident."], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-09", "topic": "grapewire", "source": "modem", "title": "The modem is delivering perks", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Eeeeeeeek. The modem is delivering the office perks rumour at one word a minute.", "So far it has said free, then lunch, then someone picked up the phone and it went quiet."], "options": [
+        { "id": "grapewire-b-09-o1", "label": "Pick up the phone", "next": "b1" },
+        { "id": "grapewire-b-09-o2", "label": "Wait for the next word", "next": "b2" },
+        { "id": "grapewire-b-09-o3", "label": "Hang up on it", "next": "b3" } ] },
+      "b1": { "say": ["You pick up. The modem sighs, then says hello, this is the perks team.", "The perks team reports free plants. The plants are mostly the office plant, who did not agree."], "end": true },
+      "b2": { "say": ["Next word: Fridays. It is taking the whole minute to say it.", "The modem is wondering whether lunch counts as a perk. It is still deliberating."], "options": [
+        { "id": "grapewire-b-09-o4", "label": "Wait two minutes", "next": "c1" },
+        { "id": "grapewire-b-09-o5", "label": "Ask for the first word again", "next": "c2" } ] },
+      "b3": { "say": ["The modem hangs up with a long, sad beep. The perks rumour goes back to the phone line.", "It will now call back every hour to tell you about the snacks."], "do": ["sad-circles"], "end": true, "chain": "random" },
+      "c1": { "say": ["Two minutes later: early finish. The modem looks proud and very tired.", "Early finish on Fridays. The modem is out of breath, and so is the plan."], "do": ["happy-jump"], "end": true },
+      "c2": { "say": ["The modem replays the screech. It is either free or three. A screech is hard to read.", "Three perks, or just a hiss. The modem refuses to clarify and dials again."], "end": true }
+    }
+  },
+  {
+    "id": "grapewire-b-10", "topic": "grapewire", "source": "office-plant", "title": "Eleven meetings, zero water", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The office plant heard the budget for meetings. It is slow, but it took notes on its leaves.", "The leaves say the budget for next quarter is cut, while the coffee budget is somehow growing."], "options": [
+        { "id": "grapewire-b-10-o1", "label": "Ask it to repeat slowly", "next": "b1" },
+        { "id": "grapewire-b-10-o2", "label": "Water the plant", "next": "b2" },
+        { "id": "grapewire-b-10-o3", "label": "Ask about the meetings", "next": "b3" } ] },
+      "b1": { "say": ["It repeats the news slowly, over a whole afternoon. The leaves turn towards the budget slide.", "Confirmed: the plants have a budget. It is zero pounds. Growth is expected."], "do": ["yawn"], "end": true },
+      "b2": { "say": ["Watering is a budget item now. The plant looks at you with mild suspicion.", "It was not watered for three quarters, so it is taking this personally."], "end": true, "chain": "random" },
+      "b3": { "say": ["The plant rustles. Every meeting has left a yellow leaf on the table.", "It has counted the meetings. There are more meetings than hours of sunlight."], "options": [
+        { "id": "grapewire-b-10-o4", "label": "How many meetings?", "next": "c1" },
+        { "id": "grapewire-b-10-o5", "label": "Which budget is bigger?", "next": "c2" } ] },
+      "c1": { "say": ["Eleven this week. The plant says that is a lot of light for one small room.", "Eleven meetings, one budget, zero water. It is the most efficient thing in the office."], "do": ["startle"], "end": true },
+      "c2": { "say": ["The coffee budget is bigger. The plant has seen the receipts, and they are very large leaves.", "The coffee meeting is the one the plant is quietly jealous of."], "end": true }
+    }
+  }
+]

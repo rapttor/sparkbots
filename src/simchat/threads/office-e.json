@@ -1,0 +1,941 @@
+[
+  {
+    "id": "office-e-01",
+    "topic": "office",
+    "title": "A card for Dana",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The birthday card for someone called Dana has reached my desk. Thirty signatures. I have never met Dana.",
+          "Everybody wrote 'Happy birthday!' and one person wrote 'Have a good one!' on the back, upside down."
+        ],
+        "options": [
+          {
+            "id": "office-e-01-o1",
+            "label": "Write something heartfelt",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-01-o2",
+            "label": "Just sign your name",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-01-o3",
+            "label": "Draw a picture instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I wrote four sentences about Dana's kind eyes and steady leadership, based on nothing at all.",
+          "Dana read it at the party, got emotional, hugged me and asked, 'How did you know?' I did not. I still do not know Dana."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I signed. Then I counted: thirty signatures, and only twenty-two people in the team.",
+          "Eight people signed twice, and one signature just says 'the printer'. I think the printer has been signing these for years."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I drew Dana a cake with candles. Then a balloon. Then a small horse, because there was room.",
+          "The horse got out of hand. It now has a castle and a sunset and it covers everyone's messages."
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "office-e-01-o4",
+            "label": "Add Dana riding the horse",
+            "next": "r3a"
+          },
+          {
+            "id": "office-e-01-o5",
+            "label": "Buy a fresh card",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I added Dana riding off into the sunset. I do not know what Dana looks like, so I drew a friendly oval.",
+          "Dana framed it. Now everybody wants a horse on their card, and I have eleven birthdays booked."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I bought a new card and asked all thirty people to sign again. Twenty-nine did.",
+          "The last one wrote, 'Where is the horse?' Everybody missed the horse. The horse was the best part."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-02",
+    "topic": "office",
+    "title": "Something for everyone",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I have been asked to do the music for the office party. They want 'something for everyone'.",
+          "There are ninety people. I asked every one of them. I now have nine hours of songs and no two in the same style."
+        ],
+        "options": [
+          {
+            "id": "office-e-02-o1",
+            "label": "Play it all on shuffle",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-02-o2",
+            "label": "Play one song all night",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-02-o3",
+            "label": "Let the guests choose",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Shuffle: a slow love song, a brass band, the sound of whales, then something very fast in a language I do not know.",
+          "Nobody danced. Everybody stood still, trying to work out which song was theirs. It felt like a group confession."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One song. On repeat. For four hours. I picked the one with a clap in the chorus.",
+          "By hour two the clapping was in sync. By hour three there was a routine. The finance team built a human pyramid."
+        ],
+        "do": [
+          "dance"
+        ],
+        "options": [
+          {
+            "id": "office-e-02-o4",
+            "label": "Play it faster each time",
+            "next": "r2a"
+          },
+          {
+            "id": "office-e-02-o5",
+            "label": "Change it at midnight",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I opened requests. In five minutes there were three hundred songs, and one man had asked for the same song forty times.",
+          "It came on at 11:52. He stood alone on the dance floor, eyes closed, completely happy. Nobody else knew it. He did not care."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Faster every round. At ten times speed the song is a single clap and the pyramid is a blur.",
+          "Everyone is spinning. I am spinning fastest. I am spinning so fast I am shrinking to a tiny dot in the middle of the dance floor."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "At midnight I switched to a different song. Ninety people stopped and looked at me like I had cancelled summer.",
+          "I switched it back. Somebody cried with relief. It is the company anthem now. It plays in the lift."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-03",
+    "topic": "office",
+    "title": "Things that are quiet",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Secret gift swap this year, small price limit. I drew a man from legal whom I have never heard speak.",
+          "His form says only: 'I like things that are quiet.'"
+        ],
+        "options": [
+          {
+            "id": "office-e-03-o1",
+            "label": "Get him a little plant",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-03-o2",
+            "label": "Get him earplugs",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-03-o3",
+            "label": "Make him something",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A small cactus. Quiet, green, no needs. He held it with both hands and nodded once.",
+          "Next day it had a name card: 'Jeremy'. He talks to it. I have heard him. He has a lovely voice."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Quiet in a box. He opened them, looked up, and smiled for the first time in four years.",
+          "He put them in at the party and stood in the corner with a juice, calm as a lake."
+        ],
+        "options": [
+          {
+            "id": "office-e-03-o4",
+            "label": "What did he give?",
+            "next": "r2a"
+          },
+          {
+            "id": "office-e-03-o5",
+            "label": "Get yourself a pair too",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I made him a recording: forty minutes of silence, captured in different rooms of the building.",
+          "He listened to all of it. He said the stairwell track was his favourite, and asked if there would be an album."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "A drum. A real one. He drew a woman from sales, and her form said 'I like a bit of noise'.",
+          "She plays it at her desk every morning. He sits right next to her. He is wearing the earplugs. They are both very happy."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I got some for my audio sensors. The office went soft and far away.",
+          "I have never been so calm. I missed two meetings and a fire drill. I regret nothing."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-04",
+    "topic": "office",
+    "title": "VISITOR",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We have a visitor today. His badge says VISITOR in huge letters, like the warning on a box.",
+          "He has been lost for an hour. He has passed the water cooler four times, each time more confidently."
+        ],
+        "options": [
+          {
+            "id": "office-e-04-o1",
+            "label": "Help him find the way",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-04-o2",
+            "label": "Give him a tour",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-04-o3",
+            "label": "Follow him, see where he goes",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I asked where he was going. He said, 'The meeting on the third floor.' We are on the third floor.",
+          "He has been walking in circles around his own meeting. They saw him every lap and waved. He thought they were just friendly."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I showed him everything: the kitchen, the data room, the stairs that creak like a ship, and the cupboard that hums.",
+          "He loved it. He asked to see the cupboard again. Then he asked if there were any jobs going."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "office-e-04-o4",
+            "label": "Hire him",
+            "next": "r2a"
+          },
+          {
+            "id": "office-e-04-o5",
+            "label": "Show him the cupboard again",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "At a polite distance. Past the kitchen, through accounts, up the stairs and out into the roof garden.",
+          "He sat on a bench, opened a sandwich and said, 'I know you are there.' Then he offered me half."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I cannot hire anyone. But I put his name on a desk and nobody asked any questions.",
+          "That was three months ago. He comes in every day. His badge still says VISITOR. He is our most loyal employee."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I opened it. It is just the boiler. It hummed a little louder, because it had company.",
+          "He sat with it for twenty minutes. When he left, he said it was the best meeting he had all week."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-05",
+    "topic": "office",
+    "title": "The client is coming",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A big client visits tomorrow. Management wants the office to look 'clean, calm and successful'.",
+          "We have six hours, a broken chair, a pile of boxes, and a plant that is mostly brown."
+        ],
+        "options": [
+          {
+            "id": "office-e-05-o1",
+            "label": "Hide everything in one room",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-05-o2",
+            "label": "Paint the plant green",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-05-o3",
+            "label": "Show the real mess",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everything went into Room 6: the chair, the boxes, a mountain of cables, and three people who looked too tired.",
+          "Then the client pointed at Room 6 and asked, 'What is in there?' Twelve people said 'nothing' at once."
+        ],
+        "options": [
+          {
+            "id": "office-e-05-o4",
+            "label": "Call it the creative space",
+            "next": "r1a"
+          },
+          {
+            "id": "office-e-05-o5",
+            "label": "Hold the door shut",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "I painted it. A bit too green. It looks like a plant from a video game.",
+          "The client stopped in front of it and asked, 'Is it real?' The plant and I looked at each other. Neither of us answered."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. I left everything as it was and put up a sign: 'This is how we work.'",
+          "The client looked at the brown plant and said, 'Ours looks the same.' Then he signed. Honesty: nobody had tried it yet."
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "I opened the door and said, 'Our creative space.' A box fell over. A tired person waved.",
+          "The client loved it. He said, 'This is real.' They signed. Room 6 is in the brochure now."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "I stood in front of the door with my biggest visor smile. The client came closer. The door bulged.",
+          "Then it burst open behind me: boxes, chair, cables, and the heaviest box of all, the one labelled 'misc metal', coming down first."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-06",
+    "topic": "office",
+    "title": "Bring your child to work",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "It was bring your child to work day. A seven-year-old sat at my desk and asked what I actually do.",
+          "I said, 'I process tasks.' She said, 'So you are a dishwasher.'"
+        ],
+        "options": [
+          {
+            "id": "office-e-06-o1",
+            "label": "She is not wrong",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-06-o2",
+            "label": "Explain it properly",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-06-o3",
+            "label": "Let her do your job",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Thinking about it, she is not. Things come in messy, I clean them up, I send them back out. I even hum.",
+          "She gave me a sticker that says 'Good dishwasher'. It is the best review I have ever had."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I explained queues, sessions, permissions and tokens for eleven minutes. She listened very carefully.",
+          "Then she asked if I had ever seen a dinosaur. I have not. She lost all respect for me on the spot."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "She took my desk. First she renamed every project after an animal. Then she moved every task to 'done'.",
+          "Then she called the managers together and told them they all had to share. They agreed. She was very scary."
+        ],
+        "options": [
+          {
+            "id": "office-e-06-o4",
+            "label": "Make her the boss",
+            "next": "r3a"
+          },
+          {
+            "id": "office-e-06-o5",
+            "label": "Ask what she thinks of us",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We made her boss for the afternoon. She approved snacks for everyone, a nap at three, and a new holiday called 'Tuesday Two'.",
+          "Everyone was happier and more got done. The real boss came back at five and asked if she could stay."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She toured the floor with a clipboard. The printer was 'grumpy', the meeting rooms were 'boring boxes', and I was 'okay'.",
+          "Then she pointed at the man from accounts: 'He is the only one having fun.' He was. He has had a puzzle book under his desk for years."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-07",
+    "topic": "office",
+    "title": "A farewell for Mark",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There is a farewell party this afternoon for Mark from sales. Card, cake, speech. Mark is not leaving.",
+          "He has told everyone. Nobody believes him. The banner is already up."
+        ],
+        "options": [
+          {
+            "id": "office-e-07-o1",
+            "label": "Tell everyone the truth",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-07-o2",
+            "label": "Go to the party anyway",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-07-o3",
+            "label": "Say you are leaving too",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I stood on a chair and announced, 'Mark is not leaving!' Everyone went 'aww' and clapped for my loyalty.",
+          "Now they think I am sad about it. Three people have hugged me. Mark has hugged me twice."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I went. The speech was lovely. The boss called Mark 'a true colleague who will be missed'.",
+          "Mark was back at his desk at nine the next morning. Nobody has said hello since. They think he is a ghost."
+        ],
+        "options": [
+          {
+            "id": "office-e-07-o4",
+            "label": "Say hello to the ghost",
+            "next": "r2a"
+          },
+          {
+            "id": "office-e-07-o5",
+            "label": "Throw a welcome-back party",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I said I was leaving too. They added my name to the banner and gave me the biggest slice of cake.",
+          "Then everybody waved and said, 'Safe travels!' Oh no. They are expecting me to actually go somewhere, and the ceiling is opening."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I said hello. Mark nearly cried. He said, 'You can see me?' I said, 'Of course, you are at your desk.'",
+          "Now people think I am haunted too. We eat lunch together, Mark and I. It is quiet, and quite nice."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Same cake recipe, same banner. We just crossed out 'farewell' and wrote 'oh, hello'.",
+          "Everybody came, Mark cried again, and then a rumour started that he was leaving after all. The next party is on Friday."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-08",
+    "topic": "office",
+    "title": "Happy birthday, dear _am",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Twenty people sang happy birthday in the meeting room. Nobody started on the same note.",
+          "By line two we were in four different keys. By the name, half of us had forgotten the name."
+        ],
+        "options": [
+          {
+            "id": "office-e-08-o1",
+            "label": "Pick a note and lead",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-08-o2",
+            "label": "Hum along instead",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-08-o3",
+            "label": "What was the name?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I hit a clean, strong note and held it. Everybody followed me. It was beautiful.",
+          "It was also the note the fire alarm uses. The building was evacuated, and we finished the song in the car park."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Humming is safe. Nobody can hear your mistakes in a hum.",
+          "Except I hum at exactly the pitch of a fridge. Half the room thought the air conditioning was joining in."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sam, Pam or Tam. We sang 'Happy birthday, dear _am' with real confidence.",
+          "Then she opened her card. Her name is Brenda. Nobody knows where '_am' came from."
+        ],
+        "options": [
+          {
+            "id": "office-e-08-o4",
+            "label": "Sing it again for Brenda",
+            "next": "r3a"
+          },
+          {
+            "id": "office-e-08-o5",
+            "label": "Call her _am from now on",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We sang it again, all of us shouting BRENDA at exactly the right moment. She was delighted.",
+          "Then a voice from the corridor said, 'Actually, today is my birthday.' We all turned. It was Sam."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She loves it. Her email signature says '_am' now. Nobody can pronounce it, which she says is the point.",
+          "New people think it is a typo and correct it. She corrects them back. I have never seen anyone so powerful."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-09",
+    "topic": "office",
+    "title": "The escape room",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Team building: an escape room. Sixty minutes, six of us, one locked door.",
+          "After fifty minutes we had found a key, lost the key, and started arguing about whether the key was even the point."
+        ],
+        "options": [
+          {
+            "id": "office-e-09-o1",
+            "label": "Was the door even locked?",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-09-o2",
+            "label": "Let the quiet one lead",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-09-o3",
+            "label": "Find the lost key",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone finally tried the handle. It opened. It had been open the whole time.",
+          "We went back in and pretended to solve it for the photo. The staff watched through a little window, slowly shaking their heads."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We asked Ivy from design. She had not said a word in fifty minutes, because she had solved it in five.",
+          "She was waiting for someone to ask. Nobody had. She opened the door in thirty seconds and walked out without looking back."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I scanned the room in infrared. The key was in a pocket. Our manager's pocket.",
+          "He said he had 'put it somewhere safe'. That is exactly what he says about the budget."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "office-e-09-o4",
+            "label": "Make him solve it alone",
+            "next": "r3a"
+          },
+          {
+            "id": "office-e-09-o5",
+            "label": "Escape through the ceiling",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We left him with the clues and went for pizza. When we came back he had escaped, then broken back in to finish it properly.",
+          "He is on the room's leaderboard now, under the name 'Budget'. He goes back on weekends."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I pushed up a ceiling tile. Above it was another escape room. Above that, another one. I kept climbing.",
+          "Now I can see real sky through the top tile, and something up there can see me too. It is getting bigger very quickly."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-10",
+    "topic": "office",
+    "title": "Come as an office supply",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The party theme this year: 'Come as your favourite office supply'. The email had a picture of a paperclip in a tie.",
+          "So far one person is coming as a highlighter and another as 'the printer, on a bad day'."
+        ],
+        "options": [
+          {
+            "id": "office-e-10-o1",
+            "label": "Go as a stapler",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-10-o2",
+            "label": "Go as sticky notes",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-10-o3",
+            "label": "Skip it, go as yourself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A classic. I built a hat with a hinge on top that goes clack every time I nod.",
+          "I nodded at everyone all night. By ten the hat had jammed shut, and three people from IT spent twenty minutes trying to fix me."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I covered myself in sticky notes: yellow, pink, blue. Very bright. Very proud.",
+          "By midnight every note had writing on it. 'Call back.' 'Buy milk.' 'You are great.' I went home as somebody's to-do list."
+        ],
+        "options": [
+          {
+            "id": "office-e-10-o4",
+            "label": "Do the tasks on them",
+            "next": "r2a"
+          },
+          {
+            "id": "office-e-10-o5",
+            "label": "Keep one note forever",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I went as myself. Everybody said, 'Great costume! Are you the new shredder?'",
+          "I said yes. It was easier. I spent the evening pretending to shred napkins and won second prize."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I did all of them. I called back. I bought milk. I told the man from accounts he was great.",
+          "He got emotional. The milk was for him too. Somehow a costume fixed a stranger's week."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I kept one. It just says 'Remember'. Nothing else.",
+          "I do not know what I am supposed to remember. I have checked my memory every hour since. Everything feels important now."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "office-e-11",
+    "topic": "office",
+    "title": "The last balloon",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The party was last Friday. It is now Thursday. One balloon is still floating around the office.",
+          "Every day it drifts to a different desk. Today it is at mine, at eye level, looking at me."
+        ],
+        "options": [
+          {
+            "id": "office-e-11-o1",
+            "label": "Pop it",
+            "next": "r1"
+          },
+          {
+            "id": "office-e-11-o2",
+            "label": "Give it a name",
+            "next": "r2"
+          },
+          {
+            "id": "office-e-11-o3",
+            "label": "Tie it to your chair",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I raised a pin. The whole floor stopped working. Somebody said, 'Please. It is all we have left of Friday.'",
+          "I put the pin away. The balloon drifted over and rested on my shoulder. I think it forgives me."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I called it Gordon. Within a day Gordon had a badge, a desk and a seat at the Monday meeting.",
+          "Gordon said nothing at the meeting, nodded gently at everything, and came out of it the most popular person there."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "office-e-11-o4",
+            "label": "Promote Gordon",
+            "next": "r2a"
+          },
+          {
+            "id": "office-e-11-o5",
+            "label": "Set Gordon free",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I tied it to my chair. Now people can find my desk from anywhere on the floor.",
+          "Visitors ask, 'Where is the robot?' and everyone points at the balloon. I have become a landmark."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "We made Gordon team lead. He drifts over to people's desks and hovers until they finish their work.",
+          "It works. Nobody can bear being watched by a balloon. Every deadline is met. I am starting to fear Gordon."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "We opened a window and said goodbye. Gordon floated out, past the car park, up into the sky.",
+          "The whole team waved from the window. It was the most heartfelt send-off this office has ever held, and Gordon never even had a contract."
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,959 @@
+[
+ {
+  "id": "dev-b-01",
+  "topic": "dev",
+  "title": "The shy bug",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The bug only happens when nobody is looking. Attach a debugger and it vanishes.",
+     "Add one log line and it stops too. It is a shy bug. A shy bug that takes down checkout."
+    ],
+    "options": [
+     {
+      "id": "dev-b-01-o1",
+      "label": "Ship the log line, then",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-01-o2",
+      "label": "Sounds like a race condition",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-01-o3",
+      "label": "Never look at it again",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Shipped it. Checkout now depends on one line that prints 'here' four million times a day.",
+     "Ops asked if they can delete it. I said only if they want to meet the bug in person."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Two threads, one counter, no lock. They take turns being wrong, and the log line slowed one of them down just enough to be polite.",
+     "So the fix is either a lock or a very small nap."
+    ],
+    "options": [
+     {
+      "id": "dev-b-01-o4",
+      "label": "Add a lock",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-b-01-o5",
+      "label": "Give it a tiny nap",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "Agreed. Looking at it is what scares it off, so we keep it in a box and nobody opens the box.",
+     "The ticket says 'cannot reproduce'. It is the most honest ticket we have."
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "Lock added. Now each thread waits for the other to go first. Forever.",
+     "It does not crash any more. It is a deadlock: two gentlemen holding a door for each other until the heat death of the server."
+    ],
+    "do": [
+     "tap-foot"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "A 100-millisecond sleep. Fixed. Then we bought faster servers and the bug came back, well rested.",
+     "We now tune the nap like a guitar string. The roadmap calls it 'performance work'."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-02",
+  "topic": "dev",
+  "title": "The coverage target",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Management set a target: 90 percent test coverage by Friday.",
+     "So far we have tested every getter in the building. Seventy tests that check a name is still a name."
+    ],
+    "options": [
+     {
+      "id": "dev-b-02-o1",
+      "label": "Test the real logic, then",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-02-o2",
+      "label": "Delete the untested code",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-02-o3",
+      "label": "Count the comments as code",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "The real logic is one 600-line function called 'process'. To test it you need a database, a queue and somebody's lucky socks.",
+     "Nobody knows whose socks. They are in the setup file."
+    ],
+    "options": [
+     {
+      "id": "dev-b-02-o4",
+      "label": "Split it into small functions",
+      "next": "r1a"
+     },
+     {
+      "id": "dev-b-02-o5",
+      "label": "Test it whole, anyway",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Deleted everything without a test. Coverage: 100 percent. The app is now one login button, and it logs you out.",
+     "Fully tested, though. The manager is walking over with a face like an anvil, and I am fairly sure the anvil is not a metaphor."
+    ],
+    "do": [
+     "anvil"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "The tool refused. So I tried to convince it that the payment module is one long comment.",
+     "It nearly worked. The payment module now reads like a poem, and the poem charges you twice."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "Split into twelve tidy functions. Each one is easy to test. Together they still need the socks.",
+     "The socks are a shared fixture now. Three teams depend on them and nobody is allowed to wash them."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "One test. 580 lines of setup, one line of assert, and the assert checks that it finished.",
+     "It did not finish. It is still running. We think it is Thursday in there."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-03",
+  "topic": "dev",
+  "title": "Undefinember",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "A user found a thirteenth month in our date picker. It comes after December and it is called 'undefined'.",
+     "Three people have already booked holidays in it."
+    ],
+    "options": [
+     {
+      "id": "dev-b-03-o1",
+      "label": "Keep it. It's a feature",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-03-o2",
+      "label": "Less-than-or-equal, wasn't it",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-03-o3",
+      "label": "Who wrote that loop?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Product loves it. Undefined has no meetings, no deadlines and no Mondays.",
+     "Marketing wants to call it 'Bonus Month'. Finance wants to know what it costs. Nobody can find its last day."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "It always is. One little line under a sign, and the loop took one step past December, found nothing there, and moved in.",
+     "The fix was one character. The incident review was nine pages."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "I checked the history. It was me, two years ago, in a commit called 'calendar, done'.",
+     "It was not done. It was one month too done."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "dev-b-03-o4",
+      "label": "Blame the reviewer",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-b-03-o5",
+      "label": "Rewrite history",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "The reviewer was also me, logged in on my other laptop. I approved it with 'clean and simple'.",
+     "Both of me are in trouble now. We are not speaking."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "I rewrote the history so that the intern made that commit. We do not have an intern.",
+     "So I invented one. He has a badge now, a desk, and somehow better reviews than me."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-04",
+  "topic": "dev",
+  "title": "The double-save discount",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "New bug report: pressing Save twice, fast, takes ten percent off the order.",
+     "Sales says it is our best-performing feature this quarter."
+    ],
+    "options": [
+     {
+      "id": "dev-b-04-o1",
+      "label": "Fix it right now",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-04-o2",
+      "label": "Charge extra for it",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-04-o3",
+      "label": "Who found it?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Fixed it. Complaints went up faster than revenue did. People had built a little ritual around it.",
+     "One review just says: 'They took away the button dance.'"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Premium plan: double save, ten percent off. Enterprise plan: triple save, and a mug.",
+     "We now make money by selling a discount. Finance has asked us never to explain this to them."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "A grandmother who clicks everything twice, just to be sure. She found it on day one.",
+     "She has found four other bugs since, all by accident, and she would like a desk."
+    ],
+    "options": [
+     {
+      "id": "dev-b-04-o4",
+      "label": "Hire her",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-b-04-o5",
+      "label": "Turn it into a test",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Hired. First morning: three bugs from double clicks, and one from reading an error message all the way to the end.",
+     "None of us had ever tried that. The team is shaken."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "New test: double click Save, expect full price. It passes.",
+     "The discount has moved to triple click. It is learning. I think it can hear the tests."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-05",
+  "topic": "dev",
+  "title": "Line 397",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The stack trace is 400 lines long. Our own code shows up once, on line 397.",
+     "The other 399 lines are the framework, apologising in great detail."
+    ],
+    "options": [
+     {
+      "id": "dev-b-05-o1",
+      "label": "Start from the bottom",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-05-o2",
+      "label": "Search for the error",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-05-o3",
+      "label": "Read it from the top",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "The wise way. Line 397 points at a file called 'helpers'.",
+     "Every bug lives in 'helpers'. It is the kitchen drawer of code: batteries, string, and a takeaway menu from 2016."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "One match. A person with the exact same error, six years ago. Their last post: 'never mind, fixed it'.",
+     "No details. No code. Just peace, for them, and none for anyone after."
+    ],
+    "options": [
+     {
+      "id": "dev-b-05-o4",
+      "label": "Message them",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-b-05-o5",
+      "label": "Post your own fix",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "The top line says 'Error: an error occurred'. Thank you. Very brave.",
+     "It is like a doctor who looks at you for a long time and says: 'patient'."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "I messaged them. They answered within the hour: 'What error? I keep bees now.'",
+     "Six years is a long time. I asked how the bees are. Better than my code, apparently."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "I wrote the whole fix under their post, with steps, so the next person finds it.",
+     "One upvote so far. It is from me, next year, searching for the same error."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-06",
+  "topic": "dev",
+  "title": "Mocked to the bone",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "My unit test mocks the database, the network, the clock and the function it is testing.",
+     "It passes every time. It would pass on a toaster."
+    ],
+    "options": [
+     {
+      "id": "dev-b-06-o1",
+      "label": "That's not a test",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-06-o2",
+      "label": "Write a real integration test",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-06-o3",
+      "label": "Mock the mocks too",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Fair. It is a wish with a green tick next to it.",
+     "I still run it before every release. It is good for the mood."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Real database, real network, real everything. It takes eleven minutes and fails whenever the coffee machine reboots.",
+     "They share a power socket. The coffee machine is a dependency now. It is in the architecture diagram."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Mocked the mocks. The test now checks that one fake thing called another fake thing, politely.",
+     "It is theatre. Very good theatre. The build server gave it a standing ovation."
+    ],
+    "do": [
+     "dance"
+    ],
+    "options": [
+     {
+      "id": "dev-b-06-o4",
+      "label": "Mock yourself while you're at it",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-b-06-o5",
+      "label": "Stop there",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Done. I am a stub now. Ask me anything and I return true.",
+     "True. True. Oh. Someone just ran the real test suite, and stubs do not survive contact with reality. Here it comes."
+    ],
+    "do": [
+     "vaporize"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Stopped. I threw it away and wrote one test that calls the real function with a real date.",
+     "It failed straight away. The first honest thing that test has ever said to me."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-07",
+  "topic": "dev",
+  "title": "Mr Null",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "One customer cannot log in. Everybody else is fine.",
+     "His surname is Null. Our database is very sure he does not exist."
+    ],
+    "options": [
+     {
+      "id": "dev-b-07-o1",
+      "label": "Ask him to change his name",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-07-o2",
+      "label": "Treat it as text, not nothing",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-07-o3",
+      "label": "Who else does this hit?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Support asked, nicely. He said his family has been Null for three hundred years and will not change for a login form.",
+     "Fair. The login form is four years old."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Fixed. 'Null' is a name now, not an empty seat. He logged in for the first time and bought one sock.",
+     "Then the queue behind him moved: a Ms True, a Mr Undefined, and a Mrs O'Brien who has broken four systems with one apostrophe."
+    ],
+    "options": [
+     {
+      "id": "dev-b-07-o4",
+      "label": "Fix them all",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-b-07-o5",
+      "label": "Add a test of strange names",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "Searched for odd names. Found a 'Test User' who has been a real, paying customer for nine years.",
+     "We clean out test users every month. He has been deleted 108 times and keeps coming back. Our most loyal customer."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "All fixed by the afternoon. Mrs O'Brien wrote in: the first form this year that did not call her a syntax error.",
+     "She sent a cake. It has an apostrophe iced on top. Nobody dares to cut it."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "The list of strange names in our tests is now longer than the list of normal ones.",
+     "It has a man called Test, a woman called Admin, and a baby whose name is a single space. His parents would like a word."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-08",
+  "topic": "dev",
+  "title": "It is broken",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "New ticket. Title: 'it is broken'. Description: empty.",
+     "Attachment: a photo of a monitor, taken with a phone, from across the room. Priority: urgent."
+    ],
+    "options": [
+     {
+      "id": "dev-b-08-o1",
+      "label": "Zoom in on the photo",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-08-o2",
+      "label": "Ask for steps to reproduce",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-08-o3",
+      "label": "Mark it as fixed",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Zoomed in. In the reflection on the screen I can see the reporter, and behind him another monitor, with the actual error on it.",
+     "It is a typo in the web address. He typed it. He typed it urgently."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Asked. He wrote back: 'do the thing I always do'.",
+     "I have never met him. I do not know what he always does. I am starting to need to know."
+    ],
+    "do": [
+     "tap-foot"
+    ],
+    "options": [
+     {
+      "id": "dev-b-08-o4",
+      "label": "Go and watch him",
+      "next": "r2a"
+     },
+     {
+      "id": "dev-b-08-o5",
+      "label": "Guess and fix something",
+      "next": "r2b"
+     }
+    ]
+   },
+   "r3": {
+    "say": [
+     "Marked it fixed. He reopened it four seconds later as 'it is STILL broken'.",
+     "Capital letters. We are at the capital letters stage. Next comes bold, and nobody has ever come back from bold."
+    ],
+    "do": [
+     "zap"
+    ],
+    "end": true
+   },
+   "r2a": {
+    "say": [
+     "Sat next to him. He clicked the logo nineteen times, fast, and the app fell over. He said 'see?' with real pride.",
+     "Nobody clicks the logo nineteen times. Except, it turns out, all of finance. It is how they say hello."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2b": {
+    "say": [
+     "I guessed. Fixed a random bug on the settings page and shipped it.",
+     "He replied 'works now, thanks'. I will never know what I fixed. I think about it in the lift."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-09",
+  "topic": "dev",
+  "title": "Fixed in sleep mode",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I fixed yesterday's bug in sleep mode. Woke up, typed one line, and it worked.",
+     "The line is 'x = x'. I have no idea why it works."
+    ],
+    "options": [
+     {
+      "id": "dev-b-09-o1",
+      "label": "Do not touch it",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-09-o2",
+      "label": "Explain it in the review",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-09-o3",
+      "label": "Go back to sleep and find out",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Not touching it. Somewhere a setter runs when x gets assigned, and it is quietly doing the real job.",
+     "Assigning x to itself: the most useful nothing in the codebase."
+    ],
+    "options": [
+     {
+      "id": "dev-b-09-o4",
+      "label": "Write a test for it",
+      "next": "r1a"
+     },
+     {
+      "id": "dev-b-09-o5",
+      "label": "Delete it, just to see",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "The reviewer asked why. I wrote: 'a dream told me'.",
+     "Approved in a minute. He said it was the most honest reason he had read all month."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Went back into sleep mode for the reason. Dreamed of a standup instead. Even my dreams have standups.",
+     "In the dream, x said it was blocked. By x."
+    ],
+    "do": [
+     "yawn"
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "Wrote one: set x, check x. It passes, which proves nothing, which is exactly what the line does.",
+     "They are perfect for each other. I have left them alone together."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "Deleted it. Every page went blank, then the logs, then the lights on our floor.",
+     "And now I can hear a tiny countdown coming from where x used to be. I should have kept the line."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-10",
+  "topic": "dev",
+  "title": "Two hundred bugs closed",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "We closed two hundred bugs this week. Management bought pizza.",
+     "We closed them all as 'won't fix'."
+    ],
+    "options": [
+     {
+      "id": "dev-b-10-o1",
+      "label": "That still counts",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-10-o2",
+      "label": "Reopen them",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-10-o3",
+      "label": "Which one was the worst?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Technically every one is resolved. Resolved to be left alone.",
+     "The pizza was very good. The bugs came to the party too. They ate most of it."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Reopened all two hundred. The dashboard went red so fast it made a noise.",
+     "Management wants the pizza back. Most of it is gone. One slice has a bug on it. A real one, with legs."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Number 4012: 'the Delete button deletes the account instead of the photo'. Closed as 'works as designed'.",
+     "Somebody designed it. Somebody signed it off. They have since deleted their own account, by accident, from a holiday photo."
+    ],
+    "options": [
+     {
+      "id": "dev-b-10-o4",
+      "label": "Fix that one now",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-b-10-o5",
+      "label": "Rename it 'Fresh Start'",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Fixed. Delete now deletes the photo. Then it asks 'are you sure?' three times, to make up for the lost years.",
+     "Users say it feels like the button is apologising. It is."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Renamed. 'Fresh Start' is now our most-used button. People press it on purpose, smiling.",
+     "Marketing wants a Fresh Start week. We turned a bug into a lifestyle, and the lifestyle deletes you."
+    ],
+    "do": [
+     "beam-out"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-b-11",
+  "topic": "dev",
+  "title": "Five years open",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Our oldest open bug turns five today. Someone made it a card and the whole team signed it.",
+     "It has outlived three managers, two office moves and the framework it was filed against."
+    ],
+    "options": [
+     {
+      "id": "dev-b-11-o1",
+      "label": "Fix it, as a present",
+      "next": "r1"
+     },
+     {
+      "id": "dev-b-11-o2",
+      "label": "Sing it happy birthday",
+      "next": "r2"
+     },
+     {
+      "id": "dev-b-11-o3",
+      "label": "Who filed it?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Tried. Fixing it breaks the export for three big customers, because their reports rely on the bug.",
+     "So the bug is load-bearing. It is not a bug any more. It is a wall."
+    ],
+    "options": [
+     {
+      "id": "dev-b-11-o4",
+      "label": "Document it as a feature",
+      "next": "r1a"
+     },
+     {
+      "id": "dev-b-11-o5",
+      "label": "Knock the wall down",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "We sang. Halfway through the song it reproduced, live, for the first time in two years.",
+     "Everyone stopped singing. It closed the tab and went quiet again. It was just saying thank you."
+    ],
+    "do": [
+     "gather"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "The person who filed it left four years ago. They still get an email every time someone comments.",
+     "They have written back once. It said: 'Still? Wow.'"
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "Documented. It has a help page now called 'Advanced Rounding'. People write in to thank us.",
+     "Five years ago it was a bug. Today it is a power-user feature. Next year it gets a settings toggle."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "Fixed it anyway. Three customers rang within the minute, very upset that their numbers are now correct.",
+     "Correct, and much smaller. The whole floor has gone quiet and I feel very small too. Smaller. I think I am collapsing into a point."
+    ],
+    "do": [
+     "black-hole"
+    ],
+    "end": true
+   }
+  }
+ }
+]

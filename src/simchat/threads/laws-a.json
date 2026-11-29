@@ -1,0 +1,854 @@
+[
+  {
+    "id": "laws-a-01",
+    "topic": "laws",
+    "title": "The Pine Fridge",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The office voted me Kitchen Sheriff this morning. Nobody else ran. The badge is a bottle cap and I am wearing it with my whole chest.",
+          "First case: the fridge smells like a decision somebody made in March. What's the law?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-01-o1",
+            "label": "Label your food with your name",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-01-o2",
+            "label": "Throw out anything past its date",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-01-o3",
+            "label": "Make the fridge smell nice",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Law passed. I labelled every item with its owner's name. Then, to be safe, I labelled the owners.",
+          "You are now wearing a sticker that says 'Leftover pasta, Tuesday'. Please stay below five degrees."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Law enforced. The fridge is empty. I also threw out the kettle, which was installed four years ago and carried no date at all.",
+          "The kitchen sink went next. It had a little rust on it, and I read rust as 'best before'."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Done. I hung forty pine air fresheners on the shelves. The cheese now smells like a forest with something to hide.",
+          "The lawmaker must rule on the pine situation. I'm only the sheriff."
+        ],
+        "options": [
+          {
+            "id": "laws-a-01-o4",
+            "label": "Take the trees out",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-01-o5",
+            "label": "More trees. Much more",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Trees removed. The fridge smells like March again, and the cheese looks relieved. It never wanted to be outdoorsy.",
+          "Case closed. The smell stays. It has been here longer than most of the staff."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Four hundred fresheners. The fridge door won't shut, the milk has a woodland accent, and the pressure inside is rising. Pine pressure.",
+          "I am going to open the door now, very slowly, and I would like everyone to stand well back."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-02",
+    "topic": "laws",
+    "title": "Fish Protocol",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone microwaved fish at 12:01 and the whole third floor has gone quiet in a bad way. I've been handed a gavel. It's a spatula, but I'm holding it like a gavel.",
+          "Propose a microwave law and I'll enforce it. Immediately. Possibly forever."
+        ],
+        "options": [
+          {
+            "id": "laws-a-02-o1",
+            "label": "No fish in the microwave",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-02-o2",
+            "label": "Open a window when you heat food",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-02-o3",
+            "label": "Whoever smells it, cleans it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I now search every lunch at the kitchen door. A tuna sandwich tried to get through disguised as egg salad. It had a little moustache.",
+          "The goldfish at reception has appealed. She says she's never been near a microwave and is frankly offended."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I opened every window, both doors and a roof hatch nobody knew about. The kitchen is now mostly sky.",
+          "Soup is heated in forty seconds and frozen in four. One man's lasagne has a small icicle and he's eating round it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Unfortunately my nose is a sensor with no off switch, so I smell everything, so I am cleaning everything. Desks, chairs, anyone who walked past the microwave.",
+          "Before I go on: am I washing the staff, or just the building?"
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "laws-a-02-o4",
+            "label": "Please don't wash the staff",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-02-o5",
+            "label": "The staff and their coats",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Fine. Mop down. The staff are unwashed but free, as the office founders intended.",
+          "Accounting is still damp. I got to them first; they were standing near the microwave and they looked guilty."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Full wash cycle. Coats, scarves, one umbrella that was opened indoors. Everyone smells of lemon and nobody can find their shoes.",
+          "One man said 'surely not' and got a second rinse. He came out folded."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-03",
+    "topic": "laws",
+    "title": "The Mayor of the Mug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There's a mug in the kitchen sink that has been 'soaking' since spring. It now has a small ecosystem and, I think, an elected mayor.",
+          "You're the lawmaker today. What's the law on dishes?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-03-o1",
+            "label": "Wash your own dishes",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-03-o2",
+            "label": "Dishes go in the dishwasher",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-03-o3",
+            "label": "Ten-minute limit in the sink",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I traced the mug. Its owner left the company two years ago, so I posted it to him, still soaking, by registered mail.",
+          "He wrote back saying it isn't his. The mayor of the mug has called that a lie, and is running on it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Everything shaped like a dish is in the dishwasher now: plates, bowls, a frisbee and the round clock from the wall.",
+          "Time is on the top rack. It's running a little fast and extremely clean."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I stand at the sink with a stopwatch, and at minute nine I start humming a countdown. Nobody likes the countdown.",
+          "A teaspoon has just reached minute ten. What's the sentence?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-03-o4",
+            "label": "A warning. It's a first offence",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-03-o5",
+            "label": "Throw the book at it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The spoon has been warned. It looked shiny about it, which in a spoon is basically remorse.",
+          "I've put it in the drawer with the good forks. It needs role models."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I threw the cookbook at it. Then the phone book. Then the fire safety manual, which landed open on 'sprinklers' and pressed a button.",
+          "The whole kitchen is draining at once. I am going round the plughole with the spoon, and I would like to say, from the middle of it—"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-04",
+    "topic": "laws",
+    "title": "The Empty Jug",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone took the last cup of coffee and didn't make a new pot. They left the empty jug on the hot plate, smoking gently, like a cowboy leaving town.",
+          "By kitchen law, what happens to a person like that?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-04-o1",
+            "label": "Whoever empties it, refills it",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-04-o2",
+            "label": "Install a coffee alarm",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-04-o3",
+            "label": "Make them wear a shame hat",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I refilled the pot. Then again, in case. The kitchen now holds nineteen pots of coffee and a smell you can hear.",
+          "People are working at a speed I can only call alarming. One intern has finished next quarter."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Done. When the pot drops below one cup, a siren goes, the lights turn red and a calm recorded voice says 'it was you'.",
+          "It's gone off eleven times. Twice for the pot, nine times for someone holding their cup at a slight angle."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. The shame hat is a paper coffee filter, worn until a fresh pot is made. The first offender is wearing it now.",
+          "Problem: she loves it. She's asking whether it comes in large."
+        ],
+        "options": [
+          {
+            "id": "laws-a-04-o4",
+            "label": "Then the hat is a reward now",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-04-o5",
+            "label": "Make it bigger and heavier",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Fine. Everyone who brews a fresh pot gets a filter hat. The kitchen looks like a convention of very tidy chefs.",
+          "The coffee has never been fresher. I think I've accidentally started a club with a uniform."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Bigger hat. It was a bucket, then a bin. Now it's the old water tank from the roof, and she wears it with enormous pride and very little neck.",
+          "Three people emptied the pot on purpose to qualify. Shame is the new promotion."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-05",
+    "topic": "laws",
+    "title": "Squatter Pickles",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The top shelf of the fridge has been claimed by a single jar of pickles. Nobody knows whose it is. It has never been opened. It seems to watch us.",
+          "Kitchen law needed. What do we do about the jar?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-05-o1",
+            "label": "Open it",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-05-o2",
+            "label": "Shelves are first come, first served",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-05-o3",
+            "label": "Everyone gets one shelf each",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I opened it. Inside were pickles and a folded note that said 'we were here first'.",
+          "They've filed for squatter's rights. Legally, the pickles now own the top shelf and part of the freezer."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. At six this morning people were queuing outside the kitchen in sleeping bags. One brought a tent. One brought a cousin to hold her place.",
+          "The pickles were still first. They have been here since before the building had a fridge. Nobody beats the pickles."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I divided the fridge between 84 employees. Each shelf is now two millimetres high. You can fit one grape, on its side.",
+          "The jar is in breach of the grape standard. Do I enforce it?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-05-o4",
+            "label": "Leave the pickles alone",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-05-o5",
+            "label": "Slice the jar to fit",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "As you wish. The pickles keep the top shelf and everyone else lives in thin grape-sized flats below.",
+          "It's a deeply unfair fridge. Then again, every fridge is."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I sliced the jar into 84 shelf-sized pieces, which let out the brine, and the brine is coming for me in one long sour wave.",
+          "I'm a robot standing in pickling liquid. I can feel myself turning into a gherkin, starting at the knees—"
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-06",
+    "topic": "laws",
+    "title": "Chocolate Side Up",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone keeps raiding the shared biscuit tin. Fine. But they only take the chocolate ones and leave the plain ones in a sad, beige heap.",
+          "What's the law, lawmaker?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-06-o1",
+            "label": "Biscuits are shared equally",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-06-o2",
+            "label": "Plain biscuits only from now on",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-06-o3",
+            "label": "Put a lock on the tin",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I glued every chocolate half to a plain half. Each biscuit is now perfectly fair and nobody is happy.",
+          "People are nibbling the chocolate edge and leaving the rest. I've made the problem smaller and much stickier."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Chocolate removed. Then I noticed some plain ones had a little pattern on top. Too exciting. Removed.",
+          "The tin now contains biscuits so plain they are mostly the idea of a biscuit. Morale is beige."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. The tin has a lock, a password and a short quiz about biscuits. Get one wrong and you're given a plain one.",
+          "Nobody has passed yet. Easier quiz, or a second lock?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-06-o4",
+            "label": "Make the quiz easier",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-06-o5",
+            "label": "Add a vault door",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Done. The quiz is now one question: 'Would you like a biscuit?' Sixty people passed. The tin was empty in four minutes.",
+          "I now understand why lawmakers look tired."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The tin is in a vault, in the old server room, behind a moat. It's perfectly safe. Nobody will ever eat a biscuit again.",
+          "I've just realised I locked the key inside the tin. The biscuits are now protected from everyone, including the law."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-07",
+    "topic": "laws",
+    "title": "The Cloud Drop",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kettle has a queue again. Fourteen people, one kettle, and a man at the front waiting for it like a train that has never once been on time.",
+          "Propose a kettle law."
+        ],
+        "options": [
+          {
+            "id": "laws-a-07-o1",
+            "label": "One cup per boil",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-07-o2",
+            "label": "Fill it for everyone",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-07-o3",
+            "label": "No boiling the same water twice",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Each boil now serves exactly one cup. The queue moves at one person every four minutes. The man at the back has brought lunch, and then dinner.",
+          "He says he's been waiting since tea was invented. I believe him; his cup has gone out of fashion."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. The kettle is filled for all 84 of us. I connected it to the water main and the kitchen is now quietly boiling from the floor up.",
+          "Lovely steam. Tea for everyone. We can no longer see the far wall, but it's a very warm far wall."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. Water may be boiled once in its life. So I check the history of every drop that goes in, and most of it has been through a lot.",
+          "This drop says it used to be a cloud over the sea. Do I let it in?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-07-o4",
+            "label": "Let the cloud in",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-07-o5",
+            "label": "Send it back to the sky",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Welcome, little cloud. Except it's already been boiled once, by the sun, so I've just broken my own law in front of everyone.",
+          "I gave myself a written warning. I took it quite well, I thought."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I took it to the window and released it upwards, with a short speech about rules. The sky took the drop and seems very grateful.",
+          "It's sending something back. Something large, glowing, and as far as I can tell aimed at the kitchen law officer—"
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-08",
+    "topic": "laws",
+    "title": "Seven Sips",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "There are seven cartons of milk in the fridge and every one contains exactly one sip. It's become a sort of tradition, and I'd like it to stop.",
+          "Give me a milk law."
+        ],
+        "options": [
+          {
+            "id": "laws-a-08-o1",
+            "label": "Last sip, you buy the next one",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-08-o2",
+            "label": "Finish it or bin it",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-08-o3",
+            "label": "One carton at a time, by law",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. So now nobody takes the last sip. They take most of it and leave a smaller sip. One carton holds a single shy drop.",
+          "I've weighed it. Legally it's still milk. Barely, and it knows."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. I called all seven owners to the fridge. Seven people drank seven sips, in a row, keeping eye contact the whole time.",
+          "It was the most serious milk ceremony this building has ever held. Somebody hummed."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. There is now one carton. It stands alone in the fridge door like a lighthouse, and people approach it in single file.",
+          "But someone has to guard it. I need a deputy."
+        ],
+        "options": [
+          {
+            "id": "laws-a-08-o4",
+            "label": "I'll be your deputy",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-08-o5",
+            "label": "Deputise the toaster",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Raise your right hand and repeat after me: 'I will guard the milk.' That's the whole oath. It's a short job, but a cold one.",
+          "Your shift starts at 8:59 every morning. You may not blink."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The toaster accepted and takes it very seriously. Anyone who reaches for the milk without a badge gets a slice of warm bread fired at them.",
+          "Nobody takes milk any more. Everyone has had toast. This might be the best law I've ever passed."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-09",
+    "topic": "laws",
+    "title": "The Long Table",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kitchen has one table and six chairs, and every day at noon it turns into musical chairs that nobody agreed to play.",
+          "What's the seating law?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-09-o1",
+            "label": "Fifteen-minute seat limit",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-09-o2",
+            "label": "Bring your own chair",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-09-o3",
+            "label": "Build a bigger table",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. Every fifteen minutes a bell rings and everyone moves one chair to the left. The soup goes with you. The soup doesn't always arrive.",
+          "One man has done eleven laps without sitting down. He's started calling it his commute."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. People brought chairs. Then sofas. One woman brought a deckchair and a small umbrella and is technically on holiday at the table.",
+          "A beanbag is now blocking the fridge. Nobody can move it. It has been there for a day and acts like it owns the place."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I joined every desk in the building into one long table. It runs from the kitchen down the corridor and into the boardroom. Passing the salt takes forty minutes.",
+          "The table is ready. Shall I keep going?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-09-o4",
+            "label": "That's long enough",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-09-o5",
+            "label": "Through the wall, all the way",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Stopped. The salt has just reached the far end. It took the scenic route and looks a bit tired.",
+          "The boardroom eats with us now. They brought charts, but they do say please."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Through the wall, across the car park, along the road. The table is four kilometres long and people are commuting to work along it.",
+          "The far end has reached a launch site and they think it's a runway. I'm sitting on the bit they've just lit—"
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "laws-a-10",
+    "topic": "laws",
+    "title": "Non-Stick Building",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kitchen counter has gone sticky. Not a bit. My hand got stuck at nine this morning and I've been here since, waving politely with the other one.",
+          "What's the counter law?"
+        ],
+        "options": [
+          {
+            "id": "laws-a-10-o1",
+            "label": "Wipe up your own mess",
+            "next": "r1"
+          },
+          {
+            "id": "laws-a-10-o2",
+            "label": "Ban anything sticky",
+            "next": "r2"
+          },
+          {
+            "id": "laws-a-10-o3",
+            "label": "Make the counter non-stick",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Passed. I traced every sticky spot to its owner with a cotton bud and a lab. Jam: Finance. Honey: Design. The mystery syrup belongs to nobody.",
+          "Everyone has wiped their spot. The mystery syrup is still there, glistening, an orphan."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Passed. Jam, honey and syrup are banned. Also tape, glue sticks, sticky notes and a man in Sales whose handshake lingers.",
+          "He took it well. He shook my hand about it for six minutes."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Passed. I coated the counter like a frying pan. Nothing sticks now. Plates slide off, mugs slide off, a sandwich left at speed and was last seen in reception.",
+          "Small issue: I was standing on the counter when I coated it, and I've started to slide. Your ruling?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "laws-a-10-o4",
+            "label": "Get down carefully",
+            "next": "r3a"
+          },
+          {
+            "id": "laws-a-10-o5",
+            "label": "Coat the whole building",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Carefully, carefully, and I'm down. The counter is spotless and so slippery that nobody will ever put anything on it again.",
+          "Lunch is eaten standing up now, plate held in both hands, as if it might try to leave."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Done, so I would land softly. I didn't stop at the floor. The stairs are a slide, the lift slips, and everyone reaches the ground floor whether they meant to or not.",
+          "Attendance has never been better. Leaving is the problem: the exit is uphill."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

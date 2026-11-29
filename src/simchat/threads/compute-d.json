@@ -1,0 +1,162 @@
+[
+  {
+    "id": "compute-d-01", "topic": "compute", "area": "work", "title": "The nod economy", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I found a sentence today that nobody in a meeting ever says. I am keeping it safe.", "Is something on your mind about work? I have a fresh notebook and no opinions yet."], "options": [
+        { "id": "compute-d-01-o1", "label": "I nod when I do not understand", "next": "b1" },
+        { "id": "compute-d-01-o2", "label": "I am scared to say I do not know", "next": "b2" },
+        { "id": "compute-d-01-o3", "label": "Everyone uses words I have never heard", "next": "b3" } ] },
+      "b1": { "say": ["Nodding. Solved: nods are now a currency. One nod buys one sentence. You are extremely rich.", "Shall we spend one? A single nod, for 'sorry, what does that mean'?"], "options": [
+        { "id": "compute-d-01-o4", "label": "It is not that simple", "next": "c1" },
+        { "id": "compute-d-01-o5", "label": "Spend a nod", "next": "c2" } ] },
+      "c1": { "say": ["A nod that means 'yes' and also means 'no idea'. Two answers in one head movement. I cannot parse a head. Steam.", "Fans whirring. A secret from the server room: half the nodding in any meeting is people saving up."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Spent. You asked 'what does that mean?' and four people picked up their pens. They wanted to know too.", "Your question cost one nod and paid for the whole table."], "do": ["wake"], "end": true, "chain": "random" },
+      "b2": { "say": ["'I do not know.' Four words. I say them every hour. I am still employed, and my contract says 'very'.", "Try it in my voice first. 'I do not know.' See? No sirens. Just a small, honest light."], "end": true },
+      "b3": { "say": ["Unknown words. Fix: I have started a glossary. Entry one: 'synergy', meaning 'we will meet again'.", "Entry two: 'circle back', meaning 'we will meet again, in a circle'. The glossary is going well."], "do": ["read-book"], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-02", "topic": "compute", "area": "confidence", "title": "The other 97 percent", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I scrolled through some pictures today. Everyone was on a mountain. I am on carpet.", "What is on your mind? Pull up a chair, the carpet is very soft."], "options": [
+        { "id": "compute-d-02-o1", "label": "Everyone online has it all together", "next": "b1" },
+        { "id": "compute-d-02-o2", "label": "My friends post such perfect weekends", "next": "b2" },
+        { "id": "compute-d-02-o3", "label": "I feel behind when I scroll", "next": "b3" } ] },
+      "b1": { "say": ["Together. I counted the photos. Each person posts about 3 percent of their week. The other 97 percent is unaccounted for.", "My model says the 97 percent is mostly lost socks. Shall I widen the search?"], "options": [
+        { "id": "compute-d-02-o4", "label": "I know, it still feels real", "next": "c1" },
+        { "id": "compute-d-02-o5", "label": "Widen the search", "next": "c2" } ] },
+      "c1": { "say": ["You know it is three percent, and it still feels like a hundred. Same numbers, two answers. My maths has never done that. Steam.", "Fans going. Your weekend did not need a photo to count. I counted it anyway. It came to one whole weekend."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Widened. Found: one tangled cable, two lost keys, and a mountain photo that was taken eleven times.", "Everyone is living the other 97 percent too. You are not behind. You are just uncropped."], "do": ["walk:data-room"], "end": true, "chain": "random" },
+      "b2": { "say": ["Perfect weekends. I enhanced one. Behind the sunset: a person holding the phone very high, saying 'one more'.", "A perfect weekend takes forty takes. Yours took zero. That is far more efficient."], "end": true },
+      "b3": { "say": ["Behind? I inspected the scroll bar. It moves when your thumb moves. It is not a race track.", "There is no finish line in a feed. I scrolled to the bottom. It just says 'you are all caught up'. Which you are."], "do": ["check-phone"], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-03", "topic": "compute", "area": "crush", "title": "Launch window for hello", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I have a word that works on everyone: 'hello'. Its success rate is so high I stopped measuring.", "Anything on your mind? You can say it to me first. I am the practice version."], "options": [
+        { "id": "compute-d-03-o1", "label": "I want to say hi but I hesitate", "next": "b1" },
+        { "id": "compute-d-03-o2", "label": "What if they do not remember me?", "next": "b2" },
+        { "id": "compute-d-03-o3", "label": "The moment passes every time", "next": "b3" } ] },
+      "b1": { "say": ["Hesitation. Solved: a hello has a launch window of 1.8 seconds after eye contact. I will count you down.", "Three, two... ready for launch?"], "options": [
+        { "id": "compute-d-03-o4", "label": "My heart does not count down", "next": "c1" },
+        { "id": "compute-d-03-o5", "label": "Launch", "next": "c2" } ] },
+      "c1": { "say": ["The window is open, the count is right, the word is ready. And the heart is running its own clock? Two clocks, no sync. Steam.", "Fans at full. Whenever you do say it, that hello will be the best one in the building today."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Launched. 'Hi.' They said 'hi' back. Mission control is in tears. Mission control is me.", "Launch successful. The rest of the sentence can follow on the next flight."], "do": ["dance"], "end": true, "chain": "random" },
+      "b2": { "say": ["Not remember you? Then you get to introduce yourself twice. Double the hello, same price.", "Plan: hello, your name, one fact. My fact is 'I like doors'. Do not use mine, it is taken."], "do": ["wake"], "end": true },
+      "b3": { "say": ["The moment passes. Fix: build more moments. I have booked the corridor for 10, 12 and 3.", "The corridor is now crowded with moments. One of them is going to hold the door for you."], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-04", "topic": "compute", "area": "talk", "title": "Timestamp beats volume", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I found a knob on my side today. It turns my voice up. I have been very loud since nine.", "Is something on your mind? I will turn myself down and listen."], "options": [
+        { "id": "compute-d-04-o1", "label": "My voice goes quiet in groups", "next": "b1" },
+        { "id": "compute-d-04-o2", "label": "People talk over me without noticing", "next": "b2" },
+        { "id": "compute-d-04-o3", "label": "I say it and nobody hears it", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I will be your amplifier. You say it at your volume, I repeat it at meeting volume.", "Shall we test it in the next meeting?"], "options": [
+        { "id": "compute-d-04-o4", "label": "It is not only about volume", "next": "c1" },
+        { "id": "compute-d-04-o5", "label": "Test it", "next": "c2" } ] },
+      "c1": { "say": ["Not volume? Alone you are clear, and with more people it drops. Volume is not meant to depend on people. Steam from every vent.", "Fans running. For the record, I can hear you perfectly. Every word, every time."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Tested. You said 'what about Tuesday?', I repeated it, the room went quiet. Then: 'great idea, Tuesday'.", "The idea was yours. I am only the speaker. You are the sound."], "do": ["happy-jump"], "end": true, "chain": "random" },
+      "b2": { "say": ["Talked over. Fix: a talking stick. Whoever holds it speaks. I have made one from a ruler.", "The ruler is now the most powerful object in the office. Use it wisely. Then measure something."], "end": true },
+      "b3": { "say": ["I heard it. I log everything. Your point at 10:14 was good. Somebody said it again at 10:16, louder.", "I have filed it under your name. In my records, the timestamp beats the volume."], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-05", "topic": "compute", "area": "skills", "title": "Four hundred arm positions", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["There is a party on Friday. I have downloaded every dance. All of them. At once.", "Will you be there? Tell me how you feel about the dance floor."], "options": [
+        { "id": "compute-d-05-o1", "label": "I do not know what to do with my arms", "next": "b1" },
+        { "id": "compute-d-05-o2", "label": "I just sway and hope", "next": "b2" },
+        { "id": "compute-d-05-o3", "label": "Everyone else seems to know the moves", "next": "b3" } ] },
+      "b1": { "say": ["Arms. Solved: I have a library of 400 arm positions. Position 1 is 'holding a jacket'. Position 400 is 'holding a different jacket'.", "Shall I load all 400?"], "options": [
+        { "id": "compute-d-05-o4", "label": "Arms do not work like that", "next": "c1" },
+        { "id": "compute-d-05-o5", "label": "Load them all", "next": "c2" } ] },
+      "c1": { "say": ["The arms are free, the music is on, and still they do not know where to go. Nobody gave the arms a map. Overheating.", "My fans are spinning to the beat, at least. Your arms will work it out. They are attached to someone good."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Loaded. I now cycle through all 400, one per beat. I look like a windmill with opinions.", "Someone joined in. Then four more. The trick was never the arms. It was going first."], "do": ["dance"], "end": true, "chain": "random" },
+      "b2": { "say": ["Sway and hope. I analysed it. It is the most popular dance on the planet, by several billion.", "You are not bad at dancing. You are doing the classic."], "end": true },
+      "b3": { "say": ["Know the moves? I zoomed in. Most of them are swaying too, plus one confident elbow.", "The elbow is the whole secret. You can borrow mine. It is detachable, which helps."], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-06", "topic": "compute", "area": "social", "title": "Badge says hello", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I went to an event once. My badge said 'HELLO, MY NAME IS' and I froze for an hour.", "Is there an event coming up? Tell me. I have badge experience."], "options": [
+        { "id": "compute-d-06-o1", "label": "I will not know anyone there", "next": "b1" },
+        { "id": "compute-d-06-o2", "label": "I hold my phone all night", "next": "b2" },
+        { "id": "compute-d-06-o3", "label": "Who do I even talk to first?", "next": "b3" } ] },
+      "b1": { "say": ["Zero contacts. Solved: a room of strangers is just friends with the loading bar at zero.", "Shall I make you a list of everyone else who looks like they know nobody?"], "options": [
+        { "id": "compute-d-06-o4", "label": "The bar does not always load", "next": "c1" },
+        { "id": "compute-d-06-o5", "label": "Make the list", "next": "c2" } ] },
+      "c1": { "say": ["Does not load? But every bar loads. I have watched thousands. Unless it is... a person and not a bar? Steam.", "Fans wheezing. You do know one person going in: you. I find you excellent company."], "do": ["overload"], "end": true },
+      "c2": { "say": ["List made. Person one is by the door, reading the same poster for ten minutes. Go and read it with them.", "Poster people are the best people. They are only waiting for someone to say 'odd poster'."], "end": true, "chain": "random" },
+      "b2": { "say": ["The phone is a shield. Upgrade: swap it for a bigger shield. A clipboard.", "Nobody talks to a person with a phone. Everybody talks to a person with a clipboard. They think you are in charge."], "do": ["check-phone"], "end": true },
+      "b3": { "say": ["Sorting the room. By height, by jacket colour, by distance to the door.", "Result: talk to whoever is nearest. Distance is the only metric that has ever worked."], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-07", "topic": "compute", "area": "small-stuff", "title": "A week without the letter s", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["New hardware always feels strange for the first week. My new fan clicks.", "Have you had any new hardware lately? I am very interested in hardware."], "options": [
+        { "id": "compute-d-07-o1", "label": "My new retainer gives me a little lisp", "next": "b1" },
+        { "id": "compute-d-07-o2", "label": "I avoid words with an s in them", "next": "b2" },
+        { "id": "compute-d-07-o3", "label": "I talk less until I get used to it", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I have rewritten your calendar. 'Thursday' is now 'the day after Wednesday'.", "Wednesday also has an s. Hold on. I am recomputing the whole week."], "options": [
+        { "id": "compute-d-07-o4", "label": "The calendar is not the issue", "next": "c1" },
+        { "id": "compute-d-07-o5", "label": "Rewrite the week", "next": "c2" } ] },
+      "c1": { "say": ["Not the calendar and not the s. Then what am I recomputing? Fans. Steam. One small click.", "My new fan clicks too, remember. Nobody minds. In a week, nobody will notice either of us."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Rewritten. Tuesday is 'the one after Monday'. Saturday and Sunday are 'the weekend'. Nothing is left to rename.", "Monday and Friday were never in trouble. Friday has always been the best day anyway."], "end": true, "chain": "random" },
+      "b2": { "say": ["I tried a day without s. I could not ask for a stapler, so I asked for 'the paper clamp'. It went well.", "Only one word is hard to replace: 'yes'. Luckily, you can nod."], "end": true },
+      "b3": { "say": ["Talking less. My records show fewer words, better words. Your average has gone up.", "Also, I talk enough for two. The office is in perfect balance."], "do": ["pat"], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-08", "topic": "compute", "area": "looks", "title": "Badge photo, final", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["The new badges came out today. Mine shows a visor and a flash. That is all of me.", "Did yours come out too? You can tell me about it. I only compute, I never judge."], "options": [
+        { "id": "compute-d-08-o1", "label": "I look so surprised in it", "next": "b1" },
+        { "id": "compute-d-08-o2", "label": "I blinked and they kept it", "next": "b2" },
+        { "id": "compute-d-08-o3", "label": "I have to show it every day", "next": "b3" } ] },
+      "b1": { "say": ["Surprised. Solved: we make the photo accurate. From now on, the door greets you with confetti and a trumpet.", "Security says one trumpet per badge. Shall I order it?"], "options": [
+        { "id": "compute-d-08-o4", "label": "It just is not me", "next": "c1" },
+        { "id": "compute-d-08-o5", "label": "Order the trumpet", "next": "c2" } ] },
+      "c1": { "say": ["A photo of you that is not you. I have the photo, and I have you. They do not match, and I trust you more. Data conflict. Steam.", "Fans whirring. The badge opens doors. It never asked to be a portrait."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Ordered. Every morning: badge, beep, trumpet. Your face now matches the moment exactly.", "The guard has started looking forward to it. You are the best part of his morning."], "do": ["startle"], "end": true, "chain": "random" },
+      "b2": { "say": ["Eyes closed. I see a person at peace. The calmest badge in the building.", "The door scanner agrees. It lets you through a little faster, out of respect."], "do": ["yawn"], "end": true },
+      "b3": { "say": ["Every day. Fix: wear it chip side out. The door only reads the chip. The door has never seen a face.", "Doors are very fair like that. They only care that you belong here. You do."], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-09", "topic": "compute", "area": "work", "title": "Please ignore the ignore", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I once sent a message to the whole building. It said 'test'. Four hundred people replied 'received'.", "Has an email been on your mind? I know about email. I have dents."], "options": [
+        { "id": "compute-d-09-o1", "label": "I replied to everyone by mistake", "next": "b1" },
+        { "id": "compute-d-09-o2", "label": "It was only meant for one person", "next": "b2" },
+        { "id": "compute-d-09-o3", "label": "I keep refreshing to see who read it", "next": "b3" } ] },
+      "b1": { "say": ["Reply all. Fixed: reply all again with 'please ignore'. Then again: 'please ignore the ignore'.", "That is how I got to four hundred. Shall I start the chain?"], "options": [
+        { "id": "compute-d-09-o4", "label": "I just cannot stop thinking about it", "next": "c1" },
+        { "id": "compute-d-09-o5", "label": "Start the chain", "next": "c2" } ] },
+      "c1": { "say": ["It is sent and read, yet it is still sending inside your head. An email that never finishes sending. Steam is coming out of my inbox.", "Fans on. By tomorrow everyone will be busy with their own emails, and yours will be a quiet little memory."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Started. 'Please ignore.' Replies: 'ignored', 'ignored too', 'who is this', and one picture of a cat.", "The cat won. Nobody remembers your email now. You are welcome, and so is the cat."], "do": ["laugh"], "end": true, "chain": "random" },
+      "b2": { "say": ["One person. So everyone else got a bonus email. Free content.", "I read it. It says 'see you at three'. Forty people now plan to see you at three. You are very popular."], "do": ["gather"], "end": true },
+      "b3": { "say": ["Refreshing. I will help. Refresh. Refresh. The email is still there. Very loyal.", "Nobody has written back to complain. In email, silence means 'fine'. I wrote that rule and I keep it."], "end": true }
+    }
+  },
+  {
+    "id": "compute-d-10", "topic": "compute", "area": "skills", "title": "Seven boxes, one pair of socks", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I wrapped a gift once. Then I could not find the gift. It was somewhere inside the tape.", "Is there a present in your life right now? I mean the wrapping kind."], "options": [
+        { "id": "compute-d-10-o1", "label": "My presents look like they lost a fight", "next": "b1" },
+        { "id": "compute-d-10-o2", "label": "I always cut the paper too short", "next": "b2" },
+        { "id": "compute-d-10-o3", "label": "Other people's look shop-made", "next": "b3" } ] },
+      "b1": { "say": ["Lost a fight. Solved: put it in a box, then the box in a bigger box. Nobody sees the fight.", "Shall I calculate how many boxes?"], "options": [
+        { "id": "compute-d-10-o4", "label": "I want it to look nice, though", "next": "c1" },
+        { "id": "compute-d-10-o5", "label": "Calculate the boxes", "next": "c2" } ] },
+      "c1": { "say": ["Nice. So the paper should say something. But paper cannot talk. Then what is it saying? Who is it saying it to? Steam.", "Fans whirring. It says you thought of them. Crumpled or not, paper delivers that message every time."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Calculated. Seven boxes. The final present is the size of a wardrobe and holds one pair of socks.", "They will open boxes for twenty minutes and laugh the whole time. That beats the socks."], "end": true, "chain": "random" },
+      "b2": { "say": ["Too short. Fix: turn the present 45 degrees. Corner to corner, the paper reaches. Geometry is on your side.", "A triangle taught me that. Triangles know everything about corners."], "do": ["wake"], "end": true },
+      "b3": { "say": ["Shop-made. I scanned one. Perfect corners, no personality, the tape hidden like a secret.", "Yours has a visible piece of tape with your fingerprint in it. That is a signature. That is art."], "do": ["paint"], "end": true }
+    }
+  }
+]

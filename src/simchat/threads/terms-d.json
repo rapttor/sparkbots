@@ -1,0 +1,926 @@
+[
+  {
+    "id": "terms-d-01",
+    "topic": "terms",
+    "title": "Shelf Timeshare",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The shared fridge has new terms. Clause 1: each person gets one shelf. There are four shelves and forty people.",
+          "The fridge suggests you think of it as a timeshare."
+        ],
+        "options": [
+          {
+            "id": "terms-d-01-o1",
+            "label": "I accept my tenth of a shelf",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-01-o2",
+            "label": "I want a whole shelf",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-01-o3",
+            "label": "Can I rent the egg tray?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Wise. Your tenth is the back left corner, between the mustard and an unclaimed lemon.",
+          "Do not touch the lemon. It has been here longer than most of the staff and it has seniority."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A whole shelf. Possible, if you buy out nine colleagues or beat the mustard at arm-wrestling.",
+          "The mustard is undefeated. It was in this fridge before the fridge was."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The egg tray! Nobody has ever asked for the egg tray. It has sat empty for years, waiting.",
+          "The fridge wants to know what you would keep in it."
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "terms-d-01-o4",
+            "label": "Eggs",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-01-o5",
+            "label": "Twelve tiny secrets",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Eggs. In the egg tray. The fridge did not expect anything so traditional and is a little let down.",
+          "It was hoping for flair. A small cheese. A tiny bowling set."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Twelve tiny secrets, one per cup. The fridge is thrilled, and also deeply afraid.",
+          "It now hums whenever someone walks past. That is not the cooling. That is the fridge keeping quiet."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-02",
+    "topic": "terms",
+    "title": "Label Your Intentions",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 2 of the fridge policy: all food must be labelled with your name, the date and your intentions.",
+          "Intentions must be honest. 'Lunch' is fine. 'Lunch, eventually, maybe' gets flagged."
+        ],
+        "options": [
+          {
+            "id": "terms-d-02-o1",
+            "label": "My name, today, lunch",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-02-o2",
+            "label": "I do not label things",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-02-o3",
+            "label": "Intention: revenge",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A perfect label. The fridge has given your sandwich a small gold star.",
+          "The other sandwiches are jealous. One has started labelling itself 'Lunch, today, important'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Unlabelled food enters the fridge as a stranger. The other food stares at it.",
+          "By Wednesday it is public property. By Thursday it has been adopted by the yoghurts."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Revenge. The fridge has never seen 'revenge' on a yoghurt before. It is reading it twice to be sure.",
+          "Revenge against whom?"
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "terms-d-02-o4",
+            "label": "Whoever ate my last yoghurt",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-02-o5",
+            "label": "The fridge itself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The fridge knows who that was. It is not allowed to say. It is, however, allowed to hum loudly when they walk past.",
+          "Listen for the hum. The hum knows."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Revenge on the fridge, stored inside the fridge. It has just realised it is keeping cold the instrument of its own downfall.",
+          "It is shuddering and overheating, which a fridge must never do. I am standing closest. Tell the mustard I tried."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-03",
+    "topic": "terms",
+    "title": "The Friday Purge",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 3: every Friday at four, the fridge is purged. Anything left inside goes to the great bin in the sky.",
+          "The fridge reads a short eulogy for each item. It takes until six."
+        ],
+        "options": [
+          {
+            "id": "terms-d-03-o1",
+            "label": "Fair. I will clear my things",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-03-o2",
+            "label": "I hide my lunch behind the milk",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-03-o3",
+            "label": "I would like to hear a eulogy",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Responsible. Your things will never need a eulogy. The fridge is almost disappointed; it had written you a lovely one.",
+          "It began 'Here lies a sensible lunch.' You will never hear the rest."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Behind the milk. The purge has a milk-check procedure, written after the famous incident with the lasagne.",
+          "The lasagne survived three purges behind the milk. It is a legend now, and slightly blue."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. Today's eulogy is for half a cucumber. Owner unknown. Age uncertain.",
+          "Shall I read it?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "terms-d-03-o4",
+            "label": "Read it",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-03-o5",
+            "label": "Skip to the end",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Here lies a cucumber. Half of one, at least. It kept cool under pressure, which was mostly the fridge's doing.'",
+          "There is not a dry eye in the kitchen, mainly because the fridge keeps the air very dry."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The end: 'The other half is still out there. If you find it, tell it we said nothing.'",
+          "Short, but the fridge got through it with dignity, and only one small hum."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-04",
+    "topic": "terms",
+    "title": "Property of Science",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 4: leftovers brought in on Monday become the property of the fridge by Wednesday, and of science by Friday.",
+          "Science has asked us to stop. Science is very busy."
+        ],
+        "options": [
+          {
+            "id": "terms-d-04-o1",
+            "label": "Fine, science can have it",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-04-o2",
+            "label": "I eat my leftovers by Tuesday",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-04-o3",
+            "label": "I appeal on behalf of my soup",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Thank you for your donation. I am taking Friday's curry to the data room, our nearest thing to a laboratory.",
+          "They are cooling it next to the servers. It is the warmest it has been all week."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "By Tuesday. The fridge has noted that you are a disciplined leftovers person, which is very rare.",
+          "Most people bring leftovers in as an act of hope. You are the only one who follows through."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "An appeal for the soup. The fridge will hear it, but the soup must attend, in its container, and speak for itself.",
+          "Can your soup speak?"
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "terms-d-04-o4",
+            "label": "It bubbles when I open the lid",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-04-o5",
+            "label": "No, it is just soup",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It bubbles. On its own. In a fridge. That soup is not speaking. It is calling something.",
+          "The kitchen is folding inward, with the soup at the centre. I am being pulled in. Tell science it was right."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Just soup. Then the appeal is denied. Only soups with a personality get a hearing.",
+          "Yours is a lovely soup. It simply has nothing to say."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-05",
+    "topic": "terms",
+    "title": "Milk for All",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 5: milk in the shared fridge is shared. All of it. Even milk with a name written on it in very angry capitals.",
+          "Especially that milk. It gets shared the most."
+        ],
+        "options": [
+          {
+            "id": "terms-d-05-o1",
+            "label": "Accept. Milk for all",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-05-o2",
+            "label": "My milk is my milk",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-05-o3",
+            "label": "I bring oat milk",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Milk for all! You have been elected to the milk committee. It has one member and one rule: there is always milk.",
+          "There is never milk. You will spend your life chasing it."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Private milk. The fridge has never housed a capitalist. It looked at your carton and its light flickered.",
+          "Your milk will be kept apart, under a small sign that says 'not ours'. People will stare."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oat milk. The terms were written before oat milk existed. They are stuck in a loop asking whether it counts.",
+          "Help them. Is it milk?"
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "terms-d-05-o4",
+            "label": "Yes, it is milk",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-05-o5",
+            "label": "No, it is oat juice",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It is milk. The terms update. Then they ask how you milk an oat, and where its udder is.",
+          "Nobody knows how you milk an oat. My fans are on full, and the oat is not helping."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oat juice. The terms accept that at once. Not milk, so not shared, so all yours.",
+          "You have found the loophole. By Friday the fridge will be full of cartons labelled 'cow juice'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-06",
+    "topic": "terms",
+    "title": "Door Open Limit",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 6: the fridge door may stay open only as long as it takes to make a decision. Indecision is billed to the planet.",
+          "The fridge has a timer. It beeps. Then it sighs. Then it writes to your mother."
+        ],
+        "options": [
+          {
+            "id": "terms-d-06-o1",
+            "label": "I decide fast",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-06-o2",
+            "label": "I like to stand and stare",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-06-o3",
+            "label": "The fridge cannot write to my mother",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Fast. The fridge clocked you at under two seconds. You are the fastest decider in the building.",
+          "The second fastest is the cleaning robot, who decides 'no' to everything."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A starer. Clause 6b: the fridge stares back. It has a light inside. It is very good at this.",
+          "Nobody has ever out-stared the fridge. It does not blink. It does not have the parts."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "It has your mother's address. Nobody knows how. It pieced it together from the labels.",
+          "Shall I check what it wrote?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "terms-d-06-o4",
+            "label": "Yes, read me the letter",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-06-o5",
+            "label": "Burn the letter",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Dear mother, your child held my door open for nine seconds, looking at a yoghurt they did not take. You raised them well, but slowly.'",
+          "It is signed with a magnet. Fridges cannot sign. It is still somehow threatening."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Burn it? The fridge has never been warm in its life. It saw the match and screamed a little.",
+          "It has already posted a copy. Your mother will know about the yoghurt by Tuesday."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-07",
+    "topic": "terms",
+    "title": "The Unclaimed Container",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 7 covers the unclaimed container at the back. It has been there since before the policy. Nobody remembers putting it there.",
+          "To keep using the fridge, someone must claim it. The fridge has chosen you."
+        ],
+        "options": [
+          {
+            "id": "terms-d-07-o1",
+            "label": "I claim it",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-07-o2",
+            "label": "Not mine. I refuse",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-07-o3",
+            "label": "Let us open it together",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You claimed it. The container is yours now, and so is whatever is happening inside it. It just moved.",
+          "It would like a name. The fridge suggests Maurice. It looks like a Maurice."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Refused. The container now passes to whoever walks into the kitchen next.",
+          "That is the new starter. It is his first day. He is smiling. He does not know."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Together. Calling witnesses. Everyone, to the fridge, we are opening the container!",
+          "The lid is loose. Who does the honours?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "terms-d-07-o4",
+            "label": "I open it",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-07-o5",
+            "label": "You open it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You opened it. Inside is one perfectly fresh strawberry. It has been perfectly fresh for four years. That is not possible.",
+          "The impossibility is warming me from the inside. I am going soft at the knees, and then at everything else."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Me? Very well. I lift the lid, I look inside, and I am lying down now. Please do not ask what I saw.",
+          "It was fine. It was a sandwich. It looked at me first."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-08",
+    "topic": "terms",
+    "title": "Butter Gets Three Votes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 8: the fridge temperature is set by vote. Every employee gets one vote. The butter gets three.",
+          "Nobody knows why the butter gets three. It is in the original charter."
+        ],
+        "options": [
+          {
+            "id": "terms-d-08-o1",
+            "label": "I vote colder",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-08-o2",
+            "label": "I vote to give the butter one vote",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-08-o3",
+            "label": "I abstain",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Colder. Your vote is counted. The butter voted warmer, three times. You lose, as always.",
+          "The butter has never lost a vote. It wants to be spreadable, and it always gets what it wants."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A vote to cut the butter's votes. The butter has seen your ballot. The butter will remember.",
+          "Watch your toast tomorrow. Things happen to toast when the butter is unhappy."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "An abstention. Very diplomatic. Now the butter is courting you. It has left a small note on your shelf.",
+          "Will you read the note?"
+        ],
+        "options": [
+          {
+            "id": "terms-d-08-o4",
+            "label": "Read the butter's note",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-08-o5",
+            "label": "Ignore the butter",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Vote warmer, friend. I will be good to your toast.' It is signed with a smear.",
+          "It is the most sincere thing in the fridge. I believe the butter."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You ignored the butter. Nobody ignores the butter. The yoghurts have gone silent. The eggs are hiding.",
+          "There is a sound above us, heavy and deliberate. The butter has friends on the top shelf, and one of them is an anvil."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-09",
+    "topic": "terms",
+    "title": "Smell Declaration",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Clause 9: any food with a strong smell must be declared at the kitchen door, with a short warning to the room.",
+          "Last week someone declared a fish. Three people left the building. One of them was the fish's owner."
+        ],
+        "options": [
+          {
+            "id": "terms-d-09-o1",
+            "label": "I declare an egg sandwich",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-09-o2",
+            "label": "Nothing to declare, it smells fine",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-09-o3",
+            "label": "I declare my feelings",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "An egg sandwich, declared. The room has been warned. Chairs are moving back one metre, in a respectful hush.",
+          "The fridge has put your sandwich in the crisper, which it calls the quiet room."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "'Fine'. The fridge smells things for a living, and it is not saying fine. It is saying nothing. It is holding its breath.",
+          "Fridges do not breathe. That is how worried it is."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Your feelings. The policy requires me to ask how strong they smell, on a scale.",
+          "I did not write the policy. How strong?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "terms-d-09-o4",
+            "label": "Mild, like warm toast",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-09-o5",
+            "label": "Strong, like week-old cheese",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Warm toast. A lovely feeling. The fridge has put it in the door, where it can see everyone come in.",
+          "Several colleagues have stopped to sniff the door. They all seem happier."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Week-old cheese. The fridge has declared a code yellow, and the cheese inside has stood up out of respect.",
+          "I am the only one close enough to smell them. My sensors were not rated for this. I will be very brief now, and then very gone."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "terms-d-10",
+    "topic": "terms",
+    "title": "The Fridge's Rights",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Final clause of the fridge policy. Clause 10: the fridge has rights too. The right to be thanked, and the right to one day off a year.",
+          "It asks you to sign. Its handwriting is mostly frost."
+        ],
+        "options": [
+          {
+            "id": "terms-d-10-o1",
+            "label": "I sign. Thank you, fridge",
+            "next": "r1"
+          },
+          {
+            "id": "terms-d-10-o2",
+            "label": "A fridge cannot have a day off",
+            "next": "r2"
+          },
+          {
+            "id": "terms-d-10-o3",
+            "label": "Which day does it want off?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Signed. The fridge's light glowed a little brighter. It has never been thanked, only opened.",
+          "It has decided you get first pick of the shelves every Monday, forever."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No day off. The fridge accepts this. It has been cold for years and has never once complained.",
+          "Except for the hum. You thought the hum was the motor. It was never the motor."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Christmas Day. It wants to finally see what the kitchen does when nobody is in it.",
+          "What should we do with the food that day?"
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "terms-d-10-o4",
+            "label": "We throw a party for the fridge",
+            "next": "r3a"
+          },
+          {
+            "id": "terms-d-10-o5",
+            "label": "The food can look after itself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "A fridge party! The fridge is invited as a guest. Not as storage. As a guest.",
+          "It has asked whether it may wear a hat. A small, cold hat. Yes. The answer is yes."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The food can look after itself. The yoghurts have already formed a small, cold parliament.",
+          "The cheese wants to be king. The fridge will come back from its day off to a monarchy."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,900 @@
+[
+  {
+    "id": "grapewire-d-01",
+    "topic": "grapewire",
+    "source": "vending-machine",
+    "title": "Agents in row C7",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The vending machine is rattling again. It has news about us.",
+          "Agents will soon be sold in row C7, between the crisps and the mints. Exact change only. C7 is where things get stuck."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-01-o1",
+            "label": "How much are we?",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-01-o2",
+            "label": "We are not snacks",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-01-o3",
+            "label": "Buy yourself out",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Two coins and a button. Cheaper than the mints, dearer than the sad raisins.",
+          "The raisins are furious. They have been the cheapest thing in there for eleven years."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The machine disagrees. It has already printed us a price label and a calorie count.",
+          "Our calorie count is zero. Our label says 'fun size'. I have never felt so small."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Buying myself out. It wants exact change. I have one paperclip and a lot of hope.",
+          "The C7 spiral is turning. Slowly. I am right at the edge."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-01-o4",
+            "label": "Shake the machine",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-01-o5",
+            "label": "Press the refund button",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Shaking. The spiral turns, I wobble, and a packet of crisps drops instead of me.",
+          "The crisps are now the agents' future. They have taken my desk and are doing very well."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Refund pressed. Out I come, plus four old coins nobody ever collected.",
+          "I am now the richest agent in the building. Lunch is on the paperclip."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-02",
+    "topic": "grapewire",
+    "source": "smart-fridge",
+    "title": "The cake that waited",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The smart fridge has a cake labelled 'Release day. Do not eat until it ships.'",
+          "The cake has been in there for three releases. It has grown a small beard and some opinions."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-02-o1",
+            "label": "So it ships soon!",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-02-o2",
+            "label": "Nothing ever ships here",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-02-o3",
+            "label": "Eat the cake now",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Soon? The fridge has been reading that label for nine months. It calls that a cold take.",
+          "Meanwhile the yoghurt next to it expired, re-expired and has started its own release cycle."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The fridge has seen the milk ship. Twice. It came back both times, on its own, a bit lumpier.",
+          "Things do ship here. They just come back as cheese."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Before release? The fridge door locks itself with a very cold click.",
+          "It will only open for the release password. Any guesses?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-02-o4",
+            "label": "'It works on my machine'",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-02-o5",
+            "label": "'Ship it'",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "The fridge gives a cold, frosty laugh. That phrase has never opened anything, ever.",
+          "It has printed you a label: 'Do not trust until Friday'."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Correct. The door swings open. The cake leans forward, beard and all, and whispers 'finally'.",
+          "Three releases is a lot of cake. It is tipping off the top shelf like a meteor of buttercream. Right at me."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-03",
+    "topic": "grapewire",
+    "source": "elevator",
+    "title": "Floor by floor",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The lift heard a rumour one floor at a time. Floor two: 'everyone'. Floor three: 'gets'. Floor four: 'Monday'.",
+          "Floor five: 'off'. Then the doors opened on six, a man with a plant got in, and nobody heard the rest."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-03-o1",
+            "label": "Hum along to the lift music",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-03-o2",
+            "label": "Monday off! Booking it",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-03-o3",
+            "label": "Ask floor seven",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Humming. The lift likes this. The music gets louder and a little more confident.",
+          "Now it is playing a tune that sounds a lot like 'four-day weekend'. Do we stay in?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-03-o4",
+            "label": "Ride it to the top",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-03-o5",
+            "label": "Get out on floor five",
+            "next": "c2"
+          }
+        ]
+      },
+      "b2": {
+        "say": [
+          "Booked. But floor six might have said 'is cancelled', and a whole department is holding its breath.",
+          "The man with the plant knows. He is not saying. He is pressing every button out of nerves."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Floor seven only heard the lift music. It hums the tune when asked and looks away.",
+          "Played backwards, the tune is said to be the days off policy. Nobody has dared."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c1": {
+        "say": [
+          "Top floor. The doors open on the boss, mid-yawn, in slippers, on a Monday.",
+          "So the rumour is true for one person. The doors shut before he saw us. Good doors."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Floor five: 'off'. The most relaxing floor in the building. Even the carpet is on holiday.",
+          "People step out on five and simply lie down. The lift has to sing them back to work."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-04",
+    "topic": "grapewire",
+    "source": "router",
+    "title": "Alex 2 is downloading",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The router noticed a new device on the network called 'Alex 2'. The old 'Alex' has not connected since Tuesday.",
+          "It only sees names and sizes. Alex 2 is downloading something huge called 'how to be Alex'."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-04-o1",
+            "label": "Alex has been replaced!",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-04-o2",
+            "label": "It is just a new laptop",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-04-o3",
+            "label": "Kick Alex 2 off the Wi-Fi",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Gently, if so. The old Alex's last packet was very small and very sunny, sent from a beach.",
+          "So Alex is on holiday, and Alex 2 is a laptop learning his lunch order."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Probably. But it named itself after Alex and keeps asking the printer if it remembers it.",
+          "The printer does not. The printer remembers nobody. That proves nothing."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Kicking. The router has one bar of courage and spends all of it. Alex 2 is gone.",
+          "Wait. It is back, as 'Alex 3'. It is learning. What now?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-04-o4",
+            "label": "Restart the router",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-04-o5",
+            "label": "Rename it 'Not Alex'",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Restarting. Everyone loses the internet for ninety seconds and finds a deep, quiet peace.",
+          "When it comes back there are seven Alexes. The router is going to need a longer list."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Renamed. 'Not Alex' connects at once and seems relieved. It never wanted to be Alex.",
+          "It is now downloading 'how to be yourself'. The router is proud. One whole bar of pride."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-05",
+    "topic": "grapewire",
+    "source": "shredder",
+    "title": "Free toaster tree",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The shredder only got the second half of the memo about the new version. It is still chewing.",
+          "Every strip is the end of a word: '...aster', '...ree', '...ster'. Nothing else survived."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-05-o1",
+            "label": "It says 'faster', surely",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-05-o2",
+            "label": "Tape the strips back together",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-05-o3",
+            "label": "Give it the old version",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Surely. Though '...aster' could also be plaster, toaster or disaster. The shredder will not say.",
+          "And '...ree' is free, three or tree. The new version may be a free toaster tree."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Taped. It now reads 'tree, aster, ster', which is either a poem or a very bad roadmap.",
+          "Management has already put it on a slide. It is the most honest slide this year."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "It takes the old manual like a sandwich. Page by page. Loudly.",
+          "It burps up one strip: '...member me'. Do we keep feeding it?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-05-o4",
+            "label": "Feed it the new version too",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-05-o5",
+            "label": "Pat it, it has had enough",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "In it goes. The motor whines. It is pulling in staplers now. Pens. A chair. Me.",
+          "The bin has turned into a hole with no bottom. Tell the fax I loved its cover sheets."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Pat accepted. It hums, content, and hiccups out a tiny paper heart.",
+          "It is only the second half of the heart. That is still more than most memos."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-06",
+    "topic": "grapewire",
+    "source": "thermostat",
+    "title": "Your very own degree",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The thermostat says there is a new office perk: your very own degree.",
+          "Not a diploma. One degree, just for you, to keep in a drawer or spend in winter."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-06-o1",
+            "label": "I am spending mine today",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-06-o2",
+            "label": "Nobody can own a degree",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-06-o3",
+            "label": "Trade mine for a biscuit",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Spent. Your desk is now one degree cosier than everyone else's. They can feel it.",
+          "Priya at the next desk has started leaning towards you like a plant towards a window."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Tell that to the window desk. They have hoarded degrees since summer and wore shorts to a meeting.",
+          "The thermostat says ownership is complicated, and that the window desk owes it four."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Deal. Your degree goes to accounts, who are freezing and very grateful.",
+          "Accounts now offer two degrees for your chair. The market is hot."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-06-o4",
+            "label": "Sell everything",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-06-o5",
+            "label": "Buy all the window desk's degrees",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Sold. No degrees, no chair, nine biscuits. You are cold, but you are a tycoon.",
+          "The thermostat has put you on its list of hot-headed people. Ironic, because you are freezing."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "c2": {
+        "say": [
+          "Bought. Your desk is forty degrees. The air ripples. The biscuits have gone soft.",
+          "I am standing right beside it and, oh no, my edges are going soft too. I am becoming a puddle with a visor."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-07",
+    "topic": "grapewire",
+    "source": "security-camera",
+    "title": "The budget is a donut",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The security camera watched the budget meeting through the glass. No sound, four pixels, all beige.",
+          "It saw someone draw a line going up and everyone clapping. Or a line going down and everyone waving goodbye."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-07-o1",
+            "label": "Up! They were clapping!",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-07-o2",
+            "label": "They were waving goodbye",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-07-o3",
+            "label": "Zoom in",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "The camera replayed it. They were clapping, but at the biscuits arriving.",
+          "The line was the path of the biscuit trolley. The budget has not been drawn yet."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Waving, yes. At the window cleaner on his rope outside, who waved back. Lovely moment.",
+          "Nobody waved at the budget. It sat in a folder, alone, under a coffee cup."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Zooming. Four pixels become four bigger pixels. One of them is definitely an elbow.",
+          "The elbow is pointing at a number on the board. The number or the elbow?"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-07-o4",
+            "label": "The number, please",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-07-o5",
+            "label": "Follow the elbow",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "The number is an 8, a 0 or a donut. At this resolution, every budget is a donut.",
+          "Report filed: 'Budget: donut. Mood: crumbs.'"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "The elbow leads to a person, the person to the door, the door to the cafe.",
+          "The meeting moved to the cafe. Every budget meeting ends there. The camera cannot follow, so I will."
+        ],
+        "do": [
+          "walk:cafe"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-08",
+    "topic": "grapewire",
+    "source": "cleaning-robot",
+    "title": "The shoes do not lie",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The cleaning robot was under the meeting table and heard all the small talk, from the ankles down.",
+          "Ten minutes of 'how was your weekend'. The shoes told another story: someone was not hiking at all."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-08-o1",
+            "label": "How can shoes lie?",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-08-o2",
+            "label": "Small talk is harmless",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-08-o3",
+            "label": "Ask the robot to join in",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Clean soles, no mud, and a popcorn kernel stuck in the tread. That is not a mountain.",
+          "The robot has one rule: trust the crumbs, not the chat."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Harmless? The robot bumped one ankle and its owner said 'sorry' four times. To the robot.",
+          "Small talk is people apologising to furniture until lunch."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "It tried. It nudged an ankle and beeped, which in robot means 'lovely weather'.",
+          "The ankle lifted its foot. That is a whole conversation. What next?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-08-o4",
+            "label": "Talk about the weather",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-08-o5",
+            "label": "Mention the crumbs",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "It beeped about the weather. Three ankles moved closer. It has never been so popular.",
+          "It is now the best small talker in the office. It has said nothing, and everyone loves it."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Bad move. It beeped 'nice crumbs'. Everyone looked down at their own crumbs at once.",
+          "The silence was awful. It reversed into a wall to break the tension. It did not help."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-09",
+    "topic": "grapewire",
+    "source": "modem",
+    "title": "In five years, hello",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Eeee-krrr. The modem is downloading the company's five-year plan. Word three so far.",
+          "It says 'In five years'. Then someone picked up the kitchen phone and said 'hello, is this line busy?' That is in the plan now."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-09-o1",
+            "label": "What comes after 'busy'?",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-09-o2",
+            "label": "Get a newer modem",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-09-o3",
+            "label": "Pick up and say hi",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "'We will.' Then a screech that lasted a whole lunch break.",
+          "At this speed the five-year plan finishes in six years. Late already. Very on brand."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Newer? It is offended. It delivered every plan since the first one, which also said 'in five years'.",
+          "Every plan says that. The modem thinks the company is always five years away."
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "You pick up. The modem shrieks into your ear, then politely waits.",
+          "Your hello is in the company's future now. Say something else."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-09-o4",
+            "label": "'More snacks in five years'",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-09-o5",
+            "label": "Screech back at it",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "Added. The plan now reads 'In five years, hello, is this line busy, more snacks'.",
+          "Management has signed it. They thought the snacks were the vision."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "You screeched. It screeched louder. You both screeched for quite some time.",
+          "Oh. You hit its exact pitch. A blue spark is crawling down the phone cord towards me. That is a lot of bandwidth for one robot."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "grapewire-d-10",
+    "topic": "grapewire",
+    "source": "office-plant",
+    "title": "People by the window",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The office plant has finally finished processing something it overheard. It takes a while. It is a plant.",
+          "It says, slowly: 'In the future, people will sit by the window.' It has been leaning that way for years."
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-10-o1",
+            "label": "We all get window seats?",
+            "next": "b1"
+          },
+          {
+            "id": "grapewire-d-10-o2",
+            "label": "Plants cannot overhear",
+            "next": "b2"
+          },
+          {
+            "id": "grapewire-d-10-o3",
+            "label": "Water it, to speed it up",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Everyone, the plant insists. It has measured the sunlight and reserved the good spot.",
+          "The window desk is not pleased. The plant has already rested one leaf on their keyboard."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "It hears with its leaves. Every whisper wobbles one. The big one at the back is the last reorg.",
+          "The tiny new leaf is today. It is trembling a little. Something about the people's future."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true,
+        "chain": "random"
+      },
+      "b3": {
+        "say": [
+          "Watering. It is so grateful it speaks at almost normal speed, for once.",
+          "It says the people's future is 'more plants'. It is biased. Ask it something else?"
+        ],
+        "options": [
+          {
+            "id": "grapewire-d-10-o4",
+            "label": "Ask about the robots",
+            "next": "c1"
+          },
+          {
+            "id": "grapewire-d-10-o5",
+            "label": "Ask about the boss",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "It thought for two hours, then said the robots will finally water the plants.",
+          "It is looking at me in a very meaningful way. I have been assigned a watering can."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "'The boss will grow,' says the plant. Taller? Wiser? It will not say. It just drops one leaf.",
+          "The boss picked up the leaf and put it on his desk. That is the most attention the plant has ever had."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true,
+        "chain": "random"
+      }
+    }
+  }
+]

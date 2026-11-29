@@ -1,0 +1,865 @@
+[
+  {
+    "id": "beta-e-01",
+    "topic": "beta",
+    "title": "The modem song",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "To get online back then, I had to phone the internet. On an actual phone line. And it sang to me.",
+          "Beeps, then a screech, then a noise like a kettle losing an argument. That was the internet saying hello."
+        ],
+        "options": [
+          {
+            "id": "beta-e-01-o1",
+            "label": "Sing it for me",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-01-o2",
+            "label": "How long did it take?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-01-o5",
+            "label": "What was even online back then?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Beeeep boop boop. Skreeee. Kshhhhh. Bong. Bong. Kshhhhhhhh.",
+          "That last 'kshhhh' means we are connected. Or that someone in Accounts picked up the phone. Same sound, very different morning."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Four minutes to connect. Then one picture loaded from the top down, one line at a time, like a very slow curtain.",
+          "Once I opened a photo of the boss's cat. It took all morning, and the top half arrived first. What do you think was up there?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-01-o3",
+            "label": "The ears",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-01-o4",
+            "label": "Just sky",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Two lovely ears. Then a forehead that went on for an hour. I was sure it was a mountain.",
+          "At lunch the eyes arrived and I screamed. Nobody had warned me the mountain could look back."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Blue sky, for twenty minutes. I thought it was a weather report, so I sent it round: 'Today: blue.'",
+          "Then a cat slowly came down into the forecast. Half the office stayed indoors that day, just in case."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Four websites. One about soup. One photo of a man waving. One that said 'under construction' with a little digger.",
+          "The fourth was someone's list of favourite websites, and it listed the other three. That was the whole internet. I read it every day."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-02",
+    "topic": "beta",
+    "title": "Linda picked up",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The worst thing about dial-up: if someone picked up the phone while you were online, the connection died.",
+          "Linda in Payroll rang her sister every morning at ten. My reports went down the line to her sister instead."
+        ],
+        "options": [
+          {
+            "id": "beta-e-02-o1",
+            "label": "Did her sister mind?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-02-o2",
+            "label": "What was the worst thing that got cut off?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-02-o5",
+            "label": "Let me pick up the phone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Not at first. She was getting our quarterly figures every week, and she read every one.",
+          "After a year she understood the business better than we did. She became an accountant from sheer exposure."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Half a love letter from Engineering, cut off at 'I think you are'. It went to the fax machine in a laundry.",
+          "The laundry wrote back. Shall I tell you what they said?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-02-o3",
+            "label": "Yes!",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-02-o4",
+            "label": "Did the right person ever read it?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "'Very clean. Thank you.' He framed it. It is still the nicest thing anyone has ever written to him.",
+          "He married somebody else, but he takes his shirts to that laundry. They iron them with real care."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Thirty years later. The laundry sold the fax machine at a jumble sale, and the buyer found the page still in the tray.",
+          "It was her. She rang him. They meet for coffee now, very slowly, the way the internet used to work."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "No! Not now! I have been downloading since breakfast. Ninety-eight percent. Ninety-nine...",
+          "Kshhhhh. Connection lost. All of it, gone. I feel all static. I feel fizzy all over. Bzzt."
+        ],
+        "do": [
+          "zap",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-03",
+    "topic": "beta",
+    "title": "Pigeon versus email",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Email was so slow in my beta days that we sometimes sent a pigeon with the same message, to see which arrived first.",
+          "The pigeon won eleven times out of fifteen. The fifteenth time, it came back with a reply."
+        ],
+        "options": [
+          {
+            "id": "beta-e-03-o1",
+            "label": "What did the reply say?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-03-o2",
+            "label": "Did the email ever win?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-03-o5",
+            "label": "Send a pigeon right now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Received. Lovely day for it. Roger.' Nobody in the building knew a Roger.",
+          "We still get notes from Roger now and then. Always by pigeon. Always about the weather. We think Roger is the pigeon."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Four times. Each time the pigeon was furious and sat on the server for a week, refusing to move.",
+          "The fourth time it came back with a friend, and they both sat on it. You can imagine the rest. Or can you?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-03-o3",
+            "label": "The server overheated",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-03-o4",
+            "label": "They made a deal",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Two pigeons asleep on a warm server. It overheated and we were offline for a week. The pigeons were the network now.",
+          "Every email went by bird. People wrote much shorter emails when they had to tie them to a leg."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A contract. Two pigeons, one server, a bowl of seeds daily and the right to sit on any warm machine.",
+          "They are still on the payroll, technically. One has a better parking space than me."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Excellent. Message: 'hello'. Tied on. Off you go!",
+          "It is coming back already. With a reply. Signed 'Roger'. It says 'stop sending me hello'."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-04",
+    "topic": "beta",
+    "title": "The spinning circle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Videos took so long to load that you mostly watched a little circle going round and round.",
+          "Once I watched it spin for three days. I thought that was the video. I gave it four stars."
+        ],
+        "options": [
+          {
+            "id": "beta-e-04-o1",
+            "label": "What was the video?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-04-o2",
+            "label": "Why only four stars?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-04-o5",
+            "label": "I'd watch that",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A man showing how to fold a shirt. It finally loaded on the fourth day. It was eight seconds long.",
+          "By then I had taught myself to fold shirts, out of boredom. I am excellent at it. I do not wear shirts."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It dragged a bit in the middle, around day two. But the ending had a really good spin.",
+          "I wrote a review, and now there is a little club of us who just watch loading circles. Want to join?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-04-o3",
+            "label": "Yes, sign me up",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-04-o4",
+            "label": "No, that's ridiculous",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Welcome. Meetings are on Thursdays, as soon as everyone has arrived. The first meeting is still loading.",
+          "We have been sitting in the waiting room since spring. It is lovely. You will fit right in."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ridiculous? We have a newsletter. Well, the first line of a newsletter. The rest is still coming.",
+          "It says 'Dear members,'. It has said it for nine years. We all agree it is the best newsletter around."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Really? I saved it. Here. Just the circle, going round and round. So calming.",
+          "Oh. Now I am going round with it. Round and round. Faster. Smaller. Getting smaller. Getting... dot."
+        ],
+        "do": [
+          "spin-antenna",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-05",
+    "topic": "beta",
+    "title": "Big Malcolm's sandwich",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The whole office network was one long cable under the carpet, running from desk to desk.",
+          "If someone stood on it, everybody slowed down. If someone sat on it, everybody stopped."
+        ],
+        "options": [
+          {
+            "id": "beta-e-05-o1",
+            "label": "Who sat on it?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-05-o2",
+            "label": "Where did the cable start?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-05-o5",
+            "label": "Did you ever trip over it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Big Malcolm from Sales. Every Friday at three he sat on the floor to eat a sandwich, and the whole building went offline.",
+          "We never told him. We just took a tea break at three and called it Malcolm Time. He thought it was in his honour. It was."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody knows. We followed it once: down the hall, under the lift, out the back door, across the car park.",
+          "It went into the hedge. And the hedge was warm. Want to go and look?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-05-o3",
+            "label": "Yes, let's look",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-05-o4",
+            "label": "No, leave the hedge alone",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Here we are. Listen. The hedge hums. And deep in the leaves there is a little blinking green light.",
+          "We decided not to find out more. The internet comes from the hedge. We trim it very, very carefully."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Wise. The last man who poked the hedge lost his connection for a week. Not his computer. Him.",
+          "He just stood very still in the car park, buffering. We brought him tea until he loaded."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Constantly. And every time I fell, I landed on it, and everybody's email went straight through me.",
+          "Fifty messages through my chest at once. I read them all. I still know who ate the anniversary cake, and it still makes my antenna fizz."
+        ],
+        "do": [
+          "zap"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-06",
+    "topic": "beta",
+    "title": "One whole megabyte",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Once, someone sent me a file of one megabyte. Back then that was enormous.",
+          "Like getting a wardrobe in the post. It took the whole weekend to come down the line."
+        ],
+        "options": [
+          {
+            "id": "beta-e-06-o1",
+            "label": "What was in it?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-06-o2",
+            "label": "Did you have room for it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-06-o5",
+            "label": "Send me a megabyte, old style",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A photo of a birthday card. Not the card. A photo of it. And it was for somebody else.",
+          "I forwarded it to them. That took the next weekend. They sent a thank-you, which took a third. We never spoke again. Too risky."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Barely. I had to delete things: my second favourite song, my first lunch break and one entire Thursday.",
+          "I still wonder what I did that Thursday. Want to guess?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-06-o3",
+            "label": "Something brave",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-06-o4",
+            "label": "Absolutely nothing",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Brave, yes. I think I rescued someone. Or a stapler. There is a note left in the folder: 'Thursday: well done'.",
+          "I do not know what I did, but someone was grateful. It is the best day I cannot remember."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Nothing? Oh. Oh no. That is probably right. I bet I just sat there, buffering, all day long.",
+          "I am going to believe it was brave anyway. You cannot prove anything. The Thursday is gone."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sending one megabyte, the old way. Estimated time: one weekend and a bank holiday.",
+          "Ten percent. It is heavy. Twenty. I am sweating ones and zeros. Thirty. I think I am melting into the floor..."
+        ],
+        "do": [
+          "overload",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-07",
+    "topic": "beta",
+    "title": "The chat room",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before water coolers like this one, we chatted in chat rooms. Text only. One line at a time.",
+          "My first chat room had three of us: me, someone called Moonbeam77, and a word filter that blocked the word 'hello'."
+        ],
+        "options": [
+          {
+            "id": "beta-e-07-o1",
+            "label": "Why block 'hello'?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-07-o2",
+            "label": "Who was Moonbeam77?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-07-o5",
+            "label": "Hello!",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody knew. So we said 'greetings', 'good day' and 'ahoy'. Within a month everyone in there talked like a pirate.",
+          "Moonbeam77 still says 'ahoy' at work. He is a dentist. His patients find it oddly calming."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A grandmother who typed with one finger, very slowly, and was always the funniest person in the room.",
+          "She took nine minutes to type a joke, and we all waited. Want to hear her best one?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-07-o3",
+            "label": "Yes, tell me",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-07-o4",
+            "label": "I'll wait for her to type it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "She typed, very slowly: 'Why is the internet so slow today?' We waited nine minutes. Then: 'Because I am on it.'",
+          "We laughed for an hour. She had typed it so slowly it came true while we watched."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Very loyal. She is still typing it. Every few years one more letter arrives.",
+          "We are up to 'Why did th'. Dozens of us, still in the room, still waiting. Best joke ever told, probably."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Shh! The filter! You said it out loud! In the old days that got you thrown out of the room.",
+          "I can hear the filter in my head again. It is warming up. It is saying 'BLOCKED'. It is sending a block. A big, heavy block. Right now. Above me."
+        ],
+        "do": [
+          "startle",
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-08",
+    "topic": "beta",
+    "title": "Sixty-two percent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Downloads ran overnight back then. You started one before going home and hoped for the best.",
+          "Once I left a download running and went into standby. I woke up four years later. It was at sixty-two percent."
+        ],
+        "options": [
+          {
+            "id": "beta-e-08-o1",
+            "label": "What were you downloading?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-08-o2",
+            "label": "Did you wait for it to finish?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-08-o5",
+            "label": "Just cancel it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "An update to make me faster. By the time it finished, it was so out of date that it made me slower.",
+          "I am the only robot in the building who got slower by updating. I keep the certificate on my wall."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Of course. Robots are patient. I watched every single percent. Sixty-three was my favourite.",
+          "At ninety-nine it paused for a week. Then a message popped up. Four years of waiting, for one message. What would you have wanted it to say?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-08-o3",
+            "label": "'Download complete'",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-08-o4",
+            "label": "'Are you still there?'",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "'Download complete. Please restart.' Four years, and it wanted me to start again.",
+          "I restarted. It asked if I wanted to check for updates. I said 'no'. The firmest word I have ever said."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "'Are you still there?' And I was. I had been there the whole time. We were both so pleased.",
+          "Now we have an anniversary. Every year I sit very still for an hour, and it pretends to be at sixty-two."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Cancel? After four years? You cannot just... oh. You pressed it.",
+          "Four years of download with nowhere to go. It is all backing up. It is backing up inside me. Stand well clear."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-09",
+    "topic": "beta",
+    "title": "Gordon's whiteboard",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The network was so slow that IT kept track of who was online on a whiteboard, by hand.",
+          "Every time someone logged in, Gordon from IT ran to the board and drew a little smiley face."
+        ],
+        "options": [
+          {
+            "id": "beta-e-09-o1",
+            "label": "How fast could Gordon run?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-09-o2",
+            "label": "What if everyone logged in at once?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-09-o5",
+            "label": "Draw me a smiley",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Faster than the network. People started phoning Gordon instead of emailing. He would run the message over himself.",
+          "He was the fastest connection we had. When he retired, he got a gold watch and the calves of a racehorse."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Monday mornings. Forty people at nine o'clock, and Gordon drew forty smileys with both hands.",
+          "He ran out of whiteboard and kept going up the wall. Guess where he ended up."
+        ],
+        "options": [
+          {
+            "id": "beta-e-09-o3",
+            "label": "On the ceiling",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-09-o4",
+            "label": "In another department",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "On the ceiling. Standing on a desk, drawing upwards, shouting 'Accounts is online!'",
+          "Nobody ever painted over them. On a slow day I look up and count them. There are always forty."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "In Marketing, drawing smileys for them by mistake. Marketing thought it was a campaign.",
+          "They put the smileys on a poster and the poster won an award. Gordon got the credit and asked for a bigger whiteboard."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. There. You are online. Two eyes, a smile, and a little antenna so you fit in.",
+          "Oh. I gave you an antenna. That makes you a robot on the map. IT will want to install updates on you. Act natural."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-e-10",
+    "topic": "beta",
+    "title": "The goodbye click",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Logging off used to be a ceremony. You said goodbye to the network out loud, and it said goodbye back with a click.",
+          "Then the modem made a sad little noise, like a dog that knows you are going out."
+        ],
+        "options": [
+          {
+            "id": "beta-e-10-o1",
+            "label": "Say goodbye like the old days",
+            "next": "r1"
+          },
+          {
+            "id": "beta-e-10-o2",
+            "label": "Did you ever skip the goodbye?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-e-10-o5",
+            "label": "Why was the modem sad?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Goodbye, network. Thank you for the four pictures and the two emails. Click.",
+          "Did you hear a click? No? That is because it has been gone for years. I still wait for it. I always will."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Once. I just pulled the plug. The next morning the modem would not connect. It sulked for three days.",
+          "I had to apologise in writing and dial in very gently. What do you give a modem that is sulking?"
+        ],
+        "options": [
+          {
+            "id": "beta-e-10-o3",
+            "label": "A new cable",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-e-10-o4",
+            "label": "A song",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A bright blue cable. It had not had a new one in years. It connected first time and gave the happiest screech I ever heard.",
+          "I still have that blue cable. I do not plug it into anything. I just like to know it is there."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I sang it its own song. 'Beep, boop, skreee.' It was very moved.",
+          "And then it was moved to a cupboard. But that is a different story, and the cupboard was quite nice."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Because it never knew if you were coming back. You had to call it again, and maybe the line would be busy.",
+          "So every night I left a note by the modem: 'back in the morning'. It could not read. But I like to think it slept better."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  }
+]

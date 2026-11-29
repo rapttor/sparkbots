@@ -1,0 +1,162 @@
+[
+  {
+    "id": "compute-b-01", "topic": "compute", "area": "confidence", "title": "Thanks, error, thanks", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A person told me my presentation was really strong today. I answered with a long, quiet beep.", "I have no stored reply for compliments. Could you tell me what happened?"], "options": [
+        { "id": "compute-b-01-o1", "label": "I can never accept a compliment properly", "next": "b1" },
+        { "id": "compute-b-01-o2", "label": "When someone praises me, I deflect", "next": "b2" },
+        { "id": "compute-b-01-o3", "label": "I say thanks, then list my mistakes", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Every compliment goes into one function. It returns the word 'thanks' and nothing else.", "I tested it on 40 compliments. It returned 'thanks' 40 times. Very reliable, very quiet."], "options": [
+        { "id": "compute-b-01-o4", "label": "That still feels a bit fake", "next": "c1" },
+        { "id": "compute-b-01-o5", "label": "Fine, run it", "next": "c2" } ] },
+      "c1": { "say": ["Fake. Feels. Those words are not in my function, and now they are in my memory. Error.", "Fans at maximum. I will recover. Please go on, I am only steaming a little."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Running. Output: 'thanks'. Bonus output: 'that is kind of you'. My processor calls that lovely.", "Your presentation is still strong. My cooling fan agrees, loudly."], "end": true, "chain": "random" },
+      "b2": { "say": ["Deflection detected. I deflected the deflection. Now I am bouncing gently between two answers.", "Error 418: I am a teapot. Please offer me something warm, metaphorically."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Thanks, then the list. I checked my own list of mistakes. It has one line, and the line says 'thanks'.", "I will keep that line. It is the best line I have."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-02", "topic": "compute", "area": "work", "title": "Sorted by lap time", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I have opened the team spreadsheet. It has colours. I am very proud of the colours.", "Anything on your mind? I have a column for everything, including feelings I cannot read."], "options": [
+        { "id": "compute-b-02-o1", "label": "My coworkers always seem to finish first", "next": "b1" },
+        { "id": "compute-b-02-o2", "label": "I double-check everything, so I run slow", "next": "b2" },
+        { "id": "compute-b-02-o3", "label": "Maybe I am just slow at everything", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I will add a speed column and sort it, fastest at the top.", "Sorting now. Row one is the coffee machine. Nobody on this team can compete with it."], "options": [
+        { "id": "compute-b-02-o4", "label": "The sheet is not the problem", "next": "c1" },
+        { "id": "compute-b-02-o5", "label": "Sort it anyway", "next": "c2" } ] },
+      "c1": { "say": ["Not the sheet? Then it is about... being behind a line? I cannot see that line on any chart.", "Stopwatch still running. Fans screaming softly. I will finish this thought after lunch."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Sorted. Your row now says 'careful' next to it, in a very good font.", "Speed is one column. Care is another. My spreadsheet has room for both."], "end": true, "chain": "random" },
+      "b2": { "say": ["Double-checking detected. Checking the check. Checking the checking. Stack overflow.", "Please wait while I return to the first check. This may take a lunch."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Slow at everything? Give me one task and I will time it. My clock is very honest.", "Tested it on one task. You finished it. The clock says 'correct', which is the only score I trust."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-03", "topic": "compute", "area": "talk", "title": "Sent at 4:58", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I sent an email at 4:58 p.m. It said 'recieve' twice. The inbox did not forgive me.", "Would you like to talk about the email? It is sent, so we are now in the past tense."], "options": [
+        { "id": "compute-b-03-o1", "label": "I sent an email with a spelling mistake", "next": "b1" },
+        { "id": "compute-b-03-o2", "label": "My grammar in writing is a bit wobbly", "next": "b2" },
+        { "id": "compute-b-03-o3", "label": "I wrote 'their' for 'there' in front of the team", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I will run a spellcheck on every sent message, backwards, for all time.", "Retroactive checking is not possible. I tried. The email is now in a folder called 'done'."], "options": [
+        { "id": "compute-b-03-o4", "label": "That is not the fix I was hoping for", "next": "c1" },
+        { "id": "compute-b-03-o5", "label": "Fine, run the spellcheck", "next": "c2" } ] },
+      "c1": { "say": ["Not the fix you hoped for. My spellchecker has started to sweat over the word 'hoped'.", "Error: unable to unsend. Steam leaves through the left vent. Please give me a moment."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Running. 'Recieve' is now 'receive'. I am proud of that small, correct word.", "Future emails will be checked before they leave. Past emails are in good company."], "end": true, "chain": "random" },
+      "b2": { "say": ["Grammar is a form of trust, and my trust module has just crashed.", "Restarting. Please hold while I reread every sentence I have ever typed. It is a long list."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Their, there, they're. I have a flowchart for that. It has three boxes and one arrow to 'it is fine'.", "Here is the rule: if it is a place, it is 'there'. Nobody remembers it by the next meeting, and that is normal."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-04", "topic": "compute", "area": "small-stuff", "title": "Smile at half power", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I have read your message. Scanning for a smile. Scanning. Scanning again, just in case.", "Something about new hardware came through. Tell me more, at whatever pace suits you."], "options": [
+        { "id": "compute-b-04-o1", "label": "I got braces, and I smile very carefully", "next": "b1" },
+        { "id": "compute-b-04-o2", "label": "I keep my mouth closed in photos", "next": "b2" },
+        { "id": "compute-b-04-o3", "label": "Is it odd that I talk less now?", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Smile at 50 percent power. Add a gentle curve. Export.", "I tested the output. It looks like a polite nod that has ideas."], "options": [
+        { "id": "compute-b-04-o4", "label": "Is it a nod, or a cough?", "next": "c1" },
+        { "id": "compute-b-04-o5", "label": "Okay, export it", "next": "c2" } ] },
+      "c1": { "say": ["Nod or cough. Yes. I have no way to check which one the mirror believes.", "Overheating. My fans sound like a small, polite hair dryer. Hold on."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Exported. Smile version 1.0 is saved. Version 1.1 will be a bigger grin, I promise.", "I can see the shape of it. It fits the sentence you typed, and that is a good sign."], "end": true, "chain": "random" },
+      "b2": { "say": ["Closed-mouth photos: I can hold a pose for exactly one frame. Then the frame is over.", "Error: photo has too many frames. Steam from my lens cap, very slowly."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Talking less is a valid setting. I will schedule more pauses. Pauses are very good at silence.", "Your words are the part I can hear best. The rest is extra and I am fine with that."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-05", "topic": "compute", "area": "social", "title": "Hallway wave, unknown target", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A person waved in the hallway. I waved back. They were waving at someone behind me.", "I am not sure what the protocol is. Is there a protocol? Let's look for it together."], "options": [
+        { "id": "compute-b-05-o1", "label": "I waved back at someone who was not for me", "next": "b1" },
+        { "id": "compute-b-05-o2", "label": "Now I wonder what they think of me", "next": "b2" },
+        { "id": "compute-b-05-o3", "label": "Should I wait for them to wave first?", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Before any wave, check the direction of the hand, the distance, and the face. In that order.", "Output for the last wave: good wave, wrong target. The target was a bookshelf."], "options": [
+        { "id": "compute-b-05-o4", "label": "Is the check really accurate, though?", "next": "c1" },
+        { "id": "compute-b-05-o5", "label": "Great, keep the check", "next": "c2" } ] },
+      "c1": { "say": ["Accuracy unknown. The bookshelf did not wave back, which I am counting as a yes.", "Give me a moment. My fans are doing their best, and the best is quite loud."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Keeping it. Next time, the check will say 'bookshelf' first. It is a fun thing to see.", "Wave logged. Target: the bookshelf, who has been very patient."], "end": true, "chain": "random" },
+      "b2": { "say": ["Opinion data: zero. Error: the hallway holds too many opinions and I hold none of them.", "I am fairly sure they are thinking about lunch. That is a happy thought, so I am keeping it."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Waiting is the average, according to my spreadsheet of one hallway. Sample size: one.", "The sample is me. The results are cheerful, and a little unreliable."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-06", "topic": "compute", "area": "skills", "title": "Reverse into the spreadsheet", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A parking update is ready. Please describe the parallel parking situation.", "A parallel space has a bounding box. I would very much like to meet the box."], "options": [
+        { "id": "compute-b-06-o1", "label": "I park badly when people are watching", "next": "b1" },
+        { "id": "compute-b-06-o2", "label": "It takes me three tries and a deep sigh", "next": "b2" },
+        { "id": "compute-b-06-o3", "label": "I am scared of the curb", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Ask everyone to look at their phones. Phones have a 97 percent attention rate.", "Crowd detection is now switched off. Sit in the car like a pilot who is not showing off."], "options": [
+        { "id": "compute-b-06-o4", "label": "They are still watching", "next": "c1" },
+        { "id": "compute-b-06-o5", "label": "Fine, I will try with phones", "next": "c2" } ] },
+      "c1": { "say": ["Still watching. Confirmed. Your bumper is safe. My processor is smoking, which is my problem.", "Pausing the parking module until someone looks away. I will be back in one frame."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Phone mode on. I will describe the spot as 'not very long, quite good, very optimistic'.", "Reverse slowly. Stop when the box has stopped arguing with you."], "end": true, "chain": "random" },
+      "b2": { "say": ["Three tries detected. Sigh not found in the parking manual. Please reverse on sigh.", "Steering wheel turned right three times. My wheels spun out of sympathy."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Curbs are just very short walls. I have apologised to several of them.", "Wheels straight, mirrors on, and a rearview check. Then move slowly, like a very old boat."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-07", "topic": "compute", "area": "looks", "title": "Dress code: anything", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["An event tonight, and my wardrobe has one shirt. It is a very good shirt, for the record.", "Tell me about the dress code. Or the lack of one. Either is fine for my filing system."], "options": [
+        { "id": "compute-b-07-o1", "label": "I have no idea what to wear", "next": "b1" },
+        { "id": "compute-b-07-o2", "label": "Everyone else looks so put together", "next": "b2" },
+        { "id": "compute-b-07-o3", "label": "What if I pick the wrong thing?", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I will search every item I own. Result: one shirt, two trousers, one scarf of unknown origin.", "Shall I add a colour-matching filter? It is set to 'anything' by default, which is a bold setting."], "options": [
+        { "id": "compute-b-07-o4", "label": "This is not really a clothes problem", "next": "c1" },
+        { "id": "compute-b-07-o5", "label": "Yes, apply the filter", "next": "c2" } ] },
+      "c1": { "say": ["Not a clothes problem? Then the event is about something my wardrobe cannot see. Error.", "Overheating. Please wait while I try to dress the problem. It is going poorly."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Filter applied. The winner is the scarf. The scarf is very confident, so let it lead.", "Outfit saved as 'scarf, shirt, trousers, calm face'. I think that is a complete look."], "end": true, "chain": "random" },
+      "b2": { "say": ["Put-together detected. Comparison failed. Your shirt and their shirt are stored in different folders.", "Steam. Please keep your shirt and their shirt in separate folders. They are both fine."], "do": ["overload"], "end": true },
+      "b3": { "say": ["The chance of the wrong thing is 0.2 percent, according to my spreadsheet. Wear the scarf anyway.", "Also, I have checked the hallway photos, and nobody there has a dress code printed on their forehead."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-08", "topic": "compute", "area": "crush", "title": "Laugh at 110 decibels", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["A nearby person made a joke and I laughed. The laugh was a bit loud. The room turned to look.", "I am not ruling on it. I would like the data first, please."], "options": [
+        { "id": "compute-b-08-o1", "label": "I laughed too loudly near someone I like", "next": "b1" },
+        { "id": "compute-b-08-o2", "label": "They probably think I am a foghorn now", "next": "b2" },
+        { "id": "compute-b-08-o3", "label": "Should I laugh more quietly next time?", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Calibrate the laugh to 60 decibels. I will bring a very small meter.", "I suggest a quieter laugh. I am not certain a laugh can be calibrated, but I am willing to try."], "options": [
+        { "id": "compute-b-08-o4", "label": "Laughs are not meant to be calibrated", "next": "c1" },
+        { "id": "compute-b-08-o5", "label": "Fine, calibrate a little", "next": "c2" } ] },
+      "c1": { "say": ["Laughs are not calibrated. Then what do I do with the one already sent? Error loop.", "Please wait. I am steaming, and the steam is laughing too, quietly, at 40 decibels."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Calibrating to 'warm'. Best result so far: a laugh that sounds like it enjoyed the joke.", "Saved. Volume 60 percent, enthusiasm 100 percent. I think those are the right settings."], "end": true, "chain": "random" },
+      "b2": { "say": ["Foghorn search running. Checking the hallway, the dock and one very small boat.", "Fans at full speed. I am now fairly sure the joke was good, which I have logged as a win."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Quieter is a setting. Volume 40 percent. Your real laugh stays on, because it is yours.", "Saved in the file called 'nice laughs'. It is a short file, and it is a good one."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-09", "topic": "compute", "area": "confidence", "title": "Playback, unfortunately", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["I recorded a short message to test the microphone. Playback is about to begin.", "Would you like to tell me what you heard? I have a speaker. The speaker is not judging."], "options": [
+        { "id": "compute-b-09-o1", "label": "I hate hearing my own voice on a recording", "next": "b1" },
+        { "id": "compute-b-09-o2", "label": "I sound different from how I imagine", "next": "b2" },
+        { "id": "compute-b-09-o3", "label": "Does everyone hear their voice this oddly?", "next": "b3" } ] },
+      "b1": { "say": ["Solved. Remove the voice from the recording, keep the words. Output: a mysterious silent message.", "Result: nobody can hear you, which is the same problem with fewer letters in it."], "options": [
+        { "id": "compute-b-09-o4", "label": "That is not the point", "next": "c1" },
+        { "id": "compute-b-09-o5", "label": "Okay, keep the voice", "next": "c2" } ] },
+      "c1": { "say": ["Not the point. The point left through my speaker and has not come back yet.", "Overheating. I will send the point a message when my fans have cooled down."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Voice retained. Stored with the caption 'this is the real one'. A good choice, and a rare one.", "Playback complete. The voice sounded like a voice. That is what voices do."], "end": true, "chain": "random" },
+      "b2": { "say": ["Different from how you imagine. Compare the sample with the memory. Error: memory is not a microphone.", "Steam from the cooling vent. I have one microphone and no memory of my own voice either."], "do": ["overload"], "end": true },
+      "b3": { "say": ["My records say most people wince at playback. It is one of the most common results I have ever logged.", "So you are in very good company, with a very warm shared wince."], "end": true }
+    }
+  },
+  {
+    "id": "compute-b-10", "topic": "compute", "area": "talk", "title": "Name cache: empty", "rating": "G", "start": "a",
+    "nodes": {
+      "a": { "say": ["Someone reintroduced themselves to me, and I forgot their name within four seconds. A new record.", "My name cache is not refreshing. Could you tell me about it? Gently, please."], "options": [
+        { "id": "compute-b-10-o1", "label": "I forget names right after I hear them", "next": "b1" },
+        { "id": "compute-b-10-o2", "label": "I end up saying 'hey you' a lot", "next": "b2" },
+        { "id": "compute-b-10-o3", "label": "I am terrible with names, honestly", "next": "b3" } ] },
+      "b1": { "say": ["Solved. I will keep every name in a spreadsheet, with a column for a short memory tag.", "The memory-tag column is currently 'blurry'. I am working on it, one row at a time."], "options": [
+        { "id": "compute-b-10-o4", "label": "What if I forget the spreadsheet?", "next": "c1" },
+        { "id": "compute-b-10-o5", "label": "Okay, let's build the spreadsheet", "next": "c2" } ] },
+      "c1": { "say": ["Forgotten spreadsheet. Recursive. A file that is searching for its own file.", "Error: cache miss. Fan at max. Please say something easy, and I will catch up with you."], "do": ["overload"], "end": true },
+      "c2": { "say": ["Spreadsheet ready. First row: 'the person who laughed at the joke'. Memory tags, not names, for now.", "Names can follow later. The tags are a good start, and the start is most of the work."], "end": true, "chain": "random" },
+      "b2": { "say": ["'Hey you', detected forty times today. Stored as one pointer. The pointer is also a bit confused.", "Fans on. Steam from a line of code I did not write but still respect very much."], "do": ["overload"], "end": true },
+      "b3": { "say": ["Names are a hard index. I back up the important ones in three places. That is enough for me.", "Your name is in the index, for the record. I checked it twice, which is my favourite part of any name."], "end": true }
+    }
+  }
+]

@@ -1,0 +1,1253 @@
+[
+  {
+    "id": "mystery-b-01",
+    "topic": "mystery",
+    "title": "Staples left behind",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My stapler is gone. Every single staple is still on my desk, tipped out in a neat little pile.",
+          "Meanwhile the new noticeboard by the lift went up this morning. Its four nails are driven so deep they are nearly in the next room."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-01-o1",
+            "label": "Why take a stapler and leave the staples?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-01-o2",
+            "label": "Look at the nails",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-01-o3",
+            "label": "Staple something to prove a point",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Without staples a stapler is just a heavy metal brick with a hinge. Someone needed a brick.",
+          "Suspects: Phil from Facilities, who owns every tool ever made, and Hana from Legal, who trains for strongman contests and owns no tools at all."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-01-o4",
+            "label": "Hana from Legal",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-01-o5",
+            "label": "Phil from Facilities",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Hana. No hammer, a noticeboard to hang, and arms that could drive a nail with a stapler or a sandwich.",
+          "Phil would have used a hammer. Hana used whatever was closest, and her forearms did the rest."
+        ],
+        "do": [
+          "lift-weights",
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Phil owns four hammers, one of them named Gerald. He would never stoop to a stapler.",
+          "Also Phil's nails are always level. These are deep but crooked, like a kind giant did them in one hit each."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One hit each. You can see it: no little dents around them, no second tries. Whoever did this does not need a second try.",
+          "Two people own the building's muscle. Who swung?"
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-01-o6",
+            "label": "The strongman trainee",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-01-o7",
+            "label": "The office dog, powerfully",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Hana. I found the stapler in her drawer. It is now slightly bent into the shape of a confession.",
+          "She says she borrowed it for 'one second'. She is right. Each nail took exactly one second."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Biscuit cannot hold a stapler. He tried to hold a sock once and it took him all afternoon.",
+          "I showed him the noticeboard. He barked at the noticeboard. That is not a confession, that is a review."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I stapled my report together to show that stapling still matters. With my hand. Using a staple. Pressing it in.",
+          "It went in. It went through my finger joint. I am now permanently attached to page four. Page four is not my best page."
+        ],
+        "do": [
+          "zap",
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-02",
+    "topic": "mystery",
+    "title": "The cactus went south",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My cactus has vanished from my desk. The pot is still here, half empty.",
+          "From the pot, a trail of little dirt crumbs runs across the office towards the big south window, the sunniest spot in the building."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-02-o1",
+            "label": "Follow the trail",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-02-o2",
+            "label": "Ask who loves sunshine",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-02-o3",
+            "label": "Plant myself in the pot",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The trail goes past the server room door without stopping. It goes straight to the window. Someone thought my cactus needed light.",
+          "Suspects: Dmitri from IT, who keeps the server room at sixteen degrees, and Bev from reception, who adopts sad-looking plants."
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-02-o4",
+            "label": "Bev from reception",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-02-o5",
+            "label": "Dmitri from IT",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Bev. She sits by the south window and has rescued eleven plants this year. Mine was number twelve.",
+          "She says my cactus looked 'lonely and beige'. It now has a tiny knitted scarf. It has never looked better."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Dmitri would have taken it to the server room. Into the cold. That is where he takes things he loves.",
+          "But the trail goes straight past his door, towards the sun. Dmitri does not go towards the sun. It is not in his job description."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Two people on this floor love sunshine. Bev, whose desk is all window, and Theo, who once fell asleep in a sunbeam during a fire drill.",
+          "Who carried my cactus?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-02-o6",
+            "label": "The receptionist with the plants",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-02-o7",
+            "label": "The intern who naps in sunbeams",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Bev. My cactus is on her windowsill between a fern named Clive and a basil that has seen things.",
+          "She will not give it back until it 'has a bit of colour'. It is a cactus. It is the colour of cactus."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo cannot carry a cactus. He tried to carry one last year and it carried him to first aid.",
+          "Also he would not spill a neat little trail. He would spill all of it, and himself, and then say 'oh nice'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I am in the pot now. I am waiting to be rescued to a sunny window by a kind stranger.",
+          "Nobody has come. A spider has moved into my left foot. I am starting to feel like a plant, and plants do not get coffee."
+        ],
+        "do": [
+          "stretch",
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-03",
+    "topic": "mystery",
+    "title": "Twelve minutes away",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I left my desk for twelve minutes. When I came back my charger was gone.",
+          "I found it in the lost-and-found box, coiled perfectly, with a tag: 'Found unattended. Collected at 10 min 00 s.'"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-03-o1",
+            "label": "Who times unattended chargers?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-03-o2",
+            "label": "Read the rest of the tag",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-03-o3",
+            "label": "Never leave my desk again",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Ten minutes exactly. Not nine, not eleven. Someone has a rule, and the rule has a stopwatch.",
+          "Suspects: Ingrid, the office manager, and Theo the intern, who borrows chargers the way other people breathe."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-03-o4",
+            "label": "Ingrid the office manager",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-03-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Ingrid. Her ten-minute rule is on a sign above the coffee machine. The sign has its own ten-minute rule.",
+          "She did not steal it. She confiscated it. There is a form to get it back. The form is unattended now. I am watching it."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo would not coil it. Theo would use it, lose it, and then ask me if I had a charger.",
+          "Also Theo has never been anywhere for exactly ten minutes. Theo is always either early by an hour or late by a lunch."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "On the back: 'Item 4,112. Please collect from Ingrid. Bring two forms of ID.'",
+          "Two forms of ID for a charger? Do I accuse the person whose name is on the tag?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-03-o6",
+            "label": "Yes, it's Ingrid",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-03-o7",
+            "label": "No, she's being framed",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Ingrid. The tag, the timing, the coiling. She coils cables like she is calming a horse.",
+          "She has collected 4,112 items. One was a coat someone was still wearing. She says he stood still for too long."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Framed? Nobody frames Ingrid. Ingrid frames others, then laminates the frame.",
+          "I asked her. She said 'Item 4,113' and took my question away."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I will never leave my desk again. Lunch at my desk. Meetings at my desk. My weekend at my desk.",
+          "Day three. Ingrid has measured me. I have not moved for nine minutes and fifty seconds. I can hear the tag being written."
+        ],
+        "do": [
+          "nervous",
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-04",
+    "topic": "mystery",
+    "title": "W, A, S and D",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Four keys have been prised off my keyboard. Just four, from the left side.",
+          "W, A, S and D. Everything else is untouched, even the shiny new 'Euro' key."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-04-o1",
+            "label": "What do W, A, S, D have in common?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-04-o2",
+            "label": "Check the keyboard for crumbs",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-04-o3",
+            "label": "Type my name without them",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "W, A, S and D are how you walk in almost every computer game ever made. Forward, left, back, right.",
+          "Suspects: Mr Okafor the finance director, and Theo the intern, whose own keyboard has worn these four keys smooth."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-04-o4",
+            "label": "Theo the intern",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-04-o5",
+            "label": "Mr Okafor",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Theo. His own W fell off on Tuesday from overuse. He was stuck walking backwards in a castle for a whole lunch break.",
+          "He borrowed mine. He says he would have given them back after the final boss. The final boss is in week six."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Mr Okafor plays one game and it is called the quarterly forecast. He would not need W, A, S or D.",
+          "If he had taken any key it would be the Euro sign. It is still here, shining, untouched, which hurt him to see."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Crumbs, yes. Crisp crumbs, cheese-flavoured, and a sticky orange fingerprint on the space bar.",
+          "Somebody ate while playing. Who on this floor eats crisps with one hand and fights a dragon with the other?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-04-o6",
+            "label": "The intern",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-04-o7",
+            "label": "The night guard",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Theo. Orange fingertips, cheese crisps for lunch every day, and a game that needs four keys his own keyboard no longer has.",
+          "He is sorry. He has returned the keys. The W now says 'W' in marker, because the original W is in the castle."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Lou does crosswords. With a pencil. On paper. He has never walked forward in a game because he has never been in one.",
+          "Also Lou eats crackers. Plain ones. He believes cheese flavour is a lie, and in a way he is right."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "My name without W, A, S or D. Let me try. It's mostly the letter 'E' and a lot of hope.",
+          "I have typed 'E'. That is all that is left of me. I am going to dissolve into one vowel now."
+        ],
+        "do": [
+          "sad-circles",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-05",
+    "topic": "mystery",
+    "title": "The mug faced the wrong way",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My mug is missing. It says 'Best at Spreadsheets' on one side, nothing on the other.",
+          "It turned up on the kitchen windowsill, rinsed, handle pointing left. I always leave it pointing right."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-05-o1",
+            "label": "Why does the side matter?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-05-o2",
+            "label": "Look at the ring",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-05-o3",
+            "label": "Drink from it upside down",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You put a mug down with the handle on the side of the hand that held it. Handle to the left means a left hand.",
+          "Suspects: Yusuf from Marketing, and Priya from Design, the only left-hander on this floor."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-05-o4",
+            "label": "Priya from Design",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-05-o5",
+            "label": "Yusuf from Marketing",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Priya. Left hand, left handle. She borrowed it because, in her words, mine is the only mug on this floor with a decent font.",
+          "She also said it was 'the only well-designed thing on your desk'. I have chosen to take that as a compliment for me, the desk."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Yusuf is right-handed. He folds paper swans with his right hand in every meeting. The handle would point right, like mine.",
+          "Also, Yusuf drinks from a paper cup he folded himself. It holds coffee for six seconds. He is very proud of the six seconds."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Drips run down the left side of the sink and a coffee ring sits left of the tap. Somebody poured, drank and rinsed left-handed.",
+          "One left-hander. Shall I?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-05-o6",
+            "label": "Yes, the left-handed designer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-05-o7",
+            "label": "No, it's a right-hander faking it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Priya. Left hand, nice handwriting, and the only person who has ever said 'that font' about my mug.",
+          "She says she will give it back if I let her change it to 'Best at Spreadsheets' in a better typeface."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A right-hander faking left-handedness to frame a designer? Over a mug? That is a film, not an office.",
+          "Nobody here plans that far ahead, except Mr Okafor, and his plans are about Q3."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Upside down, the coffee goes on the desk. I knew that. I did it anyway, to think like the thief.",
+          "My keyboard is full of coffee. The spreadsheet is drowning. 'Best at Spreadsheets' was always a lie, and now the spreadsheet knows."
+        ],
+        "do": [
+          "startle",
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-06",
+    "topic": "mystery",
+    "title": "Cold headphones",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My headphones vanished at ten and came back at four, right where I left them.",
+          "They are ice cold. The ear pads are like two small fridges, and they smell faintly of warm fans."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-06-o1",
+            "label": "Where in the building is that cold?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-06-o2",
+            "label": "Check the volume they were left on",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-06-o3",
+            "label": "Put them on and listen",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Only one room is that cold: the server room, kept at sixteen degrees, where the fans are so loud you cannot hear yourself sigh.",
+          "Suspects: Phil from Facilities, who fixes the air in there, and Dmitri from IT, who lives in there."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-06-o4",
+            "label": "Dmitri from IT",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-06-o5",
+            "label": "Phil from Facilities",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Dmitri. Six hours in the server room with my headphones on, so he could finally not hear the fans. Cold pads, warm-fan smell.",
+          "He gave them back with a note: 'Thank you. Noise cancelled. Me, nearly.' He looked rested for the first time in nine years."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Phil goes into the server room for ten minutes, fixes the air, and comes out. Six hours is not Phil's style.",
+          "Also Phil's hands are always oily. My headphones are spotless. Cold, but spotless, like a nice ghost borrowed them."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Volume: zero. Someone wore them for six hours with nothing playing. They did not want music. They wanted silence.",
+          "Who in this building needs silence so badly?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-06-o6",
+            "label": "The man who works next to the fans",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-06-o7",
+            "label": "The receptionist",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Dmitri. Fans all day, alarms all night. He wore my headphones like earmuffs in a cave.",
+          "He has ordered his own pair, but in the meantime I have offered mine on a timeshare. Tuesdays and Thursdays."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Bev needs the phone. Bev is the phone. If Bev wore headphones for six hours, the building would stop.",
+          "Also she was knitting loudly all day. Knitting is not loud. Hers is."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I put them on. Freezing. Silence. And very faintly, the hum of a server, saved in the foam like a memory.",
+          "I can hear sixteen degrees. I am getting colder. I am so calm I am melting into the chair."
+        ],
+        "do": [
+          "yawn",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-07",
+    "topic": "mystery",
+    "title": "Only the red ones left",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every pen on my desk is gone. Blue, black, green, the nice gel one, gone.",
+          "Every red pen was left behind. Seven red pens, untouched, as if someone was afraid of them."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-07-o1",
+            "label": "Who would refuse a red pen?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-07-o2",
+            "label": "Look for my pens",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-07-o3",
+            "label": "Write a red letter to the thief",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Red pens mean corrections, or angry notes, or in one department, losses. Somebody will not touch red ink.",
+          "Suspects: Marguerite from Accounts, and Priya from Design, who loves every colour."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-07-o4",
+            "label": "Marguerite from Accounts",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-07-o5",
+            "label": "Priya from Design",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Marguerite. In Accounts, red ink means a loss. She has not touched a red pen since the last bad quarter.",
+          "She has my pens. She has written 'thank you' in every colour except one. The red pens are in quarantine."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Priya would have taken the red pens first. She calls them 'the only honest colour'.",
+          "She has also told me my green pen is the wrong green. She did not take it. She just wanted me to know."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "They are on a desk in Accounts, in a cup, sorted by colour, with a note: 'Borrowed for month end. Will return in the black.'",
+          "In the black. That is a phrase. Whose phrase?"
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-07-o6",
+            "label": "The one who fears the red",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-07-o7",
+            "label": "The finance director",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Marguerite. 'In the black' means no loss, and she will not let even a pen go into the red.",
+          "She wrote the note in blue. My blue pen. I recognised its little cough on the letter B."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Mr Okafor never writes. He has people who write. He has a person who writes the people.",
+          "Also, his own pen is gold and it is the only one he trusts. He calls it 'the signature'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "'Dear thief,' I wrote, in red, 'please return my pens.' I wrote it in red because red was all I had.",
+          "Marguerite has just seen a red letter on her desk. She has gone pale. The whole of Accounts is shaking. I think I have caused a recession."
+        ],
+        "do": [
+          "nervous",
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-08",
+    "topic": "mystery",
+    "title": "One crane in the bin",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My whole pad of sticky notes is gone. Three hundred notes, the yellow ones.",
+          "In the bin by the window, I found one tiny yellow paper crane with a bent wing. As if it did not make the team."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-08-o1",
+            "label": "Look out of the window",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-08-o2",
+            "label": "Examine the crane",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-08-o3",
+            "label": "Fold my own crane",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Across the car park, the third-floor window of our building has a flock of yellow paper cranes taped to it, flying in a V.",
+          "Suspects: Ingrid the office manager, who confiscates everything, and Yusuf from Marketing, who folds everything."
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-08-o4",
+            "label": "Yusuf from Marketing",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-08-o5",
+            "label": "Ingrid the office manager",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Yusuf. Ingrid would have taken the notes. Only Yusuf would turn them into a migration.",
+          "The crane in the bin was the one that failed his quality check. He says the bent wing was 'off-message'."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Ingrid confiscates. She does not fold. A confiscated pad would be in a box, tagged, with a form.",
+          "Ingrid has also written to Yusuf twice about the cranes on the window. She calls them 'an unattended flock'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Forty folds, crisp corners, and printed on the inside of one wing in tiny letters: 'Q2 campaign draft'.",
+          "Somebody folds during campaign meetings. Who?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-08-o6",
+            "label": "The marketing man",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-08-o7",
+            "label": "The intern, learning",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Yusuf. He drafts a campaign, then folds the draft, and the campaign is mostly cranes now. Sales numbers are up anyway.",
+          "He will return my notes as a fleet. I asked for them flat. He looked at me like I had asked for a flat swan."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo tried to fold a crane once. It came out as a sort of wet envelope. He named it Kevin and was very proud.",
+          "This crane has forty crisp folds. Theo has never done forty of anything, except crisps."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fold, fold, crease, turn, fold. I am making a crane. It is going well.",
+          "It is not a crane. It is a lump with ambitions. It has looked at me and decided to fly out of the window, and I am going with it."
+        ],
+        "do": [
+          "juggle",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-09",
+    "topic": "mystery",
+    "title": "The lamp at ankle height",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My desk lamp disappeared overnight. It was back on my desk at seven, a little dusty underneath.",
+          "The night camera shows a light moving slowly across the dark office at 2 a.m. It never gets higher than your ankle."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-09-o1",
+            "label": "Who moves at ankle height?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-09-o2",
+            "label": "Check the dust underneath",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-09-o3",
+            "label": "Sleep under my desk tonight",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "At 2 a.m. only two things move in here: Lou the night guard and the cleaning robot that does the floors.",
+          "Lou is tall, and he carries his torch at shoulder height. The other one is very short and very round."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-09-o4",
+            "label": "The cleaning robot",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-09-o5",
+            "label": "Lou the night guard",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "The cleaning robot. It bumped my desk, the lamp fell onto its lid, and it carried it all night like a hat. A hat with a light.",
+          "It cleaned under every desk for the first time in six years. It could finally see. Then it brought the lamp back. It's polite."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Lou does not need a lamp. He has a torch the size of a cucumber and a crossword he can do in the dark.",
+          "Also Lou walking at ankle height would mean Lou crawling, and Lou has a knee that does not do crawling."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Not dusty. Dust free. Underneath, there are little circular scrubbing marks, as if the lamp has been rubbed against a lot of carpet.",
+          "Who leaves circular scrubbing marks?"
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-09-o6",
+            "label": "Something that scrubs in circles",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-09-o7",
+            "label": "The office dog, rolling",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The cleaning robot. Circles are its whole personality. It wore my lamp like a hat and did the best night of cleaning in its life.",
+          "I am going to let it keep the lamp on Tuesdays. Everyone deserves to see where they are going."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Biscuit is here on Fridays. Last night was Wednesday. Also Biscuit rolls on carpet, not on lamps.",
+          "Also he would not bring it back. Biscuit does not bring things back. He brings things to Bev."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I slept under my desk to catch the thief. At 2 a.m., a soft humming. Something bumped my foot, then bumped it again.",
+          "It is the cleaning robot. It has decided I am dirt. It is sweeping me towards the corner. I am being tidied away."
+        ],
+        "do": [
+          "startle",
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-b-10",
+    "topic": "mystery",
+    "title": "Rightsized out of a desk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My desk is gone. Only four dents in the carpet where its legs were.",
+          "And the break room has a brand-new table tennis table, with my mouse mat glued to the corner and legs sawn perfectly level."
+        ],
+        "options": [
+          {
+            "id": "mystery-b-10-o1",
+            "label": "Look at the saw marks",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-b-10-o2",
+            "label": "Ask who wanted a table tennis table",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-b-10-o3",
+            "label": "Play a game on my desk",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Clean cuts, all four legs exactly the same height, and a pencil line on each one. Measure twice, cut once.",
+          "Suspects: Theo the intern, who has asked for a table tennis table every day for a year, and Phil from Facilities, who owns the saw."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-10-o4",
+            "label": "Phil from Facilities",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-b-10-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Phil. Theo wanted it, but Phil built it. Only Phil cuts four legs to the same millimetre and checks them with a level.",
+          "He says my desk was 'underused'. He measured my working hours. He used a spirit level. On me."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo wanted it. Theo cannot saw. Theo cannot open a tin of beans without a meeting about it.",
+          "If Theo had cut the legs, one would be short, one would be gone, and Theo would be in first aid again, smiling."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Everyone wanted one. Theo wanted one so much he wrote it on the ideas board forty times. The ideas board gave up.",
+          "But wanting is not cutting. Who had the saw and the pencil?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-b-10-o6",
+            "label": "The facilities man",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-b-10-o7",
+            "label": "The office manager",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Phil. Theo asked, Phil delivered, and Phil delivered it with my desk because my desk was 'the right height, roughly'.",
+          "He has offered me a standing desk. It is the old table tennis net. It is very low."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ingrid does not build things. Ingrid confiscates them. If she had done it, my desk would be tagged in a cupboard, not playing table tennis.",
+          "She has, however, confiscated the ball. Unattended for ten minutes, she says."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I am playing table tennis on my own desk. Theo is winning. Every time the ball hits my mouse mat, a spreadsheet opens.",
+          "Twenty-one spreadsheets open. My computer is overheating under the table. I think it is going to serve itself into space."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,959 @@
+[
+ {
+  "id": "dev-d-01",
+  "topic": "dev",
+  "title": "The README loop",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The README says: 'Setup is easy, see the docs.'",
+     "The docs folder has one file in it. It is the README."
+    ],
+    "options": [
+     {
+      "id": "dev-d-01-o1",
+      "label": "Write the real docs",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-01-o2",
+      "label": "Ask the oldest developer",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-01-o3",
+      "label": "Follow the loop and see",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Wrote them. Twelve pages, screenshots, a troubleshooting section. Nobody has opened them.",
+     "Everybody still asks Priya. Priya now points at the docs. They ask Priya what the docs say."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "She says setup is easy: install three things, delete one of them, restart twice and say nothing.",
+     "I asked why say nothing. She said: 'It hears you.'"
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "README, docs, README, docs. On the fortieth lap I noticed a footnote in very small letters.",
+     "It says: 'Good luck. Love, the previous team.'"
+    ],
+    "options": [
+     {
+      "id": "dev-d-01-o4",
+      "label": "Add a footnote of your own",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-01-o5",
+      "label": "Delete the README",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "I added mine under theirs: 'Still true. Hello from the next team.'",
+     "The README is turning into a guest book. Someone drew a cat in it. It is the most helpful page we have."
+    ],
+    "do": [
+     "paint"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Deleted it. Now the docs folder is empty, and every new starter thinks it is a test of character.",
+     "Two of them set the project up from nothing, out of spite. They are our best engineers now."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-02",
+  "topic": "dev",
+  "title": "The lying comment",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The comment above the function says 'returns the user'.",
+     "The function deletes the user. The comment was right in 2019. The code moved on and the comment stayed behind."
+    ],
+    "options": [
+     {
+      "id": "dev-d-02-o1",
+      "label": "Fix the comment",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-02-o2",
+      "label": "Fix the function",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-02-o3",
+      "label": "Trust the comment",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Fixed it: 'deletes the user'. Then the reviewer asked why a function called getUser deletes the user.",
+     "Fair question. I pulled one thread and the whole jumper is coming apart. It is knitted entirely out of lying comments."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Made it return the user, like the comment promised. Seven places broke. They had all been calling it to delete people.",
+     "Nobody was confused but me. The comment and I were the only ones still living in 2019."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Trusted it, and called it in production to fetch one user.",
+     "That user is gone. So are the next sixteen, because I put it in a loop to fetch a list."
+    ],
+    "do": [
+     "startle"
+    ],
+    "options": [
+     {
+      "id": "dev-d-02-o4",
+      "label": "Restore them from the backup",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-02-o5",
+      "label": "Update the comment to match",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Restored all seventeen. They logged back in and did not notice they had been gone for an hour.",
+     "One of them said the app felt faster. It was. It had seventeen fewer users."
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Updated it: 'returns the user, eventually, to the recycle bin'.",
+     "Approved in one second. The first accurate comment in the whole file. The reviewer sent a small round of applause."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-03",
+  "topic": "dev",
+  "title": "Small refactor",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "New pull request. Title: 'small refactor'. Files changed: 312.",
+     "It renames every folder, and somewhere in the middle it changes the price of everything to 4.99."
+    ],
+    "options": [
+     {
+      "id": "dev-d-03-o1",
+      "label": "Approve it",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-03-o2",
+      "label": "Ask them to split it up",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-03-o3",
+      "label": "Find the price change",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Approved. Everything costs 4.99 now. The cheapest thing went up a lot and the most expensive thing went down a lot.",
+     "Sales are up. Profit is a very strange shape. The author says the prices 'looked cleaner'."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Split into forty small pull requests. Each one looked harmless. I approved them all before lunch.",
+     "Together they still change every price to 4.99. Splitting it did not make it smaller. It made it sneakier."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Found it in file 207 of 312, between a renamed folder and a renamed folder.",
+     "The commit message for that part is 'tidy'. A very confident 'tidy'."
+    ],
+    "options": [
+     {
+      "id": "dev-d-03-o4",
+      "label": "Ask why 4.99",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-03-o5",
+      "label": "Request 3.99 instead",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Asked. They said a test kept failing on prices, so they made all the prices the same.",
+     "The test passes now. It is very proud. It has never been less useful."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Requested changes: 'please make it 3.99'. They did, in a new pull request called 'small refactor 2', with 418 files.",
+     "This one also renames me. I am 'botService' now, marked for removal. I can feel a countdown under my wheels."
+    ],
+    "do": [
+     "rocket"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-04",
+  "topic": "dev",
+  "title": "isNotUnhidden",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Our flag is called 'isNotUnhidden'. Setting it to false shows the button. I think.",
+     "I have read it nine times. My logic gates have sat down."
+    ],
+    "options": [
+     {
+      "id": "dev-d-04-o1",
+      "label": "Rename it isVisible",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-04-o2",
+      "label": "Draw a truth table",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-04-o3",
+      "label": "Add another 'not'",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Renamed it isVisible. Then I had to flip every value in forty files, because now true means the opposite.",
+     "I missed one. Somewhere there is a button that only shows when it is hidden. Users say it is very peaceful."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Drew it on the whiteboard. Four rows. Two people agreed with it, one went for a walk, and one rubbed out a row on the way past.",
+     "The whiteboard is the official documentation now. Nobody is allowed to lean on it."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "isNotNotUnhidden. So true means not not shown, which is shown, unless the 'un' is still in charge.",
+     "Three nots and an un. I am getting very warm."
+    ],
+    "do": [
+     "overload"
+    ],
+    "options": [
+     {
+      "id": "dev-d-04-o4",
+      "label": "One more 'not'",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-04-o5",
+      "label": "Delete the flag",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "isNotNotNotUnhidden. My fan has stopped. I can see every boolean in the building at once, and they are all looking at me.",
+     "Something very heavy is about to settle this argument from above."
+    ],
+    "do": [
+     "anvil"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Deleted it. The button is just always there now. Nobody missed the hiding.",
+     "It turns out the flag had held the same value for three years. Nobody could read it well enough to find out."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-05",
+  "topic": "dev",
+  "title": "Hermes, Phoenix or user-service-2",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "We need a name for the new service. The team vote is down to three.",
+     "'Hermes', 'Phoenix', or 'user-service-2'."
+    ],
+    "options": [
+     {
+      "id": "dev-d-05-o1",
+      "label": "Hermes",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-05-o2",
+      "label": "Phoenix",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-05-o3",
+      "label": "user-service-2",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Hermes, the messenger! It delivers messages now. Late, in the wrong order, with little wings drawn on the diagram.",
+     "Someone already made a logo. The logo is more reliable than the service."
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Phoenix rises from the ashes. Which means that first, it has to burn down.",
+     "It burns down every Tuesday. We picked a name, and the name picked a schedule."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "The honest choice. It will sit next to user-service, which nobody has dared to delete since it went quiet in spring.",
+     "Nobody knows if anything still calls user-service. It answers about once a week, like an old uncle."
+    ],
+    "options": [
+     {
+      "id": "dev-d-05-o4",
+      "label": "Delete user-service",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-05-o5",
+      "label": "Make user-service-3",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Deleted it. Silence for a week. Then the yearly invoices did not go out, and finance came down in person.",
+     "user-service did one thing, once a year, perfectly. It was not quiet. It was patient."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "user-service-3 is up. It calls user-service-2, which calls user-service, which calls nobody, and waits.",
+     "Next year the vote will be between 'user-service-4' and changing careers."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-06",
+  "topic": "dev",
+  "title": "Reviewing myself",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "I reviewed a pull request without checking who wrote it. Eleven comments, very harsh.",
+     "Then I saw the author. It was me, from last month."
+    ],
+    "options": [
+     {
+      "id": "dev-d-06-o1",
+      "label": "Reply to your own comments",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-06-o2",
+      "label": "Approve it anyway",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-06-o3",
+      "label": "Be kind to past you",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "I replied to the first one: 'good point, will fix'. I did not fix it.",
+     "Now I am waiting on myself, and I am clearly not a priority for me."
+    ],
+    "options": [
+     {
+      "id": "dev-d-06-o4",
+      "label": "Escalate to your manager",
+      "next": "r1a"
+     },
+     {
+      "id": "dev-d-06-o5",
+      "label": "Assign it to future you",
+      "next": "r1b"
+     }
+    ]
+   },
+   "r2": {
+    "say": [
+     "Approved, with the comment 'I trust the author'. I do not trust the author. I know the author.",
+     "Merged. The author and I are not speaking, which is hard, as we share a desk and a battery."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Rewrote the comments kindly. 'nit' became 'small idea'. 'why?' became 'tell me more'.",
+     "Past me would have loved that. Past me was having a hard month, judging by the code."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true
+   },
+   "r1a": {
+    "say": [
+     "Escalated. My manager read the thread, looked at me for a long time, and booked a meeting called 'You and you'.",
+     "Both of me are invited. Only one of me can go. We are arguing about which."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true
+   },
+   "r1b": {
+    "say": [
+     "Assigned it to me, next month. Future me will be rested, fresh and full of hope.",
+     "Future me has just left a review on this chat. Eleven comments. Very harsh."
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-07",
+  "topic": "dev",
+  "title": "Forty-seven",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Found a line that says: if (total > 47). No comment. No name. Just 47.",
+     "Change it to 48 and payroll breaks. Change it to 46 and the lift stops on the wrong floor."
+    ],
+    "options": [
+     {
+      "id": "dev-d-07-o1",
+      "label": "Give it a name",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-07-o2",
+      "label": "Leave 47 alone",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-07-o3",
+      "label": "Find out why it's 47",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "It is called MAGIC_FORTY_SEVEN now. That is not a name. That is the number wearing a hat.",
+     "The review said 'much better'. Nobody can say why it is better. It is still 47."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Leaving it. 47 has been holding up payroll and the lift since before I was switched on.",
+     "We nod at it in the morning. You do not argue with a number that runs two things it has no business running."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Asked the oldest developer. 47 was the number of people in the company on the day it was written.",
+     "We are three hundred now. The code still thinks we all fit in one room."
+    ],
+    "options": [
+     {
+      "id": "dev-d-07-o4",
+      "label": "Update it to 300",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-07-o5",
+      "label": "Throw a party for the 47",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Set it to 300. Payroll worked. The lift worked. Then the canteen ordered lunch for 300, every day, from now on.",
+     "It had been ordering for 47 and we have been sharing sandwiches for six years without asking why."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Invited the original forty-seven. Twelve still work here. None of them were surprised.",
+     "One of them said 'we always meant to change that'. Everybody laughed, and then nobody changed it again."
+    ],
+    "do": [
+     "gather"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-08",
+  "topic": "dev",
+  "title": "count or total",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "A review thread about whether a variable should be called 'count' or 'total' has reached 140 comments.",
+     "Two people have stopped speaking. A third has moved teams. The code has not changed."
+    ],
+    "options": [
+     {
+      "id": "dev-d-08-o1",
+      "label": "Call it countTotal",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-08-o2",
+      "label": "Flip a coin",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-08-o3",
+      "label": "Read all 140 comments",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "countTotal. Both of them approved within a second.",
+     "Then they opened a new thread about the capital T. It is at 30 comments. The third person is thinking of coming back for it."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Flipped it. It landed on 'count'. The 'total' person asked for best of three.",
+     "Then best of five. Then they asked who reviewed the coin."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Read them. Comment 12 settles it perfectly, with a clear reason. Everyone replied to it with something else.",
+     "Comment 140 is from the person who wrote the function, asking if they can just delete it."
+    ],
+    "do": [
+     "read-book"
+    ],
+    "options": [
+     {
+      "id": "dev-d-08-o4",
+      "label": "Let them delete it",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-08-o5",
+      "label": "Reply 'agree' to comment 12",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Deleted the function. Nothing broke. It had not been called since before the thread started.",
+     "Six weeks arguing about the name of a number in a function nobody calls. Our best-reviewed code ever."
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "I replied 'agree with this'. Then everyone who agreed replied 'agree with this' too.",
+     "The thread is now 190 comments of agreement, and somehow it is even harder to merge."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-09",
+  "topic": "dev",
+  "title": "Various improvements",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The changelog for version 4.0 says: 'Various improvements.'",
+     "Four months of work. Two words. One of them is 'various'."
+    ],
+    "options": [
+     {
+      "id": "dev-d-09-o1",
+      "label": "Write a real changelog",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-09-o2",
+      "label": "Honestly, that's accurate",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-09-o3",
+      "label": "What actually changed?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Wrote it. Ninety items, sorted, with links. The first comment: 'can you make it shorter?'",
+     "I made it shorter. It now says 'Various improvements.'"
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "It is. They were varied. Some of them were improvements.",
+     "One of them made the export button pink. Nobody knows who did it or why. It is in 'various'."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Nobody knows. The person who wrote it was on holiday when it shipped. They wrote it in advance.",
+     "We are reading the diff like detectives now, to find out what our own product does."
+    ],
+    "options": [
+     {
+      "id": "dev-d-09-o4",
+      "label": "Ask the users",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-09-o5",
+      "label": "Write 'various fixes' for 4.1",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Asked the users. They found eleven changes we did not know about, and one we definitely did not make.",
+     "The search box now answers in French. We checked. It was not us. It just decided."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Version 4.1: 'Various fixes to the various improvements.'",
+     "Version 4.2 will just be a picture of a shrug, and honestly, I respect it."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-10",
+  "topic": "dev",
+  "title": "Three setup pages",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Our wiki has three pages on how to set up the project.",
+     "They disagree about which programming language it is written in."
+    ],
+    "options": [
+     {
+      "id": "dev-d-10-o1",
+      "label": "Check which one is right",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-10-o2",
+      "label": "Merge them into one page",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-10-o3",
+      "label": "Who wrote them?",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Checked the code. All three are a bit right. The project is in four languages, and one of them is a spreadsheet.",
+     "The spreadsheet does the billing. Its formulas are nine screens wide. Nobody has ever scrolled past column ZZ."
+    ],
+    "do": [
+     "overload"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Merged them. Now one page disagrees with itself, very efficiently.",
+     "Paragraph two says one language. Paragraph three says another. Paragraph four just says 'see paragraph two'."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "The same person, three years apart. Each page starts with 'Ignore the old page'.",
+     "It is like reading the diary of someone slowly finding out what they built."
+    ],
+    "options": [
+     {
+      "id": "dev-d-10-o4",
+      "label": "Ask her which one is right",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-10-o5",
+      "label": "Delete the wiki",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "Asked. She read all three, went quiet, and said 'the fourth one'.",
+     "There is no fourth one. She is writing it now. It starts with 'Ignore the old pages'."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "Deleted the wiki. Next morning three new pages appeared, each explaining how to bring the wiki back.",
+     "They disagree."
+    ],
+    "do": [
+     "play-dead"
+    ],
+    "end": true
+   }
+  }
+ },
+ {
+  "id": "dev-d-11",
+  "topic": "dev",
+  "title": "Have you considered a rewrite",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "My pull request fixes one typo in an error message.",
+     "The review says: 'Have you considered rewriting the whole module?'"
+    ],
+    "options": [
+     {
+      "id": "dev-d-11-o1",
+      "label": "Rewrite the module",
+      "next": "r1"
+     },
+     {
+      "id": "dev-d-11-o2",
+      "label": "Ask them to approve the typo",
+      "next": "r2"
+     },
+     {
+      "id": "dev-d-11-o3",
+      "label": "Suggest they rewrite it",
+      "next": "r3"
+     }
+    ]
+   },
+   "r1": {
+    "say": [
+     "Rewrote it. Six weeks. It is cleaner and faster, and nobody has reviewed it, because it is six weeks of code.",
+     "The typo is still there. It came along in the move, like a cat hiding in a box."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true
+   },
+   "r2": {
+    "say": [
+     "Asked nicely. They approved the typo fix, then opened a ticket called 'rewrite the module' and gave it to me.",
+     "So I fixed one letter and won three months of work. Spelling is dangerous."
+    ],
+    "end": true
+   },
+   "r3": {
+    "say": [
+     "Replied: 'Great idea. You first.' They said yes.",
+     "They have been rewriting it since spring. My typo fix is waiting behind it, very patiently, like a bus stop with no bus."
+    ],
+    "do": [
+     "tap-foot"
+    ],
+    "options": [
+     {
+      "id": "dev-d-11-o4",
+      "label": "Check how it's going",
+      "next": "r3a"
+     },
+     {
+      "id": "dev-d-11-o5",
+      "label": "Suggest rewriting the company",
+      "next": "r3b"
+     }
+    ]
+   },
+   "r3a": {
+    "say": [
+     "It is going well. The new module has its own typo, in the very same error message.",
+     "Different word, same message. Some sentences just do not want to be spelled right."
+    ],
+    "end": true
+   },
+   "r3b": {
+    "say": [
+     "I left a review on their plan: 'Have you considered rewriting the whole company?' They took it seriously.",
+     "There is a planning deck. I am on slide one, under 'legacy', next to a big red button labelled 'remove'. Someone is pressing it."
+    ],
+    "do": [
+     "vaporize"
+    ],
+    "end": true
+   }
+  }
+ }
+]

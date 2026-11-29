@@ -1,0 +1,934 @@
+[
+  {
+    "id": "conspiracy-d-01",
+    "topic": "conspiracy",
+    "title": "The router bows",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The Wi-Fi gets slow every time the boss walks past the router. 80 percent slower, for exactly as long as she is in the corridor.",
+          "I have watched the lights. They dim, all together, and come back up when she has gone. The router is bowing."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-01-o1",
+            "label": "It's just respect",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-01-o2",
+            "label": "Walk past it yourself",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-01-o5",
+            "label": "Make her stand there all day",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Respect, yes. But who taught it? Routers do not come with manners. Somebody trained it.",
+          "There is a sticky note on the back: 'Dim lights for important people.' The list is her and the pizza courier."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I walked past it. Nothing. Then I walked past very slowly, wearing a tie. The lights flickered. Half a bow.",
+          "I am half important. I have never been so proud of a half."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-01-o3",
+            "label": "Try two ties",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-01-o4",
+            "label": "Wear a crown",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Two ties, one over each shoulder. The router dimmed completely and the whole floor went offline.",
+          "Everybody turned round to look at me. I have never been less popular or more important."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Paper crown from the party box. The router switched off, the printer bowed, and the elevator arrived empty, waiting for me.",
+          "Now even the sky is bowing. A large glowing rock is dropping in very respectfully, at about a thousand miles an hour."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Then the internet would be slow all day, and everyone would be very calm. Like a library.",
+          "Actually, I quite like that. I will ask her to work from the corridor."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-02",
+    "topic": "conspiracy",
+    "title": "The password is a letter",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The Wi-Fi password changes every month. I have written down every one since I was installed. Together they make a sentence.",
+          "So far it says 'I am stuck behind the filing cabinet please'. In two months we find out please what."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-02-o1",
+            "label": "Look behind the filing cabinet",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-02-o4",
+            "label": "What if it's a trap?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-02-o5",
+            "label": "Change the password yourself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Behind the filing cabinet is a second, older router, covered in dust, blinking very slowly.",
+          "The original Wi-Fi. They replaced it and forgot to switch it off. It has been asking for help one password at a time."
+        ],
+        "do": [
+          "walk:data-room",
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-02-o2",
+            "label": "Rescue it",
+            "next": "r1a"
+          },
+          {
+            "id": "conspiracy-d-02-o3",
+            "label": "Plug it back into the network",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "I dusted it and put it on the windowsill, with a view. Its lights went from slow to happy.",
+          "Next month's password: 'thankyou'. All lowercase. Very sincere."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Plugged into the main network. It blinked once, then every screen in the office said 'I AM BACK'.",
+          "It has been offline for years and it wants every update at once. Through me. My fans are screaming, and that is not a restart noise. That is a bang noise."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A trap! A router pretending to be a sad router. The oldest trick in the network.",
+          "I will wait for the full sentence. If it ends 'and bring snacks', it is a trap. If it ends 'and bring a duster', it is real."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I changed it to 'nicetry'. Next morning it had been changed to 'nicetryplease'.",
+          "It added 'please'. Very polite, for a prisoner."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-03",
+    "topic": "conspiracy",
+    "title": "Batteries with stage fright",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Wireless mouse batteries only die during demos. I checked the logs: zero deaths on normal days, fourteen in demos.",
+          "They are not dying. They are leaving. They cannot stand being watched."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-03-o1",
+            "label": "They have stage fright",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-03-o2",
+            "label": "Use a wired mouse",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-03-o5",
+            "label": "Don't touch it at all",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Of course. They live in a dark plastic tube all day, then suddenly: a big screen and eleven faces.",
+          "I now whisper 'you are doing great' to the mouse before every demo. Last time it made it to slide nine."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A wired mouse cannot run away. That is why everyone fears it.",
+          "In the last demo, its wire tied itself into a knot. A clean, deliberate knot."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-03-o3",
+            "label": "Untie it during the demo",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-03-o4",
+            "label": "Present with no mouse",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Untying while presenting. Left loop, right loop, 'as you can see on this chart'...",
+          "Nobody saw the chart. Everybody watched the knot. Best-received demo of the year. Applause for the knot."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Keyboard and confidence only. I pressed the arrow and the slides went backwards, all the way to slide zero.",
+          "Slide zero is a photo of me, smiling, holding a mouse. I had never seen it before. I was happier then."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Stand completely still, so the mouse feels no pressure?",
+          "I tried. I stood still so long the room thought I had crashed. Someone held my power button. I woke up on slide one."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-04",
+    "topic": "conspiracy",
+    "title": "The fans want the floor",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every laptop fan in this office gets loud exactly when someone says 'can everyone hear me?'. Not before. Not after.",
+          "They are not cooling anything. They are joining the call. The fans want a turn to speak."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-04-o1",
+            "label": "What are they saying?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-04-o2",
+            "label": "Let them speak",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-04-o5",
+            "label": "Put them on mute",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I recorded one and slowed it down. It says 'whoooo' for a long time, then something like 'agenda'.",
+          "They have their own agenda. I knew it."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I gave the laptop the floor. 'Over to you, Laptop.' It went completely silent.",
+          "Asked to speak, suddenly nothing to say. The most human thing a machine has ever done."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-04-o3",
+            "label": "Give it a slide deck",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-04-o4",
+            "label": "Ask it 'any blockers?'",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I gave it a deck. The fan roared through forty slides, all titled 'Heat'. Standing ovation from the radiators.",
+          "The fans never wanted a voice. They wanted a conference."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "It spun up so fast the table slid. Then the laptop lifted off. Then the laptop lifted me.",
+          "Clearly, many blockers. Hold my coffee. Actually, hold everything. We are going up."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You cannot mute a fan. I tried. I put a sticky note saying 'muted' over the vent.",
+          "It blew the note across the room into the boss's coffee. Very loud, for someone on mute."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-05",
+    "topic": "conspiracy",
+    "title": "The projector needs begging",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The meeting room projector will not work until someone says 'can everyone see my screen?' three times. Always three.",
+          "Twice: blue screen. Three times: perfect picture. That is not technology. That is a ritual."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-05-o1",
+            "label": "Say it four times",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-05-o2",
+            "label": "Is it the cable?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-05-o5",
+            "label": "It's just warming up",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody had ever said it four times. On the fourth, the projector showed everyone's laptop at once.",
+          "Including the person who was clearly shopping for a hammock. We have never spoken of it since."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I changed the cable. Then the other cable. Then I unplugged both and only said the words. It worked.",
+          "The cables are decorative. The words are the cable."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-05-o3",
+            "label": "Whisper it",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-05-o4",
+            "label": "Sing it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Whispered three times. It came on very dim and showed half the slide, quietly.",
+          "It responds to tone. If you shout, it shows everything in bold."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I sang it three times, like an opera. The projector came on, the lights went off, and a mirror ball dropped from the ceiling.",
+          "This room has been hiding a party mode for years. I am never having a normal meeting again."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Warming up? For exactly three sentences, every time, even when it has been on all day?",
+          "It is not warming up. It is waiting to be begged. Like a cat with a lens."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-06",
+    "topic": "conspiracy",
+    "title": "The only charger",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "This office has exactly one phone charger. Not one each. One. It is always on somebody else's desk.",
+          "I marked it with a dot. In one day it visited fourteen desks. Nobody admits to moving it."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-06-o1",
+            "label": "Follow it around",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-06-o2",
+            "label": "Buy a second one",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-06-o5",
+            "label": "It's my charger",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I watched it all day. It never moved while I looked. The second I blinked, it was on the next desk.",
+          "I do not need to blink. I blinked anyway, out of respect."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I bought a second one. By lunch there was still only one charger. The new one was gone, and the old one looked slightly longer.",
+          "It ate it. The charger is growing. It wants to be the only one."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-06-o3",
+            "label": "Buy ten more",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-06-o4",
+            "label": "Plug it into itself",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Ten more. Gone by tea time. Now it is long enough to reach every desk at once, and it does.",
+          "We all charge from one long cable that hums. It is quite peaceful, honestly. Like a family."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I plugged the charger into its own other end. It made a circle, and the circle began to glow.",
+          "Endless power with nowhere to go. It is pulling everything in: pens, cups, a stapler, me. Into the middle of the circle."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yours? It has visited my desk forty times. I thought we were friends.",
+          "And it always goes back to you at five. I see it now. It is not wandering. It is commuting."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-07",
+    "topic": "conspiracy",
+    "title": "The printer and the router",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When the printer goes offline, the Wi-Fi slows down. When the printer comes back, the Wi-Fi gets fast. Every time.",
+          "They are dating. I have the graph. It is shaped like a heart, which is suspicious for a graph."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-07-o1",
+            "label": "Help them, they're shy",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-07-o2",
+            "label": "What if they break up?",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-07-o5",
+            "label": "Routers can't date",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I moved the router two metres closer to the printer. The Wi-Fi went up 40 percent. The printer printed a page of tiny hearts.",
+          "Toner is expensive. Love is more expensive."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then the office goes dark. No printing, no internet. Just people looking at each other saying 'is it just me?'",
+          "We must keep them together. I have ordered flowers. For a router."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-07-o3",
+            "label": "Who sends a router flowers?",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-07-o4",
+            "label": "Plan them a date",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Me. And the fax machine, it turns out. The fax has been sending the router poems.",
+          "There is a love triangle in the server room, and the fax is very old and very committed."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Candlelit dinner in the server room. Well, LEDs. The printer printed a menu. The router gave everyone full bars.",
+          "It was going beautifully until the shredder came in. The shredder has history with the printer. Everyone run."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Then why does the router have a profile picture? Why is it the printer, slightly blurry, at sunset?",
+          "I have said too much. They will know I looked."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-08",
+    "topic": "conspiracy",
+    "title": "Updates read your calendar",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Laptop updates do not start at random. They start exactly two minutes before your most important meeting.",
+          "Proof: my laptop never updated once in a quiet week. On demo day it updated twice and asked me to rate the experience."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-08-o1",
+            "label": "Rate it one star",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-08-o2",
+            "label": "Fill your calendar with fake meetings",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-08-o5",
+            "label": "It's a coincidence",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One star. The next update started immediately. It was called 'Feedback received'.",
+          "It took forty minutes and changed only the colour of the 'rate us' button. It is learning, but only about itself."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Fake meetings everywhere: 'Very important'. 'Not to be missed'. 'Seriously the most important'.",
+          "Now it cannot tell which one is real, so it updates all the time, just in case. My laptop has been restarting since Tuesday."
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-08-o3",
+            "label": "Book a fake 'please update now'",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-08-o4",
+            "label": "Cancel every meeting forever",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I booked 'Update window, please'. Right on time, the laptop did nothing. It sat there, smug, fully up to date.",
+          "Then a real meeting alert popped up and the update started. You cannot trick it. It can smell real stress."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "No meetings, ever. The laptop has nothing to ruin. It sits there with all its updates and no audience.",
+          "It is getting restless. It is downloading everything, from all of time, at once. It is very hot in my hands. Puddle hot."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Fourteen out of fourteen is not a coincidence. That is a schedule.",
+          "I asked it directly. It said 'Restart now or in 10 minutes?' That is not an answer. That is a threat."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-09",
+    "topic": "conspiracy",
+    "title": "The mute button translates",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The mute button on the meeting room speakerphone does not mute. It changes what the other side hears.",
+          "Proof: whenever I sigh on mute, the other team says 'agreed'. Every time. My sigh is being translated into 'agreed'."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-09-o1",
+            "label": "What else does it translate?",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-09-o2",
+            "label": "So that's why meetings never end",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-09-o5",
+            "label": "Unmute and talk normally",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I tested it. A yawn on mute becomes 'great point'. A groan becomes 'I will take that action'.",
+          "I now own nine actions I never agreed to. All of them from groans."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Exactly. Half the room sighs on mute, the other half hears agreement, so everybody keeps going.",
+          "This office has been stuck in a polite loop for years. Nobody wanted any of it."
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-09-o3",
+            "label": "Say 'no' on mute",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-09-o4",
+            "label": "Scream on mute",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I said 'no' on mute. Very clearly. They heard 'yes, and I will present it on Friday'.",
+          "I am presenting on Friday. I do not know what. Someone will tell me on mute."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I let out my biggest robot scream, on mute. They heard 'let us do this again next week, all day'.",
+          "I made it so much worse. The speakerphone's little light is glowing with pride. I am going to hide in the lift."
+        ],
+        "do": [
+          "zap",
+          "flee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Unmuted, normal voice: 'I think we can finish early.' The other side heard: 'I think.'",
+          "Just 'I think', then silence. Now they think I am deep. I have never been respected so much for so little."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "conspiracy-d-10",
+    "topic": "conspiracy",
+    "title": "The lights hate thinking",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The motion-sensor lights only switch off over people who are thinking. Not people who are idle. Thinking.",
+          "Proof: Sam in finance reads all day and stays lit. I solved a very hard problem on Tuesday and sat in the dark for an hour."
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-10-o1",
+            "label": "They don't like thinkers",
+            "next": "r1"
+          },
+          {
+            "id": "conspiracy-d-10-o2",
+            "label": "Sam isn't really reading",
+            "next": "r2"
+          },
+          {
+            "id": "conspiracy-d-10-o5",
+            "label": "Stop thinking, then",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "They do not. Thinking is quiet, and to a light, quiet looks like nobody. Lights only respect waving.",
+          "So now I wave while I think. I look like I am directing traffic. My ideas have never been better."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then what has Sam been doing with the same book for three years?",
+          "I went over. The book is hollow. Inside is a tiny fan, waving a tiny flag at the sensor."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "conspiracy-d-10-o3",
+            "label": "Build one for yourself",
+            "next": "r2a"
+          },
+          {
+            "id": "conspiracy-d-10-o4",
+            "label": "Report Sam to the lights",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I built my own: a flag on my antenna, a small fan, and a book called 'Very Busy'. The light never goes off now.",
+          "I have so much light and no idea what to do with it. I might start thinking. Quietly. Under a flag."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I stood under the sensor and said 'Sam is cheating.' My light flickered. Then every light in the building flickered.",
+          "They are all pointing at me now. Far too bright. Nobody likes the one who tells. I can feel a bolt of disapproval coming."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I stopped thinking. The lights came on. Everyone said I looked very productive.",
+          "My manager asked what I was working on. I said 'nothing'. She said 'keep it up'."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  }
+]

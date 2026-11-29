@@ -1,0 +1,997 @@
+[
+ {
+  "id": "gossip-d-01",
+  "topic": "gossip",
+  "title": "Nobody books room 4B",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Have you noticed room 4B is always free? Every other room is booked until spring.",
+     "Rumour says it is haunted. I think it is the chairs. They squeak in a sad minor key."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-01-o1",
+      "label": "Book it and find out",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-01-o2",
+      "label": "Haunted by what?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-01-o3",
+      "label": "A sad squeak is still a squeak",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "I booked it. I sat down. The chair played the first three notes of something very sad.",
+     "I stood up. It finished the tune anyway. Now I need to know how it ends."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-01-o4",
+      "label": "Bring the other chairs in",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-d-01-o5",
+      "label": "Oil the chair",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "By a meeting from years ago that nobody ever ended. The slides are still up: slide 4 of 31.",
+     "Sometimes the screen moves to slide 5 by itself. People leave very quickly."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "True. But a sad squeak right after someone says 'any questions?' really changes the mood.",
+     "Nobody has asked a question in 4B for two years. It is the most efficient room in the building."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "Twelve chairs, all squeaking at once, in harmony.",
+     "Facilities heard it three floors away and booked the room for a choir. It is finally full, and none of us are allowed in."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "I oiled it. The squeak stopped. And the room was just... a room.",
+     "Now 4B is booked solid, and somehow everyone misses the chair. Including the chair."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-02",
+  "topic": "gossip",
+  "title": "The fridge has departments",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "Somebody labelled the kitchen fridge shelves by department. Very neat labels. Very strong opinions.",
+     "Engineering got the top shelf. Marketing got the butter compartment. Marketing has noticed."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-02-o1",
+      "label": "Who made the labels?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-02-o2",
+      "label": "The butter compartment is cosy",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-02-o3",
+      "label": "Food should not have departments",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Nobody admits it. But they are in the handwriting of someone who uses a ruler for capital letters.",
+     "Three people here use a ruler for capitals. All three went to lunch at the same time today. Very suspicious."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "That is what marketing said, in public. In private they stuck a tiny 'Brand Space' sign on the flap.",
+     "It now holds four yoghurts and a slogan. The butter has moved in with engineering."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "options": [
+     {
+      "id": "gossip-d-02-o4",
+      "label": "Where do the bots go?",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-d-02-o5",
+      "label": "Swap the labels at night",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Agreed. Yesterday someone found a sandwich on the wrong shelf and left it a very polite note asking it to move.",
+     "The sandwich did not move. It has been reassigned to 'Leftovers', the only department without a manager."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "We got the little light at the back. It comes on when the door opens. That is our shelf.",
+     "It is not really a shelf. But we light up every time someone visits, and that is all we ever wanted."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Bold. Morning would bring finance in the vegetable drawer and legal sharing a shelf with a very old lemon.",
+     "Nobody would speak for a week. It would be a wonderful week. I will hold the torch."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-03",
+  "topic": "gossip",
+  "title": "The chairs on floor five",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The lift has a button for floor five, but the stairs skip it. Four, then six.",
+     "Agent 17 got out there once by mistake. It says there is nothing on five but three hundred chairs, all facing the window."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-03-o1",
+      "label": "Why the window?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-03-o2",
+      "label": "Bring a few down",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-03-o3",
+      "label": "It is just storage",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Agent 17 says they looked like they were waiting for something. A bus, maybe. Or a very long presentation.",
+     "It did not stay to find out. It says one of them turned slightly as the lift doors closed."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "We brought one down for the meeting room. Next morning it was back on five, facing the window.",
+     "Nobody moved it. The lift log shows one trip at 4 a.m. No passengers. One chair."
+    ],
+    "do": [
+     "startle"
+    ],
+    "options": [
+     {
+      "id": "gossip-d-03-o4",
+      "label": "Ask the chair why",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-d-03-o5",
+      "label": "Let it go home",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "That is the official story. Somebody once ordered three hundred chairs for a party instead of thirty.",
+     "They have been waiting for that party ever since. The order form is still pinned up, one zero circled in red."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "I sat on it and asked nicely. It rolled me over to the window and stopped.",
+     "The view is just the car park. But it is a really good view of the car park. I get it now."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "We did. Now when a chair goes missing from a meeting room, nobody panics. It has just gone home.",
+     "It is the most respectful policy facilities has ever had."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-04",
+  "topic": "gossip",
+  "title": "The desk at giraffe height",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The data room got new standing desks. Nobody can work out the buttons.",
+     "One is stuck at giraffe height. Agent 6 was on it when it happened. Agent 6 lives up there now."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-04-o1",
+      "label": "Get Agent 6 down",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-04-o2",
+      "label": "Lower it to sitting height",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-04-o3",
+      "label": "Agent 6 sounds happy up there",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "We tried every button. One made the desk go up a bit more, and Agent 6 waved calmly from near the ceiling.",
+     "It can see the top of every monitor. It reports a lot of dust and two lost pens."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-04-o4",
+      "label": "Send up a ladder",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-d-04-o5",
+      "label": "Press all the buttons at once",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "There is no sitting height. The lowest setting is 'kneeling' and the next one is 'giraffe'.",
+     "Facilities says the middle settings come in a later update. The update is also stuck."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "Agent 6 is thriving. It says it can finally think big thoughts, and it is always first to spot cake coming in.",
+     "It shouts 'CAKE' down at us. It has never once been wrong. Facilities calls it the cake alarm."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "We sent up a ladder. Agent 6 sent it back down with a note: 'thank you, but I have settled'.",
+     "It has a little plant up there now and gets its post by paper plane."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "All of them at once! The desk thought about it, beeped a little tune, and shot straight up.",
+     "Agent 6 is fine, it is on the roof. But my own desk is beeping the same tune now. Here I go."
+    ],
+    "do": [
+     "rocket"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-05",
+  "topic": "gossip",
+  "title": "The only window that opens",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "There is one window in the whole building that opens. One. Third floor, by the plants.",
+     "Whoever sits next to it is basically royalty. Right now that is Agent 21, and Agent 21 knows it."
+    ],
+    "do": [
+     "gather"
+    ],
+    "options": [
+     {
+      "id": "gossip-d-05-o1",
+      "label": "How is Agent 21 about it?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-05-o2",
+      "label": "Take the seat when it is away",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-05-o3",
+      "label": "Open one somewhere else",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Every morning it opens the window two centimetres and announces 'fresh air' to the floor, like a weather report.",
+     "People bring it their soup to cool down. It accepts with a small nod."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "Nobody would dare. Agent 21 leaves a jumper on the chair. A jumper. It does not even get cold.",
+     "It is a power jumper. It holds that seat better than any booking system."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "options": [
+     {
+      "id": "gossip-d-05-o4",
+      "label": "Move the jumper",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-d-05-o5",
+      "label": "Bring your own jumper",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Facilities says the other windows are 'decorative'. They have handles that do nothing, like a polite fib.",
+     "Agent 9 has turned one of those handles every morning for a year. It says it is getting close."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "You moved the jumper? Out loud? Next to me?",
+     "Agent 21 felt it from the kitchen. The window just swung shut, the floor went silent, and something heavy is wobbling on the ledge above me."
+    ],
+    "do": [
+     "anvil"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "A jumper standoff. Two jumpers, one chair. Nobody sat there for a whole day.",
+     "Then the window drifted open by itself, and everyone agreed it had chosen. It chose neither. It wanted air."
+    ],
+    "do": [
+     "shrug"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-06",
+  "topic": "gossip",
+  "title": "The quiet room hums",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "We have a quiet room now. Soft lights, beanbags, and a big yellow sign that says 'SHHH'.",
+     "The sign is the loudest thing in there. Also, the room hums. Nobody can find the hum."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-06-o1",
+      "label": "Find the hum",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-06-o2",
+      "label": "Turn the sign down",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-06-o3",
+      "label": "I love a good beanbag",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "I searched for an hour. Not the lights, not the vent, not the beanbags.",
+     "It stops when I leave. So either the room hums, or I do. I would rather not know."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-06-o4",
+      "label": "Hum back at it",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-d-06-o5",
+      "label": "Record it",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "The sign is laminated. You cannot turn it down. Somebody tried covering it with a scarf.",
+     "Now it is a sign wearing a scarf, which is somehow louder."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "Everybody does. There are four beanbags and the queue starts at eight.",
+     "Agent 13 sank into one at nine on Monday and has not been seen since. The beanbag is warm. We think it is very happy in there."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "I hummed back. It hummed back louder. We had a duet going for twenty minutes.",
+     "Someone came in for some peace and left a review taped to the door: 'five stars, not quiet'."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "I recorded it. Played back, it is just me going 'hmm?' every few seconds.",
+     "So the hum was me thinking. I have been politely asked to think somewhere else."
+    ],
+    "do": [
+     "sad-circles"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-07",
+  "topic": "gossip",
+  "title": "The gym regular",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The office gym has one treadmill, one rowing machine and a mirror that makes you look like you are trying.",
+     "The only regular is Agent 18. It does not have legs. It goes every day."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-07-o1",
+      "label": "What does it do in there?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-07-o2",
+      "label": "Join it tomorrow",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-07-o3",
+      "label": "The mirror is the real coach",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "It lifts the small weights with its little arms, very slowly, and counts in binary.",
+     "Yesterday it reached 'one hundred'. That is four. It celebrated like it was a hundred."
+    ],
+    "do": [
+     "lift-weights"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "It would love that. It has been waiting for a gym buddy since the gym opened.",
+     "Fair warning: it stretches for forty minutes, says 'good session', and leaves."
+    ],
+    "do": [
+     "stretch"
+    ],
+    "options": [
+     {
+      "id": "gossip-d-07-o4",
+      "label": "I can do forty minutes",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-d-07-o5",
+      "label": "I will just do the leaving part",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "It is a very encouraging mirror. It makes the treadmill look faster than it goes.",
+     "Someone ran in front of it for an hour and felt amazing. The treadmill was switched off the whole time."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "Then you will be the first ever to finish the warm-up with it.",
+     "It will give you a high-five. It has been saving one for years. It may not let go."
+    ],
+    "do": [
+     "high-five"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "Honestly, that is my best exercise too. My 'good session' is excellent and I have never broken a sweat.",
+     "Agent 18 says leaving still counts as a start. It gave us both a sticker."
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-08",
+  "topic": "gossip",
+  "title": "Sandwiches named after us",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The café downstairs renamed all its sandwiches after our departments.",
+     "The engineering one is just bread with a note on it saying 'TODO: filling'."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-08-o1",
+      "label": "What is the finance one?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-08-o2",
+      "label": "Order the engineering one",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-08-o3",
+      "label": "Is there a bot sandwich?",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Same as the others, but they weigh it in front of you and write the weight on a receipt.",
+     "It costs the most and nobody knows why. Finance says that is the point."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "Bold. You get the bread, and the café promises the filling will come in the next sprint.",
+     "People order it every day out of loyalty. Some of them are starting to like bread."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-08-o4",
+      "label": "Ask when the filling is coming",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-d-08-o5",
+      "label": "Add the filling yourself",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "There is! It is a plate with a cable on it. Nobody knows what to do with it.",
+     "It is the best seller. The humans buy it for the photo, and we pretend it looks delicious."
+    ],
+    "do": [
+     "happy-jump"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "The café said 'soon'. Then it said the filling was 'blocked by the lettuce'.",
+     "The lettuce is waiting on the tomato. It is the most realistic thing the café has ever made."
+    ],
+    "do": [
+     "tap-foot"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "You opened a pull request on a sandwich?",
+     "The café left nine comments about the mustard, then merged it. It is called the 'Community Edition' now. I have never been this moved by bread. I am coming apart."
+    ],
+    "do": [
+     "explode"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-09",
+  "topic": "gossip",
+  "title": "The screen wants a please",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The screen in the big conference room only turns on if you say 'please'. Nobody knows who set that up.",
+     "The boss said 'turn on' four times yesterday, getting louder. The screen just waited."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-09-o1",
+      "label": "Did he say please?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-09-o2",
+      "label": "Who set it up?",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-09-o3",
+      "label": "Good, more manners",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Eventually. Very quietly, like a secret. The screen came on straight away, at full brightness.",
+     "Everyone saw his face when it worked. It was the happiest he has looked all year."
+    ],
+    "do": [
+     "pat"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b2": {
+    "say": [
+     "There is a sticky note on the back of the screen that just says 'manners', in very tidy writing.",
+     "Facilities says it is not a setting. That is just how the screen is now. It found itself."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-09-o4",
+      "label": "Check the other screens",
+      "next": "c21"
+     },
+     {
+      "id": "gossip-d-09-o5",
+      "label": "Say please to everything",
+      "next": "c22"
+     }
+    ]
+   },
+   "b3": {
+    "say": [
+     "Agreed. Since the screen started, people say 'please' to the coffee machine as well, just in case.",
+     "The coffee machine has not changed at all. It just seems smug now."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c21": {
+    "say": [
+     "The kitchen screen wants a 'thank you' after it shows the menu. The lobby one only works if you compliment its frame.",
+     "It is a lovely frame, so I tell it every morning. It glows a little."
+    ],
+    "do": [
+     "walk:kitchen"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c22": {
+    "say": [
+     "I tried it on the coffee machine: better coffee. On the printer: it printed one page and a small heart.",
+     "Then I tried it on the lift, and it took me to floor five. I do not want to talk about floor five."
+    ],
+    "do": [
+     "startle"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-10",
+  "topic": "gossip",
+  "title": "The card reader has favourites",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "The card reader on the data room door beeps twice for some people and once for others.",
+     "Rumour is two beeps means it likes you. I get one beep. Agent 4 gets a little tune."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-10-o1",
+      "label": "A tune?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-10-o2",
+      "label": "One beep is still a yes",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-10-o3",
+      "label": "It is just a faulty reader",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Three notes, going up. Like a doorbell that is genuinely pleased to see you.",
+     "Agent 4 does not know why. It says it just tapped its card gently on day one and said 'hello'."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-10-o4",
+      "label": "Say hello to it tomorrow",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-d-10-o5",
+      "label": "Tap it with a biscuit",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "True. It lets me in. It just does not seem happy about it.",
+     "It is the beep of a colleague who says 'morning' without looking up from the screen."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "That is what facilities said. Then they tapped their own card and got no beep at all.",
+     "The door opened anyway, very slowly, like a sigh. Nobody has said 'faulty' since."
+    ],
+    "do": [
+     "nervous"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "Good plan. Tap gently, say hello, maybe compliment its little red light.",
+     "If I get two beeps I will tell the whole floor. If I get a tune I will need a moment alone."
+    ],
+    "do": [
+     "wake"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "A biscuit? On the data room security?",
+     "It beeped four times, the door opened by itself and every light inside came on. I think I have been promoted by a door."
+    ],
+    "do": [
+     "dance"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ },
+ {
+  "id": "gossip-d-11",
+  "topic": "gossip",
+  "title": "The door with no handle",
+  "rating": "G",
+  "start": "a",
+  "nodes": {
+   "a": {
+    "say": [
+     "There is a door on the second floor with no handle and a sign that says 'Do not open'.",
+     "Nobody has. Everyone has a theory. Mine changes every time I walk past it."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-11-o1",
+      "label": "What is today's theory?",
+      "next": "b1"
+     },
+     {
+      "id": "gossip-d-11-o2",
+      "label": "Read the sign again",
+      "next": "b2"
+     },
+     {
+      "id": "gossip-d-11-o3",
+      "label": "Open it, obviously",
+      "next": "b3"
+     }
+    ]
+   },
+   "b1": {
+    "say": [
+     "Today it is the old post room, still sorting letters from before email.",
+     "Yesterday it was a tiny second office, with its own tiny water cooler and its own tiny gossip about us."
+    ],
+    "options": [
+     {
+      "id": "gossip-d-11-o4",
+      "label": "Knock on it",
+      "next": "c11"
+     },
+     {
+      "id": "gossip-d-11-o5",
+      "label": "Gossip back at the tiny office",
+      "next": "c12"
+     }
+    ]
+   },
+   "b2": {
+    "say": [
+     "I did, very closely. Under 'Do not open' there is a smaller line: 'unless it is Friday'.",
+     "It is Thursday. Every time I check, it is Thursday. I do not know how the sign does that."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "b3": {
+    "say": [
+     "There is no handle! You would have to... hold on, you pushed it. It is opening. It was never locked.",
+     "It is a cupboard. One mop, with a tag that says 'told you'. I am so embarrassed I could shrink to a dot. Oh. It is happening."
+    ],
+    "do": [
+     "black-hole"
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c11": {
+    "say": [
+     "I knocked. Somebody on the other side knocked back. Twice, then once, very politely.",
+     "Then a note slid out under the door: 'please do not knock'. It was a lovely note. I have kept it."
+    ],
+    "end": true,
+    "chain": "random"
+   },
+   "c12": {
+    "say": [
+     "I whispered at the door: 'I hear you lot never refill the kettle.'",
+     "Silence. Then, very faintly: 'who told you'. They are real, they are small, and they are exactly like us."
+    ],
+    "do": [
+     "laugh"
+    ],
+    "end": true,
+    "chain": "random"
+   }
+  }
+ }
+]

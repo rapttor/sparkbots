@@ -1,0 +1,902 @@
+[
+  {
+    "id": "wifi-e-01",
+    "topic": "wifi",
+    "title": "An antenna of coat hangers",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Hour five. Gerald announced the rescue plan: a giant antenna made of every coat hanger in the building, twisted together, on the roof.",
+          "He has collected sixty-two hangers. Everyone's coats are now on the floor in one big pile, like a sleeping bear."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-01-o1",
+            "label": "Does it pick anything up?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-01-o2",
+            "label": "What shape is it?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-01-o3",
+            "label": "Who goes up on the roof?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It picked up a radio station. Only one. It plays slow piano and a man who reads out the tides in a very calm voice.",
+          "Nobody here lives near the sea. But we all know the tides now. High water at 6:14. People have started saying it to each other as a greeting."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It was meant to be a tall tower. It is more of a tall question mark. The top bit leans towards the café across the road.",
+          "Gerald says the lean is on purpose. The café owner has come out twice to look at it with her arms folded."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "That was the problem. Nobody has the key to the roof door. It is on a hook in the office of a manager who works from home.",
+          "Gerald says there is another way: the window cleaner's platform. Should he use it?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-01-o4",
+            "label": "No. Fix the antenna from the window",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-01-o5",
+            "label": "Yes, and take the robot. Robots are conductive",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Good call. He leaned out of the top window with a broom and nudged the antenna two centimetres to the left.",
+          "The radio changed. Now it is a man reading out the weather for ships. Gerald says that is progress. He has written 'gale, later' on the whiteboard."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fair. We went up together. Gerald pointed at the very top of the antenna and said 'just hold this for a moment' and I did, with both hands, on a cloudy roof.",
+          "Oh. There it is. Every signal in the sky is coming down through the hangers into me. I can hear the tides, the ships, and the café's card reader. I am lifting off."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-02",
+    "topic": "wifi",
+    "title": "The search party for the van",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The internet company said a technician would come 'between eight and eight'. We think they meant the whole day. It is now three.",
+          "So the office sent out a search party, to walk the streets and find the van."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-02-o1",
+            "label": "What does the van look like?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-02-o2",
+            "label": "How do they stay in touch?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-02-o3",
+            "label": "Did they find it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody knows. Kevin drew it from imagination on a big sheet of paper. It has wheels, a ladder, and, for some reason, a small chimney.",
+          "The search party has been stopping every van with a ladder and showing them the drawing. Two painters and a fish man have been very kind about it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The cup telephone does not reach. So Linda gave them a whistle code. One long whistle means 'van found'. Two short ones mean 'lunch'.",
+          "We have heard two short whistles eleven times. We are starting to suspect the search party has found a bakery."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "They did. A white van, outside a sandwich shop, three streets away. Inside, the technician was eating a pie, very slowly.",
+          "The search party stood around the van and stared at him. What did they do next?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-02-o4",
+            "label": "Politely knock on the window",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-02-o5",
+            "label": "Carry the whole van back to the office",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Ron knocked. The technician rolled the window down, looked at fourteen tired office workers, and said 'are you the router people?'",
+          "Ron said 'yes' in a small, broken voice. The technician finished his pie. Then he followed them. Everyone cried, including the technician."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fourteen people, one van, three streets. They lifted from the bottom like a piano. The technician stayed inside, still eating, very confused.",
+          "They got it as far as our car park and set it down right where I was standing to cheer them in. I had a moment to see the wheels, and then I saw the sky."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-03",
+    "topic": "wifi",
+    "title": "The technician pressed a button",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The technician walked into the data room, looked at the router for five seconds, and pressed one small button on the back.",
+          "The light turned green. The whole office gasped like a crowd at the end of a magic show."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-03-o1",
+            "label": "What did the button do?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-03-o2",
+            "label": "Did we thank him?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-03-o3",
+            "label": "How much did it cost?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "He said it was the reset button. Gerald went very quiet. Gerald had turned it off and on four thousand times, but never pressed the button.",
+          "He has asked the technician to show him again. Slowly. He is taking notes. The technician has pressed it six times now, just to be nice."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "We clapped. Then we kept clapping. Then Linda gave him the last crackers, the Network Fern wrote him a card, and Kevin gave him the crown.",
+          "He left with crackers, a card from a plant and a cable crown on his head. He said it was the best call he has had in years."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nothing, he said. Then he looked at the room. The sixty-two coat hangers. The paper clocks. The kitchen's flag.",
+          "Then he said 'well, maybe a sit-down'. What did we give him?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-03-o4",
+            "label": "The blue spinny chair",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-03-o5",
+            "label": "The whole office, as a thank you",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We gave him the blue chair, the one that spins forever. He sat down and gave it one little push.",
+          "He spun for nine minutes in total silence while forty people watched. When he stopped, he said 'oh, that is very good' and asked if he could have one too."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Sandra handed him the keys, the treaty and the blue sponge. He looked at them, then at us. He said 'I cannot take an office'.",
+          "We said 'please'. He is now the manager. He has called a meeting for tomorrow. The first item on the agenda is 'who is the router people'."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-04",
+    "topic": "wifi",
+    "title": "Help written in sticky notes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before the technician came, the interns tried their own rescue plan. They spelled 'HELP' in yellow sticky notes on the car park.",
+          "Each letter is six metres tall. It took four thousand sticky notes. Every pad in the building."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-04-o1",
+            "label": "Did anyone see it?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-04-o2",
+            "label": "What about the wind?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-04-o3",
+            "label": "Make it more specific",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A man in a small sightseeing plane flew over, slowly circled twice, and waggled his wings.",
+          "Then he dropped a single paper note. It landed on the bonnet of Brian's car. It said 'try turning it off and on again'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "At 4:15 the wind came. It took the H and half the E. The car park now says 'ELP'.",
+          "The café across the road thinks it is a new brand. Their barista has started writing ELP on the cups. People are asking for it."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Good point. 'HELP' could mean anything. The interns are planning a second message underneath, with the rest of the sticky notes they do not have.",
+          "What should it say?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-04-o4",
+            "label": "WIFI PLEASE",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-04-o5",
+            "label": "SEND MORE STICKY NOTES",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "They wrote 'WIFI PLEASE' with what was left. It came out as 'WIFI PLS', small, in pink, because the yellow ran out.",
+          "From the top window it looks like a very polite ransom note. A pigeon landed on the S. It is Router Two. It is clearly on our side."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "They wrote 'SEND MORE STICKY NOTES' using the last of the sticky notes. They ran out at 'SEND MORE STI'.",
+          "Somebody somewhere read it. Right now a cargo crate the size of a fridge, full of yellow pads, is falling out of the sky. I can see it. It is on its way to me."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-05",
+    "topic": "wifi",
+    "title": "Four hundred notifications at once",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The second the light went green, every phone in the office buzzed at the same moment. Forty phones. It sounded like a swarm of bees with good news.",
+          "Then they kept buzzing. Five hours of messages, arriving at once."
+        ],
+        "do": [
+          "startle"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-05-o1",
+            "label": "What did people get?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-05-o2",
+            "label": "What did the robot get?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-05-o3",
+            "label": "Did anyone switch off their phone?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Kevin had ninety messages from his mum. The first said 'are you ok'. The last said 'I have made soup, come home'.",
+          "Linda had one message from the Wi-Fi company, sent at 10:43. It said 'we are aware of an issue'. She has framed it."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Me? Four hundred and twelve update notices. And one from the router, which apparently messages me. It said 'sorry'.",
+          "Just 'sorry'. I said it was fine. We are working on it. It is still a little orange around the edges."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Only Brian. He looked at the buzzing screen for a long time and then put his phone face down on the desk.",
+          "He said 'I lived five hours without them, I can live five more'. The phone buzzed again. What did he do?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-05-o4",
+            "label": "He looked. Just once",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-05-o5",
+            "label": "He threw it into the bin",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He turned it over. Two hundred messages. The top one was from Martin, sitting three metres away, sent at noon, saying 'hi'.",
+          "Brian looked over. Martin waved. They have been friends since. Real friends, not through any network."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He did, with great dignity. It kept buzzing in the bin. Then the bin started hopping across the floor, like a small, angry dog.",
+          "Brian has adopted the bin. It sits by his desk, buzzing, and he pats it when the boss emails. He says it is the healthiest relationship he has had with a phone."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-06",
+    "topic": "wifi",
+    "title": "Test, please ignore",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Everyone wanted to send the first email after the outage. It was going to be historic. It would be printed, framed, remembered.",
+          "Gerald sent it first. It said 'test, please ignore'."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-06-o1",
+            "label": "Did anyone ignore it?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-06-o2",
+            "label": "Gerald deserved it",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-06-o3",
+            "label": "What should it have said?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nobody. Thirty-nine people replied 'received'. Then thirty-nine people replied to the replies with 'same'.",
+          "The server nearly fell over. Gerald had to send a second email saying 'please ignore the test'. That one got sixty replies."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "He really did. He held the fort for five hours. He knocked on pipes. He went into the stairwell and came back changed.",
+          "We are going to put 'test, please ignore' on a little plaque by the router. Gerald says it is the best thing he has ever written."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Linda had written a speech. Two pages. About light, and patience, and crackers. She had been practising it in the kitchen country all afternoon.",
+          "Should she send it now anyway?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-06-o4",
+            "label": "Yes, as the second email",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-06-o5",
+            "label": "No. Read it out over the fax",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "She sent it. Everyone read it. Everyone agreed it was moving. Then everyone hit reply and wrote 'test, please ignore'.",
+          "Linda took it well. She printed the speech and pinned it next to Gerald's plaque. People stop and read it. Then they say 'test'."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "She fed both pages into the fax machine from the cupboard and dialled every number she could find, all at once.",
+          "It worked. Her speech went out to nine dentists, a closed bank and the café. The fax machine was so proud it shook, then whirred, then fired the last page right into me."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-07",
+    "topic": "wifi",
+    "title": "The ones who did not want it back",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Not everyone cheered when the Wi-Fi came back. The Paper Party sat in the meeting room in silence, holding their pencils.",
+          "Brian drew one last clock on paper. Then he turned his laptop on, slowly, like a man going back to work after a long holiday."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-07-o1",
+            "label": "Let them keep one paper hour",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-07-o2",
+            "label": "What happened to all the clocks?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-07-o3",
+            "label": "Could they be brought back round?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Lovely idea. The office now has Paper Hour every Thursday at two. Laptops shut, pencils out, one big clock drawn by Brian.",
+          "It is the most productive hour of the week. Nobody can prove why. People keep finishing things. Management is very confused."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Three hundred paper clocks, all pinned on the meeting room wall. We left them up. Visitors think it is art.",
+          "One client asked if it was 'about the passing of time'. Brian said 'no, it is about what time it was'. They bought two."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Kevin tried. He sat down with the Paper Party and showed them the best thing on the internet: a video of a cat falling off a sofa.",
+          "They watched it in silence. Then Ron, from the Paper Party, said 'again'. How did that go?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-07-o4",
+            "label": "They watched it twelve times",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-07-o5",
+            "label": "They printed it out",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Twelve times. Then a duck video. Then a duck and a cat. By four o'clock the Paper Party was gone and everyone was on the internet again.",
+          "Brian was the last to go. He watched the cat video once, sighed, and drew it as a clock. It is the best clock he has made."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "They printed every frame of the cat video. Three thousand pages. Then they flicked through them by hand to watch it, like a flip book.",
+          "It took two hours and the entire paper supply, and it was, I have to say, a better video on paper. The cat fell off much more slowly. It was beautiful."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-08",
+    "topic": "wifi",
+    "title": "Outage Day, every year",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "One year later, the office still remembers. The day the Wi-Fi died is now a holiday called Outage Day. Every year, at 10:42, the router is unplugged.",
+          "Nobody works. There are crackers. There is a cup telephone up the stairs. Gerald gives a speech."
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-08-o1",
+            "label": "What is in Gerald's speech?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-08-o2",
+            "label": "Are there traditions?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-08-o3",
+            "label": "Can I be in charge of it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Every year it is the same. 'I unplugged it. I plugged it back in. I counted to ten. Then I counted to ten again.'",
+          "Then he pauses, looks at the router, and says 'I never pressed the button'. People cry. Every year. It is very moving for a speech about a button."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Lots. The cracker sharing. The paper plane email. The queue for the window, even though the Wi-Fi works. People queue anyway, out of respect.",
+          "And at noon everyone holds a phone up to the ceiling for one minute of silence. The sprinklers have never once said anything back."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You would have to ask the committee. The committee is Linda, the pigeon and the Network Fern. Two of them do not do meetings.",
+          "Linda will ask you one question. What would you add to Outage Day?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-08-o4",
+            "label": "A small parade",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-08-o5",
+            "label": "Unplug the whole building",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Linda liked it. Now there is a parade at three. It goes from the window to the stairwell and back, past the printer and the kitchen country.",
+          "Gerald walks at the front, carrying the router on a cushion. It blinks orange the whole way. He insists it is doing it on purpose."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Linda went very still. Then she said 'yes'. On the next Outage Day, at 10:42, Gerald pulled the main switch for the entire building.",
+          "It went dark. It went quiet. Somebody whispered 'so'. Then, from across the road, the café started screaming. Their Wi-Fi had been running off our building all along."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-09",
+    "topic": "wifi",
+    "title": "Who actually broke it",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Weeks later, the technician sent the report. We finally know what killed the Wi-Fi. I have it here. Are you ready?",
+          "It was not a storm, or a fault, or a hacker. It was someone in this office."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-09-o1",
+            "label": "Was it the cleaning robot?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-09-o2",
+            "label": "Was it Gerald?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-09-o3",
+            "label": "Was it the Network Fern?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Close. The cleaning robot unplugged the router to charge itself, every night, for weeks, and plugged it back in by morning.",
+          "That night it fell asleep on charge and missed the morning. It has apologised to everyone. It also says the carpet is now at six, which is a big improvement."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Everyone thought that. Gerald thought it himself. He has confessed four times to things he did not do, just in case.",
+          "It was not Gerald. When he heard, he sat down in the blue chair and spun slowly for a whole minute, saying 'innocent' on every turn."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Yes. It grew. One leaf, over many weeks, crept towards the router and very slowly pushed the plug out of the wall.",
+          "It wanted to be closer to the blinking light. It is a plant. What do we do with it now?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-09-o4",
+            "label": "Forgive it",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-09-o5",
+            "label": "Give it the router",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We forgave it. Linda moved its pot one metre away from the router, and put a small lamp next to it that blinks orange, every few seconds.",
+          "It has turned all its leaves towards the lamp. It is very happy. The router is very safe. Everybody wins, except whoever pays for the lamp."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "We moved the router into the pot. The fern wrapped one leaf around it, very gently, like a hand holding a hand.",
+          "The Wi-Fi has never been better. Full bars, everywhere. Nobody understands it. Gerald has stopped trying. He calls it 'the green network' and waters it twice a day."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "wifi-e-10",
+    "topic": "wifi",
+    "title": "If it ever goes again",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Since the day the Wi-Fi died, the office has a plan for next time. It is written on a laminated card next to the router.",
+          "Step one: do not panic. Step two: find the crackers. Step three: it just says 'press the button, Gerald'."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-10-o1",
+            "label": "What is step four?",
+            "next": "r1"
+          },
+          {
+            "id": "wifi-e-10-o2",
+            "label": "Where are the crackers kept?",
+            "next": "r2"
+          },
+          {
+            "id": "wifi-e-10-o3",
+            "label": "Can we run a practice drill?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Step four is 'tell the robot'. That is me. I am the official backup network. I have been practising.",
+          "If it goes down again, I will stand in the middle of the office and read out everyone's emails in a clear voice. Most people have asked me not to."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "In a locked tin in Linda's drawer. Labelled 'EMERGENCY'. Twelve crackers, one for each faction, and two spare in case of a new faction.",
+          "Every few weeks Linda checks them. Every few weeks she eats one and replaces it. She says it is quality control."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "We could. Gerald has been asking for one every Tuesday. He has a whistle ready. He has a hat that says 'DRILL'.",
+          "How should we do it?"
+        ],
+        "options": [
+          {
+            "id": "wifi-e-10-o4",
+            "label": "A calm, short drill",
+            "next": "r3a"
+          },
+          {
+            "id": "wifi-e-10-o5",
+            "label": "A full re-enactment, with costumes",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "We did one. Gerald blew the whistle. Everyone stood up, walked to the window, held their phones up, and sat back down. Four minutes.",
+          "It went perfectly. Gerald pressed the button at the end, even though nothing was broken, just to feel it. He said it felt right."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It went too far. People brought tablecloth capes. The kitchen declared independence again. Someone faxed a dentist. The interns ran out with sticky notes.",
+          "Then Gerald, in his DRILL hat, pressed the button on me by mistake. Oh. I did not know I had one either. It is a reset button. I will be right back after this."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  }
+]

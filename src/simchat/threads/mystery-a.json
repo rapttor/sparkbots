@@ -1,0 +1,1251 @@
+[
+  {
+    "id": "mystery-a-01",
+    "topic": "mystery",
+    "title": "The lasagne receipt",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Case file: my lasagne is gone from the fridge. In its place, a receipt.",
+          "It reads: '1 x lasagne, borrowed. Balance owed: 1 x lasagne.' The total is underlined twice."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-01-o1",
+            "label": "Check the handwriting",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-01-o2",
+            "label": "Dust the box for prints",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-01-o3",
+            "label": "Eat someone else's lunch, as justice",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Neat digits, a ruler-straight line, and that double underline. Somebody here respects a balance.",
+          "Two suspects. Theo the intern, who is always hungry. Marguerite from Accounts, who has never once not issued a receipt."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-01-o4",
+            "label": "Marguerite did it",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-01-o5",
+            "label": "Theo did it",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Marguerite. A double underline under a total is how Accounts says 'final'. Nobody else on this floor does it.",
+          "She has filed my lasagne under short-term liabilities and offers to repay it in four quarterly instalments of a quarter lasagne each."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo has never written a receipt in his life. He once paid for a coffee with a compliment.",
+          "Also, he spells lasagne with a Z on the fridge rota. This receipt has no Z. Somewhere, a ledger is laughing at me."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "No prints. The box was wiped clean, and on the lid someone wrote 'cleaned, 2 min, 12:04'.",
+          "Who logs their own crime to the minute? I have a name ready. Do you?"
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-01-o6",
+            "label": "Someone who bills by the minute",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-01-o7",
+            "label": "Biscuit the office dog",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Marguerite from Accounts. She bills her lunch break to the minute, so she billed my lunch to the minute too.",
+          "The double underline on the receipt was the confession. The time log was just her being thorough about it."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Biscuit cannot open a fridge, cannot hold a pen and cannot tell time, although he is always sure it is dinner.",
+          "I asked him anyway. He rolled over. That is either innocence or an excellent lawyer."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Justice served. I took the nearest box from the fridge. The label said 'Marguerite'.",
+          "I have eaten the auditor's quinoa. Somewhere upstairs a receipt is printing, and it is so long it has started to weigh something."
+        ],
+        "do": [
+          "nervous",
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-02",
+    "topic": "mystery",
+    "title": "Leftovers in rainbow order",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone took my leftover noodles. That is the crime. This is the clue:",
+          "Everything left in the fridge has been rearranged. Red jars on the left, then orange, yellow, green, all the way to a purple yoghurt."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-02-o1",
+            "label": "Look at what is missing from the rainbow",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-02-o2",
+            "label": "Ask who was near the fridge",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-02-o3",
+            "label": "Admire it, honestly",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "My noodles were the brown ones. Brown is not in the rainbow. The thief removed the one colour that ruined the composition.",
+          "Suspects: Phil from Facilities, who measures every shelf he passes, and Priya from Design, who once sent back a sunset for being off-brand."
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-02-o4",
+            "label": "Priya from Design",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-02-o5",
+            "label": "Phil from Facilities",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Priya. She did not want the noodles. She wanted the fridge to stop clashing.",
+          "She ate them as a design decision. She says brown 'reads as a mistake'. I say brown reads as my lunch."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Phil would have made the shelves level, not pretty. Every jar would be the same height and he would have left a pencil mark.",
+          "There is no pencil mark. There is a purple yoghurt placed like a full stop. That is not Facilities. That is taste."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Bev at reception saw someone holding a jar up to the window 'like a jeweller'. They tutted at a mustard.",
+          "Who tuts at mustard? Pick a suspect."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-02-o6",
+            "label": "The person who colour-codes everything",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-02-o7",
+            "label": "The intern, he tuts at everything",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Priya from Design. Mustard was the wrong yellow. My noodles were no yellow at all. She ate the problem.",
+          "Fair puzzle, too: the rainbow was missing exactly one colour, and Priya is the only one here who notices a missing colour."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo does not tut. Theo says 'oh nice' to everything, including the fire drill.",
+          "Also, Theo would have eaten the purple yoghurt. The purple yoghurt is still here, glowing like a prize."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "It is beautiful. The light comes on and the fridge looks like a gallery that keeps butter.",
+          "I am so moved I have forgotten my noodles. I may never eat again. I may start a design agency."
+        ],
+        "do": [
+          "paint",
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-03",
+    "topic": "mystery",
+    "title": "The nose print on shelf one",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Friday, 11:40. My cheese is gone from the bottom shelf. The top shelf, with the cake, is untouched.",
+          "On the bottom glass: one wet print, round, about the size of a coin, with a little crack down the middle."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-03-o1",
+            "label": "Measure the print",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-03-o2",
+            "label": "Interview the cake",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-03-o3",
+            "label": "Call in a forensics team",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Round, wet, split down the middle, at knee height. That is not a thumb. That is a nose.",
+          "Suspects: Hana from Legal, who eats six times a day for her strongman training, and Biscuit, the dog who visits on Fridays."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-03-o4",
+            "label": "Biscuit the dog",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-03-o5",
+            "label": "Hana from Legal",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Biscuit. A nose print, at nose height, on the only day he is in the building. The fridge door does not shut unless you lean on it.",
+          "He leaned, it opened, he chose cheese over cake. Honestly, a reasonable dog. I would like him as a partner."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Hana would have taken the cake and the cheese and then lifted the fridge to check underneath.",
+          "Also, she would not have pressed her nose to the glass. She was polite about it. She said 'Do I look like I sniff shelves?' She does not."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The cake says nothing. But the cake is on the top shelf, and the cake is fine, and nobody here can resist that cake.",
+          "So the thief could not reach the top shelf. Who is short enough, and fond of cheese?"
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-03-o6",
+            "label": "Someone with four legs",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-03-o7",
+            "label": "The cleaning robot",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Biscuit. Short, cheese-loving, and in today. The untouched cake was the alibi he could not build.",
+          "He is under Bev's desk now, looking extremely like a dog who has had cheese."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "The cleaning robot cannot open doors. It has bumped into the fridge for six years and it still apologises every time.",
+          "Also it does not eat. It is jealous of all of us, which is why it keeps vacuuming our crumbs so personally."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Forensics is me with a magnifying glass taped to a ruler. I leaned in. I leaned in further.",
+          "I have pressed my own face against the glass and left a print. I am now a suspect in my own case. I have advised myself to say nothing."
+        ],
+        "do": [
+          "startle",
+          "look-around"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-04",
+    "topic": "mystery",
+    "title": "Will replace by end of Q3",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My soup is gone. The thief left a sticky note on the empty shelf.",
+          "'Apologies. Unforeseen demand. Soup will be replaced by end of Q3, subject to review.'"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-04-o1",
+            "label": "Read it again, slowly",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-04-o2",
+            "label": "Check the date",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-04-o3",
+            "label": "Wait for Q3",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Unforeseen demand.' 'Subject to review.' Nobody hungry writes like that. Somebody with a board meeting writes like that.",
+          "Suspects: Mr Okafor, the finance director, and Marguerite from Accounts."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-04-o4",
+            "label": "Mr Okafor",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-04-o5",
+            "label": "Marguerite",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Mr Okafor. He speaks in quarters. He once told his own birthday cake it was 'ahead of forecast'.",
+          "He has agreed to replace the soup, but only after the auditors approve the soup."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Marguerite would never promise a vague date. She would have left a receipt, a balance and an interest rate.",
+          "'Subject to review' gives her hives. She showed me the hives. They were in a spreadsheet."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It is the first week of Q1. He is promising soup in nine months. That is not an apology, that is a pipeline.",
+          "Only someone who plans in quarters would push a soup that far out."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-04-o6",
+            "label": "The finance director",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-04-o7",
+            "label": "Rowan from Sales",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Mr Okafor. The man has a five-year plan for his lunch. My soup was simply in the way of it.",
+          "I asked if he felt guilty. He said guilt is a lagging indicator."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Rowan writes notes, yes, but his notes are angry and in capitals. This one is calm. It has a footnote.",
+          "Rowan has never written a footnote. Rowan thinks a footnote is a dance."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I waited. I sat by the fridge and watched the quarters go by. Q1. Q2. The yoghurts aged around me.",
+          "It is the last day of Q3. No soup. The note now says 'Revised to Q4.' My patience has just reached its limit and is leaving the building."
+        ],
+        "do": [
+          "tap-foot",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-05",
+    "topic": "mystery",
+    "title": "They left the cake",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Missing from the fridge: six eggs, a chicken breast, three yoghurts and a pint of milk.",
+          "Not missing: a chocolate cake with a sign that says 'free, please eat'. The cake is perfect. Untouched."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-05-o1",
+            "label": "What do the missing things share?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-05-o2",
+            "label": "Who walked past the cake?",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-05-o3",
+            "label": "Eat the cake to clear its name",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Eggs, chicken, yoghurt, milk. Every item is protein. The thief was not hungry. The thief was counting grams.",
+          "Suspects: Theo the intern, who once ate a birthday cake meant for a different office, and Hana from Legal, who is training for a strongman contest."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-05-o4",
+            "label": "Hana from Legal",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-05-o5",
+            "label": "Theo the intern",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Hana. She needs two hundred grams of protein a day and a free cake is, to her, just an obstacle with icing.",
+          "The cake was the clue. A normal thief takes the cake first. This thief walked straight past it, like a professional."
+        ],
+        "do": [
+          "lift-weights",
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Theo walking past a free cake is impossible. Science has not seen it. The cake would have been gone by nine.",
+          "I found Theo. He had icing on his ear. From a different cake. In a different office. Again."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Everyone walked past the cake. Most of them looked at it. One of them did a squat in front of it, out of respect.",
+          "I have two names. Who did the squat?"
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-05-o6",
+            "label": "The strongman trainee",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-05-o7",
+            "label": "Bev from reception",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Hana. She saluted the cake with a squat and then carried away six eggs in one hand like a tray of jewels.",
+          "She has promised to replace everything, plus a seventh egg, 'for gains'."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Bev does not squat. Bev knits. She was knitting the whole time and has the scarf to prove it, four metres of it.",
+          "She did see the squat. She said the knees were excellent."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "To prove the cake innocent, I ate it. All of it. The sign said free.",
+          "This is the opposite of solving a case. I have become a second crime. I feel heavy. Something from above feels heavy too."
+        ],
+        "do": [
+          "overload",
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-06",
+    "topic": "mystery",
+    "title": "Tomatoes in a line",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My salad was eaten. Everything except the tomatoes.",
+          "The tomatoes were picked out one by one and lined up on the lid in a straight red row, like little warning lights."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-06-o1",
+            "label": "Why leave the tomatoes?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-06-o2",
+            "label": "Smell the lid",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-06-o3",
+            "label": "Count the tomatoes",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Someone ate a salad and refused only the red things. Small, round, red. That is not a taste. That is a fear.",
+          "Suspects: Bev from reception, who brings tomatoes from her garden every day, and Dmitri from IT, who has watched the server room for nine years."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-06-o4",
+            "label": "Dmitri from IT",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-06-o5",
+            "label": "Bev from reception",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Dmitri. A small round red thing means a server is down. He cannot look at a tomato without his pulse rising.",
+          "He lined them up so he could keep an eye on them. Nine years in IT. He still thinks they might reboot."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Bev would never waste a tomato. She names them. Last week's were Gloria, Pam and Little Ken.",
+          "If Bev had eaten my salad she would have eaten the tomatoes first and then brought me more tomatoes."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The lid smells of salad dressing and of warm electronics. Like a laptop that has been thinking too hard.",
+          "One person smells of warm electronics. Do I say the name?"
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-06-o6",
+            "label": "Say the name",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-06-o7",
+            "label": "No, blame the dressing",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Dmitri. He spends his days in the server room, he smells of fans, and the tomatoes looked to him like eight red error lights.",
+          "He apologised and offered to restart my salad. That is his answer to everything."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Blame the dressing? The dressing is a vinaigrette. It has no hands and a strong alibi in the door shelf.",
+          "I questioned it anyway. It separated under pressure. I respect that."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Eight. Eight tomatoes in a perfect row. Eight is my number of unread warnings. Eight is the lights on the router. Eight.",
+          "It is a message. It is a pattern. It is too many patterns. My own warning lights are lining up in a row now, all red. I need a minute."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-07",
+    "topic": "mystery",
+    "title": "Seven down, one yoghurt",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The fridge door logs every opening. Last night it opened once, at 3:07 a.m. My yoghurt is gone.",
+          "On the empty lid, in pencil: '7 down, DAIRY, 7 letters?' and then, crossed out, 'YOGHURT'."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-07-o1",
+            "label": "Who is here at three in the morning?",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-07-o2",
+            "label": "Check the pencil",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-07-o3",
+            "label": "Count the letters in yoghurt",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "At 3 a.m. this building has two residents. Lou the night guard, and the cleaning robot that does the floors.",
+          "Only one of them does a crossword with a pencil. Only one of them has hands."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-07-o4",
+            "label": "Lou the night guard",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-07-o5",
+            "label": "The cleaning robot",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Lou. He needed a seven-letter dairy for seven down, opened the fridge for inspiration, and ate the inspiration.",
+          "Y, O, G, H, U, R, T. Seven letters. He got the clue right and the lunch wrong."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "The cleaning robot has no arms, no pencil and no interest in crosswords. It only knows one word and the word is 'beep'.",
+          "It did bump the fridge door forty times last night. The log counts that as zero openings and one long sigh."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A short pencil, sharpened with a knife, chewed at the end. A pencil that has done a lot of night shifts.",
+          "I know whose pencil this is. You?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-07-o6",
+            "label": "The night guard's",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-07-o7",
+            "label": "Mine. I am framed",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Lou's. He keeps it behind his ear and does the crossword between rounds. 3:07 is his rounds. The pencil confirms it.",
+          "He has left a replacement yoghurt and a note: 'Sorry. 12 across is your fault too.'"
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Framed! With my own pencil! Except my pencil is blue, unchewed, and still in its packet from three years ago.",
+          "This is the worst frame-up in office history. Lou has just walked past, patted his ear, and gone very quiet."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Y, O, G, H, U, R, T. Seven. It fits. The thief was right. Seven down is solved.",
+          "I have solved the crossword instead of the crime, and I feel wonderful and useless at the same time."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-08",
+    "topic": "mystery",
+    "title": "The swan in the microwave",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My curry vanished. The fridge smells of curry. The microwave smells of curry.",
+          "And the microwave is spotless, wiped clean, with one paper towel left inside, folded into a small, proud swan."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-08-o1",
+            "label": "Unfold the swan",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-08-o2",
+            "label": "Ask who uses the microwave",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-08-o3",
+            "label": "Arrest the swan",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I unfolded it carefully. Forty-one folds. No tears. This is a person who folds paper during long calls.",
+          "Suspects: Priya from Design, who would make it pretty, and Yusuf from Marketing, who makes something out of every napkin he touches."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-08-o4",
+            "label": "Yusuf from Marketing",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-08-o5",
+            "label": "Priya from Design",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Yusuf. He folds when he is nervous, and nothing makes a person nervous like eating a colleague's curry in a shared microwave.",
+          "The swan was guilt in paper form. He has already folded me an apology. It is a crane holding a smaller curry."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Priya does not fold. Priya picks colours. If Priya had done it, the paper towel would be a better white.",
+          "She looked at the swan and said 'competent'. That is the cruellest thing I have heard all week."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Everyone uses the microwave. Nobody cleans it. Somebody cleaned it today, which is the most suspicious thing that has ever happened here.",
+          "A clean microwave means guilt. Whose guilt folds?"
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-08-o6",
+            "label": "The man with the napkin zoo",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-08-o7",
+            "label": "The office manager",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Yusuf. His desk has a zoo of napkin animals, and the swan matches the pelican by his monitor fold for fold.",
+          "He cleaned the microwave to hide the curry and then could not stop himself making art out of the evidence."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Ingrid cleans things, but she labels them after. There would be a sticker: 'Cleaned. Do not dirty.'",
+          "There is no sticker. There is a swan. Ingrid has never made a swan. Ingrid thinks swans are clutter."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The swan is under arrest. I have read it its rights. It remained silent. It has a very long neck for silence.",
+          "It is a paper towel and I am interrogating it, and Marketing is filming. I am going to go and melt quietly now."
+        ],
+        "do": [
+          "sad-circles",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-09",
+    "topic": "mystery",
+    "title": "Measure twice, cut once",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone cut a slice from my cheesecake. Just one slice, and that is the strange part.",
+          "The cut is perfectly straight, perfectly level, and there is a tiny pencil line on the plate where the knife was supposed to go."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-09-o1",
+            "label": "Look at the angle",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-09-o2",
+            "label": "Look at the pencil line",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-09-o3",
+            "label": "Ask for the rest of the cheesecake",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Exactly forty-five degrees. One eighth of a cheesecake, measured. Not eaten in a hurry: eaten with a plan.",
+          "Suspects: Marguerite from Accounts, who likes exact numbers, and Phil from Facilities, who carries a spirit level everywhere, even to lunch."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-09-o4",
+            "label": "Phil from Facilities",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-09-o5",
+            "label": "Marguerite from Accounts",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Phil. The pencil line is a carpenter's mark. Measure twice, cut once. He has done it to every shelf in this building and now to my dessert.",
+          "He says the slice was 'out of true'. He fixed it. By eating it."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Marguerite would not leave a pencil line. She would leave a receipt, which she did last week, for a lasagne. This is not her style.",
+          "Marguerite cuts nothing. Marguerite deducts."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It is a carpenter's pencil. Flat, so it cannot roll off a ladder. Who in this office brings a carpenter's pencil to a fridge?",
+          "One name. Say it."
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-09-o6",
+            "label": "The man with the ladder",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-09-o7",
+            "label": "The intern, for practice",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Phil. Flat pencil, perfect cut, level surface. He even checked the remaining cheesecake with his level. The bubble is dead centre.",
+          "He has left a work order for himself: 'Cheesecake: one slice, fitted.'"
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Theo cannot cut straight. Theo once tried to cut a pizza and made a new kind of map.",
+          "If Theo had been here, there would be no cheesecake and no plate, and Theo would be very happy and slightly sticky."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You want the rest? Fine. I measured it. I marked it with a pencil. I cut it at forty-five degrees.",
+          "Oh no. I measured twice and cut once. I am becoming Phil. I can feel a spirit level forming in my chest."
+        ],
+        "do": [
+          "startle",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "mystery-a-10",
+    "topic": "mystery",
+    "title": "The note came first",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The milk is gone again. The fridge door has a furious note: 'WHOEVER KEEPS TAKING THE MILK, WE KNOW. STOP.'",
+          "The note is dated Tuesday. The milk went missing on Wednesday."
+        ],
+        "options": [
+          {
+            "id": "mystery-a-10-o1",
+            "label": "Look at the date again",
+            "next": "r1"
+          },
+          {
+            "id": "mystery-a-10-o2",
+            "label": "Check the handwriting",
+            "next": "r2"
+          },
+          {
+            "id": "mystery-a-10-o3",
+            "label": "Write an angrier note",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Tuesday. The note accuses someone of a crime that had not happened yet. Either the writer can see the future, or the writer had plans.",
+          "Suspects: Rowan from Sales, author of every angry note on this floor, and Biscuit the dog, who was in on Wednesday."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-10-o4",
+            "label": "Rowan from Sales",
+            "next": "r1a"
+          },
+          {
+            "id": "mystery-a-10-o5",
+            "label": "Biscuit the dog",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Rowan. He wrote the note in advance so nobody would suspect the man who wrote the note. A pre-alibi.",
+          "It almost worked. But nobody angry about Wednesday's milk writes on Tuesday. He confessed in capitals."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Biscuit cannot write. Biscuit cannot read. Biscuit thinks the note is a smaller, flatter dog.",
+          "Also he only drinks from his bowl. He looked offended by the question. He is right to be."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "All capitals, pressed so hard the pen went through the paper. The same capitals as 'WHO TOOK MY STAPLER' and 'KITCHEN IS NOT A HOTEL'.",
+          "Every angry note on this floor has one author. Him?"
+        ],
+        "do": [
+          "read-book"
+        ],
+        "options": [
+          {
+            "id": "mystery-a-10-o6",
+            "label": "Yes, the angry note writer",
+            "next": "r2a"
+          },
+          {
+            "id": "mystery-a-10-o7",
+            "label": "No, someone copying him",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Rowan. He writes the angry notes, so he wrote this one, early, about the milk he was going to take.",
+          "He says he was 'getting ahead of the narrative'. He is in Sales. I believe him completely."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "A copycat? Nobody here could fake those capitals. They have a sound. You can hear them across the room.",
+          "I asked around. Everyone said 'Rowan' before I finished the question."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I wrote: 'WHOEVER WROTE THE ANGRY NOTE BEFORE THE CRIME, WE ALSO KNOW.' And dated it next Thursday.",
+          "Now I have written a note about a crime that has not happened yet. I have become Rowan. I need to leave this timeline at once."
+        ],
+        "do": [
+          "startle",
+          "beam-out"
+        ],
+        "end": true
+      }
+    }
+  }
+]

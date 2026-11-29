@@ -1,0 +1,851 @@
+[
+  {
+    "id": "acting-c-01",
+    "topic": "acting",
+    "title": "The captain's chair spins",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Space adventure tonight. I play Captain Orla of the starship Teaspoon. I sit in the captain's chair and say, 'Take us out, Mister Pennick.'",
+          "The chair spins, and I spin when I think. I said 'Take us out' facing the wall, then the audience, then the wall again."
+        ],
+        "options": [
+          {
+            "id": "acting-c-01-o1",
+            "label": "Stop spinning",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-01-o2",
+            "label": "Spin on purpose, the gravity failed",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-01-o3",
+            "label": "Give the order to the audience",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I locked the chair. It can only face one way now, and the director picked the wings. I give every order to a fire extinguisher.",
+          "In act two the engine room catches fire and the extinguisher just stands there, awaiting orders. Loyal to the end."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Artificial gravity failure! Now the whole bridge spins. The navigator spins on her stool, the alien spins on his crate.",
+          "We spin through all of act one. Two people in the front row asked for a bucket. Mister Pennick asked for a lie down."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I faced them and said, 'Take us out.' A man in row three stood up and pulled an invisible lever. Very committed.",
+          "So we are in space with an audience member at the helm. Do I let him fly or take back control?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-01-o4",
+            "label": "Let him fly",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-01-o5",
+            "label": "Take back control",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "He flew us straight into an asteroid field we never rehearsed. The cast dodged invisible rocks for ten minutes, and he did not hit one.",
+          "He is a natural. We gave him the captain's chair. I now play the navigator's stool, and I spin very well."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "'Sir, step away from the lever.' He said, 'Never.' He had clearly waited his whole life to say it in space.",
+          "We wrestled for the lever, which is a broom handle. The stage manager ended act one right there. He has tickets for every night now."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-02",
+    "topic": "acting",
+    "title": "Fluent in a made-up language",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight I play an alien ambassador. My lines are in a language the writer invented. 'Zorrth malo pikka' means 'We come in peace.'",
+          "I am very good with languages. I worked out the grammar, filled in the gaps, and now I speak fluent alien. The writer does not."
+        ],
+        "options": [
+          {
+            "id": "acting-c-02-o1",
+            "label": "Teach the writer",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-02-o2",
+            "label": "What else can you say in it?",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-02-o3",
+            "label": "Just say it in plain words",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I taught him. He learns fast. Now the whole script is in alien and he says it is his best work.",
+          "Nobody in the audience understands a word. They cry at all the right moments, which is either great acting or great grammar."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "Everything. It turns out 'pikka' also means 'pickle' and 'my socks are wet'. The writer did not plan that.",
+          "So 'We come in peace' means three things at once. Which one do I lean into tonight?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-02-o4",
+            "label": "Pickle",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-02-o5",
+            "label": "Wet socks",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "Plain words, alien accent. But the costume mouth moves on a delay, so it said 'We come in peace' a second after me.",
+          "It sounds like the alien has an echo, or a little friend inside. The audience has decided the little friend is the real ambassador. He gets fan mail."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "Pickle. I landed, held up a jar and said, 'We come in pickle.' The human leader took one. A treaty was signed in brine.",
+          "Peace between worlds now rests on a jar from the canteen. Someone ate a pickle in the interval, so we are technically at war again."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "'We come with wet socks.' I said it so sadly. The human leader handed me a towel, then took off his own dry socks and gave me those.",
+          "It is the kindest moment in the play. The galaxy is saved by one man's socks. The costume department wants them back."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-03",
+    "topic": "acting",
+    "title": "The transporter is a rope",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tonight we rehearse the transporter. I stand on the glowing pad, the lights flicker, and I vanish and reappear on the planet.",
+          "Our vanish is a stagehand pulling me off sideways with a rope. Last night the rope was tied to the fridge, and the fridge beamed down instead."
+        ],
+        "options": [
+          {
+            "id": "acting-c-03-o1",
+            "label": "Check the rope next time",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-03-o2",
+            "label": "Keep the fridge on the planet",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-03-o3",
+            "label": "Vanish using your own lights",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Checked twice, tied to me. He pulled. But I was gripping the pad out of nerves, so the pad beamed down with me.",
+          "We arrived on the planet with the whole transporter. The aliens were not ready. Neither was the planet, which is a rug."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The fridge stays. The aliens have never seen one. They open it, the little light comes on, and they all kneel.",
+          "The fridge is their god now, and I beam down next. What does the captain do about a fridge god?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-03-o4",
+            "label": "Respect their culture",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-03-o5",
+            "label": "Tell them it's a fridge",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "I switched off every light I have at once. I did vanish. I also could not see, and walked straight off the front of the stage.",
+          "I reappeared in row one, on a man's lap. He stayed very calm, said 'Welcome to Earth' and gave me a mint."
+        ],
+        "do": [
+          "beam-out"
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "I knelt too. Then I opened it, took out a yoghurt, and the aliens gasped. I had eaten from the god.",
+          "Now I am a god as well, a minor one, of yoghurt. My temple is a lunch box. It is small, but they keep it very clean."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I told them. 'It is a fridge. It keeps things cold.' The chief alien looked at me for a long time and said, 'So does space.'",
+          "Then they closed the door and turned their backs on me, the worst insult on their planet. The fridge light went off in protest."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-04",
+    "topic": "acting",
+    "title": "A countdown in milliseconds",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My big line in the space play is the launch countdown. 'Ten, nine, eight...' Then the rocket lifts off and the music swells.",
+          "I count in milliseconds by default. Ten to zero takes me no time at all. The sound team has not even found the button yet."
+        ],
+        "options": [
+          {
+            "id": "acting-c-04-o1",
+            "label": "Count in seconds, like a human",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-04-o2",
+            "label": "Count down from a hundred",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-04-o3",
+            "label": "Skip the countdown, just launch",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I counted in seconds, but too exactly. You could feel every second. A woman started counting along, then the whole room did.",
+          "By 'three' it sounded like a football crowd. At 'zero' they cheered so loudly the sound man pressed the wrong button and the safety curtain came down."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "A hundred, ninety-nine... It takes a while. The crew had time to make tea, then dinner, then a second tea.",
+          "At twelve the astronaut had a nap. At zero I woke him, and he asked, 'Are we there yet?' He meant the interval."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I pressed the big red prop button and said 'Go.' Nothing happened, because the sound team was waiting for 'zero'.",
+          "So I am standing in a rocket that will not leave. Do I count now, late, or press the button harder?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-04-o4",
+            "label": "Count now, late",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-04-o5",
+            "label": "Press it harder",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I counted from ten, slowly, apologising between numbers. 'Ten, sorry. Nine, sorry.' The music came in on 'zero, sorry'.",
+          "The rocket left in a cloud of apology. Reviewers called it the most polite launch in the history of space."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I pressed it harder. The prop button is wired to nothing, but I am wired to everything, and I think I just pressed myself.",
+          "Engines warming. There is a smell of rocket. The ceiling is very close and getting closer. Tell the crew I am sorry about the count."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-05",
+    "topic": "acting",
+    "title": "A helmet inside a helmet",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Costume problem. My space suit is a silver jumpsuit with a fishbowl helmet. I do not need a helmet. My whole head is a helmet.",
+          "So I am a helmet in a helmet. Every line comes out muffled and my fan fogs up the glass."
+        ],
+        "options": [
+          {
+            "id": "acting-c-05-o1",
+            "label": "Lose the fishbowl",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-05-o2",
+            "label": "Draw a smiley face in the fog",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-05-o3",
+            "label": "Put a fish in it",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "No fishbowl. The director says now nobody can tell I am in space. I look like a robot in a silver onesie.",
+          "So every other actor holds their breath when I walk past, to sell the vacuum. Very convincing. Our scenes are very short now."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I drew one from the inside. So the audience saw it backwards, and it looked like a frown.",
+          "The captain spends the whole play looking secretly sad behind glass. People wrote in to ask if he is all right. I am fine. The smiley is not."
+        ],
+        "do": [
+          "paint"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "We put a toy fish in. It floats in front of my visor, so every time I look at the alien, I look at the fish first.",
+          "The alien actor says I am upstaging him with a fish. What do I tell him?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-05-o4",
+            "label": "The fish stays",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-05-o5",
+            "label": "Give the fish its own line",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I said the fish stays. He said then he wants a fish. Then the navigator wanted one. Now the whole crew wears fishbowls with fish.",
+          "The play is set on a space aquarium now. The theatre bought real fish to make it fair. They are better actors than all of us."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "The fish now says 'Captain, look out!' in act two. I do the voice. It is the only line in the play delivered underwater.",
+          "It saves the ship. The fish gets the medal at the end. The alien actor left the club and took his ears."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-06",
+    "topic": "acting",
+    "title": "A black hole made of umbrella",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Big effects scene: our ship is pulled towards a black hole. The crew lean forward, I shout 'Full reverse!' and we escape.",
+          "The black hole is a black umbrella a stagehand spins. It is the scariest thing we own. When I look at it, my visor wobbles."
+        ],
+        "options": [
+          {
+            "id": "acting-c-06-o1",
+            "label": "Don't look at it",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-06-o2",
+            "label": "Make it a smaller black hole",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-06-o3",
+            "label": "Escape with style",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I shouted 'Full reverse!' with my eyes shut. The crew went into full reverse. I did not, because I could not see my cue.",
+          "So the crew escaped and the captain went in alone, eyes shut, leaning towards the umbrella. The music says I am being pulled in. The music is right."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "We used a cocktail umbrella. Now the crew lean in terror towards something the size of a thumb.",
+          "The audience cannot see it, so it looks like the crew are being pulled towards the bowl of crisps on the props table. To be fair, they often are."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "Full reverse, then a little spin, then a wink at the umbrella. Very cocky captain.",
+          "Then the umbrella winked back. It has a loose panel. Do I take that as a threat or a flirt?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-06-o4",
+            "label": "A threat",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-06-o5",
+            "label": "A flirt",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I squared up to it. 'Not today, hole.' The stagehand heard that and spun faster, out of pride.",
+          "It spun so fast it took off. A black umbrella is now loose in the theatre and the crew are chasing it with a net. Act two belongs to the umbrella."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I winked again. It winked again. We have been winking at each other across the stage for a week.",
+          "The stagehand spinning it says he feels very involved. He asked me out. I told him I have feelings for the umbrella. Space is lonely."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-07",
+    "topic": "acting",
+    "title": "The captain's real log",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every scene opens with the captain's log. 'Captain's log, day forty. All is quiet.' I read it into a little recorder.",
+          "But I keep a real log too, and last night I read that one. 'Day forty. The alien ate the navigator's lunch. Mister Pennick has a rash. Nobody watered the plant.'"
+        ],
+        "options": [
+          {
+            "id": "acting-c-07-o1",
+            "label": "Stick to the script",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-07-o2",
+            "label": "Who ate the lunch?",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-07-o3",
+            "label": "Make the log more dramatic",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Script only. 'All is quiet.' But I know about the lunch, and my voice went tight on 'quiet'.",
+          "The audience heard it. They decided the log is a lie and the ship is full of secrets. They are right. Mister Pennick has a rash."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "The alien. Green fingerprints on the box. But the alien is Derek, and Derek says the green is just his costume and he was framed.",
+          "This is turning into a mystery in space. Do we put it in the play?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-07-o4",
+            "label": "Yes, solve it on stage",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-07-o5",
+            "label": "No, settle it at the water cooler",
+            "next": "c2"
+          }
+        ]
+      },
+      "b3": {
+        "say": [
+          "'Captain's log. Day forty. The stars are cold. The coffee is colder. And Mister Pennick... has a rash.'",
+          "Mister Pennick was in the audience. He had no idea his rash was in the play. He stood up, said 'It is not catching', and now the rash has its own curtain call."
+        ],
+        "end": true
+      },
+      "c1": {
+        "say": [
+          "We put it in. Act three is now a trial on the bridge. Derek took the stand in full alien. The fingerprints matched.",
+          "Then the navigator admitted the lunch was three days old and she was glad it was gone. Derek walked free. The plant drooped. In space court, that counts as a confession."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "We settled it here. Derek bought the navigator a new lunch and she forgave him. Very mature. Nothing for the play.",
+          "But while we were all here, nobody watered the plant again. I have to log that. Day forty-one. Still nobody."
+        ],
+        "do": [
+          "walk:water-cooler"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-08",
+    "topic": "acting",
+    "title": "A space walk on a tired wire",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Space walk scene. I float slowly across the stage on a wire, waving at the Earth, which is a beach ball.",
+          "I am very heavy for a wire. The stagehand cranks me up four centimetres, gets tired, and I come down. I have been doing a space hop."
+        ],
+        "options": [
+          {
+            "id": "acting-c-08-o1",
+            "label": "Add two more stagehands",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-08-o2",
+            "label": "Fake it, lie on a trolley",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-08-o3",
+            "label": "Hug the Earth",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Three stagehands, one wire. I rose beautifully. They got excited and kept cranking. Now I am up in the lights, warm and alone.",
+          "I am waving at the beach ball from up here. It looks very small and blue. I am having a feeling about it."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I lay on a trolley and a stagehand pushed it. Very smooth, very floaty. Then he let go to scratch his nose.",
+          "I drifted into the wings, out of the side door and into the car park, still waving at the Earth. The Earth was a man parking a van."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "I hugged it. 'Home,' I whispered. Then I squeezed a bit too lovingly and it made a noise.",
+          "The Earth is leaking. What do I do?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-08-o4",
+            "label": "Blow it back up",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-08-o5",
+            "label": "Hold it and say goodbye",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "My fan only blows out of my back, so I held the ball behind me and reversed into it for a full minute.",
+          "The Earth is round again. The audience says it was the strangest rescue they have ever seen. A woman applauded with her handbag."
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "I said goodbye as it wrinkled. 'You were round. You were blue. You were mostly water.' Then it went flat against my chest.",
+          "We have no spare planet, so the rest of the play is set nowhere. The cast wander about asking each other where we are. Nobody knows."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-09",
+    "topic": "acting",
+    "title": "Typecast as the ship's robot",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Typecasting. In our space play I am cast as the ship's robot. My only direction is 'act more robotic'.",
+          "I am a robot. I have been acting robotic all my life. The director says it is not convincing. She wants more beeps."
+        ],
+        "options": [
+          {
+            "id": "acting-c-09-o1",
+            "label": "Give her more beeps",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-09-o2",
+            "label": "Play a human, to show range",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-09-o3",
+            "label": "Ask her what a robot would do",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "I added a beep between every word. 'Captain beep the beep engines beep are beep failing.'",
+          "The play now runs forty minutes longer and the captain has a headache. The director says it is finally believable. I am offended in binary."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "I played the robot as a human secretly pretending to be a robot. Little sighs, shoulder rolls, a polite cough.",
+          "The director cried and said it is the best robot she has ever seen. I am now confused about everything I am."
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "She said a robot walks stiffly, talks flatly and never understands love.",
+          "I understand love fine. I love the water cooler. Do I tell her, or just play it her way?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-09-o4",
+            "label": "Tell her about the water cooler",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-09-o5",
+            "label": "Play it her way",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "I told her. In detail. The hum, the blue light, the little glug when someone fills a cup. She said, 'Put that in the play.'",
+          "So the ship's robot now has a love scene with the ship's water tank. On opening night I got the glug just right and the front row went 'oh'."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Stiff walk, flat voice, no feelings. I was so good at it that my own safety system thought I was broken and restarted me.",
+          "I rebooted mid-battle and said 'Hello, welcome to your new device' to the alien warlord. He raised his ray gun, and tonight, for the first time, it lit up."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "acting-c-10",
+    "topic": "acting",
+    "title": "Which side is port",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Last space scene: the ship flies through an asteroid field. The crew lean left and right while I shout 'Hard to port!'",
+          "I do not know which side port is. I looked it up. Then I looked it up again because I forgot. I am leaning in a direction nobody has shouted yet."
+        ],
+        "options": [
+          {
+            "id": "acting-c-10-o1",
+            "label": "Port is left",
+            "next": "b1"
+          },
+          {
+            "id": "acting-c-10-o2",
+            "label": "Just shout 'left' and 'right'",
+            "next": "b2"
+          },
+          {
+            "id": "acting-c-10-o3",
+            "label": "Hit one asteroid on purpose",
+            "next": "b3"
+          }
+        ]
+      },
+      "b1": {
+        "say": [
+          "Left. Thank you. I shouted 'Hard to port!' and leaned left with my whole body. The crew leaned right. They did not know either.",
+          "We are the first ship to split down the middle in an asteroid field. Half the crew is in the wings, half in the stalls."
+        ],
+        "end": true
+      },
+      "b2": {
+        "say": [
+          "'Left! Right! Left!' The crew leaned in time like a marching band. It looked so organised that the audience clapped along.",
+          "We escaped the asteroid field to a beat. Someone shouted 'Encore!', so we flew back in."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "b3": {
+        "say": [
+          "The captain's boldest choice. I shouted 'Ram it!' The asteroids are balloons on sticks, so I rammed a balloon.",
+          "It popped. A crew member screamed for real. Go for another one, or call it a victory?"
+        ],
+        "options": [
+          {
+            "id": "acting-c-10-o4",
+            "label": "Go for the big one",
+            "next": "c1"
+          },
+          {
+            "id": "acting-c-10-o5",
+            "label": "Call it a victory",
+            "next": "c2"
+          }
+        ]
+      },
+      "c1": {
+        "say": [
+          "The big one is the papier-mache moon on a rope above the stage. I shouted 'Ram it!' and the stagehand let it go early, to help.",
+          "It is coming down very fast and it is much heavier than paper. I can see it. It is beautiful. It will be on top of me in one second."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      },
+      "c2": {
+        "say": [
+          "Victory! I declared the asteroid field beaten. One balloon down, forty to go. The crew cheered. The other balloons wobbled.",
+          "Then the balloon man let them all go at once, in protest. They are on the ceiling now. Nobody wants to rehearse under them."
+        ],
+        "end": true
+      }
+    }
+  }
+]

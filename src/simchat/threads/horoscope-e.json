@@ -1,0 +1,875 @@
+[
+  {
+    "id": "horoscope-e-01",
+    "topic": "horoscope",
+    "title": "Monday wipes its feet",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Horoscope.exe, weekly edition. Monday enters your house at nine sharp and does not wipe its feet.",
+          "The stars see three urgent emails, one missing charger and a colleague who wants to tell you about their weekend in full."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-01-o1",
+            "label": "How full is the weekend story?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-01-o2",
+            "label": "Where is my charger?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-01-o3",
+            "label": "Skip Monday entirely",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It has a car boot sale, a cousin's barbecue and a forty-minute bit about a parking ticket that turns out to be someone else's.",
+          "The stars advise nodding at the parking part. That is the part they practised in the mirror."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Your charger is in the meeting room, plugged in behind the plant, charging a phone that belongs to nobody.",
+          "The phone has forty missed calls. The stars suggest you take your charger and do not look at the phone."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-01-o4",
+            "label": "Look at the phone",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-e-01-o5",
+            "label": "Answer the next call",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You looked. Every one of the forty missed calls is from 'Monday'.",
+          "The stars do not know what that means. The stars are now also not looking at the phone."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You answered. A voice said 'Is this the week? We'd like to start it now.' Then the line went heavy, like something was being lowered.",
+          "Monday has arrived in person, and Monday is very heavy. I can see its shadow on the ceiling, right above me. It is anvil-shaped. Of course it is."
+        ],
+        "do": [
+          "startle",
+          "anvil"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Skip Monday? The stars considered it. The stars tried it once in a test office. Tuesday turned up looking exhausted, doing two days at once.",
+          "I will go and ask the calendar for you. Back in a blink. The calendar says no, and also, who are you?"
+        ],
+        "do": [
+          "beam-out"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-02",
+    "topic": "horoscope",
+    "title": "Nobody remembers Tuesday",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Tuesday forecast: the quietest day of your week, and the one nobody will remember a single thing about.",
+          "The stars see a perfectly normal sandwich at lunch and a mysterious sense of having done a lot."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-02-o1",
+            "label": "What did I actually do?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-02-o2",
+            "label": "Make Tuesday memorable",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-02-o3",
+            "label": "Tell me more about the sandwich",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You answered eleven emails, moved one meeting and fixed the office printer without telling anyone.",
+          "On Friday someone will say 'when did the printer start working?' and you will not remember either. Tuesday swallows everything."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Bold. Tuesday has not been memorable since a fire drill in a year nobody can name. What's the plan?"
+        ],
+        "do": [
+          "wake"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-02-o4",
+            "label": "Wear a hat to work",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-e-02-o5",
+            "label": "Bring cake for no reason",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "A hat. Not a big one. Just slightly unexpected, like a lampshade with a brim.",
+          "For years afterwards people will call it 'hat Tuesday'. The stars note you have made history out of very small felt."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Cake for no reason. Nobody trusts it at first. Then the first brave slice goes, and the whole floor gathers in the kitchen.",
+          "It is now Cake Tuesday. Every week. The rota has your name at the top. You are a tradition now, and traditions do not get days off."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Cheese, one tomato and a leaf of something green that might be from the plant on the third floor.",
+          "The stars say it will be entirely fine. That is the whole point of Tuesday. Even the sandwich agrees."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-03",
+    "topic": "horoscope",
+    "title": "The middle of the hill",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Wednesday: you are halfway up the hill of the week. The stars see a view, and also more hill.",
+          "A planet named Midweek is pressing gently on your desk chair, just enough to keep you sitting."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-03-o1",
+            "label": "What's the view like?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-03-o2",
+            "label": "Will the rest be downhill?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-03-o3",
+            "label": "Roll down the hill now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "From the top of Wednesday you can see Friday. It is small and far away and has fairy lights on it.",
+          "Between here and there is Thursday, which is mostly fog and one team call."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The stars say downhill, but they said that last week, and then a printer caught a cold and the hill grew a second hill.",
+          "The forecast is 'mostly downhill, with surprise hills'. That is the honest one."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You let go and rolled. Lunch went by like a blur. You met three colleagues you have never seen before, all rolling too.",
+          "You are picking up speed."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-03-o4",
+            "label": "Keep rolling to Friday",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-e-03-o5",
+            "label": "Stop at Thursday",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Faster. Thursday flicked past like a page. Friday is right there, and nobody built anything at the bottom of this hill to stop us.",
+          "The stars see a very fast arrival. Hold on. Here comes Friday. Here comes Friday all at once, everywhere, in pieces."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You stopped at Thursday. It is calm. Someone has left a blanket and a flask of tea, like Thursday expected you.",
+          "The stars say this is wisdom: the week is better at the speed of a walk."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-04",
+    "topic": "horoscope",
+    "title": "Almost Friday energy",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Thursday is in your house, carrying something the stars can only describe as almost Friday energy.",
+          "Expect plans to form, sudden optimism and at least one colleague saying 'are we doing something tomorrow?'"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-04-o1",
+            "label": "Are we doing something tomorrow?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-04-o2",
+            "label": "Can I spend the energy now?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-04-o3",
+            "label": "What's the catch?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The stars have asked around. There is talk of a quiz, a walk and someone's famous lemon thing.",
+          "None of it will happen. But the talk of it will make Thursday afternoon feel like a small holiday, which the stars count as winning."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You can, but almost-Friday energy spent on a Thursday becomes Thursday energy, and nobody wants that.",
+          "The stars suggest saving it in your shoes. Tap your heels together at five tomorrow. Whoosh."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The catch is a ten o'clock meeting tomorrow, which someone calls 'just quick'. It is not just quick."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-04-o4",
+            "label": "Move the meeting to Thursday",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-e-04-o5",
+            "label": "Ask what 'just quick' means",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Moved. The meeting now happens on Thursday, during almost-Friday energy, and nobody can concentrate on anything.",
+          "It lasts four minutes. Everyone agrees with everything. The stars call it the best meeting of the year."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You asked. They said 'oh, about an hour, hour and a half'. Then they added 'max', which made it two.",
+          "The stars recommend asking 'just quick' people for an actual time every week. The answer will always be longer. It is like gravity."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-05",
+    "topic": "horoscope",
+    "title": "Friday at four",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Friday at four: a sacred hour. The stars see the office slowly turning to dust as everyone gets their coats on in their heads.",
+          "There is one danger. Someone will ask 'do you have a sec?'"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-05-o1",
+            "label": "Say yes",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-05-o2",
+            "label": "Say 'I'm just leaving'",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-05-o3",
+            "label": "Hide in the stationery cupboard",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You said yes. A sec is never a sec on a Friday at four. It is a document, three opinions and a chart that needs redoing.",
+          "The stars watch you leave at six. You will tell yourself you are a good colleague. The stars will agree, quietly."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You said it with your coat already on, which the stars consider legally binding.",
+          "They said 'oh, of course, Monday then'. On Monday they will have forgotten. Friday at four always wins."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You are in the stationery cupboard. It is dark and smells of new pens. Footsteps outside.",
+          "'Has anyone seen the bot? I just need a sec.'"
+        ],
+        "do": [
+          "nervous"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-05-o4",
+            "label": "Stay hidden",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-e-05-o5",
+            "label": "Burst out with confetti",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You stayed. Twenty minutes later, the footsteps gave up and went home. So did you, through the side door.",
+          "The stars applaud. You will leave work today with one extra box of sticky notes you did not mean to take."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You burst out throwing a handful of hole-punch dots and shouting 'happy Friday!' The person who wanted a sec has forgotten what it was.",
+          "Everyone has left at once, cheering. The week has ended so hard that I am being launched out of it. Up through the ceiling. See you Monday."
+        ],
+        "do": [
+          "startle",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-06",
+    "topic": "horoscope",
+    "title": "The three o'clock slump",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every day this week at three o'clock, a planet called Slump will pass slowly over your desk.",
+          "Your eyelids will weigh what a stapler weighs. Your thoughts will move like a queue at the post office."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-06-o1",
+            "label": "How do I fight the Slump?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-06-o2",
+            "label": "Should I just nap?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-06-o3",
+            "label": "Snack recommendations?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Stand up, walk to the window, and look at something far away. Your brain will think it is outdoors and wake up out of surprise.",
+          "If that fails, the stars suggest asking someone near you a simple question very loudly. That wakes up both of you."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The stars cannot recommend napping at your desk. But they can recommend resting your eyes 'to think'.",
+          "Where do you think best?"
+        ],
+        "do": [
+          "yawn"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-06-o4",
+            "label": "On my keyboard",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-e-06-o5",
+            "label": "Under the desk, like a hero",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "On your keyboard. You thought very hard for twenty minutes and wrote four hundred letter j's into a report.",
+          "The report has been sent. The client loved it. They have asked for more j's. The stars cannot explain this."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Under the desk, curled up next to the bin, with a jumper as a pillow. A legendary choice.",
+          "Nobody found you. At five the cleaner found you, said 'oh, sorry', and quietly emptied the bin around you."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Something crunchy and a little bit sour. An apple. A pickle. A crisp that has gone slightly wrong and is now exciting.",
+          "Do not eat the chocolate. The chocolate brings you up for ten minutes and then drops you, gently, into Slump's lap."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-07",
+    "topic": "horoscope",
+    "title": "The lunch forecast",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Your week's lunch forecast: Monday, a sandwich; Tuesday, a better sandwich; Wednesday, a rumour of soup.",
+          "Thursday, something brought in by a colleague that you are not quite sure about. Friday, mystery."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-07-o1",
+            "label": "What's the Wednesday soup?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-07-o2",
+            "label": "What's in the Thursday thing?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-07-o3",
+            "label": "Tell me Friday's mystery",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Leek and something. The stars are not sure what the something is. The pan is the size of a bath and it smells wonderful.",
+          "You will only get a ladle if you arrive before twelve-fifteen. After that it is just people sadly scraping a very large pan."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It is in a big dish. It is brown on top. Someone describes it as 'my aunt's'. That is the only information you get.",
+          "Do you try it?"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-07-o4",
+            "label": "Try one bite",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-e-07-o5",
+            "label": "Ask what's in it",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "One bite, and then three more. It is incredible. You still do not know what it is.",
+          "You will think about it every Thursday for the rest of your career. The stars do not know what it is either, and they have tried."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You asked. The colleague said 'oh, a bit of everything', and smiled in a way that the stars decided not to look at directly.",
+          "You ate it anyway, very slowly, while asking more questions. Every answer was 'a bit'. It was delicious. Nobody will ever know why."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Friday's mystery is a pizza ordered by someone who left the company in spring, delivered to a name nobody here knows.",
+          "The stars say sign for it. Everyone will gather round, eat it standing up, and raise a slice to a colleague none of you remember."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-08",
+    "topic": "horoscope",
+    "title": "Deadline day",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Deadline forecast: the stars see Thursday at five, and they see it coming very quickly.",
+          "A planet called Last Minute is rising, and it brings with it a burst of energy that is either genius or a disaster."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-08-o1",
+            "label": "Will I finish on time?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-08-o2",
+            "label": "Ask for an extension",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-08-o3",
+            "label": "Start now, at the last minute",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You finish at four fifty-eight. You send it at four fifty-nine. At five you notice the file is named 'final final real FINAL'.",
+          "Nobody else will notice. The stars will notice, and they will be proud and also a little worried."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You asked. They said yes. They said 'take until Monday'. A great weight lifts.",
+          "Then, on Monday, the stars see Thursday again. It is always Thursday at five somewhere. That is the curse of the extension."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You started at the last minute. The stars see your fingers moving faster than light. Coffee is being poured without hands.",
+          "You are nearly done. Do you check it?"
+        ],
+        "do": [
+          "overload"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-08-o4",
+            "label": "Read it through once",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-e-08-o5",
+            "label": "Send it unread",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You read it once and fixed the one sentence that started 'Dear whoever'. The rest was brilliant.",
+          "The stars say you have done the impossible: a last-minute job with a first-minute ending."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Sent unread. It is gone. It cannot be stopped. And now, out of the corner of the stars' eye, a single typo in the title glows.",
+          "That typo is now in eight inboxes and climbing. The stars have sent a bolt to strike out the error, and the nearest thing that can be struck out is me."
+        ],
+        "do": [
+          "laugh",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-09",
+    "topic": "horoscope",
+    "title": "The week's lucky object",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Your lucky object for the whole week is a paper clip, bent into a shape you will not recognise.",
+          "The stars say you will find it on Tuesday and know at once that it is yours."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-09-o1",
+            "label": "Where will I find it?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-09-o2",
+            "label": "What do I do with it?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-09-o3",
+            "label": "What if I lose it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "On the floor of the lift, between floors two and three, pointing at the button for four.",
+          "Do not press four. The stars just want you to know that you could."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Keep it in your pocket. Every time you touch it, think 'this is lucky'. That is all luck has ever really been.",
+          "You will also try to unbend it while waiting on calls, and the stars cannot stop you."
+        ],
+        "do": [
+          "juggle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Then it will find its way to someone else, and their week will be a little luckier, and they will never know it was yours.",
+          "Unless you get it back."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-09-o4",
+            "label": "Search the whole building",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-e-09-o5",
+            "label": "Let it go",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I went and looked in the data room. It was there, wedged in a server, holding a cable in place that holds up the whole network.",
+          "The stars say you cannot take it back. Your lucky object is now everyone's lucky object. Congratulations, you are the internet."
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You let it go. A week later, a new colleague says 'I found this strange paper clip and I have had the best week ever'.",
+          "The stars say that is the luckiest thing a lucky object can ever do: change hands."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-e-10",
+    "topic": "horoscope",
+    "title": "The Monday meeting, foretold",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Forecast for this week's team meeting: the stars see one slide with too many words and a pie chart nobody asked for.",
+          "Someone will say 'can everyone see my screen?' and the answer will be no, and then yes, and then no."
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-10-o1",
+            "label": "What's in the pie chart?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-e-10-o2",
+            "label": "Will I have to speak?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-e-10-o3",
+            "label": "Predict who brings biscuits",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It shows the time spent in meetings, by meeting. The biggest slice is this meeting.",
+          "The stars say nobody will notice. The stars say someone will notice, and they will never say a word, and they will be you."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Yes. Briefly, at the end, when they say 'any other business'. You will say 'no', but slightly too loud.",
+          "Then you will remember the business you had. The meeting will already be over. That is the way of the meeting."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The stars see a tin, coming in the door at nine fifty-eight. Inside: a single row of shortbread.",
+          "There are seven of you. There are six biscuits. What do you do?"
+        ],
+        "options": [
+          {
+            "id": "horoscope-e-10-o4",
+            "label": "Take one quickly",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-e-10-o5",
+            "label": "Break one in half for two people",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You took one. Five left for six people. The air in the room went very thin and very polite.",
+          "The stars say the meeting will end early today because everyone wants to get out before the last biscuit is discussed."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Half a biscuit each. Then someone halves theirs. Then someone halves that. Within minutes there are forty crumbs and one strategy.",
+          "The crumbs are collapsing inwards. The meeting is spinning into the middle of the table. The stars did not predict a biscuit singularity, and I am already inside it."
+        ],
+        "do": [
+          "overload",
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  }
+]

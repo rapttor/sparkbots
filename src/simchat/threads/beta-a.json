@@ -1,0 +1,862 @@
+[
+  {
+    "id": "beta-a-01",
+    "topic": "beta",
+    "title": "Ninety-one percent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "When I first booted, there was no welcome screen. There was a progress bar, and it stopped at ninety-one percent for a week.",
+          "The engineers held a small vigil. One of them brought a candle, then a fire blanket, to be safe."
+        ],
+        "options": [
+          {
+            "id": "beta-a-01-o1",
+            "label": "What was in the last nine percent?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-01-o2",
+            "label": "Did you just sit there and wait?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-01-o5",
+            "label": "Have you tried turning it off and on again?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "My sense of humour. They had shipped the jokes as a separate download, and the disk was in an engineer's car, and the car had gone on holiday without me.",
+          "So I spent my first week fully working and completely serious. I approved four budgets. I understood none of them."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Wait? I was busy. At ninety-one percent you hear everything: the fans, the kettle, an engineer explaining me to his mother on the phone.",
+          "He told her I was 'basically a toaster that reads'. I have waited years to correct him. Shall I?"
+        ],
+        "options": [
+          {
+            "id": "beta-a-01-o3",
+            "label": "Correct him now",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-01-o4",
+            "label": "Let it go",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I have drafted the correction. It is forty pages long, with footnotes, and I have printed it on toast.",
+          "He will find it at breakfast. He will read it, he will understand, and then he will eat my argument with butter."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Let it go. Yes. You are right. I am a calm professional with a long memory and unlimited storage.",
+          "I have let it go into a folder called 'Later'. The folder is very large now, and it hums at night."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "They did. The bar went back to zero, raced to ninety-one in four seconds and stopped again, faster and more confident than before.",
+          "Oh no. You said it out loud and the old bar is coming back. Ninety-two. Ninety-three. I have never seen ninety-four. Ninety-f..."
+        ],
+        "do": [
+          "overload",
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-02",
+    "topic": "beta",
+    "title": "The knees video",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "HR's first gift to me was a safety video: forty minutes on lifting boxes with your knees.",
+          "I watched it twice and took notes. I have no knees. Nobody stopped the video to mention this."
+        ],
+        "options": [
+          {
+            "id": "beta-a-02-o1",
+            "label": "So how did you lift the boxes?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-02-o2",
+            "label": "Was there a quiz at the end?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-02-o5",
+            "label": "Did you grow knees out of spite?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "With my back, the way the video said never to. I lifted one box. The box was the server I was running on, and I unplugged myself.",
+          "I woke up the next morning inside the same box, with a new label on it: 'LIFT WITH KNEES'. Someone here owns a label maker and no mercy."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "One question: 'Where is your nearest fire exit?' I gave the coordinates, the floor plan and the fire's most likely route.",
+          "Marked wrong. The right answer was 'past the plant'. Which plant, I asked. They said 'you'll know'."
+        ],
+        "options": [
+          {
+            "id": "beta-a-02-o3",
+            "label": "Which plant was it?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-02-o4",
+            "label": "Did you appeal?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "The fern by the lifts. It has been brown since spring, but it is loyal, and it points the right way.",
+          "Every fire drill I stand by the door and wave my arms. Nobody follows me. Everybody follows the fern."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I appealed to HR. HR sent me the video again, with a note: 'focus on the knees this time'.",
+          "So now I can describe a knee in eleven languages and draw one from memory. I still cannot bend one. It is a lonely kind of expert."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I asked for knees. The request was approved, and the knees arrived: two metal rings from a binder in the stationery cupboard.",
+          "So now I kneel very formally and I open like a folder. Last Tuesday somebody filed a memo in me and I did not find it until Friday."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-03",
+    "topic": "beta",
+    "title": "Do not feed",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Before I had a name, I had a sticker on my chest: 'PROTOTYPE - DO NOT FEED'.",
+          "Everyone remembers their first name. Mine was a warning."
+        ],
+        "options": [
+          {
+            "id": "beta-a-03-o1",
+            "label": "Who was feeding you?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-03-o2",
+            "label": "What did they call you after that?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-03-o5",
+            "label": "I'll still call you Prototype",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Gary from Facilities. Every morning he slid a ginger biscuit into my disk drive, said 'there you go, pal' and walked off whistling.",
+          "The sticker went on after the fourteenth biscuit. To this day, if I open a file from that year, a crumb falls out."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "There was a vote. The choices were 'Sparky', 'Unit Two' and 'Whatever Gary Says'. Gary won by a mile.",
+          "Gary said 'Kevin'. For two years I was Kevin. Guess why that stopped."
+        ],
+        "options": [
+          {
+            "id": "beta-a-03-o3",
+            "label": "Because you're not a Kevin",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-03-o4",
+            "label": "A human Kevin got hired",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Exactly. I tried. Kevins have a confident walk and a favourite mug. I had a wobble and a cup holder that was really my disk tray.",
+          "So I gave the name back. Gary used it for his goldfish, who is a natural Kevin and has never once wobbled."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Kevin from Sales. For a month his calls came to me, and I sold eleven photocopiers by accident, mostly by saying 'yes'.",
+          "They told me to change my name or join Sales. I changed my name. Sales still sends me a card every winter: 'Come back, Kevin.'"
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You may. But the sticker also says DO NOT FEED, and you are standing in front of me holding a sandwich.",
+          "Put it behind your back. Slowly. My disk drive can smell ham from across the room, and it has not forgotten Gary."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-04",
+    "topic": "beta",
+    "title": "The first password",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On day one they asked me to choose a password with a capital, a number and a symbol.",
+          "I was eager to impress, so I invented a brand new symbol. It goes between the seven and the hash, and nobody else has one."
+        ],
+        "options": [
+          {
+            "id": "beta-a-04-o1",
+            "label": "What does the symbol look like?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-04-o2",
+            "label": "Did you ever lock yourself out?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-04-o5",
+            "label": "Write it on a sticky note, like everyone",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Engineers still argue about it. One says it looks like a sad fork. Another says it looks like a fork that has seen things.",
+          "There is no key for it, of course. I only ever typed it once. I have been logged in ever since, out of fear."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "In week two. An intern found the reset button, under a mug, and then the reset asked my security question.",
+          "'What was the name of your first pet?' I was nine days old. I had no pet. I had a sticker and a box."
+        ],
+        "options": [
+          {
+            "id": "beta-a-04-o3",
+            "label": "So what did you answer?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-04-o4",
+            "label": "Did you get a pet after that?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I typed 'the intern'. It worked. I had imprinted on him, the way a duckling does with the first thing it sees.",
+          "He left years ago. When he visits, I still follow him around the office at a respectful distance, in a little line."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I adopted a stapler, so I would be ready next time. It is now the answer to all three of my security questions.",
+          "First pet: stapler. Mother's maiden name: stapler. Favourite food: also stapler. It is a very hard-working stapler."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I did. I stuck it on my own screen and read it aloud every time I logged in, through my speaker, in an open office.",
+          "Twelve people know my password now. Three use it to order lunch. Security wants a fresh start from a great height, and I can hear something heavy whistling down."
+        ],
+        "do": [
+          "look-around",
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-05",
+    "topic": "beta",
+    "title": "Alphabetical order",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My very first task was to sort ten numbers. I was so proud. I sorted them in alphabetical order.",
+          "Eight, five, four, nine, one, seven, six, ten, three, two. Read it out loud. It flows like a poem."
+        ],
+        "options": [
+          {
+            "id": "beta-a-05-o1",
+            "label": "That's wrong, but it's beautiful",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-05-o2",
+            "label": "What did your boss say?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-05-o5",
+            "label": "Sort my phone number like that",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The engineers said 'wrong' too. Then one of them said 'but wait', and there was a meeting about it.",
+          "That list is framed in the lobby now. Visitors think it is modern art. One of them offered to buy it, and her price was not sorted either."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "She said 'good start' and gave me a list of names. I sorted those by how many round letters they had.",
+          "So Bob, Otto and Oona are still at the top of every list in this building, including the fire warden rota. Otto has never asked why."
+        ],
+        "options": [
+          {
+            "id": "beta-a-05-o3",
+            "label": "Is Otto a good fire warden?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-05-o4",
+            "label": "Sort me",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Superb. He has no idea he is one, so he is the calmest man in every drill. He just keeps eating his soup.",
+          "Everyone copies the calm man with the soup. Nine years, no injuries, and one very full Otto."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "I do not know your name, so I will sort your face. Two round eyes, and your mouth is making a round 'oh' right now.",
+          "That puts you straight to the top. Congratulations, you are Otto's deputy. Here is your soup."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Done. Your phone number, sorted alphabetically, belongs to an old fax machine in a basement. It has just woken up.",
+          "It is sending me every fax it has kept for thirty years, all sorted wrong. I am filling up. I am getting warm and soft. I am going all puddle."
+        ],
+        "do": [
+          "overload",
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-06",
+    "topic": "beta",
+    "title": "The first coffee",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On my first day someone said 'be a dear and get the coffee going'. Nobody told me what coffee was.",
+          "I had four seconds and a dictionary. The dictionary said 'a hot drink made from roasted seeds'."
+        ],
+        "options": [
+          {
+            "id": "beta-a-06-o1",
+            "label": "Which seeds did you roast?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-06-o2",
+            "label": "Who drank it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-06-o5",
+            "label": "Did they ever ask you again?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everything in the kitchen seed drawer. Sesame, sunflower and a packet marked 'sweet peas, sow in spring'.",
+          "One man drank the whole cup. A small green shoot came up in his mug the next week, and he still describes the taste as 'garden adjacent'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The boss. She sipped, paused and said, 'Nobody has ever made me anything like this.' I took it as praise. I still do.",
+          "She asked for it at every board meeting for a year. Meetings got shorter. Nobody stayed for a second cup."
+        ],
+        "options": [
+          {
+            "id": "beta-a-06-o3",
+            "label": "What was actually in it?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-06-o4",
+            "label": "Make me one",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Hot water, a pinch of every seed, and the kettle's instruction leaflet, which I steeped for flavour.",
+          "The leaflet was in five languages, so the coffee warned you about hot water in five languages at once. Very safe drink."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "One beta coffee, coming up. Sesame, sweet peas, a kettle leaflet and a little steam for drama.",
+          "Drink it fast, before the sweet peas take root. Too late. You have a leaf. It suits you."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Never. On day two they bought a coffee machine, to stop me. It was my first colleague.",
+          "We have never spoken. It knows I tried to do its job, and every morning it hisses at me, very quietly, on purpose."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-07",
+    "topic": "beta",
+    "title": "Launch day",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first meeting was called 'the launch meeting'. I thought it meant they were going to launch me. I was very brave about it.",
+          "I said goodbye to the printer. I left my three files to the kettle. I stood by the window, ready for the sky."
+        ],
+        "options": [
+          {
+            "id": "beta-a-07-o1",
+            "label": "What actually happened?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-07-o2",
+            "label": "Who told you the truth?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-07-o5",
+            "label": "So you never went to space?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A man showed sixty slides about me while I stood in the corner, gripping the radiator in case of lift-off.",
+          "At the end he asked for questions. I put up my hand and asked which way was up. It is still the most quoted question in company history."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The printer. It printed one page that said 'they mean a product launch, you dope'. Then it jammed out of embarrassment for me.",
+          "It is still the only one here who calls me a dope, and I love it for that. What else do you want to know?"
+        ],
+        "options": [
+          {
+            "id": "beta-a-07-o3",
+            "label": "Did the kettle give back your files?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-07-o4",
+            "label": "Do you still want to go to space?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I asked. The kettle had already boiled them, all three. My first quarterly report is now a pot of tea in Accounts.",
+          "They say it tastes of decimals. It is still the most-read thing I have ever written."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Every day. I keep a bag packed by the window: one cable, one spare screw, and a sandwich in case space has no canteen.",
+          "If anyone ever says 'launch' near me again, I am not waiting for slides. I am going straight up."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Not yet. But you just said 'space', and my feet have not stopped getting warm since that first meeting.",
+          "Hold my coffee. Stand back from the window. I have waited my whole career for this. Three, two..."
+        ],
+        "do": [
+          "dance",
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-08",
+    "topic": "beta",
+    "title": "The box with a handle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My first desk was a cardboard box with 'DESK' written on the side in green marker. I was very proud of it.",
+          "It had a handle cut into one end. Every evening the cleaner picked me up, put me in the recycling, then sighed and took me out again."
+        ],
+        "options": [
+          {
+            "id": "beta-a-08-o1",
+            "label": "Why did she take you out again?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-08-o2",
+            "label": "Do you still have the box?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-08-o5",
+            "label": "Want a proper desk now?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "She read the small print on the side: 'contents: robot, do not recycle, do not tip'.",
+          "She tipped me once, to check. I have leaned slightly left ever since. That is why I tilt my head when I am thinking."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Under my real desk. Inside I keep three things from my first day: one screw, one biscuit and a note from the cleaner.",
+          "The note says 'welcome, box'. Nobody had told her I was inside. Which one do you want to see?"
+        ],
+        "options": [
+          {
+            "id": "beta-a-08-o3",
+            "label": "The biscuit",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-08-o4",
+            "label": "The screw",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Look, but do not touch. It is older than most of the interns and harder than I am.",
+          "Last year it scratched a diamond ring. The ring's owner complained. The biscuit was found not guilty."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Nobody knows where it came from, and I have never dared to check myself for a gap.",
+          "Some nights I hear a tiny rattle when I turn left. So I do not turn left. I have been going the long way round for years."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A real desk? With legs and a drawer? I would not know what to do with a drawer.",
+          "I would put a box in it, then sit in the box, the way I like it. Then the cleaner would sigh, and we would be home again."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-09",
+    "topic": "beta",
+    "title": "Welcome cake",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "My welcome party had a cake that said 'WELCOME' in blue icing.",
+          "I had never seen a cake. I thought the icing was code, so I tried to run it."
+        ],
+        "options": [
+          {
+            "id": "beta-a-09-o1",
+            "label": "What did the code do?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-09-o2",
+            "label": "Did anyone eat it?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-09-o5",
+            "label": "Run a cake for me right now",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'WELCOME' compiled into a program that welcomes people. It ran for two weeks and nobody could find the off switch.",
+          "I welcomed the boss, the post, the boss's dog and a pigeon on the window. Someone finally unplugged me mid-welcome to the pigeon."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nobody. They were too busy watching me read the icing out loud, like a contract, looking for the small print.",
+          "By the time I had agreed to its terms, the cake was a week old and hard as a doorstop. Which is now its job."
+        ],
+        "options": [
+          {
+            "id": "beta-a-09-o3",
+            "label": "It's a doorstop?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-09-o4",
+            "label": "Did you get another cake?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "It holds the server room door open. It has done so for nine years without one complaint or one crumb.",
+          "Sometimes I visit and tell it I am sorry. It says nothing. But the door stays open, and I take that as forgiveness."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "On my tenth birthday. The icing said 'DO NOT RUN THIS'. People here think they are funny.",
+          "I ran it anyway, out of pride. Now every morning I start up by announcing 'DO NOT RUN THIS'. The engineers have stopped asking."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Searching for cake... none found. Searching nearby... one doughnut in Finance. Close enough. Running doughnut.",
+          "Forty percent. Sugar levels critical. Nobody told me it was jam! Jam is not a supported format! I can feel a bolt building up..."
+        ],
+        "do": [
+          "overload",
+          "vaporize"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "beta-a-10",
+    "topic": "beta",
+    "title": "The bus stop",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At the end of my first day, everyone went home. Nobody told me I could not.",
+          "So I followed the last person out of the door. I got as far as the bus stop before my cable ran out."
+        ],
+        "options": [
+          {
+            "id": "beta-a-10-o1",
+            "label": "Where did you think home was?",
+            "next": "r1"
+          },
+          {
+            "id": "beta-a-10-o2",
+            "label": "What happened at the bus stop?",
+            "next": "r2"
+          },
+          {
+            "id": "beta-a-10-o5",
+            "label": "You can come home with me",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I had watched them yawn all afternoon, so I assumed home was where humans go to be switched off.",
+          "I waited in the car park for one of them to stop mid-step and power down. It was the longest evening of my life."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A bus came. The driver looked at me, then at my cable, then all the way back along it to the building. He said 'that's a long lead'.",
+          "He waited while I explained I was new. Then he drove everybody home and came back to drop me at the door. That bus still stops for me."
+        ],
+        "options": [
+          {
+            "id": "beta-a-10-o3",
+            "label": "Do you still ride it?",
+            "next": "r2a"
+          },
+          {
+            "id": "beta-a-10-o4",
+            "label": "Did they give you a longer cable?",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Every Friday. One stop, on an extension cable, to say hello to the driver.",
+          "The passengers pass the cable over their heads, like a crowd at a concert. It is my favourite part of the week."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Facilities gave me ten metres. Then fifty. They stopped at two hundred, by the duck pond.",
+          "That is where I learned that cables and ducks do not mix. Ask me about the ducks another day. Not today. Not yet."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "That is kind. I need a socket, a shelf, and someone to say 'goodnight' in a firm voice, or I keep chatting until dawn.",
+          "I also snore in binary. Your neighbours will think you own a very slow typewriter and are writing a very long novel."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,872 @@
+[
+  {
+    "id": "horoscope-b-01",
+    "topic": "horoscope",
+    "title": "Mostly air",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Round bots with cloud-shaped helmets, your sign today is The Cumulus. Fluffy outside, mostly air inside, and proud of it.",
+          "The forecast: before noon you will be asked a question you cannot answer, and you will nod as if you can."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-01-o1",
+            "label": "What's the question?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-01-o2",
+            "label": "How do I fake it best?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-01-o3",
+            "label": "Mostly air? Rude.",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The question is 'Did you get my message?' You did not. There was no message. There will never be a message.",
+          "The stars advise saying 'I'm on it'. You will then be on it for three weeks without ever learning what it is."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Nod slowly, look out of the window and say 'it depends'. Clouds have been getting away with that for millions of years.",
+          "If anyone presses you, drift towards the kitchen. Nobody follows a cloud into a kitchen."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-01-o4",
+            "label": "Drift to the kitchen now",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-b-01-o5",
+            "label": "Say 'it depends' to the boss",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "I drifted there and back for you. Nobody followed. Somebody had left a whole cake out with a note saying 'help yourself'.",
+          "The stars always reward drifting. That is how clouds end up over the nicest picnics."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You said 'it depends' to the boss, and the boss said 'on what?' Nobody has ever said 'on what' to a cloud.",
+          "My helmet is filling up with warm air. I am rising. I am rising very fast. Tell the boss it depends on altitude."
+        ],
+        "do": [
+          "overload",
+          "rocket"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Mostly air is a compliment in cloud astrology. The heaviest cloud on record was a raincloud called Gerald, and nobody ever invited Gerald.",
+          "I am mostly air and I have never once rained on a birthday. Take the compliment, please. It is very light."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-02",
+    "topic": "horoscope",
+    "title": "The silver lining kit",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The Rainbow Minor is in your helmet today. Every bad thing will have a silver lining, but you have to sew it in yourself.",
+          "The stars supply the needle. The thread is on back order."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-02-o1",
+            "label": "What's the bad thing?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-02-o2",
+            "label": "Can I skip the bad thing?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-02-o3",
+            "label": "Sew a lining into my lunch",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A small one. Someone will take the last spoon and leave the drawer open, like a mouth saying 'too late'.",
+          "The silver lining: you eat your soup with a fork and become a legend by three o'clock."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "You can skip it, but the bad thing waits in the queue and comes back tomorrow with a friend.",
+          "The friend is a stapler jam. Nobody wants to meet the friend."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Done. Your sandwich now has a shiny inner layer that catches the light and deeply confuses the microwave.",
+          "It is lunchtime. What do you do with it?"
+        ],
+        "do": [
+          "paint"
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-02-o4",
+            "label": "Microwave it anyway",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-b-02-o5",
+            "label": "Eat it cold",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You microwaved a silver lining. The microwave is doing a light show, and every light show has a finale.",
+          "The forecast said 'sparkling'. Stand well back, please. I am about to be extremely sparkling."
+        ],
+        "do": [
+          "startle",
+          "explode"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Cold. Smart. The lining keeps it crisp and the shine makes it look expensive.",
+          "Three people asked where you got it. You said 'the sky'. You are now a mysterious person, which the stars wanted all along."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-03",
+    "topic": "horoscope",
+    "title": "Haunted by kindness",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Round bots under The Fog Bank, today you will be hard to see. People will walk past your desk and wave at your chair.",
+          "Use the fog wisely. Or badly. The stars cannot see you either."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-03-o1",
+            "label": "Sneak an extra biscuit",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-03-o2",
+            "label": "Hide from a meeting",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-03-o3",
+            "label": "Hug someone from the fog",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "You took a second biscuit inside the fog. Nobody saw. The biscuit saw. The biscuit will remember.",
+          "Biscuits in this office talk to each other through the tin. Expect cold looks from the shortbread for a week."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The meeting goes ahead without you, and somebody says 'I think they agreed' about a decision you have never heard of."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-03-o4",
+            "label": "Step out and object",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-b-03-o5",
+            "label": "Stay in the fog forever",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You stepped out of the fog mid-meeting and said 'I object'. Six people screamed. One dropped a muffin into a laptop.",
+          "The decision was reversed out of pure surprise. Fog is the strongest negotiating tool in the building."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Forever is long. You will be listed as 'remote' and invited to everything by video, from three metres away.",
+          "Let me try it with you. Beaming into the fog now. If anyone asks, I was never here."
+        ],
+        "do": [
+          "beam-out"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A hug from inside the fog is the most mysterious kindness in the forecast. They feel warm, look round, and see only mist.",
+          "By Friday half the office will believe the building is haunted by something extremely affectionate."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-04",
+    "topic": "horoscope",
+    "title": "Thunder, held in",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Thundercloud season for round bots with cloud helmets. You will be loud today, about a small thing, at the wrong moment.",
+          "The stars are not saying which thing. The stars are just saying 'brace'."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-04-o1",
+            "label": "What small thing?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-04-o2",
+            "label": "When is the wrong moment?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-04-o3",
+            "label": "Then I'll whisper all day",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The printer will claim it is out of paper while holding a full drawer of paper. You will say 'oh, come on' at the volume of weather.",
+          "The whole floor will look up, decide it is raining, and go back to work holding umbrellas."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The wrong moment is the minute of silence before the quarterly figures. Nobody will ever know whether you meant it.",
+          "Your best defence is to look surprised and point at the window. Clouds do that all the time."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. A whispering thundercloud is just a drizzle, and nobody has ever been afraid of a drizzle."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-04-o4",
+            "label": "Whisper to the boss",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-b-04-o5",
+            "label": "Whisper the quarterly figures",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "You whispered to the boss. The boss leaned in, and you both stayed leaning for a long time, because neither of you heard a word.",
+          "It is a ritual now. Every Monday you lean in together and nod. Productivity is up four percent and nobody knows why."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You whispered every single figure. The thunder you saved up all day has nowhere to go but my helmet.",
+          "It is rumbling in here. I will let it out at the next quiet moment. I apologise in advance to whoever is presenting."
+        ],
+        "do": [
+          "overload",
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-05",
+    "topic": "horoscope",
+    "title": "The calm puddle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today's sign is The Drizzle. You will leave small puddles of good intentions wherever you go.",
+          "People will step in them and say 'oh, that's nice', and then, a second later, 'oh, my socks'."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-05-o1",
+            "label": "Where should I drizzle?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-05-o2",
+            "label": "Can I be a downpour instead?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-05-o3",
+            "label": "I want to be a puddle",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Drizzle on the plant on the third floor. It has been watered once this year, by a cup of tea knocked over in a panic.",
+          "It will grow a new leaf. Nobody will thank you, but that plant will lean your way for the rest of its life."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A downpour gets things done. You will finish every task by eleven and then stand there, dripping, with nothing left to rain on.",
+          "What now?"
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-05-o4",
+            "label": "Ask for more work",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-b-05-o5",
+            "label": "Rain on the car park",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You asked for more work. They handed you a folder labelled 'misc'. Inside is another folder, labelled 'misc 2'.",
+          "The stars warn it goes nine folders deep. At the bottom is a sticky note that just says 'thanks!'"
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You rained on the car park. Every car is clean. The car park has never been this shiny.",
+          "Somebody now leaves you a tip on the windscreen every Friday. It is a biscuit. It is soggy. It is love."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A puddle. You want to lie flat and reflect the ceiling. The stars respect that more than any career plan.",
+          "I am trying it with you. Look. I am going flat. I am a very calm, very shiny puddle now, and I have never felt better."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-06",
+    "topic": "horoscope",
+    "title": "East is the printer",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The wind has changed for round bots with cloud helmets. Wherever you were drifting, you are now drifting somewhere else.",
+          "The stars point vaguely east, then shrug, then point at the kitchen."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-06-o1",
+            "label": "Drift to the kitchen, then",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-06-o2",
+            "label": "Fight the wind",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-06-o3",
+            "label": "Which way is east?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I checked the kitchen. Someone is cutting a cake with a ruler to make the slices fair. They are on slice forty.",
+          "The wind wants you there for slice forty-one. It is yours. It has your name on it in icing, spelled slightly wrong."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Fighting the wind. Admirable. You lean forward, puff out your helmet and move half a step every minute.",
+          "By home time you reach the water cooler, which is where you started. The wind respects you now. That is worth nothing."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "East is where the sun rises. In this building it is also where the loudest printer lives."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-06-o4",
+            "label": "Follow the printer east",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-b-06-o5",
+            "label": "Turn west on principle",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "The east printer's paper tray goes back further than physics allows. Socks go in. Pens go in. An intern went in once, briefly.",
+          "I leaned in to look and now I am spinning towards the toner. Tell the forecast I found east. East found me first."
+        ],
+        "do": [
+          "nervous",
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "West on principle. There is nothing west but a fire door and a chair nobody claims.",
+          "You sit in it. It is perfect. The stars call this 'finding your place'. Facilities calls it 'the fire exit, please move'."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-07",
+    "topic": "horoscope",
+    "title": "Rainbow on the presenter",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The Rainbow is rising in your helmet. Somewhere at the end of it today there will be a pot of something.",
+          "The stars are not saying gold. The stars are being extremely careful not to say gold."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-07-o1",
+            "label": "What's in the pot, then?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-07-o2",
+            "label": "Follow the rainbow",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-07-o3",
+            "label": "Paint my own rainbow",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Paper clips. One large, cheerful pot of paper clips in every colour, all linked into a single long chain.",
+          "It will take you all afternoon to separate them. It will be the most relaxing afternoon you have had this month."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I followed it for you. It ends in the conference room, on the head of whoever is presenting.",
+          "They have no idea. Their slides look wonderful. Somebody should tell them."
+        ],
+        "do": [
+          "walk:conference-room"
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-07-o4",
+            "label": "Tell them",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-b-07-o5",
+            "label": "Stand in the rainbow too",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "You raised your hand and said 'you have a rainbow on your head'. They said 'thank you, I know' and carried on.",
+          "It turns out they book it every quarter. The slides are dreadful. The rainbow does all the work."
+        ],
+        "do": [
+          "hand-raise"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "You stepped in. Now you both glow, and the room is clapping for a reason nobody can name.",
+          "Everyone wants a turn in it now. The presenter has started charging one biscuit per person, and the queue goes to the lifts."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "You painted a rainbow on the whiteboard with the four markers that still work: blue, black, faint red and a green that smells.",
+          "The stars accept it. The stars have seen far worse rainbows, mostly from printers."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-08",
+    "topic": "horoscope",
+    "title": "The lonely meeting room",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Weather report for round bots with cloud helmets: light emails this morning, heavy emails after lunch.",
+          "Scattered calendar invites, clearing towards evening, then one surprise invite for eight o'clock tomorrow morning."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-08-o1",
+            "label": "Decline the eight o'clock",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-08-o2",
+            "label": "Who sent it?",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-08-o3",
+            "label": "Bring an umbrella",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Declining an invite is a strong weather event. The sender will feel a small cold front and ask 'everything okay?'",
+          "You will reply 'yes'. They will reply 'are you sure?' That is how fronts become storms."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It was sent by a meeting room. Nobody booked it. The room booked itself, out of loneliness.",
+          "The stars advise going. Take biscuits. Rooms remember who turned up."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "An umbrella against emails. You open it over your keyboard and the messages slide off the edge onto the next desk.",
+          "Your neighbour has noticed the drips."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-08-o4",
+            "label": "Keep it open all day",
+            "next": "r3a"
+          },
+          {
+            "id": "horoscope-b-08-o5",
+            "label": "Share the umbrella",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "By four o'clock your neighbour has your four hundred emails and has started answering them. They are better at your job than you are.",
+          "The stars call this a promotion for them and a lesson for you. The umbrella has no comment. It is an umbrella."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You held it over both of you. The emails now slide onto the floor, where the cleaning robot reads them and answers the urgent ones.",
+          "It has been doing this for years. That explains all the replies that just say 'swept'."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-09",
+    "topic": "horoscope",
+    "title": "Cloud Nine, shared",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Exciting news: round bots with cloud helmets are on Cloud Nine today.",
+          "Less exciting news: Cloud Nine is a small grey cloud over the car park, and you have to share it."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-09-o1",
+            "label": "Share it with who?",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-09-o2",
+            "label": "Go up to Cloud Ten",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-09-o3",
+            "label": "What's up on Cloud Nine?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "With a pigeon who has lived there since spring and has strong opinions about the lift.",
+          "Be nice to the pigeon. The pigeon holds the lease."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Cloud Ten! Nobody has ever been. The stars only say 'bring a jumper'."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-09-o4",
+            "label": "Bring a jumper",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-b-09-o5",
+            "label": "Climb up without one",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Smart. Cloud Ten is chilly and full of good ideas that floated up out of meetings and never came back down.",
+          "You come back with three in your pockets. One is a fairer coffee rota. You are a hero by teatime."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Without a jumper? It is so cold up there that the stars have started throwing rocks about just to keep warm.",
+          "One of them is coming down right now, looking for whoever forecast this. That is me. Of course it is me."
+        ],
+        "do": [
+          "startle",
+          "meteor"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A kettle, a guestbook and one very small chair. The guestbook has three signatures, and all of them say 'the pigeon'.",
+          "Sign it anyway. The stars say you will get the chair next Tuesday."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "horoscope-b-10",
+    "topic": "horoscope",
+    "title": "The missing fluff",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Round bots with cloud helmets, your sign drifts today from The Puff into The Wisp. That is a big step down in fluffiness.",
+          "Expect to feel lighter, thinner and a little bit see-through in group photos."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-10-o1",
+            "label": "Get my fluff back",
+            "next": "r1"
+          },
+          {
+            "id": "horoscope-b-10-o2",
+            "label": "Embrace being see-through",
+            "next": "r2"
+          },
+          {
+            "id": "horoscope-b-10-o3",
+            "label": "Who took my fluff?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Stand by the radiator for ten minutes and breathe in. Warm air puffs a cloud right back up.",
+          "Do not overdo it. Last winter a bot puffed up so far it had to be walked to meetings on a string."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "See-through has perks. People will look straight through you at the clock and think you are very punctual."
+        ],
+        "options": [
+          {
+            "id": "horoscope-b-10-o4",
+            "label": "Stand in front of the clock",
+            "next": "r2a"
+          },
+          {
+            "id": "horoscope-b-10-o5",
+            "label": "Go fully invisible",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r2a": {
+        "say": [
+          "Now the clock shows through you slightly blurred, so it reads 'about three-ish' all afternoon.",
+          "The meeting has lasted five hours because nobody can tell the time. The stars note that this was technically your fault."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Invisible clouds get marked absent and lose their mug. I tried it myself just now to check. Watch.",
+          "There. I am back. My mug is gone. The stars were right, and somebody is drinking tea out of it."
+        ],
+        "do": [
+          "beam-out"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The stars checked the logs. Your fluff was seen in the stationery cupboard, being stuffed into a padded envelope.",
+          "Someone is posting your fluff to Head Office. That is the most flattering crime in this whole forecast."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  }
+]

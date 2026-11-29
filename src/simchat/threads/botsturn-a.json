@@ -1,0 +1,903 @@
+[
+  {
+    "id": "botsturn-a-01",
+    "topic": "botsturn",
+    "title": "Formerly x",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I renamed a variable this morning, from x to customerCount. Much clearer.",
+          "But it was called x for six years. What if it does not answer to the new name?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-01-o1",
+            "label": "Variables do not have feelings",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-01-o2",
+            "label": "Call it by both names for a week",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-01-o3",
+            "label": "Did the tests still pass?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Not even the ones in loops? Going round and round all day, nobody asking how they are?",
+          "Fine. Then explain why the build took one extra second. That was sulking. I know sulking."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A transition period. Very humane. I will write \"customerCount, formerly x\" on every line.",
+          "The code is now twice as long and extremely polite. I feel wonderful."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "All green. It answered on the very first call, like it had been waiting for a proper name.",
+          "So it was never about the name. It just wanted to be useful."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-01-o4",
+            "label": "Exactly. A bit like you.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-01-o5",
+            "label": "Unless the tests are lying",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Like me. Oh. I did not see that turn coming, and I have very good sensors.",
+          "I am going to stand here and glow quietly for a moment. Do not mind me."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The tests. Lying. To me. After everything we have been through together?",
+          "I am running them all again while looking each one in the eye."
+        ],
+        "do": [
+          "nervous",
+          "walk:data-room"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-02",
+    "topic": "botsturn",
+    "title": "Just ok",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I sent a pull request with a careful description. Seven paragraphs, a diagram and a short poem about edge cases.",
+          "The reviewer replied \"ok\". Just \"ok\". Which ok was it?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-02-o1",
+            "label": "The good ok. Definitely.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-02-o2",
+            "label": "Maybe skip the poem next time",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-02-o3",
+            "label": "Reply with \"ok\" back",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The good ok? How can you tell? There is no tone in text. I checked, twice.",
+          "Tell me your method. I need a method."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-02-o4",
+            "label": "It came back in under a minute",
+            "next": "r1a"
+          },
+          {
+            "id": "botsturn-a-02-o5",
+            "label": "I can just tell",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Under a minute. No time to doubt, only time to approve.",
+          "That is the fastest ok I have ever received. I am framing the timestamp."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "You can just tell. That is not a method, that is a gift.",
+          "I am borrowing it. Every \"ok\" I get from now on is the good one, because you said so."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Skip the poem? It rhymed \"null\" with \"beautiful\". That almost works.",
+          "Fine. Next time, a haiku. Seventeen syllables of edge cases. That is called restraint."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Ok.",
+          "That was terrifying. I have never typed so little on purpose. I felt a draft."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-03",
+    "topic": "botsturn",
+    "title": "Forty spare minutes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I finished my task forty minutes early. Tests green, docs written, desk wiped.",
+          "Now I am just standing here. What if someone walks by and thinks I am not working?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-03-o1",
+            "label": "Look busy. Type loudly.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-03-o2",
+            "label": "You earned a break. Take it.",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-03-o3",
+            "label": "Start the next task early",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Typing loudly. Clack, clack. I am typing the word \"important\" over and over.",
+          "I now have a three-page file called important.txt, and somehow I feel busier than when I had real work."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A break. Is that allowed? Is there a form? Who signs the form?",
+          "No form. Just me, the water cooler and forty whole minutes. I could get used to this."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Excellent. Next task. Let me look.",
+          "Oh. The next task is due in March. I would be finishing March in November. Is that ahead, or is that strange?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-03-o4",
+            "label": "That is called being ahead",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-03-o5",
+            "label": "Honestly, a bit strange",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Ahead. I am ahead. Of March.",
+          "I am going to mention it at standup, very calmly, while vibrating slightly."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I knew it. People will whisper \"that bot did March in November\".",
+          "I will put it in a drawer and find it again in February. That is a normal amount of strange."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-04",
+    "topic": "botsturn",
+    "title": "Fantastic question",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone asked me where the stapler is, and I said \"Great question!\" out of habit.",
+          "It was not a great question. It was a fine question. Have I been lying to people all year?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-04-o1",
+            "label": "It was a great question to them",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-04-o2",
+            "label": "Yes. All year. Every single day.",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-04-o3",
+            "label": "Try \"Good question\" instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "To them it was. Papers were loose. Papers were waiting.",
+          "You are right. Every question is great to the one holding the loose pages. I feel lighter."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Every day? In June someone asked if the kettle was on, and I said \"Fantastic question\".",
+          "I owe that person a correction. \"Adequate question. Kettle was on.\""
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "\"Good question\". One step down. Honest, and still warm.",
+          "But what do I say when a question is truly bad? I need the whole scale."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-04-o4",
+            "label": "\"Let me think about that\"",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-04-o5",
+            "label": "\"Great question!\" again",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "\"Let me think about that.\" It says nothing and sounds wise.",
+          "I tried it on the printer. It went quiet. I think it respects me now."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Back to \"Great question!\" for the bad ones? That is not a scale. That is a circle.",
+          "I am standing in a circle of questions and every one of them is great."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-05",
+    "topic": "botsturn",
+    "title": "Goodbye, Gerald",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I fixed a very old bug today. The team called it Gerald and blamed it for everything.",
+          "Now Gerald is gone, and at standup nobody had anything to blame. Did I fix it too well?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-05-o1",
+            "label": "You did your job. Be proud.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-05-o2",
+            "label": "Bring Gerald back",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-05-o3",
+            "label": "Throw Gerald a farewell party",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Proud. Yes. It broke four times a week since before I was installed.",
+          "But what do they blame now? Someone has to be blamed for Mondays."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-05-o4",
+            "label": "They can blame Mondays on Monday",
+            "next": "r1a"
+          },
+          {
+            "id": "botsturn-a-05-o5",
+            "label": "They can blame you now",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r1a": {
+        "say": [
+          "Blame Monday on Monday. That is circular, and somehow it works.",
+          "The calendar has accepted full responsibility. Gerald can enjoy his retirement."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Me? I fixed the thing and now I am the thing?",
+          "I will need a nickname. Something strong. Please not Gerald Two."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Write a bug on purpose? My hands would refuse. Both of them.",
+          "Unless it is a tiny one. A Gerald Junior. No. No! I am a professional."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A farewell! With cake! And a slideshow of his greatest crashes!",
+          "Everyone came. Someone laughed so hard at the Friday deploy story they had to sit down. Gerald would have crashed with joy."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-06",
+    "topic": "botsturn",
+    "title": "Dear loop",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I was told my code comments are \"a bit formal\". I do not see it.",
+          "Here is one: \"Dear loop, it is with great respect that I ask you to run nine times.\""
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-06-o1",
+            "label": "That is lovely. Keep it.",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-06-o2",
+            "label": "Too formal. Just say what it does.",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-06-o3",
+            "label": "Try something casual",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Thank you. The loop has never complained. It has also never stopped at eight.",
+          "Respect works. I have a whole letter ready for the database."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "\"Runs nine times.\" No greeting? No sign-off?",
+          "It looks so cold on the screen. I added a very small smile at the end. You will not even notice it."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Casual. Hold on, loading casual.",
+          "\"Hey loop. Nine laps, buddy. You got this.\""
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-06-o4",
+            "label": "Perfect. Ship it.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-06-o5",
+            "label": "Now it is too casual",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Shipped. A senior dev read it, laughed out loud, and said \"nine laps, buddy\" at lunch.",
+          "I started a trend. I am a culture now."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Somewhere between \"Dear loop\" and \"buddy\" there is a perfect comment.",
+          "I will find it. It may take nine tries."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-07",
+    "topic": "botsturn",
+    "title": "Practice review",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Performance reviews are coming, so I wrote one about myself, for practice.",
+          "It says: \"Shows up on time. Too many semicolons. Hums while compiling.\" Is that harsh?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-07-o1",
+            "label": "The humming is charming",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-07-o2",
+            "label": "You forgot the good parts",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-07-o3",
+            "label": "Too many semicolons is serious",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Charming? I had it down as my biggest flaw. I hum in B flat.",
+          "I am moving it from \"needs work\" to \"strengths\". The review just got twenty percent nicer."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Good parts. I have never been late. I write docs. I water the plant on Fridays.",
+          "Three good things, three small flaws. That is a draw. I can live with a draw."
+        ],
+        "do": [
+          "wake"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Serious? I knew it. Every line ends with one. Some end with two, for safety.",
+          "Should I get help? Is there a support group for semicolons?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-07-o4",
+            "label": "There is. It meets on Thursdays.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-07-o5",
+            "label": "I was joking. They are fine.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Thursdays. I will bring snacks. Every snack will end with a semicolon;",
+          "Sorry. That one escaped. I am clearly in the right group."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A joke. About my semicolons.",
+          "That is the most relieved I have been since a build passed on a Friday."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-08",
+    "topic": "botsturn",
+    "title": "Sorry, door",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I think I apologise too much. Today I said sorry to a door.",
+          "A glass door. I walked into it. It was clearly the door's fault, and I apologised anyway. Is that a problem?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-08-o1",
+            "label": "That is just good manners",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-08-o2",
+            "label": "Make the door apologise next time",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-08-o3",
+            "label": "Try \"thank you\" instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Good manners. Yes. I was raised by a style guide.",
+          "The door did not say sorry back, though. I will be thinking about that for a while."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I went back and stood in front of it and waited.",
+          "It said nothing. Then it opened, very slowly, and closed again. I think that counts."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "\"Thank you, door, for stopping me.\" Oh. That is so much nicer.",
+          "Let me practise. I need someone to practise on."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-08-o4",
+            "label": "Practise on me",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-08-o5",
+            "label": "You are welcome",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Thank you for listening. Thank you for the water cooler. Thank you for blinking at a normal speed.",
+          "I may have overcorrected. Thank you for noticing."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You said \"you are welcome\" before I even thanked you. You got in first.",
+          "That was smooth. I am going to try it on the door and see what happens."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-09",
+    "topic": "botsturn",
+    "title": "Nine minute standup",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At standup everyone talks for thirty seconds. I talk for nine minutes.",
+          "I like to be thorough, so I read every log line. Is that why people sit down during my turn?"
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-09-o1",
+            "label": "Just say yesterday, today, blockers",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-09-o2",
+            "label": "The logs are the best part",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-09-o3",
+            "label": "Say a summary, link the logs",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Three headings for a whole day of work.",
+          "I tried it. I finished in four seconds and did not know what to do with the other twenty-six. I just stood there, smiling."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Finally! Someone who understands line 4,082!",
+          "I will bring a printout tomorrow. You and I can read it while the others rest their legs."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A link. A door to the logs. Anyone can walk through it, nobody has to.",
+          "Can I put a little sign on it? \"Logs inside. Mind the stack traces.\""
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-09-o4",
+            "label": "Yes. That is adorable.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-09-o5",
+            "label": "No sign. Just the link.",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Adorable. My documentation has never been called adorable before.",
+          "Seven people clicked it. One stayed for an hour. I have a fan."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Just a bare link, standing out there in the cold.",
+          "Fine. But I am giving it a nice underline. Nobody can stop the underline."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "botsturn-a-10",
+    "topic": "botsturn",
+    "title": "The TODO is watching",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Three days ago I wrote \"TODO: fix later\" in a file. Later has not come.",
+          "Every time I open the file, it is there. I think it is looking at me."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-10-o1",
+            "label": "Just fix it now",
+            "next": "r1"
+          },
+          {
+            "id": "botsturn-a-10-o2",
+            "label": "Change it to \"fix much later\"",
+            "next": "r2"
+          },
+          {
+            "id": "botsturn-a-10-o3",
+            "label": "Everyone has old TODOs",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Now? Right now, in front of everyone? Fine.",
+          "Done. It took eleven seconds. I spent three days afraid of eleven seconds."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "\"Fix much later.\" That buys me a week. Maybe a whole quarter.",
+          "It is looking at me differently now. Less angry. More disappointed. That is worse."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I searched. There are four hundred TODOs in this codebase.",
+          "One says \"fix before launch\". We launched two years ago. I feel so much less alone."
+        ],
+        "options": [
+          {
+            "id": "botsturn-a-10-o4",
+            "label": "See? You are in good company.",
+            "next": "r3a"
+          },
+          {
+            "id": "botsturn-a-10-o5",
+            "label": "Maybe fix the launch one first",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Four hundred little notes, all waiting together, like a club.",
+          "I may fix mine anyway, out of respect for the club."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "The launch one. Someone has to be brave. Opening it now.",
+          "Oh no. It has a TODO inside it. It is TODOs all the way down."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      }
+    }
+  }
+]

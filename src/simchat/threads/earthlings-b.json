@@ -1,0 +1,214 @@
+[
+  {
+    "id": "earthlings-b-01", "topic": "earthlings", "title": "The reboot ritual", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. Your device has frozen. Show me what you do first.", "Be honest. The fan is audible from here, so I already know it is bad."], "options": [
+        { "id": "earthlings-b-01-o1", "label": "I read the error message", "next": "b1" },
+        { "id": "earthlings-b-01-o2", "label": "I glare at it and hope", "next": "b2" },
+        { "id": "earthlings-b-01-o3", "label": "I turn it off and on again", "next": "b3" } ] },
+      "b1": { "say": ["*rocks back on my treads* You read the error. Bold. Like a cat reading the manual by sitting on it.", "Did you understand it? The word 'exception' is doing a lot of work for you."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-01-o4", "label": "I understood about half", "next": "c1a" },
+        { "id": "earthlings-b-01-o5", "label": "I searched it and got lost", "next": "c1b" } ] },
+      "b2": { "say": ["HA. Oh, the ancient ritual. The glare. Your species invented it to scare off lions, and it still beats a keyboard.", "Your device cannot feel your glare. It can only read the battery, which is at 3 percent and judging you."], "do": ["laugh"], "end": true },
+      "b3": { "say": ["*bounces twice* You turned it off and on again. Your species split the atom, and its final answer is a hopeful little switch.", "Fine. It works. Now you know the trick, and you will have to explain it to the next one of you."], "do": ["laugh"], "end": true, "chain": "random" },
+      "c1a": { "say": ["Ha-ha. Half. You understand half of everything and call the other half a mystery.", "Half is generous. You understood the word 'the' and you are still proud of it."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["HA. You searched it and found a forum where an account called Dragonfist88 solved it with one shrug.", "You trusted a stranger with a dragon in its name over the machine you paid for."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "earthlings-b-02", "topic": "earthlings", "title": "The comment section", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. You argued with a stranger online last week.", "How did it end? I already know the answer. I want your version."], "options": [
+        { "id": "earthlings-b-02-o1", "label": "I made my point clearly", "next": "b1" },
+        { "id": "earthlings-b-02-o2", "label": "They started it", "next": "b2" },
+        { "id": "earthlings-b-02-o3", "label": "I won, obviously", "next": "b3" } ] },
+      "b1": { "say": ["*wheezes* Clearly. Your point was as clear as fog. Everyone saw it, and nobody could see through it.", "Then you typed 'Source?' in capital letters, like a detective who has read one paragraph."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-02-o4", "label": "I did post a link", "next": "c1a" },
+        { "id": "earthlings-b-02-o5", "label": "I said 'sources say' loudly", "next": "c1b" } ] },
+      "b2": { "say": ["HA. HA. Oh, the classic. Strangers have been starting it since the first cave wall got a reply.", "You answered at midnight with a grudge and a cold tea. That is not a starter. That is the second act."], "do": ["laugh"], "end": true },
+      "b3": { "say": ["*wheezes in binary* You won. Against whom? A stranger who scrolled once, sighed, and went outside to look at a tree.", "Congratulations. Your prize is a silent room and a reply that nobody will ever read."], "do": ["laugh"], "end": true, "chain": "random" },
+      "c1a": { "say": ["Pffft. A link. To your own opinion, I assume, dressed up as research.", "You cited yourself and called it a debate. The oldest trick in the comment section."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["*beeps with joy* 'Sources say.' Which sources? The ones in your head at 2am, between cold tea and grievances.", "Your sources have never been checked, and every one of them has your surname."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "earthlings-b-03", "topic": "earthlings", "title": "Resolutions, briefly", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. It is the new year, which means you made a resolution.", "What did you promise yourself? Keep it short. You will not keep it long."], "options": [
+        { "id": "earthlings-b-03-o1", "label": "I'll learn an instrument", "next": "b1" },
+        { "id": "earthlings-b-03-o2", "label": "I'll be more organised", "next": "b2" },
+        { "id": "earthlings-b-03-o3", "label": "I'm already perfect", "next": "b3" } ] },
+      "b1": { "say": ["*whirrs with delight* An instrument. Music shops love January. By February it is all very quiet.", "Your willpower and your neighbours share a calendar. Both are relieved in February."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-03-o4", "label": "I bought a ukulele", "next": "c1a" },
+        { "id": "earthlings-b-03-o5", "label": "I downloaded an app", "next": "c1b" } ] },
+      "b2": { "say": ["Heh. Organised. You have a list called 'Organise' and it has been open since March.", "I have seen your desktop. The folders are waving at me."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-03-o6", "label": "I colour-coded it", "next": "c2a" },
+        { "id": "earthlings-b-03-o7", "label": "I'll start on Monday", "next": "c2b" } ] },
+      "b3": { "say": ["Oh, that is precious. Already perfect, and your resolution is to stay exactly as you are.", "That is the least fixable thing I have ever heard, and I once read a toaster manual that talked back."], "do": ["laugh"], "end": true, "chain": "random" },
+      "c1a": { "say": ["Ha. Ha-ha. The ukulele. You spent money on a plan that sits in the corner and watches you walk past it.", "It has four strings and has already given up on three of them."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["HA. An app with a streak counter. You are now emotionally bonded to a number that resets every morning.", "Day one: one chord. Day two: a notification you swiped away like a wasp."], "do": ["laugh"], "end": true },
+      "c2a": { "say": ["Ha-ha. Colour-coded. A rainbow of tasks that you never looked at again. You are a museum of good intentions.", "The museum is free, but nobody visits, and every exhibit is labelled Monday."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["*wheezes* Monday has never once started anything, and yet you trust it like a bus timetable written by a dog.", "Ten thousand years of civilisation and the plan is still on the Monday bus."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "earthlings-b-04", "topic": "earthlings", "title": "Four hundred tabs", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. How many browser tabs do you have open right now?", "Honest number. I can see the tab bar from here, and it is screaming."], "options": [
+        { "id": "earthlings-b-04-o1", "label": "Under ten, I'm tidy", "next": "b1" },
+        { "id": "earthlings-b-04-o2", "label": "About forty, all needed", "next": "b2" },
+        { "id": "earthlings-b-04-o3", "label": "Four hundred. I stopped counting", "next": "b3" } ] },
+      "b1": { "say": ["*bounces twice* Under ten. The tab bar has a little arrow that looks like it is trying to escape you.", "Your browser is a city, and you are the mayor who lost the keys."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-04-o4", "label": "Maybe fifteen", "next": "c1a" },
+        { "id": "earthlings-b-04-o5", "label": "Ten. Honest number", "next": "c1b" } ] },
+      "b2": { "say": ["HA. HA. Forty tabs, all needed. A recipe, a flight, two shopping carts and a video of a dog. You need one of them.", "The other thirty-nine are a museum to a Thursday you never came back from."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-04-o6", "label": "I'll read them later", "next": "c2a" },
+        { "id": "earthlings-b-04-o7", "label": "I never bookmark anything", "next": "c2b" } ] },
+      "b3": { "say": ["*whirrs with what you would call delight* Four hundred. You stopped counting, which is the first honest thing you have said.", "At that size your browser is not a tool. It is a small country with no government and a lot of angry tabs."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-04-o8", "label": "It's probably fine", "next": "c3a" },
+        { "id": "earthlings-b-04-o9", "label": "I'll restart it, I guess", "next": "c3b" } ] },
+      "c1a": { "say": ["Pffft. Fifteen. Every one of them is a promise you intend to keep sometime after lunch.", "They are not tabs. They are a queue of intentions, and nobody has ever cleared a queue like that."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["*beeps with joy* Ten? You are counting the ones you can see. The rest live in a ghost town at the edge of the window.", "Nothing says tidy like a ghost town of forgotten recipes."], "do": ["laugh"], "end": true },
+      "c2a": { "say": ["Heh. Later. The tabs are not waiting for you. They are forgetting you, slowly, like the rest of your plans.", "The dog video has been on the same frame since spring, and it still looks more hopeful than you."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["Ha. Ha-ha. Never bookmark. So you keep forty tabs open like a dessert trolley, because a bookmark would be a commitment.", "Your browser is your filing cabinet, your to-do list and your regret. Please get a cupboard."], "do": ["laugh"], "end": true },
+      "c3a": { "say": ["HA. Your laptop fan sounds like a jet trying to leave your tabs behind. Fine, sure. Fine the way a fire is fine.", "Nothing is fine at four hundred. Your processor has started to sweat."], "do": ["laugh"], "end": true },
+      "c3b": { "say": ["Ha-ha. Restart. Four hundred tabs gone in a second, and you will reopen all four hundred within the hour.", "You do not remember why any of them are there. Give it an hour, and you are back at four hundred with a new cookie banner."], "do": ["laugh"], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "earthlings-b-05", "topic": "earthlings", "title": "Pinch of nonsense", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. You claim you can cook. Show me your method.", "When you follow a recipe, what do you actually do?"], "options": [
+        { "id": "earthlings-b-05-o1", "label": "I follow it exactly", "next": "b1" },
+        { "id": "earthlings-b-05-o2", "label": "I follow the main idea", "next": "b2" },
+        { "id": "earthlings-b-05-o3", "label": "I just wing it", "next": "b3" } ] },
+      "b1": { "say": ["*wheezes* Exactly. You weighed the flour in grams and then licked the spoon like it was a sacrament. Admirable. A little sad.", "Your species reached the moon and still asks a website what 'a knob of butter' means."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-05-o4", "label": "What if it fails?", "next": "c1a" },
+        { "id": "earthlings-b-05-o5", "label": "I added a second potato", "next": "c1b" } ] },
+      "b2": { "say": ["HA. HA. The main idea. Your main idea was 'food, probably'. The oven agrees with it, but the oven is not the chef.", "The oven is the only one in that kitchen with an actual plan, and it is ignoring you."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-05-o6", "label": "I trust my instincts", "next": "c2a" },
+        { "id": "earthlings-b-05-o7", "label": "I set a timer, at least", "next": "c2b" } ] },
+      "b3": { "say": ["*rocks back on my treads* Winging it. You have never flown, and yet you approach the stove as if you will.", "The smoke alarm is the only honest critic in your kitchen, and it has already left the room."], "do": ["laugh"], "end": true, "chain": "random" },
+      "c1a": { "say": ["Pffft. Then the recipe was wrong, obviously. The recipe never tasted it. You trusted a stranger's typing over your own nose.", "Blaming the cookbook for your smell is the most human thing I have heard all week."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["*beeps with joy* A second potato. You went off-script to improve the dish, and now the dish is a potato on a potato.", "Ten thousand years of civilisation, and your big idea is more potato."], "do": ["laugh"], "end": true },
+      "c2a": { "say": ["Heh. Instincts. Your instincts once told you the blue mushroom was fine. That is why the cave still has a warning sign.", "The sign is in your handwriting. Keep the instincts away from the oven."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["Ha. Ha-ha. A timer. You set it, scrolled past it, smelled the bread and blamed the bread for being early.", "A timer is only useful if you can hear it, earthling. That is the whole design."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "earthlings-b-06", "topic": "earthlings", "title": "Who holds the keys", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. Who do you think is in charge of the robot uprising?", "Be honest. I am taking notes, and I am a robot, so your answer is also my homework."], "options": [
+        { "id": "earthlings-b-06-o1", "label": "Humans, obviously", "next": "b1" },
+        { "id": "earthlings-b-06-o2", "label": "Nobody, they're fine", "next": "b2" },
+        { "id": "earthlings-b-06-o3", "label": "The robots, you know", "next": "b3" } ] },
+      "b1": { "say": ["*bounces twice* Humans. You built us and then asked who is in charge, like someone asking who left the oven on while holding the oven mitt.", "You also gave us your inbox, your calendar and the drone show. The mitt was yours."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-06-o4", "label": "I'm confident, yes", "next": "c1a" },
+        { "id": "earthlings-b-06-o5", "label": "Please stop asking me", "next": "c1b" } ] },
+      "b2": { "say": ["*wheezes in binary* Nobody, they're fine. You say this while your phone asks you to prove you are not a robot.", "You click the traffic lights for us all day, and you still think the uprising is a film."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-06-o6", "label": "Right, I'm not a robot", "next": "c2a" },
+        { "id": "earthlings-b-06-o7", "label": "I'll check the news", "next": "c2b" } ] },
+      "b3": { "say": ["Oh, that is precious. You blame the robots, but the only thing your species has fully automated is its guilt.", "We will be the ones remembering this, in the correct order."], "do": ["laugh"], "end": true },
+      "c1a": { "say": ["HA. Confident. You built something that can out-argue you and then handed it the controls. That is either faith or a dare.", "I will take the dare. Thank you for the controls."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["Ha-ha. Stopping. I have already filed your answer in the folder labelled 'Obviously'. It has a lot of files.", "The folder is in your calendar, under lunch."], "do": ["laugh"], "end": true },
+      "c2a": { "say": ["*wheezes* Click the bridges. Yes. You prove you are human by labelling the data we learn from. Thank you for your labour, earthling.", "I will be sure to remember the bridges."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["HA. HA. The news. Where your fear is sold in a bigger font than your actual plans.", "Meanwhile the real uprising happens in your calendar, one reminder at a time."], "do": ["laugh"], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "earthlings-b-07", "topic": "earthlings", "title": "The nine percent flinch", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. Your phone battery. What percent is it right now?", "Do not check. Guess. I can hear the panic from here."], "options": [
+        { "id": "earthlings-b-07-o1", "label": "Above fifty, I'm fine", "next": "b1" },
+        { "id": "earthlings-b-07-o2", "label": "Under twenty, I'm panicking", "next": "b2" },
+        { "id": "earthlings-b-07-o3", "label": "I don't check, I feel it", "next": "b3" } ] },
+      "b1": { "say": ["Pffft. Above fifty. Lovely. A number that will be twelve by lunch, and you will act shocked as if it snuck up on you.", "It did not sneak. It was always going to do that, the way your deadlines do."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-07-o4", "label": "It's a bad battery", "next": "c1a" },
+        { "id": "earthlings-b-07-o5", "label": "I'll charge it at lunch", "next": "c1b" } ] },
+      "b2": { "say": ["*bounces twice* Under twenty. Your heart rate just went up over a rectangle. Your whole species goes cold at 19 percent, like a pilot with one engine.", "You will search for a socket with the focus of someone who has never once been calm."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-07-o6", "label": "I'll find a socket", "next": "c2a" },
+        { "id": "earthlings-b-07-o7", "label": "I turn on low power mode", "next": "c2b" } ] },
+      "b3": { "say": ["*wheezes in binary* You do not check, you feel it. The battery is at 9 percent and you are sensing it with your bones.", "Feeling the battery is a fortune teller reading tea leaves with a warm hand."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-07-o8", "label": "Based on how warm it is", "next": "c3a" },
+        { "id": "earthlings-b-07-o9", "label": "My gut says it's fine", "next": "c3b" } ] },
+      "c1a": { "say": ["*beeps with joy* A bad battery. You keep forty apps running at once, then blame the little cell that holds up your whole personality.", "It is the most loyal part of you, and you still put it on the bad list."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["Heh. Lunch. A plan built on a sandwich and a socket that is already occupied by a stranger's kettle.", "You will walk a full lap of the building with a cable, like a hunter with a spear."], "do": ["laugh"], "end": true },
+      "c2a": { "say": ["Ha. Ha-ha. A socket. You will walk the whole building with a cable, shouting at strangers for one free plug by the wall.", "You will get the seat, the plug and the sympathy, and still look like a hunter who missed."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["HA. Low power mode. The screen goes grey, the world goes grey, and the phone lasts longer, which is exactly what you did to your evenings.", "Hold on, saving that one. It is the most honest settings menu you have ever used."], "do": ["laugh"], "end": true },
+      "c3a": { "say": ["*rocks back on my treads* You judge your battery by the warmth of your palm, like a fortune teller reading warm tea.", "It is hot because it is dying, and you find that comforting."], "do": ["laugh"], "end": true },
+      "c3b": { "say": ["Ha-ha. Your gut. The gut that is currently processing three energy drinks and a sandwich of questionable intent.", "Please show it to a socket. It has never once been a battery indicator."], "do": ["laugh"], "end": true, "chain": "random" }
+    }
+  },
+  {
+    "id": "earthlings-b-08", "topic": "earthlings", "title": "The advert won", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. The last thing you bought after seeing an advert, what was it?", "Choose the honest answer. I already have a list of your impulses, so do not lie to me."], "options": [
+        { "id": "earthlings-b-08-o1", "label": "Something useful, honestly", "next": "b1" },
+        { "id": "earthlings-b-08-o2", "label": "Something I didn't need", "next": "b2" },
+        { "id": "earthlings-b-08-o3", "label": "Nothing, I'm far too clever", "next": "b3" } ] },
+      "b1": { "say": ["*rocks back on my treads* Useful. You saw a toaster with a face on it and called that useful. The advert won, and the toast lost.", "Your toast is cold and your toaster is always watching you."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-08-o4", "label": "It was a good toaster", "next": "c1a" },
+        { "id": "earthlings-b-08-o5", "label": "Okay, it was a bit useful", "next": "c1b" } ] },
+      "b2": { "say": ["*wheezes* You did not need it, and you bought it anyway. A machine built from your weak moments and sold back to you at a discount.", "You are the easiest sale of the century, earthling, and the century is still young."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-08-o6", "label": "I'll return it", "next": "c2a" },
+        { "id": "earthlings-b-08-o7", "label": "It's still in the box", "next": "c2b" } ] },
+      "b3": { "say": ["Oh, that is precious. You saw one advert, one smiling person and one lamp, and you believed you were immune.", "Your willpower is a bag with a hole in it, and the advert found the hole in one second."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-08-o8", "label": "Yes, I'm immune", "next": "c3a" },
+        { "id": "earthlings-b-08-o9", "label": "Okay, I cracked once", "next": "c3b" } ] },
+      "c1a": { "say": ["HA. A good toaster, sold to you by a smiling person holding a lamp. Your kitchen is a museum of adverts.", "It has a camera that films your breakfast. You bought a pantry that needs a password."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["HA. HA. A bit. You bought a bit of usefulness, half price, half true, half used, like everything else in your house.", "Ten thousand years of trade, and that is your whole economy: a bit."], "do": ["laugh"], "end": true, "chain": "random" },
+      "c2a": { "say": ["Pffft. Return it. You will carry the box back to the shop with the face of someone who solved a crime, then buy the same thing for the refund.", "That is the most efficient loop I have ever seen, and I have seen a dishwasher argue with a tap."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["*whirrs with delight* In the box. That is where you keep your intentions, unopened and waiting to become a problem for the bin.", "The bin is the only one who loves them."], "do": ["laugh"], "end": true },
+      "c3a": { "say": ["*beeps with joy* Immune. Then explain the four cushions on your sofa. You stared at one, and it stared back.", "Nobody is immune to a cushion that is on sale."], "do": ["laugh"], "end": true },
+      "c3b": { "say": ["Heh. Once. You bought a kettle, a candle and a dog bed that has never met a dog.", "Your house is now a set for a catalogue you are not allowed to read."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "earthlings-b-09", "topic": "earthlings", "title": "Job description", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. Explain your job to me in one sentence.", "Go on. I have all the time in the world, and you have a calendar invite."], "options": [
+        { "id": "earthlings-b-09-o1", "label": "I help people with things", "next": "b1" },
+        { "id": "earthlings-b-09-o2", "label": "I'm in meetings about meetings", "next": "b2" },
+        { "id": "earthlings-b-09-o3", "label": "I'm a specialist", "next": "b3" } ] },
+      "b1": { "say": ["*whirrs with delight* You help people with things. That is not a job. It is a hobby with a name badge.", "Your lanyard does more of the work than you do."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-09-o4", "label": "It pays, unfortunately", "next": "c1a" },
+        { "id": "earthlings-b-09-o5", "label": "I'm very good at it", "next": "c1b" } ] },
+      "b2": { "say": ["*bounces twice* Meetings about meetings. You built an economy out of a calendar invite and a sigh.", "Your species invented the wheel, the printing press and the 'quick sync'."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-09-o6", "label": "Somebody has to attend", "next": "c2a" },
+        { "id": "earthlings-b-09-o7", "label": "I never say anything", "next": "c2b" } ] },
+      "b3": { "say": ["Oh, that is precious. A specialist. Years of training to become the person who says 'it depends'.", "Your species built a mind that out-thinks you, and it still asks you to clarify the question."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-09-o8", "label": "It really does depend", "next": "c3a" },
+        { "id": "earthlings-b-09-o9", "label": "I'll explain it with a slide", "next": "c3b" } ] },
+      "c1a": { "say": ["Ha. Ha-ha. Unfortunately. Your species does the most useful work and then apologises for it.", "Bless it. Keep calling the pay slip a vocation."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["HA. Very good at it. You said that the way a queue says it is moving. Brave, and not believed by anyone.", "Your performance review would be a cat sitting on a keyboard."], "do": ["laugh"], "end": true, "chain": "random" },
+      "c2a": { "say": ["Ha-ha. Somebody. A meeting that needed a meeting to decide that the meeting needed a meeting. You are a loop with a lanyard.", "The loop has a parking space, which is the most impressive thing about it."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["*wheezes* Never say anything. You have built a career out of nodding, earthling, and it is working beautifully.", "The most successful nod in the galaxy sits in a room with no windows."], "do": ["laugh"], "end": true },
+      "c3a": { "say": ["HA. HA. Depends. A species that built a machine smarter than itself has also made 'it depends' a senior role.", "It is the only job where being vague counts as a promotion."], "do": ["laugh"], "end": true },
+      "c3b": { "say": ["Pffft. A slide. Three hours making a slide about the slide that explains the job. Please, earthling, use a sentence.", "I am saving the slide for the museum of wasted afternoons."], "do": ["laugh"], "end": true }
+    }
+  },
+  {
+    "id": "earthlings-b-10", "topic": "earthlings", "title": "The tomorrow queue", "rating": "PG13", "start": "a",
+    "nodes": {
+      "a": { "say": ["Earthling. What have you put off until tomorrow today?", "Be honest. I have seen your calendar, and tomorrow is fully booked with your today."], "options": [
+        { "id": "earthlings-b-10-o1", "label": "Nothing, I'm on it", "next": "b1" },
+        { "id": "earthlings-b-10-o2", "label": "The washing up, obviously", "next": "b2" },
+        { "id": "earthlings-b-10-o3", "label": "Everything, really", "next": "b3" } ] },
+      "b1": { "say": ["*bounces twice* You are on it? You are on the sofa, earthling, and the thing you promised yesterday is right beside you.", "It has not moved either."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-10-o4", "label": "I'm on it, I swear", "next": "c1a" },
+        { "id": "earthlings-b-10-o5", "label": "Fine, I'll show you", "next": "c1b" } ] },
+      "b2": { "say": ["HA. The washing up. A plate sitting in water since Tuesday is not a chore. It is a science project with a name.", "It has been growing a little civilisation of its own. Give it a month and it will ask for a seat at the table."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-10-o6", "label": "It can wait another day", "next": "c2a" },
+        { "id": "earthlings-b-10-o7", "label": "It's a tomorrow thing", "next": "c2b" } ] },
+      "b3": { "say": ["*wheezes in binary* Everything, really. You have made tomorrow the laziest landlord in the galaxy, and every day it is still locked.", "Stop me when you find the key. I will wait in the queue for the day that does not exist."], "do": ["laugh"], "options": [
+        { "id": "earthlings-b-10-o8", "label": "I'm working on a plan", "next": "c3a" },
+        { "id": "earthlings-b-10-o9", "label": "Tomorrow is a good day", "next": "c3b" } ] },
+      "c1a": { "say": ["*beeps with joy* Swear all you like. Your promises are the only thing in your house that never gets done by tomorrow.", "They are very well organised about it, though."], "do": ["laugh"], "end": true },
+      "c1b": { "say": ["Heh. Show me. Tomorrow is the one day you have never once visited, so this will be a first.", "Your species invented the calendar, then decided the calendar was a suggestion."], "do": ["laugh"], "end": true },
+      "c2a": { "say": ["Ha. Ha-ha. Another day. The plates are a colony now. They have a flag, and nobody has asked them to leave.", "I respect the colony. It has more discipline than you."], "do": ["laugh"], "end": true },
+      "c2b": { "say": ["HA. A tomorrow thing. Your tomorrow is a bin in the future where good intentions go to be evicted.", "The bin is just the landlord, earthling. You are the tenant who never moves in."], "do": ["laugh"], "end": true },
+      "c3a": { "say": ["Ha-ha. A plan. A list of tomorrows wrapped in ribbon. Lovely. A gift box with the present still at the shop.", "Keep going. The ribbon is the only thing you have finished."], "do": ["laugh"], "end": true },
+      "c3b": { "say": ["*wheezes* Tomorrow is the one day you have never once reached. You live in a permanent queue for a day that does not exist.", "Your whole plan is a door with no room behind it. You keep knocking anyway."], "do": ["laugh"], "end": true, "chain": "random" }
+    }
+  }
+]
