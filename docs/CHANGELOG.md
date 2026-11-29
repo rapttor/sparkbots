@@ -2,6 +2,26 @@
 
 Every change is also a task in `docs/TASKS.md` (the id is in brackets). Newest first.
 
+## 1.2.0 (2026-11-29)
+
+**A thousand water cooler chats, and robots that react to them.** Your agents now act out their replies in the 3D office, and the silliest answers earn you a spectacular (and harmless) destruction. Also in this release: "We need to talk about work", walking through furniture, and being shown as away in Unity.
+
+- **Water cooler chats: a thousand of them.** Five more topics (Horoscope, Beta Days, Office Laws, No Wi-Fi, Acting Club) and every topic now has 50 chats, with reactions in the older ones too [13.5.25].
+- **Fix, walking:** you no longer get stuck on furniture. You walk through everything except the robots [13.1.58].
+- **We need to talk about work:** "Talk" has a new name. You beam to your agent's desk and a far-away agent is flown in by drone [13.1.57].
+- **Water cooler chats:** five new topics with 50 chats each (Lunch Mystery, Appliance Soap, Conspiracy, Bot's Turn, Terms). Your bot now reacts in 3D, and the silliest answers can earn you one of seven spectacular (and harmless) destructions [13.5.23, 13.5.24].
+- **Water cooler chat:** it now flows like a conversation. When one chat ends your bot carries on with the next one on the same topic, without repeating the last twenty; the answer box only holds answers [13.5.22].
+- **Water cooler chats, Everything:** ask your bot a silly question, tell it how you mean it, and watch it walk to the server room, call the others over, steam or play dead. Questions and answers are mixed at random [13.5.20].
+- **Water cooler chats, two new topics:** **Does not compute** (tell your bot a small insecurity and watch it overheat) and **Earthlings**, an opt-in roast where it laughs at every answer. The robot acts it out in 3D [13.5.18, 13.5.19].
+- **Water cooler chats, new topic "Through the grapewire":** your agents pass on rumours they overheard, from the coffee machine to a dial-up modem. 20 rumours to start [13.5.13, 13.5.14].
+- **Marketing:** a video script and post for every water cooler chat, with a guide, a checker and a renderer that reads them [13.9.24, 13.9.25].
+- **Marketing:** the water cooler videos start with a cover picture, also saved as a PNG per topic, and end on a question that loops back to it [13.9.22, 13.9.23].
+- **Water cooler chats:** replies now fit the answer you picked. 139 answers that shared an ill-fitting reply got their own, and 27 shared replies were reworded [13.9.21].
+- **Fix, water cooler chat:** answering "Cereal first" in the dinner chat no longer gets a reply about jarred sauce [13.9.20].
+- **Marketing:** water cooler chat videos for TikTok / Reels / Shorts, one per chat topic, with all three robots and post texts for X and other networks: `presskit/social/watercooler.mjs` [13.9.18, 13.9.19].
+- **Unity, inactivity:** a forgotten avatar no longer stays in the room for hours. After about 2.5 minutes without keyboard or mouse a gentle "Still there?" appears; at 3 minutes you are shown as **away** to everyone (dimmed, asleep, 💤, counted as away in the list and on the pod); any keyboard or mouse use brings you back; after 30 minutes away you are moved out of Unity and leave a plain ghost, with a note in the Unity panel. The relay enforces it too (silence for 4 minutes means away, 30 minutes away means removed), so a frozen tab or a laptop asleep cannot stay in either, and older clients are removed the same way. Only whether you are active is sent, never what you do. `?unityidle=0.05` shrinks the times for testing; the relay times are `AWAY_AFTER_MIN` / `AWAY_KICK_MIN`; `pnpm idle` in `relay/` tests it on a short clock [15.23].
+- **Unity:** the pod's head count now also says how many are away ("Unity · 3 here", or "· 2 away" when everybody is asleep).
+
 ## 1.1.1 (2026-11-25)
 
 Unity polish and a README that finally shows what SparkBots looks like. `v1.1.0` introduced Unity; this is the first release with the finished README and screenshots.

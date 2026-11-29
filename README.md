@@ -76,7 +76,7 @@ If you run several agents across several projects, the terminal gives you tabs a
 **Have a little fun** (cosmetic, never touching agent work)
 - A coffee factory with a barista robot (press `O`; a drone brings the cup to you), a game room with pong, air hockey, rock-paper-scissors, dice, billiards and basketball: agents play each other, or **you take a seat against an agent** (rankings included; far-away agents are beamed or flown to the table). A race track around the campus (race car, rocket kart, monster truck with wheelies and somersaults, nitro on `Shift`, carmageddon), a gym, a restaurant, an anger room and a sponsor room.
 - Walk as an avatar or float a big hand around; *Perform* zap, dance or high-five an agent; call a meeting with a crowd of followers; a "Boss is coming" key for when you want the office to look busy.
-- A simulated water-cooler chat for idle agents in bubbles above their heads: 138 short threads in seven topics (games, cars, life, work, office, dev, gossip) with answer buttons and a topic picker; fully offline, written in advance, no model calls.
+- A simulated water-cooler chat for idle agents in bubbles above their heads: a thousand short branching chats in twenty topics (from games, gossip and office life to a lunch mystery, an appliance soap opera, rumours from the grapewire and an opt-in Earthlings roast), plus Everything: silly questions mixed at random from pools. The robot acts its replies out in 3D, and the silliest answers earn you a harmless, spectacular destruction. Answer buttons and a topic picker; fully offline, written in advance, no model calls.
 - An opening shot (the camera sinks from the top view to your character), a keymap with Basics / Games / Race / Popups tabs, and an About page for the maker (the logo in the header).
 
 ## Quick start
@@ -120,7 +120,7 @@ Try it without any history: add `&fixture=40` (any number) to the URL to fill th
 | `W A S D` / arrows, `Shift` | Move (hold Shift to sprint). In hand mode: A/D turn, W/S zoom. |
 | Click floor | Avatar: walk there. Hand: the camera glides there; hold and drag to pan. |
 | Click an agent | Open its dialog: actions, chat & history, status (caffeine, trophies). In hand mode a click with an agent inside the hand's circle does the same. |
-| `E` | Talk to the nearby agent (hand mode: the one in the hand's circle), or use the data console. |
+| `E` | "We need to talk about work": you beam to the nearby agent's desk and it comes there, by drone if far (hand mode: the agent in the hand's circle). Or use the data console. |
 | `Z` | Perform on the nearest agent: a numbered picker (1-9 runs one). Popups answer to the number keys. |
 | `C` / `0` | Camera behind you / reset the view. |
 | Scroll, right-drag | Zoom (in = first person, out = overview) and turn. |
@@ -166,6 +166,7 @@ There is no account and no sign-up. Your identity is a random secret in `~/.agen
 - **Characters.** Each visitor is drawn as the character they chose (developer, raptor or spark bot, with their look and colour) and walks, sprints and stands like the owner does in the office.
 - **Chat.** Press `Enter`, type up to 80 characters, and a bubble floats over your head for a few seconds. Plain text only; links are dropped.
 - **Amenities.** Sixteen small, original, mostly animated things stand on a spiral around the booth, at least 10 units apart: a water cooler, a fax machine whose faxes fall straight into a shredder, a big copier that never stops (every copy goes into a shredder bin), a **gold statue of the maker at twice your size**, a boxing ring where two random agent types throw 0s and 1s at each other, an office plant, a stapler monument, a coffee machine, a vending machine, a rubber-duck shrine, a whiteboard of today's commits, ping-pong, an arcade cabinet, a campfire with bean bags, a jukebox and a giant keyboard floor that lights up where you step. In busy rooms (above 32 people) one more appears per four extra people, from a list of nine: an aquarium, lava lamp, neon sign, trophy case, bug lottery, snack table, hammock, git-tree sculpture and telescope. A room holds at most 50 people, so today the first five can show up. Press `E` next to one to use it.
+- **Away.** Stop using the keyboard and mouse for about 2.5 minutes and a gentle "Still there?" appears; at 3 minutes everyone sees you as **away** (dimmed, asleep, with a 💤) until you do something again; after 30 minutes away you are moved out of Unity and leave a plain ghost, so a forgotten tab never stays in the room for hours. The pod's count shows people who are here, or how many are away. Only whether you are active is sent, never what you do.
 - **Places to talk.** The ring on the floor around each amenity is where people stand and chat. With two or more people inside, the ring turns gold and says "N chatting".
 
 ### Leaving, and ghosts
@@ -218,17 +219,18 @@ pnpm exec wrangler login
 pnpm run deploy                 # prints https://sparkbots-relay.<you>.workers.dev
 ```
 
-Then set the address in the Unity panel under **Advanced: relay address** (`wss://sparkbots-relay.<you>.workers.dev`). To moderate, store an admin token and use the CLI:
+The relay also enforces the inactivity rule: someone silent for 4 minutes is marked away, and after 30 minutes away is removed (`AWAY_AFTER_MIN` and `AWAY_KICK_MIN` in `relay/wrangler.jsonc` change that). Then set the address in the Unity panel under **Advanced: relay address** (`wss://sparkbots-relay.<you>.workers.dev`). To moderate, store an admin token and use the CLI:
 
 ```bash
 openssl rand -hex 24 | pnpm exec wrangler secret put ADMIN_TOKEN
 ADMIN_TOKEN=... node scripts/admin.mjs peers        # also: reports, bans, ban <id> [minutes] [--ip], unban <id>
 pnpm smoke wss://sparkbots-relay.<you>.workers.dev  # end-to-end check (pnpm abuse tests the limits)
+pnpm exec wrangler dev --var AWAY_AFTER_MIN:0.05 --var AWAY_KICK_MIN:0.1   # then: pnpm idle (the inactivity rule on a short clock)
 ```
 
 ### Try it without other people
 
-Add `&unitycrowd=40` to the URL: a made-up crowd of players and ghosts (client-only, no network) walks about and chats, to see the town and the performance. Fewer or more (up to 60) works too.
+To see the inactivity steps without waiting, add `&unityidle=0.05` (every time shrinks to 5%: nudge after 7 s, away after 9 s, moved out after 90 s; it only affects you). Add `&unitycrowd=40` to the URL: a made-up crowd of players and ghosts (client-only, no network) walks about and chats, to see the town and the performance. Fewer or more (up to 60) works too.
 
 ## Supported agents
 
