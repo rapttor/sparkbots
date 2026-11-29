@@ -23,9 +23,9 @@ export function UnityPod({ layout }: { layout: Layout }) {
       onClick={(e) => { e.stopPropagation(); void go(); }}
       onPointerOver={() => { document.body.style.cursor = "pointer"; setHover(true); }}
       onPointerOut={() => { document.body.style.cursor = ""; setHover(false); }}>
-      <PodModel glow={hover ? 1 : here ? 0.5 + Math.min(here, 10) * 0.04 : 0.3} />
+      <PodModel glow={hover ? 1 : here?.here ? 0.5 + Math.min(here.here, 10) * 0.04 : 0.3} />
       <RoomHtml position={[0, 3.5, 0]} center zIndexRange={[10, 0]}>
-        <Stop><div style={{ ...bubble, pointerEvents: "auto", cursor: "pointer" }} onClick={() => void go()}>🌀 Unity{here ? ` · ${here} here` : ""}</div></Stop>
+        <Stop><div style={{ ...bubble, pointerEvents: "auto", cursor: "pointer" }} onClick={() => void go()}>🌀 Unity{here?.here ? ` · ${here.here} here` : here?.away ? ` · ${here.away} away` : ""}</div></Stop>
       </RoomHtml>
     </group>
   );

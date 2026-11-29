@@ -60,7 +60,20 @@ check("the room count says 2 (Alice and Bob)", cnt.status === 200 && (await cnt.
 check("the count allows local pages (CORS) and is cached for a short time", cnt.headers.get("access-control-allow-origin") === "http://127.0.0.1:4317" && /max-age=\d+/.test(cnt.headers.get("cache-control") ?? ""));
 const foreign = await fetch(`${httpBase}/room/${room}/count`, { headers: { Origin: "https://evil.example" } });
 check("the count refuses other websites (403)", foreign.status === 403);
-check("the count shows only a number", Object.keys(await (await fetch(`${httpBase}/room/${room}/count`)).json()).join() === "n");
+const shape = await (await fetch(`${httpBase}/room/${room}/count`)).json();
+check("the count shows only two numbers: how many, and how many of them are away", Object.keys(shape).join() === "n,away" && Number.isInteger(shape.n) && Number.isInteger(shape.away));
+
+// --- away: the room hears it, and activity wakes the person (pos, say or alive)
+b.send({ t: "away", on: true });
+check("A is told Bob is away", (await a.next((m) => m.t === "away" && m.id === wb.id)).on === true);
+b.send({ t: "alive" });
+check("an alive heartbeat brings Bob back", (await a.next((m) => m.t === "away" && m.id === wb.id)).on === false);
+b.send({ t: "away", on: true });
+await a.next((m) => m.t === "away" && m.id === wb.id);
+b.send({ t: "pos", x: 1, y: 0, z: 1, r: 0 });
+check("moving brings Bob back, before the position arrives", (await a.next((m) => m.t === "away" && m.id === wb.id)).on === false);
+await a.next((m) => m.t === "pos" && m.id === wb.id);
+
 
 check("the join carries Bob's chosen character", ja.peer.avatar === "raptor" && ja.peer.look.top === "hoodie" && ja.peer.look.logo === "🚀" && ja.peer.look.glasses === false);
 
@@ -156,6 +169,16 @@ const eLeft = await a.next((m) => m.t === "leave" && m.ghost === undefined);
 check("ghost:false leaves no ghost, even with a goodbye", !!eLeft);
 const f = await open("Frank", mk());
 check("opted-out peer has no ghost for newcomers", (await f.next((m) => m.t === "welcome")).ghosts.every((g) => g.name !== "Eve"));
+
+// --- a newcomer is told who is away
+const gus = await open("Gus", mk());
+await gus.next((m) => m.t === "welcome");
+gus.send({ t: "away", on: true });
+await sleep(200);
+const gwen = await open("Gwen", mk());
+const wgw = await gwen.next((m) => m.t === "welcome");
+check("a newcomer's welcome shows Gus as away", wgw.peers.find((p) => p.name === "Gus")?.away === true && wgw.peers.find((p) => p.name === "Alice")?.away === false);
+gus.ws.close(); gwen.ws.close();
 
 // --- pending socket without hello is closed by the relay
 await sleep(5500);

@@ -13,6 +13,7 @@ export function UnityPanel() {
   const inside = useUnity((u) => u.inside);
   const status = useUnity((u) => u.status);
   const note = useUnity((u) => u.note);
+  const notice = useUnity((u) => u.notice);
 
   useEffect(() => { void api.unity().then((x) => { setS(x); setName(x.name); setRelay(x.relay); }).catch((e) => setErr((e as Error).message)); }, []);
 
@@ -33,6 +34,8 @@ export function UnityPanel() {
       <p className="muted">One public lobby for everyone who uses SparkBots. Walk in through the pod in the office, see who is there, and say a few words that appear in a bubble over your head. People who left a little earlier stay behind as ghosts, so you can see someone was there.</p>
       {err && <p role="alert" style={{ color: "#c33" }}>{err}</p>}
 
+      {notice && <p className="card" role="status">💤 {notice}</p>}
+
       <h2>Switch it on</h2>
       <label style={{ display: "flex", gap: 8, alignItems: "flex-start" }}>
         <input type="checkbox" checked={s.enabled} disabled={busy} onChange={(e) => void save({ enabled: e.target.checked })} style={{ marginTop: 3 }} />
@@ -46,6 +49,7 @@ export function UnityPanel() {
           <li>The relay (a small Cloudflare Worker run by the maker) sees your <b>IP address</b> to limit abuse. It keeps only a short hash of it. While Unity is on, the office also asks it how many people are inside (at most every 30 seconds, only while this tab is visible), so the pod in the office can show the number.</li>
           <li>A <b>ghost</b> (name, character, last place, the goodbye message you choose to leave, and the time) is stored on the relay for up to 7 days (2 days if you just closed the window) or until you come back. You can turn ghosts off below.</li>
           <li><b>Never shared:</b> your agents, projects, folders, prompts, transcripts or anything from <code>~/.claude</code>.</li>
+          <li>If you stop using the keyboard and mouse for about 3 minutes, everyone sees you as <b>away</b> (dimmed, asleep) until you do something again, and after 30 minutes away you are moved out of Unity (leaving a plain ghost). Nothing is sent about what you do on the computer, only whether you are active.</li>
           <li>You can <b>mute</b> anyone and <b>report</b> them from the Unity screen. Messages are plain text, at most 80 characters, and links are dropped.</li>
           <li>Your identity is a random secret kept in <code>~/.agent-office/unity.json</code>. Delete the file to become someone new.</li>
         </ul>

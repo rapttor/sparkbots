@@ -73,9 +73,9 @@ export default {
       if (!res) {
         // A room object that is still running the previous code (it has connections open, so it is not restarted on deploy) cannot
         // answer yet: report "no count" for a few seconds instead of failing.
-        let n: number | null = null;
-        try { n = await env.ROOM.get(env.ROOM.idFromName(cm[1]!)).count(); } catch { /* not available yet */ }
-        res = new Response(JSON.stringify({ n }), { headers: { "content-type": "application/json", "cache-control": `public, max-age=${n === null ? 5 : 15}` } });
+        let c: { n: number; away: number } | null = null;
+        try { c = await env.ROOM.get(env.ROOM.idFromName(cm[1]!)).count(); } catch { /* not available yet */ }
+        res = new Response(JSON.stringify(c ?? { n: null }), { headers: { "content-type": "application/json", "cache-control": `public, max-age=${c === null ? 5 : 15}` } });
         ctx.waitUntil(edge().put(key, res.clone()));
       }
       const out = new Response(res.body, res);

@@ -8,9 +8,9 @@ import { useUnity } from "./store";
  * your IP address to the relay, exactly like joining does), only while this tab is visible, and at most every 30 seconds (the relay
  * also caches the answer). Returns null when Unity is off or the relay can't be reached. Inside Unity you know the number yourself.
  */
-export function useLobbyCount(): number | null {
+export function useLobbyCount(): { here: number; away: number } | null {
   const inside = useUnity((s) => s.inside);
-  const [n, setN] = useState<number | null>(null);
+  const [n, setN] = useState<{ here: number; away: number } | null>(null);
   useEffect(() => {
     if (inside) return;
     let stop = false;
@@ -23,7 +23,8 @@ export function useLobbyCount(): number | null {
           if (!s.enabled) setN(null);
           else {
             const r = await fetch(countUrl(s.relay));
-            setN(r.ok ? parseCount(await r.json()) : null);
+            const c = r.ok ? parseCount(await r.json()) : null;
+            setN(c ? { here: c.n - c.away, away: c.away } : null);
           }
         } catch { setN(null); }
       }

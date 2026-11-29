@@ -12,7 +12,7 @@ import { defaultConfig, aoHome, type Config } from "../server/config";
 import { registerUnity, unityKey } from "../server/unity";
 
 const id = (n: number) => n.toString(16).padStart(16, "0");
-const peer = (n: number, over: Partial<UPeer> = {}): UPeer => ({ id: id(n), avatar: "developer", look: DEFAULT_DEV_LOOK, name: `P${n}`, color: "#112233", x: 0, y: 0, z: 0, r: 0, ...over });
+const peer = (n: number, over: Partial<UPeer> = {}): UPeer => ({ id: id(n), avatar: "developer", look: DEFAULT_DEV_LOOK, name: `P${n}`, color: "#112233", x: 0, y: 0, z: 0, r: 0, away: false, ...over });
 const ghost = (n: number, leftAt: number, text = "", kind: GhostKind = text ? "message" : "plain"): UGhost => ({ ...peer(n), kind, text, leftAt });
 
 describe("unity: parsing relay frames (the relay is not trusted)", () => {
@@ -115,8 +115,32 @@ describe("unity: helpers", () => {
     expect(relayHttp("wss://x.dev/")).toBe("https://x.dev");
     expect(relayHttp("ws://127.0.0.1:8787")).toBe("http://127.0.0.1:8787");
     expect(countUrl("wss://x.dev")).toBe("https://x.dev/room/unity/count");
-    expect(parseCount({ n: 7 })).toBe(7);
-    for (const bad of [null, undefined, {}, { n: -1 }, { n: 1.5 }, { n: "3" }, { n: 1e9 }, [], "5"]) expect(parseCount(bad)).toBeNull();
+    expect(parseCount({ n: 7 })).toEqual({ n: 7, away: 0 });
+    expect(parseCount({ n: 7, away: 3 })).toEqual({ n: 7, away: 3 });
+    expect(parseCount({ n: 2, away: 5 })).toEqual({ n: 2, away: 0 }); // more away than present makes no sense: ignored
+    expect(parseCount({ n: 2, away: "x" })).toEqual({ n: 2, away: 0 });
+    for (const bad of [null, undefined, {}, { n: -1 }, { n: 1.5 }, { n: "3" }, { n: 1e9 }, { n: null }, [], "5"]) expect(parseCount(bad)).toBeNull();
+  });
+  it("away: people are shown as away, and back again, and an unknown id changes nothing", () => {
+    let s = reduceRoom(emptyRoom(), { t: "welcome", id: id(1), peers: [peer(2), peer(3, { away: true })], ghosts: [] }, 0);
+    expect(s.peers[id(2)]!.away).toBe(false);
+    expect(s.peers[id(3)]!.away).toBe(true);
+    s = reduceRoom(s, { t: "away", id: id(2), on: true }, 0);
+    expect(s.peers[id(2)]!.away).toBe(true);
+    const same = reduceRoom(s, { t: "away", id: id(2), on: true }, 0);
+    expect(same).toBe(s); // nothing changed: no re-render
+    expect(reduceRoom(s, { t: "away", id: id(9), on: true }, 0)).toBe(s);
+    s = reduceRoom(s, { t: "away", id: id(2), on: false }, 0);
+    expect(s.peers[id(2)]!.away).toBe(false);
+  });
+  it("away and idle frames from the relay are validated", () => {
+    expect(parseMsg(JSON.stringify({ t: "away", id: id(1), on: true }))).toEqual({ t: "away", id: id(1), on: true });
+    expect(parseMsg(JSON.stringify({ t: "idle" }))).toEqual({ t: "idle" });
+    for (const bad of [{ t: "away", id: "x", on: true }, { t: "away", id: id(1) }, { t: "away", id: id(1), on: "yes" }]) expect(parseMsg(JSON.stringify(bad))).toBeNull();
+    const j = parseMsg(JSON.stringify({ t: "join", peer: { id: id(2), name: "R", color: "#112233", x: 0, y: 0, z: 0, r: 0, away: true } }));
+    expect(j?.t === "join" && j.peer.away).toBe(true);
+    const k = parseMsg(JSON.stringify({ t: "join", peer: { id: id(2), name: "R", color: "#112233", x: 0, y: 0, z: 0, r: 0, away: "yes" } }));
+    expect(k?.t === "join" && k.peer.away).toBe(false); // only a real true counts
   });
   it("ago", () => {
     expect(ago(0, 30_000)).toBe("just now");

@@ -13,11 +13,16 @@ export const UNITY_RADIUS = 13; // walkable radius of the Unity floor
 export const UNITY_MAX_PEERS = 60;
 export const UNITY_MAX_GHOSTS = 30;
 export const UNITY_MAX_NAME = 24;
+// Inactivity: you are nudged first, then shown as away (dimmed, asleep) to everybody, then moved out of the room.
+export const IDLE_WARN_MS = 150_000;      // 2.5 min without using the keyboard or mouse: a gentle "still there?"
+export const IDLE_AWAY_MS = 180_000;      // 3 min: shown as away to the others
+export const AWAY_LEAVE_MS = 30 * 60_000; // 30 min away: you are moved out (the relay enforces it too)
+export const ALIVE_EVERY_MS = 60_000;     // while active, tell the relay every minute that you are still here
 
 /** The character a player chose in their own SparkBots (avatar + developer look); everybody sees them as that character. */
 export type UAvatar = "developer" | "raptor" | "spark";
 export type ULook = DevLook;
-export interface UPeer { id: string; avatar: UAvatar; look: ULook; name: string; color: string; x: number; y: number; z: number; r: number }
+export interface UPeer { id: string; avatar: UAvatar; look: ULook; name: string; color: string; x: number; y: number; z: number; r: number; away: boolean }
 /** How someone left: said goodbye with a message, said goodbye without one, or the connection just dropped (window closed). */
 export type GhostKind = "message" | "plain" | "broken";
 export interface UGhost extends UPeer { kind: GhostKind; text: string; leftAt: number }
@@ -28,10 +33,12 @@ export type UnityMsg =
   | { t: "pos"; id: string; x: number; y: number; z: number; r: number }
   | { t: "say"; id: string; text: string }
   | { t: "leave"; id: string; ghost?: UGhost }
+  | { t: "away"; id: string; on: boolean }
+  | { t: "idle" } // the relay removed you for being away too long
   | { t: "replaced" };
 
 /** Close codes the relay uses. */
-export const CLOSE = { replaced: 4000, noHello: 4001, badKey: 4002, banned: 4003, flood: 4004 } as const;
+export const CLOSE = { replaced: 4000, noHello: 4001, badKey: 4002, banned: 4003, flood: 4004, idle: 4006 } as const;
 
 export interface UnityRoomState {
   me: string;
@@ -74,7 +81,7 @@ function peerOf(o: unknown): UPeer | null {
   if (!o || typeof o !== "object") return null;
   const p = o as Record<string, unknown>;
   if (typeof p.id !== "string" || !ID.test(p.id)) return null;
-  return { id: p.id, avatar: avatarOf(p.avatar), look: lookOf(p.look), name: cleanText(p.name, UNITY_MAX_NAME) || "Guest", color: typeof p.color === "string" && COLOR.test(p.color) ? p.color : "#4fc3f7", x: num(p.x), y: num(p.y), z: num(p.z), r: num(p.r) };
+  return { id: p.id, avatar: avatarOf(p.avatar), look: lookOf(p.look), name: cleanText(p.name, UNITY_MAX_NAME) || "Guest", color: typeof p.color === "string" && COLOR.test(p.color) ? p.color : "#4fc3f7", x: num(p.x), y: num(p.y), z: num(p.z), r: num(p.r), away: p.away === true };
 }
 function ghostOf(o: unknown): UGhost | null {
   const p = peerOf(o);
@@ -109,6 +116,8 @@ export function parseMsg(raw: string): UnityMsg | null {
       const ghost = m.ghost ? ghostOf(m.ghost) : null;
       return { t: "leave", id: m.id, ...(ghost ? { ghost } : {}) };
     }
+    case "away": return typeof m.id === "string" && ID.test(m.id) && typeof m.on === "boolean" ? { t: "away", id: m.id, on: m.on } : null;
+    case "idle": return { t: "idle" };
     case "replaced": return { t: "replaced" };
     default: return null;
   }
@@ -128,6 +137,10 @@ export function reduceRoom(s: UnityRoomState, m: UnityMsg, now: number): UnityRo
       if (m.peer.id === s.me) return s;
       if (!s.peers[m.peer.id] && Object.keys(s.peers).length >= UNITY_MAX_PEERS) return s;
       return { ...s, peers: { ...s.peers, [m.peer.id]: m.peer }, ghosts: s.ghosts.filter((g) => g.id !== m.peer.id) }; // being here again removes your ghost
+    }
+    case "away": {
+      const p = s.peers[m.id];
+      return p && p.away !== m.on ? { ...s, peers: { ...s.peers, [m.id]: { ...p, away: m.on } } } : s;
     }
     case "say": {
       if (m.id !== s.me && !s.peers[m.id]) return s;
@@ -160,10 +173,12 @@ export const relayUrl = (base: string, room = UNITY_ROOM): string => `${base.rep
 export const relayHttp = (base: string): string => base.replace(/\/+$/, "").replace(/^ws/, "http");
 export const countUrl = (base: string, room = UNITY_ROOM): string => `${relayHttp(base)}/room/${room}/count`;
 
-/** A head count from the relay: only a small non-negative whole number is believed. */
-export function parseCount(v: unknown): number | null {
-  const n = (v as { n?: unknown } | null)?.n;
-  return typeof n === "number" && Number.isInteger(n) && n >= 0 && n <= 10_000 ? n : null;
+/** A head count from the relay: only small non-negative whole numbers are believed. `away` is how many of the `n` have stepped away. */
+export function parseCount(v: unknown): { n: number; away: number } | null {
+  const o = v as { n?: unknown; away?: unknown } | null;
+  const ok = (x: unknown): x is number => typeof x === "number" && Number.isInteger(x) && x >= 0 && x <= 10_000;
+  if (!ok(o?.n)) return null;
+  return { n: o.n, away: ok(o.away) && o.away <= o.n ? o.away : 0 };
 }
 
 /** wss:// for any host; plain ws:// only for a relay on this machine (development). */

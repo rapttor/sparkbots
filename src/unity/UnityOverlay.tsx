@@ -39,7 +39,7 @@ function ExitMenu({ onStay }: { onStay: () => void }) {
 
 /** The 2D side of Unity: who is here (with mute and report), ghosts, the chat line, the way out. Drawn over the Unity scene. */
 function Hud() {
-  const { room, status, note, muted, reported } = useUnity();
+  const { room, status, note, muted, reported, away, idleWarn } = useUnity();
   const { leave, say, mute, report } = useUnity.getState();
   const myColor = useStore((s) => s.managerColor);
   const [text, setText] = useState("");
@@ -47,10 +47,18 @@ function Hud() {
   const input = useRef<HTMLInputElement>(null);
   const [showGhosts, setShowGhosts] = useState(true);
   const peers = Object.values(room.peers);
+  const awayCount = peers.filter((p) => p.away).length + (away ? 1 : 0);
 
   // Leaving while connected asks first (message / just go / stay); if there is no connection there is nobody to say goodbye to.
   const requestExit = useCallback(() => { if (useUnity.getState().status === "online") setExiting(true); else leave(); }, [leave]);
   useEffect(() => { const h = () => requestExit(); window.addEventListener("unity-exit", h); return () => window.removeEventListener("unity-exit", h); }, [requestExit]);
+
+  useEffect(() => { // anything the user does keeps them 'here' (the store ignores most of these cheaply)
+    const mark = () => useUnity.getState().markActive();
+    const events = ["pointerdown", "pointermove", "keydown", "wheel", "touchstart"] as const;
+    for (const e of events) window.addEventListener(e, mark, { passive: true });
+    return () => { for (const e of events) window.removeEventListener(e, mark); };
+  }, []);
 
   useEffect(() => { // Esc: close the goodbye menu, else leave the chat box, else ask to leave; Enter jumps to the chat box
     const k = (e: KeyboardEvent) => {
@@ -69,12 +77,12 @@ function Hud() {
       <div style={{ position: "absolute", top: 12, left: 12, width: 250, display: "flex", flexDirection: "column", gap: 8 }}>
         <div style={card}>
           <div style={{ fontWeight: 700, fontSize: 13, marginBottom: 4 }}>🌀 Unity <span style={{ fontWeight: 400, opacity: 0.7 }}>· public lobby</span></div>
-          <div style={{ opacity: 0.75, marginBottom: 6 }}><Dot c={ok ? "#4ade80" : status === "banned" || status === "error" ? "#f87171" : "#fbbf24"} />{ok ? `${peers.length + 1} here` : note || status}</div>
-          <div><Dot c={myColor} />You</div>
+          <div style={{ opacity: 0.75, marginBottom: 6 }}><Dot c={ok ? "#4ade80" : status === "banned" || status === "error" ? "#f87171" : "#fbbf24"} />{ok ? `${peers.length + 1 - awayCount} here${awayCount ? ` · ${awayCount} away` : ""}` : note || status}</div>
+          <div><Dot c={myColor} />You{away ? " 💤" : ""}</div>
           <div style={{ maxHeight: "36vh", overflowY: "auto" }}>
           {peers.map((p) => (
             <div key={p.id} style={{ display: "flex", alignItems: "center", gap: 6, marginTop: 4 }}>
-              <span style={{ flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}><Dot c={p.color} />{p.name}</span>
+              <span style={{ flex: 1, overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }}><Dot c={p.color} />{p.name}{p.away ? " 💤" : ""}</span>
               <button style={mini} onClick={() => mute(p.id, !muted.includes(p.id))} title="Hide this person's chat bubbles">{muted.includes(p.id) ? "Unmute" : "Mute"}</button>
               <button style={{ ...mini, opacity: reported.includes(p.id) ? 0.5 : 1 }} disabled={reported.includes(p.id)} onClick={() => report(p.id)} title="Tell the moderator about this person">{reported.includes(p.id) ? "Reported" : "Report"}</button>
             </div>
@@ -107,6 +115,13 @@ function Hud() {
         <div style={{ fontSize: 11, color: "#86efac99" }}>WASD / arrows or click to walk · Shift sprints · wheel zooms · [ ] turn the view · E uses what you stand next to · everyone here can read what you say</div>
       </div>
 
+      {(idleWarn || away) && (
+        <div style={{ position: "absolute", top: 14, left: "50%", transform: "translateX(-50%)", ...card, padding: "8px 16px", textAlign: "center", maxWidth: "min(520px, 70%)", border: `1px solid ${away ? "#6366f1" : "#d97706"}`, zIndex: 50 }} role="status">
+          {away
+            ? <><b>💤 You are away.</b> Others see you asleep. Move, click or press a key to come back. After 30 minutes away you are moved out of Unity.</>
+            : <><b>Still there?</b> You haven't moved for a while. Move or click to stay active, or you will be shown as away.</>}
+        </div>
+      )}
       {exiting && <ExitMenu onStay={() => setExiting(false)} />}
     </>
   );

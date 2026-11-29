@@ -73,7 +73,7 @@ function Peer({ p }: { p: UPeer }) {
   const height = useMemo(() => ownerHeight(p.avatar, p.look), [p.avatar, p.look]);
   const bot = useRef<Group>(null);
   const far = useRef(false);
-  useEffect(() => () => { farSolid.delete(p.id); }, [p.id]);
+  useEffect(() => () => { farSolid.delete(p.id); farGhost.delete(p.id); }, [p.id]);
   useFrame(({ camera }, dtRaw) => {
     const dt = Math.min(dtRaw, 0.1), t = live.get(p.id), node = g.current;
     if (!t || !node) return;
@@ -93,15 +93,18 @@ function Peer({ p }: { p: UPeer }) {
     const d = Math.hypot(camera.position.x - c.x, camera.position.z - c.z);
     const isFar = d > (far.current ? FAR_NEAR : FAR_FAR);
     if (isFar !== far.current) { far.current = isFar; if (bot.current) bot.current.visible = !isFar; }
+    // away people are see-through; far away they use the see-through stand-in set too
+    const mine = p.away ? farGhost : farSolid, other = p.away ? farSolid : farGhost;
+    other.delete(p.id);
     if (isFar) {
-      const e = (farSolid.get(p.id) ?? { x: 0, z: 0, r: 0, h: height, legs: p.color, body: p.avatar === "developer" ? p.look.topColor : p.color, head: p.avatar === "developer" ? "#e8b998" : p.color }) as FarEntry;
-      e.x = c.x; e.z = c.z; e.r = c.r; e.h = height; farSolid.set(p.id, e);
-    } else farSolid.delete(p.id);
+      const e = (mine.get(p.id) ?? { x: 0, z: 0, r: 0, h: height, legs: p.color, body: p.avatar === "developer" ? p.look.topColor : p.color, head: p.avatar === "developer" ? "#e8b998" : p.color }) as FarEntry;
+      e.x = c.x; e.z = c.z; e.r = c.r; e.h = height; mine.set(p.id, e);
+    } else mine.delete(p.id);
   });
   return (
     <group ref={g}>
-      <group ref={bot}><OwnerBot avatar={p.avatar} look={p.look} color={p.color} motion={() => motion.current} skip={() => far.current} /></group>
-      {tagged && <Tag id={p.id} name={p.name} height={height} />}
+      <group ref={bot}><OwnerBot avatar={p.avatar} look={p.look} color={p.color} motion={() => motion.current} skip={() => far.current} dim={p.away} /></group>
+      {tagged && <Tag id={p.id} name={p.away ? `${p.name} 💤` : p.name} height={height} />}
     </group>
   );
 }
@@ -166,6 +169,7 @@ function Me({ radius }: { radius: number }) {
   const motion = useRef<Motion>({ clip: "idle", t: 0, speed: 0 });
   const me = useUnity((s) => s.room.me);
   const status = useUnity((s) => s.status);
+  const away = useUnity((s) => s.away);
 
   useEffect(() => {
     const typing = () => { const a = document.activeElement; return !!a && (a.tagName === "INPUT" || a.tagName === "TEXTAREA"); };
@@ -230,8 +234,8 @@ function Me({ radius }: { radius: number }) {
 
   return (
     <group ref={g} position={[BOOTH.x, 0, BOOTH.z]}>
-      <OwnerBot avatar={avatar} look={look} color={color} motion={() => motion.current} />
-      {me ? <Tag id={me} name="You" height={height} /> : null}
+      <OwnerBot avatar={avatar} look={look} color={color} motion={() => motion.current} dim={away} />
+      {me ? <Tag id={me} name={away ? "You 💤" : "You"} height={height} /> : null}
     </group>
   );
 }

@@ -5,8 +5,9 @@ import { DurableObject } from "cloudflare:workers";
 // Protocol (JSON text frames):
 //   client -> relay  hello {key, name, color, ghost?}   first message, within 5 s, else the socket is closed
 //                    pos {x,y,z,r} | say {text} | ghost {on} | report {id} | bye {text?}   (bye = I am leaving on purpose)
-//   relay -> client  welcome {id, peers[], ghosts[]} | join {peer} | pos | say | leave {id, ghost?} | replaced
-//   close codes      4000 replaced, 4001 no hello, 4002 bad key, 4003 banned, 4004 flood
+//                    alive | away {on}   (the user is active / has stepped away: shown to others as dimmed and asleep)
+//   relay -> client  welcome {id, peers[], ghosts[]} | join {peer} | pos | say | leave {id, ghost?} | away {id, on} | idle | replaced
+//   close codes      4000 replaced, 4001 no hello, 4002 bad key, 4003 banned, 4004 flood, 4006 idle (away too long)
 //
 // Identity: the client keeps a random secret and sends it in `hello` (never in the URL, so it is not
 // logged). The relay stores only SHA-256(secret) as the peer id, so nobody can pose as someone else
@@ -54,6 +55,10 @@ interface Peer {
   lastReport: number;
   ghost: boolean; // leave a ghost behind on exit
   bye?: { text: string }; // set when the client said goodbye on purpose
+  active: number; // last time this person did something (pos, say, alive, away off), ms
+  away?: boolean; // stepped away (the client says so after a few idle minutes, or the relay decides after silence)
+  awaySince?: number;
+  idleAware?: boolean; // the client understands `idle` (closes with 4006 instead of looking like a ban)
   replaced?: boolean;
   gone?: boolean;
 }
@@ -91,6 +96,8 @@ export interface RoomEnv {
   CONNECTS_PER_MIN?: string;
   SAYS_PER_IP_10S?: string;
   MAX_FRAMES_PER_SEC?: string;
+  AWAY_AFTER_MIN?: string; // silence before the relay marks someone away (default 4); decimals allowed (tests)
+  AWAY_KICK_MIN?: string;  // time away before the relay removes them (default 30)
 }
 
 const MAX_PEERS = 50;
@@ -140,7 +147,7 @@ const num = (n: unknown): number => (typeof n === "number" && Number.isFinite(n)
 
 const att = (ws: WebSocket): Peer | null => (ws.deserializeAttachment() as Peer | null) ?? null;
 
-const publicPeer = (p: Peer) => ({ id: p.id, avatar: p.avatar, look: p.look, name: p.name, color: p.color, x: p.x, y: p.y, z: p.z, r: p.r });
+const publicPeer = (p: Peer) => ({ id: p.id, avatar: p.avatar, look: p.look, name: p.name, color: p.color, x: p.x, y: p.y, z: p.z, r: p.r, away: !!p.away });
 
 const toGhost = (p: Peer): Ghost => ({
   id: p.id, avatar: p.avatar, look: p.look, name: p.name, color: p.color, x: p.x, y: p.y, z: p.z, r: p.r, leftAt: Date.now(),
@@ -155,6 +162,14 @@ async function sha(s: string, bytes: number): Promise<string> {
 }
 
 export class Room extends DurableObject<RoomEnv> {
+  constructor(ctx: DurableObjectState, env: RoomEnv) {
+    super(ctx, env);
+    // After a deploy or a restart, connections that are still open (hibernating) need the idle sweep too: nobody may connect again to start it.
+    ctx.blockConcurrencyWhile(async () => {
+      if (ctx.getWebSockets().length > 0 && (await ctx.storage.getAlarm()) === null) await ctx.storage.setAlarm(Date.now() + this.sweepMs());
+    });
+  }
+
   // In-memory counters. They reset when the object is evicted, which only happens after it has been idle
   // longer than every window below, so nothing is lost.
   private connects = new Map<string, number[]>();
@@ -182,26 +197,50 @@ export class Room extends DurableObject<RoomEnv> {
 
     const { 0: client, 1: server } = new WebSocketPair();
     this.ctx.acceptWebSocket(server);
-    const pending: Peer = { id: "", avatar: "developer", look: DEFAULT_LOOK, ip, name: "Guest", color: DEFAULT_COLOR, x: 0, y: 0, z: 0, r: 0, text: "", at: now, lastPos: 0, lastSay: 0, lastReport: 0, ghost: true };
+    const pending: Peer = { id: "", active: now, avatar: "developer", look: DEFAULT_LOOK, ip, name: "Guest", color: DEFAULT_COLOR, x: 0, y: 0, z: 0, r: 0, text: "", at: now, lastPos: 0, lastSay: 0, lastReport: 0, ghost: true };
     server.serializeAttachment(pending);
     if ((await this.ctx.storage.getAlarm()) === null) await this.ctx.storage.setAlarm(now + HELLO_TIMEOUT_MS);
 
     return new Response(null, { status: 101, webSocket: client });
   }
 
-  // Close sockets that never sent a valid hello.
+  /** Mark someone as active now; true when they were away (so the room should hear that they are back). */
+  private wake(peer: Peer, now: number): boolean {
+    peer.active = now;
+    if (!peer.away) return false;
+    peer.away = false; peer.awaySince = undefined;
+    return true;
+  }
+
+  private awayAfterMs(): number { return limit(this.env.AWAY_AFTER_MIN, 4) * 60_000; }
+  private awayKickMs(): number { return limit(this.env.AWAY_KICK_MIN, 30) * 60_000; }
+  private sweepMs(): number { return Math.max(1000, Math.min(60_000, this.awayAfterMs() / 2)); }
+
+  // Runs while anybody is connected: (1) closes sockets that never sent a valid hello, (2) marks people away after a silence,
+  // (3) removes people who have been away too long (a forgotten tab, a laptop asleep with the socket still open).
   async alarm(): Promise<void> {
     const now = Date.now();
-    let stillPending = false;
+    let again = false;
+    const after = this.awayAfterMs(), kick = this.awayKickMs();
     for (const s of this.ctx.getWebSockets()) {
       const p = att(s);
-      if (p && !p.id) {
-        if (now - p.at >= HELLO_TIMEOUT_MS) {
-          try { s.close(4001, "hello timeout"); } catch { /* already closed */ }
-        } else stillPending = true;
+      if (!p) continue;
+      if (!p.id) {
+        if (now - p.at >= HELLO_TIMEOUT_MS) { try { s.close(4001, "hello timeout"); } catch { /* already closed */ } }
+        else again = true;
+      } else if (!p.replaced && !p.gone) {
+        again = true;
+        if (!p.away && now - (p.active ?? p.at) > after) {
+          p.away = true; p.awaySince = now; s.serializeAttachment(p);
+          this.broadcast({ t: "away", id: p.id, on: true }, s);
+        } else if (p.away && now - (p.awaySince ?? now) > kick) {
+          p.bye = { text: "" }; // leaves a plain ghost (the person did not choose to say anything)
+          s.serializeAttachment(p);
+          try { s.send(JSON.stringify({ t: "idle" })); s.close(p.idleAware ? 4006 : 4003, "idle"); } catch { /* already closed */ }
+        }
       }
     }
-    if (stillPending) await this.ctx.storage.setAlarm(now + 1000);
+    if (again) await this.ctx.storage.setAlarm(now + (this.ctx.getWebSockets().some((s) => !att(s)?.id) ? 1000 : this.sweepMs()));
   }
 
   async webSocketMessage(ws: WebSocket, raw: string | ArrayBuffer): Promise<void> {
@@ -230,8 +269,10 @@ export class Room extends DurableObject<RoomEnv> {
 
     if (msg?.t === "pos") {
       if (now - peer.lastPos < MIN_POS_INTERVAL_MS) return;
+      const woke = this.wake(peer, now);
       Object.assign(peer, { x: num(msg.x), y: num(msg.y), z: num(msg.z), r: num(msg.r), lastPos: now });
       ws.serializeAttachment(peer);
+      if (woke) this.broadcast({ t: "away", id: peer.id, on: false }, ws);
       this.broadcast({ t: "pos", id: peer.id, x: peer.x, y: peer.y, z: peer.z, r: peer.r }, ws);
     } else if (msg?.t === "say") {
       if (now - peer.lastSay < MIN_SAY_INTERVAL_MS) return;
@@ -244,8 +285,26 @@ export class Room extends DurableObject<RoomEnv> {
       this.says.set(peer.ip, recent);
       peer.lastSay = now;
       peer.text = text;
+      const woke = this.wake(peer, now);
       ws.serializeAttachment(peer);
+      if (woke) this.broadcast({ t: "away", id: peer.id, on: false }, ws);
       this.broadcast({ t: "say", id: peer.id, text }, ws);
+    } else if (msg?.t === "alive") {
+      // the person is still there (mouse, keys): a heartbeat from the client while they are active
+      const woke = this.wake(peer, now);
+      ws.serializeAttachment(peer);
+      if (woke) this.broadcast({ t: "away", id: peer.id, on: false }, ws);
+    } else if (msg?.t === "away") {
+      if (msg.on === true) {
+        if (!peer.away) {
+          peer.away = true; peer.awaySince = now; ws.serializeAttachment(peer);
+          this.broadcast({ t: "away", id: peer.id, on: true }, ws);
+        }
+      } else {
+        const woke = this.wake(peer, now);
+        ws.serializeAttachment(peer);
+        if (woke) this.broadcast({ t: "away", id: peer.id, on: false }, ws);
+      }
     } else if (msg?.t === "ghost") {
       peer.ghost = msg.on !== false; // "Clear my ghost": off means nothing is left behind when I leave
       ws.serializeAttachment(peer);
@@ -291,6 +350,8 @@ export class Room extends DurableObject<RoomEnv> {
     peer.name = cleanName(msg.name);
     peer.color = /^#[0-9a-fA-F]{6}$/.test(msg.color ?? "") ? msg.color : DEFAULT_COLOR;
     peer.ghost = msg.ghost !== false;
+    peer.active = Date.now();
+    peer.idleAware = msg.idle === true;
 
     // A second connection with the same secret (another tab) replaces the older one: no leave, no ghost.
     for (const s of this.ctx.getWebSockets()) {
@@ -305,6 +366,7 @@ export class Room extends DurableObject<RoomEnv> {
     const ghosts = (await this.loadGhosts()).filter((g) => g.id !== peer.id);
     await this.ctx.storage.delete("g:" + peer.id); // being here again removes my own ghost
     ws.serializeAttachment(peer);
+    if ((await this.ctx.storage.getAlarm()) === null) await this.ctx.storage.setAlarm(Date.now() + this.sweepMs()); // the idle sweep
 
     const peers = this.ctx
       .getWebSockets()
@@ -395,8 +457,9 @@ export class Room extends DurableObject<RoomEnv> {
   }
 
   /** Number of people in the room right now (for the pod in the office). Called by the Worker over RPC. */
-  async count(): Promise<number> {
-    return this.ctx.getWebSockets().map(att).filter((p) => !!p && !!p.id && !p.replaced && !p.gone).length;
+  async count(): Promise<{ n: number; away: number }> {
+    const ready = this.ctx.getWebSockets().map(att).filter((p): p is Peer => !!p && !!p.id && !p.replaced && !p.gone);
+    return { n: ready.length, away: ready.filter((p) => p.away).length };
   }
 
   // ---- admin (called by the Worker over RPC after it checked the token; not reachable from a client socket)
@@ -406,7 +469,7 @@ export class Room extends DurableObject<RoomEnv> {
       .getWebSockets()
       .map(att)
       .filter((p): p is Peer => !!p && !!p.id && !p.replaced && !p.gone)
-      .map((p) => ({ id: p.id, name: p.name, ip: p.ip, since: p.at, text: p.text }));
+      .map((p) => ({ id: p.id, name: p.name, ip: p.ip, since: p.at, text: p.text, away: !!p.away }));
   }
 
   async adminReports() {

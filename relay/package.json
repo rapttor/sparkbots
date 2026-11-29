@@ -10,6 +10,7 @@
     "typecheck": "tsc --noEmit",
     "smoke": "node test/smoke.mjs",
     "abuse": "node test/abuse.mjs",
+    "idle": "node test/idle.mjs",
     "admin": "node scripts/admin.mjs"
   },
   "devDependencies": {
