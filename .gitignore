@@ -15,3 +15,8 @@ node_modules/
 
 # build output (install.sh / pnpm build recreates it)
 dist/
+
+# rendered marketing videos and images (re-created by the scripts in presskit/social/)
+presskit/social/out/
+# one-off capture experiments
+presskit/social/probe*.mjs

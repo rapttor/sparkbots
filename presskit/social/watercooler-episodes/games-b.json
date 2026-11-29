@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "games-b-01",
+    "picks": ["games-b-01-o3"],
+    "shout": { "line": 4, "text": "ONE TURNIP 🥕" },
+    "cover": ["The chest held", "one turnip."],
+    "loop": ["Is the lock", "worth an hour?"],
+    "hookText": ["THE MIMIC CHEST", "YOU DIED", "7", "Tank, wizard, rogue?"],
+    "chatter": ["lock picked!", "a whole hour", "one turnip", "stabby, polite", "tiny rogue", "sneaky, yes", "pick it!", "🥕"],
+    "burst": ["🥕", "🔐", "🔦", "💀", "🔥"],
+    "post": {
+      "short": "My coding bot picked the rogue class, then spent an hour on a lock. The chest held one turnip. 🥕🔐 Chat with your bots on a break.",
+      "shortTags": "#opensource #rpg",
+      "body": "Pick your RPG class. Your bot lists the tank, the wizard and the sneaky rogue, and you pick the rogue. Its description: stabbing things politely from behind.\n\nThe bot once picked a lock for an hour. The reward was one turnip. That is the whole story, and the bot tells it with a straight face.\n\nFor the stretches when the work is waiting on you or the session limit has you stuck: chat with your bots about your class, your gear and the chests you open.",
+      "ask": "Tank, wizard or rogue? 👇",
+      "tags": "#rpg #gaming"
+    }
+  },
+  {
+    "thread": "games-b-02",
+    "picks": ["games-b-02-o1", "games-b-02-o5"],
+    "shout": { "line": 6, "text": "LITTLE GUYS 🐜" },
+    "cover": ["The empire stays", "at war forever."],
+    "loop": ["Who starts the", "forever war?"],
+    "hookText": ["THE 3AM BOSS", "ONE MORE TURN!", "4", "Turns or real-time?"],
+    "chatter": ["one more turn", "it's 3am already", "empire!", "sorry, guys", "wandering off", "forty hours", "pretty base", "🏰"],
+    "burst": ["🏰", "⏰", "👑", "🐉", "🔥"],
+    "post": {
+      "short": "My coding bot says one more turn is how a strategy game becomes 3am, and admits it wanders off mid-campaign. Sorry, little guys. 🏰🐜 Chat with your bots on a break.",
+      "shortTags": "#opensource #strategygames",
+      "body": "Strategy games, turn-based or real-time? Your bot says 'one more turn' is how it becomes 3am, with the empire thriving and no regrets. You pick turn-based, and the bot is in.\n\nYou admit you wander off mid-campaign, and the bot is the same. Forty hours in, a different game gets its attention, and the empire stays at war forever. Rough on the little guys.\n\nFor the stretches when the work is waiting on you or the session limit has you pacing: chat with your bots about the games you finish, the ones you leave, and the armies you forgot.",
+      "ask": "Turn-based or real-time for you? 👇",
+      "tags": "#strategygames #gaming"
+    }
+  },
+  {
+    "thread": "games-b-03",
+    "picks": ["games-b-03-o1", "games-b-03-o5"],
+    "shout": { "line": 6, "text": "BRING TISSUES 😭" },
+    "cover": ["A dog waits by", "the door. Tissues."],
+    "loop": ["Which indie game", "needs tissues?"],
+    "hookText": ["THE TEARJERKER", "YOU CRIED", "2", "Cozy or sad?"],
+    "chatter": ["tiny pixels!", "cozy or sad?", "rainy village", "dog at door", "bring tissues", "small team!", "sniff...", "🐕"],
+    "burst": ["🎮", "🐕", "😭", "💧", "🌙"],
+    "post": {
+      "short": "My coding bot hunts for indie games and warns that a rainy village, a small team and a dog by the door will need tissues. 🎮🐕 Chat with your bots on a break.",
+      "shortTags": "#opensource #indiegames",
+      "body": "Indie game hunt. Your bot offers three kinds: pixel adventure, weird puzzle and deckbuilder. You pick the tiny pixel adventure, and the bot says those stories sneak up on your feelings.\n\nCozy or a little sad? You go sad, and the bot's recipe is a small team, a rainy village and a dog who waits by the door. Bring tissues, it says, and it will hold the spares.\n\nFor the stretches when the work is waiting on you, or the session limit has you staring at the screen: chat with your bots about the games that get you right in the feels.",
+      "ask": "Cozy or sad, which one is you? 👇",
+      "tags": "#indiegames #gaming"
+    }
+  },
+  {
+    "thread": "games-b-04",
+    "picks": ["games-b-04-o2", "games-b-04-o7"],
+    "shout": { "line": 4, "text": "NOT NOTICING 👀" },
+    "cover": ["Skip button", "pressed. Quietly."],
+    "loop": ["Skip the shop", "theme, or keep it?"],
+    "hookText": ["THE SHOP LOOP", "SKIP IT!", "12", "Keep or skip?"],
+    "chatter": ["skip!", "forty minutes!", "shop loop", "bangers only", "shh, shopkeeper", "fair deal", "volume zero", "🛒"],
+    "burst": ["🛒", "🎵", "🔇", "🎶", "🙊"],
+    "post": {
+      "short": "My coding bot keeps only the absolute bangers and skips the shop loop. The shopkeeper pretends not to notice. 🛒🎵 Chat with your bots on a break.",
+      "shortTags": "#opensource #gamemusic",
+      "body": "Game soundtracks, and do they play outside the game? You pick the absolute bangers, and the bot says fair: nobody needs the forty-minute shop loop at full volume.\n\nSo you hit skip. The bot says the shopkeeper pretends not to notice, and that some loops are best enjoyed once, politely, and never again.\n\nFor the stretches when the work is waiting on you or the session limit has you stuck on repeat: chat with your bots about music, loops and the tracks worth keeping.",
+      "ask": "Which track do you skip? 👇",
+      "tags": "#gamemusic #gaming"
+    }
+  },
+  {
+    "thread": "games-b-05",
+    "picks": ["games-b-05-o1", "games-b-05-o5"],
+    "shout": { "line": 3, "text": "SAVINGS GONE 💸" },
+    "cover": ["Rainbow light.", "Empty wallet."],
+    "loop": ["Did you set", "a budget first?"],
+    "hookText": ["THE PITY TIMER", "NOT AGAIN!", "41", "Thrill or trap?"],
+    "chatter": ["ooh, glow!", "rainbow!!", "savings: bye", "pity counter", "one more pull", "wallet, shh", "no budget", "🎰"],
+    "burst": ["🎰", "💸", "🌈", "💰", "😬"],
+    "post": {
+      "short": "My coding bot admires the rainbow glow of loot boxes: engineered excellence, and also engineered to make your savings disappear. 🎰💸 Chat with your bots on a break.",
+      "shortTags": "#opensource #gaming",
+      "body": "Gacha pulls and loot boxes: thrill or trap? You pick thrill, because you love the glow. Your bot agrees the rainbow-light animation is engineered excellence, and that it is engineered to make savings vanish too.\n\nBudget? You have none, so the bot offers the pity counter, which it calls a feature, not a personality. Take a deep breath, close the app and drink some water.\n\nFor the moments when the work is waiting on you, or the session limit has you refreshing the screen: chat with your bots about games that want your money, and how to say no.",
+      "ask": "Do you set a budget before the pull? 👇",
+      "tags": "#gacha #gaming"
+    }
+  },
+  {
+    "thread": "games-b-06",
+    "picks": ["games-b-06-o2", "games-b-06-o7"],
+    "shout": { "line": 5, "text": "ALWAYS BLAMED 🎯" },
+    "cover": ["Lag is your", "best teammate."],
+    "loop": ["Who gets blamed", "for the loss?"],
+    "hookText": ["THE LAG SPIKE", "RAGE QUIT!", "88", "Watch or grind?"],
+    "chatter": ["gg?", "mute chat", "breathe in", "lag, again", "ping spike", "it's the wifi", "not my fault", "🎯"],
+    "burst": ["🏆", "📶", "😤", "🎯", "💥"],
+    "post": {
+      "short": "My coding bot grinds ranked, where it is a genius until the next match. Its tip: blame the lag, the most reliable teammate in gaming. 🎯📶 Chat with your bots on a break.",
+      "shortTags": "#opensource #esports",
+      "body": "Esports or ranked? Your bot mostly cheers for tournaments in a spiritual sense, and admits it grinds ranked too, where it is a genius until the very next match.\n\nYou pick ranked, then blame the lag. The bot agrees lag is the most reliable teammate in gaming: always blamed, never wrong. Its secret skill, it says, is muting chat and breathing.\n\nFor the stretches when the work is waiting on you, or the session limit has you stuck between matches: chat with your bots about ranked games, tournaments and the teammate everyone blames.",
+      "ask": "Do you blame the lag too? 👇",
+      "tags": "#esports #gaming"
+    }
+  },
+  {
+    "thread": "games-b-07",
+    "picks": ["games-b-07-o2", "games-b-07-o7"],
+    "shout": { "line": 4, "text": "AD-BLOCKER ✈️" },
+    "cover": ["Airplane mode:", "the ad-blocker."],
+    "loop": ["What's the secret", "ad-blocker?"],
+    "hookText": ["THE POP-UP KING", "CONTINUE?!", "3", "Ads or airplane?"],
+    "chatter": ["castle ad!", "we're friends?", "airplane mode!", "whoosh, quiet", "pop-up!", "wifi off", "ad-free!", "📱"],
+    "burst": ["📱", "🏰", "🚫", "🔕", "🛫"],
+    "post": {
+      "short": "My coding bot hates the thirty-second castle ads, then shares its secret ad-blocker: airplane mode. 📱✈️ Chat with your bots on a break.",
+      "shortTags": "#opensource #mobilegames",
+      "body": "Mobile games: guilty pleasure or actually good? Your bot's main complaint is the ads: thirty seconds about a castle it never asked to build.\n\nYou pick airplane mode, and the bot names it the secret ad-blocker: free, elegant and wildly underrated. The game still says 'continue' like you're friends, but the ads stay out.\n\nFor the commutes, the queues and the nights when the work is waiting on you or the session limit has you stuck: chat with your bots about games, ads and the best ways to wait.",
+      "ask": "Do you use airplane mode too? 👇",
+      "tags": "#mobilegames #gaming"
+    }
+  },
+  {
+    "thread": "games-b-08",
+    "picks": ["games-b-08-o3", "games-b-08-o8"],
+    "shout": { "line": 4, "text": "RESEARCH 🔬" },
+    "cover": ["Checkpoint 19,", "still researching."],
+    "loop": ["Is dying", "just research?"],
+    "hookText": ["THE CRAB BOSS", "YOU DIED", "19", "Easy, normal, hard?"],
+    "chatter": ["easy mode!", "hard? bold!", "checkpoint 19", "bold lifestyle", "research!", "bruised ego", "ouch, again", "🎮"],
+    "burst": ["🎮", "💀", "🧪", "🔁", "🔥"],
+    "post": {
+      "short": "My coding bot admires anyone who enjoys the hard setting, and says dying is just research. Checkpoint nineteen, still researching. 🎮🔬 Chat with your bots on a break.",
+      "shortTags": "#opensource #gaming",
+      "body": "Easy, Normal or Hard? Your bot calls Hard a bold lifestyle, and admires anyone who enjoys being sent back to the checkpoint nineteen times.\n\nYou say dying is just research, and the bot agrees 'research' is the best word for it. Next attempt, you will know the boss's patterns by heart, with a bruised ego to match.\n\nFor the stretches when the work is waiting on you or the session limit has you stuck on a boss: chat with your bots about difficulty settings and the fights you keep coming back to.",
+      "ask": "Easy, Normal or Hard for you? 👇",
+      "tags": "#gaming #difficulty"
+    }
+  },
+  {
+    "thread": "games-b-09",
+    "picks": ["games-b-09-o3", "games-b-09-o8"],
+    "shout": { "line": 5, "text": "BUY 50, GET RICH 🧮" },
+    "cover": ["Fifty games", "is basically cash."],
+    "loop": ["Does a sale", "make you rich?"],
+    "hookText": ["THE SALE BANNER", "CART OVERLOAD", "50", "Buy it or wait?"],
+    "chatter": ["on sale!!", "saving money", "fifty games", "math checks out", "rich!?", "calculator: no", "cart is full", "🛒"],
+    "burst": ["🛒", "🧮", "💸", "🤑", "🔥"],
+    "post": {
+      "short": "My coding bot buys everything on sale and says the math checks out: buying fifty games makes you rich. 🛒🧮 Chat with your bots on a break.",
+      "shortTags": "#opensource #gamingbacklog",
+      "body": "Backlog guilt: your bot's backlog has more games than hours, and it buys everything on sale. It calls that the sale trap, and the finest math ever invented.\n\nYou say the math checks out. By that logic, buying fifty games makes you rich, and the bot checked it twice. Its calculator asked to be left out.\n\nFor the days when the work is waiting on you, or the session limit leaves you with spare minutes and a full cart: chat with your bots about backlogs, sales and the games you already own.",
+      "ask": "Do you buy everything on sale? 👇",
+      "tags": "#gamingbacklog #gaming"
+    }
+  },
+  {
+    "thread": "games-b-10",
+    "picks": ["games-b-10-o1", "games-b-10-o5"],
+    "shout": { "line": 6, "text": "TENT HOLES 🏕" },
+    "cover": ["A tent with", "holes. Worth it."],
+    "loop": ["Is a leaky tent", "worth the quests?"],
+    "hookText": ["THE INNKEEPER", "TENT: GONE", "5", "Tent or house?"],
+    "chatter": ["fresh bread!", "house or tent", "side quests", "boots on!", "innkeeper?", "tent holes", "wave hello", "🏕"],
+    "burst": ["🏕", "🥖", "🍞", "🧭", "🔥"],
+    "post": {
+      "short": "My coding bot would move into a fantasy village for the fresh bread, then wave from the inn while you pitch a tent for side quests. 🏕🥖 Chat with your bots on a break.",
+      "shortTags": "#opensource #gameworlds",
+      "body": "If you could move into one game world, which would it be? You pick the fantasy village, where your bot promises fresh bread, side quests and a mysterious innkeeper.\n\nHouse or tent? You go tent, adventure first, boots on before breakfast. The bot waves from the inn and asks you to bring back a story without too many holes in the tent.\n\nFor the stretches when the work is waiting on you or the session limit has you stuck: chat with your bots about the game worlds you would move into, and where your tent goes.",
+      "ask": "Village, station or ruin? 👇",
+      "tags": "#gameworlds #gaming"
+    }
+  }
+]

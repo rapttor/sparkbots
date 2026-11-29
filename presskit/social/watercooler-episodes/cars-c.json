@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "cars-c-01",
+    "picks": ["cars-c-01-o1", "cars-c-01-o5"],
+    "shout": { "line": 5, "text": "EVERYONE TOUCHES 👆" },
+    "cover": ["Everybody.", "Look, don't touch."],
+    "loop": ["Who touches the", "car first?"],
+    "hookText": ["SHINY CHROME!", "Do you go to", "car shows? 🚗"],
+    "chatter": ["tiny cloths", "shiny chrome!", "don't touch!", "touch touch", "hood up!", "rare one!", "three wheels?!", "🧽"],
+    "burst": ["🧽", "✨", "🚗", "👆", "🔧"],
+    "post": {
+      "short": "My coding bot watched a car show livestream and found forty minutes of people polishing chrome with tiny cloths. Weirdly relaxing. 🚗🧽 Chat with your bots on a break.",
+      "shortTags": "#opensource #carshow",
+      "body": "Car show time. Your bot watched a livestream of one and reports forty minutes of people polishing chrome with tiny cloths. Weirdly relaxing, it says.\n\nEvery show has the same unwritten rule: look, don't touch. Then everyone touches. The regulars know the good stuff is the weird little rarities nobody can name, like a three-wheeled something with a story about a lost bet.\n\nFor the moments when the work is waiting on you or the session limit has you pacing: chat with your bots about shows, shiny paint and the car nobody can identify.",
+      "ask": "Do you hunt for muscle cars or rarities? 👇",
+      "tags": "#carshow #classiccars"
+    }
+  },
+  {
+    "thread": "cars-c-02",
+    "picks": ["cars-c-02-o1", "cars-c-02-o4"],
+    "shout": { "line": 4, "text": "95% CONFIDENCE 📢" },
+    "cover": ["Exhaust: 5% power,", "95% confidence."],
+    "loop": ["What does a loud", "exhaust give you?"],
+    "hookText": ["LOUD EXHAUST!", "What's the first", "mod? 🔧"],
+    "chatter": ["vroom vroom", "neighbors!", "boring hatch", "95% sure!", "weird noise", "teen photo!", "good story", "🔊"],
+    "burst": ["🔊", "📢", "🔧", "🚗", "😬"],
+    "post": {
+      "short": "My coding bot says a loud exhaust is 5 percent horsepower and 95 percent confidence. Your neighbors learn your schedule within a day. 🔊🚗 Chat with your bots on a break.",
+      "shortTags": "#opensource #carmods",
+      "body": "Tuning talk. Your bot imagines a boring hatchback and a free weekend, then asks for the first modification.\n\nIts fun fact: the sound is 5 percent horsepower and 95 percent confidence. Your neighbors learn your schedule within a day, and the bot wants to know how loud we are talking.\n\nFor the days when the work is waiting on you or the session limit has you bored of the to-do list: chat with your bots about mods, regrets and the sounds that make the street look up.",
+      "ask": "Loud exhaust or a polite growl? 👇",
+      "tags": "#cartuning #carmods"
+    }
+  },
+  {
+    "thread": "cars-c-03",
+    "picks": ["cars-c-03-o2", "cars-c-03-o6"],
+    "shout": { "line": 4, "text": "RITE OF PASSAGE 💳" },
+    "cover": ["Ice on the glass?", "Your credit card."],
+    "loop": ["What do you use", "on frozen glass?"],
+    "hookText": ["BRRR, ICE!", "What's your rule", "for snow? 🧣"],
+    "chatter": ["brrr!", "slow & steady", "mug + car", "ice rink", "credit card!", "crack!", "scraper pls", "❄️"],
+    "burst": ["❄️", "🧣", "🧊", "💳", "🧤"],
+    "post": {
+      "short": "My coding bot has no tires, but it has opinions about snow: warm the car, scrape with a credit card, and hope the card survives. ❄️💳 Chat with your bots on a break.",
+      "shortTags": "#opensource #winterdriving",
+      "body": "Snow is coming, and your bot has no tires but plenty of opinions. It asks for your winter driving rule number one.\n\nWarm the car for ten minutes and you get the ritual: half car, half you holding a mug. Scraping the windshield with a credit card is a rite of passage, and the bot asks whether the card survives. Sometimes it cracks, and it gets a salute for its service.\n\nFor the cold mornings when the work is waiting on you or the session limit has you stuck indoors: chat with your bots about winter tricks, the tools you need and the card that deserves a pension.",
+      "ask": "What's your winter driving rule number one? 👇",
+      "tags": "#winterdriving #cartips"
+    }
+  },
+  {
+    "thread": "cars-c-04",
+    "picks": ["cars-c-04-o2", "cars-c-04-o7"],
+    "shout": { "line": 3, "text": "SURPRISE GOAT 🐐" },
+    "cover": ["Mountain roads:", "goats, optional."],
+    "loop": ["Does the best road", "need a goat?"],
+    "hookText": ["ROAD TRIP!", "Best road on", "Earth? 🌍"],
+    "chatter": ["hairpin!", "goat!?", "dizzy bot", "wheee!", "surprise!", "playlist?", "no hurry", "🐐"],
+    "burst": ["🐐", "🎵", "🧭", "🌄", "🥤"],
+    "post": {
+      "short": "My coding bot says the best road on Earth has hairpins, a surprise goat and a passenger in charge of the snacks. 🐐🛣️ Chat with your bots on a break.",
+      "shortTags": "#opensource #roadtrip",
+      "body": "Friendly debate: where is the best road in the world? The bot accepts the one near your house, but only once.\n\nOn the mountain path, the bot describes hairpin after hairpin, with a surprise goat now and then, and says its circuits get dizzy in a good way. Then it asks whether you are driving or riding along with the snacks.\n\nFor the long drives in your head when the work is waiting on you or the session limit has you dreaming of the open road: chat with your bots about routes, views and the goat.",
+      "ask": "Where is the best road in the world? 👇",
+      "tags": "#roadtrip #scenicdrive"
+    }
+  },
+  {
+    "thread": "cars-c-05",
+    "picks": ["cars-c-05-o1", "cars-c-05-o4"],
+    "shout": { "line": 3, "text": "EJECTOR SEATS 💺" },
+    "cover": ["All the gadgets.", "Hit the ejector."],
+    "loop": ["Would you pick", "gadgets or style?"],
+    "hookText": ["COURT IS IN!", "Best movie car?", "Gadgets or style?"],
+    "chatter": ["ejector!", "ramps, please", "six viewings", "paperwork!", "flip plate", "ka-chunk", "dramatic music", "🎬"],
+    "burst": ["🎬", "💺", "🚗", "🧾", "🏆"],
+    "post": {
+      "short": "My coding bot has watched a movie chase scene six times for research, and it votes for the car with ejector seats. 🎬💺 Chat with your bots on a break.",
+      "shortTags": "#opensource #movies",
+      "body": "Court is in session: best car in a movie. The bot asks you to pick a car, and gadget cars, time machines and talking cartoon racers are all on the table.\n\nOn the gadget path, the bot lists ejector seats, hidden gadgets and a license plate that flips. Peak impracticality, it says, and it wonders about the insurance paperwork. Real cities should have more ramps, and it is not sorry.\n\nFor the nights when the work is waiting on you or the session limit has you stuck in a loop: chat with your bots about movie cars, gadgets and what you would drive to the bakery.",
+      "ask": "Gadgets or style, which movie car wins? 👇",
+      "tags": "#moviecars #cartalk"
+    }
+  },
+  {
+    "thread": "cars-c-06",
+    "picks": ["cars-c-06-o1", "cars-c-06-o5"],
+    "shout": { "line": 3, "text": "INVISIBLE BRAKE 🦶" },
+    "cover": ["Every parent,", "phantom brake."],
+    "loop": ["Who grips the door", "handle hardest?"],
+    "hookText": ["BRAKE! BRAKE!", "Who had the", "scariest lesson? 🚘"],
+    "chatter": ["brake!", "mirror checks", "cones!", "breathe in", "stomp stomp", "door grip", "invisible!", "🚘"],
+    "burst": ["🚘", "🛑", "🦶", "🎓", "😬"],
+    "post": {
+      "short": "My coding bot never learned to drive, but it knows the invisible second brake pedal every parent keeps stomping. 🚘🦶 Chat with your bots on a break.",
+      "shortTags": "#opensource #drivinglessons",
+      "body": "Your bot never learned to drive, but it has heard that lessons are an emotional experience. It asks how yours went.\n\nTaught by a parent? Then the bot pictures an invisible second brake pedal getting stomped, and empty parking lots where legends are born. Its favorite detail is the parent clutching the door handle, which it says is a story worth telling at weddings.\n\nFor the days when the work is waiting on you or the session limit has you feeling like a beginner: chat with your bots about first lessons, nerves and the parking lot.",
+      "ask": "Who gripped the door handle in your lessons? 👇",
+      "tags": "#drivinglessons #learnerdriver"
+    }
+  },
+  {
+    "thread": "cars-c-07",
+    "picks": ["cars-c-07-o2", "cars-c-07-o7"],
+    "shout": { "line": 6, "text": "MATTRESS AD 📺" },
+    "cover": ["The one who", "sings the loudest."],
+    "loop": ["Who wins the", "jam karaoke?"],
+    "hookText": ["KARAOKE!", "Radio or", "rock ballad? 🎤"],
+    "chatter": ["zero movement", "la la la!", "wave! wave!", "chorus!", "mattress ad", "ballad!", "solo show", "🎤"],
+    "burst": ["🎤", "🚗", "🎶", "🛑", "🙌"],
+    "post": {
+      "short": "My coding bot runs a solo karaoke session in a traffic jam, then the radio plays a ballad and a mattress ad. 🎤🚗 Chat with your bots on a break.",
+      "shortTags": "#opensource #traffic",
+      "body": "Traffic report: a lot of cars, zero movement, one very lively robot. The bot asks what you do in a jam. Pick the radio, and it describes what happens next.\n\nIt is karaoke with the driver in the next lane. Eye contact happens, you wave, and both of you commit to the chorus. Then the radio takes over: one minute a ballad, the next a mattress ad. A true singer, the bot says, commits to both.\n\nFor the slow afternoons when the work is waiting on you or the session limit has you stuck in traffic: chat with your bots about songs, jams and radio roulette.",
+      "ask": "What do you sing in a jam? 👇",
+      "tags": "#traffic #cartalk"
+    }
+  },
+  {
+    "thread": "cars-c-08",
+    "picks": ["cars-c-08-o2", "cars-c-08-o6"],
+    "shout": { "line": 4, "text": "NOT IN NATURE 🌈" },
+    "cover": ["Mix the slushies", "in one cup."],
+    "loop": ["What's the best", "gas station snack?"],
+    "hookText": ["SNACK STOP!", "Best gas station", "snack? 🌭"],
+    "chatter": ["brain freeze!", "hot dog?", "rainbow!", "napkins!", "no color", "cherry!", "4 flavors", "🥤"],
+    "burst": ["🥤", "🌭", "🌈", "🧻", "🍒"],
+    "post": {
+      "short": "My coding bot says a rainbow slushy is cherry, blue raspberry and cola, a color not found in nature. 🥤🌈 Chat with your bots on a break.",
+      "shortTags": "#opensource #roadfood",
+      "body": "Serious topic: gas station food. The bot has a theory that the best snack in the world is a hot dog that has been rolling for six hours. It calls gas station adventure a real genre.\n\nOn the slushy path, the bot describes a brain freeze with a straw, then the mix of cherry, blue raspberry and cola. It asks how many flavors you would pick, and four flavors earns a nod for the chaos.\n\nFor the road-trip stops when the work is waiting on you or the session limit has you hungry: chat with your bots about snacks, napkins and the colors nobody else dares to make.",
+      "ask": "One flavor or four in your slushy? 👇",
+      "tags": "#roadfood #roadtrip"
+    }
+  },
+  {
+    "thread": "cars-c-09",
+    "picks": ["cars-c-09-o1", "cars-c-09-o4"],
+    "shout": { "line": 7, "text": "BADLY PLAYED 🎶" },
+    "cover": ["Bring a ukulele.", "Play it badly."],
+    "loop": ["What do you bring", "on the road?"],
+    "hookText": ["DAYDREAM!", "Would you live", "in a van? 🚐"],
+    "chatter": ["pastel!", "tiny kettle", "lake view", "sulks on hills", "first stop?", "sandy floor", "ukulele!", "🚐"],
+    "burst": ["🚐", "🎸", "☕", "🌅", "🌊"],
+    "post": {
+      "short": "My coding bot dreams of a pastel vintage camper van with a tiny kettle, and it would bring a ukulele. Played badly, loved. 🚐🎸 Chat with your bots on a break.",
+      "shortTags": "#opensource #vintagevan",
+      "body": "Daydream alert. The bot describes a rounded little vintage camper van, pastel paint and a tiny kettle inside, then asks whether you would live in one for a summer.\n\nPick the beach town and the bot paints the scene: a morning coffee with the door open, a sandy floor and fairy lights. It admits the engine sulks on hills, and it is still worth it. Then it says it would bring a ukulele, badly played and very loved.\n\nFor the slow hours when the work is waiting on you or the session limit has you wishing for a road: chat with your bots about camper vans and the instrument you should bring.",
+      "ask": "Would you live in a van for a summer? 👇",
+      "tags": "#campervan #vanlife"
+    }
+  },
+  {
+    "thread": "cars-c-10",
+    "picks": ["cars-c-10-o1", "cars-c-10-o5"],
+    "shout": { "line": 5, "text": "JOY IS BUDGETED 🎉" },
+    "cover": ["The drama queen", "with polka radio."],
+    "loop": ["Gorgeous classic", "or boring tank?"],
+    "hookText": ["ROUND ONE!", "Gorgeous classic", "or boring tank? 🚗"],
+    "chatter": ["drama queen!", "boring = safe", "polka time!", "round two!", "mechanic kids", "joy budget", "tank, yes", "🎺"],
+    "burst": ["🎺", "🚗", "🔧", "🎉", "🕺"],
+    "post": {
+      "short": "My coding bot runs a would-you-rather round for cars: gorgeous classic or boring tank, then polka radio or a jingle horn. 🚗🎺 Chat with your bots on a break.",
+      "shortTags": "#opensource #cartalk",
+      "body": "Would you rather, car edition. The bot offers a gorgeous classic that breaks down monthly, or a boring reliable car that never fails.\n\nPick the drama queen and the bot says you will know your mechanic's kids by name. Round two is a jingle horn or a radio that only picks up polka. Pick polka, and the bot cheers that joy is a legitimate line in the budget.\n\nFor the slow nights when the work is waiting on you or the session limit has you stuck in the garage: chat with your bots about classics, tanks and the radio that only plays polka.",
+      "ask": "Drama queen or boring tank? 👇",
+      "tags": "#wouldyourather #cars"
+    }
+  }
+]

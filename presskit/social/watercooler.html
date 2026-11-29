@@ -1,0 +1,290 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Water cooler chats (vertical video)</title>
+<script src="shared.js"></script></head><body>
+<script src="video-lib.js"></script>
+<script src="watercooler-hooks.js"></script>
+<script>
+/* Rendered by watercooler.mjs, which injects the bundle (window.WC) and calls start(topic, thread, script).
+   What differs per video is in watercooler-episodes/*.json (see WATERCOOLER_GUIDE.md); this is what a topic shares. */
+var T = "#4fd1c5", A = "#ffb020", G = "#4ade80", R = "#f87171", BL = "#60a5fa", PU = "#c084fc", PI = "#f472b6", WH = "#e6eaf2";
+/* host: the bot you chat with in the topic's first video (later ones rotate) · hook / hookLen: the opening scene
+   title: line above the chat · accent: colour of the cover's second line */
+var TOPICS = {
+  gossip: { icon: "🫢", label: "Gossip", title: "Overheard at the <em>water cooler</em>", host: ["spark", T], hook: "psst", hookLen: 2.3, accent: T },
+  cars: { icon: "🚗", label: "Cars", title: "Garage talk <em>on a break</em>", host: ["codex", BL], hook: "race", hookLen: 2.5, accent: A },
+  games: { icon: "🎮", label: "Games", title: "Break room <em>boss debate</em>", host: ["tars", PU], hook: "boss", hookLen: 2.8, accent: R },
+  life: { icon: "🏠", label: "Life", title: "Break room <em>life talk</em>", host: ["spark", A], hook: "microwave", hookLen: 2.4, accent: G },
+  office: { icon: "🏢", label: "Office", title: "Meeting <em>survivor club</em>", host: ["codex", PI], hook: "invites", hookLen: 2.8, accent: PI },
+  work: { icon: "💼", label: "Work", title: "Let's <em>circle back</em>", host: ["tars", G], hook: "call", hookLen: 2.6, accent: R },
+  dev: { icon: "💻", label: "Dev", title: "Works on <em>my machine</em>", host: ["codex", T], hook: "crash", hookLen: 2.7, accent: R },
+};
+/** Script text is plain text. */
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+/** Shrinks an element's font until its widest line fits `max` pixels. */
+function fit(el, max) {
+  var span = document.createElement("span"); span.style.cssText = "display:inline-block;white-space:nowrap";
+  while (el.firstChild) span.appendChild(el.firstChild);
+  el.appendChild(span);
+  var w = span.offsetWidth;
+  if (w > max) el.style.fontSize = Math.floor(parseFloat(el.style.fontSize) * max / w) + "px";
+  return el;
+}
+var END_LEN = 7;
+var COVER_LEN = 0.5; // the video opens on its cover: apps take the first frame as the thumbnail
+var LOOP_LEN = 1.7;  // and closes on a question over the same picture, so the replay answers it
+
+window.start = function (topic, thread, script) {
+  var C = SB.C, P = SB.prog, E = SB.easeOut, B = SB.easeBack, S = V.stage;
+  var ep = Object.assign({}, TOPICS[topic], script);
+  var id = /-([a-z])-(\d+)$/.exec(thread.id), nth = (id[1].charCodeAt(0) - 97) * 10 + Number(id[2]) - 1; // 0 = the topic's first chat
+  var seed = Object.keys(TOPICS).indexOf(topic) + nth;
+  if (nth) ep.host = [["spark", "codex", "tars"][seed % 3], [T, A, G, BL, R, PU, PI][(seed * 3) % 7]];
+  document.head.insertAdjacentHTML("beforeend", "<style>" +
+    ".row{position:absolute;left:0;width:880px;display:flex;opacity:0}.row.me{justify-content:flex-end}" +
+    ".bub{max-width:760px;padding:26px 36px;border-radius:44px;font-size:46px;line-height:1.28;font-weight:600;box-shadow:0 14px 34px rgba(0,0,0,.45)}" +
+    ".bot-b{background:#fff;color:#14171f;border-bottom-left-radius:10px;transform-origin:0 100%}.me .bub{background:#3b82f6;color:#fff;border-bottom-right-radius:10px;transform-origin:100% 100%}" +
+    ".ghost{visibility:hidden}.dots{display:flex;gap:14px;background:#fff;padding:30px 36px;border-radius:44px;border-bottom-left-radius:10px;position:absolute;left:0;top:0}.dots i{width:18px;height:18px;border-radius:50%;background:#8591a5}" +
+    ".opts{width:880px;padding:26px;border-radius:40px;background:#1b2333;border:3px solid #3b4a6c;display:flex;flex-direction:column;gap:16px}" +
+    ".ask{font-size:30px;color:#8591a5;font-weight:700;padding-left:8px}.opt{position:relative;padding:20px 32px;border-radius:60px;border:3px solid #46567a;font-size:40px;font-weight:700;color:#e8ecf8}" +
+    ".say{position:absolute;white-space:nowrap;background:#fff;color:#14171f;font-weight:900;border-radius:40px;padding:12px 26px;box-shadow:0 10px 26px rgba(0,0,0,.45);opacity:0}" +
+    "</style>");
+
+  var glow = V.add(S, "", "left:-160px;top:260px;width:1400px;height:1400px", "glow");
+  var full = "left:0;top:0;width:1080px;height:1920px";
+  var hookBack = V.add(S, "", full);
+  var canvas = document.createElement("canvas"); canvas.style.cssText = "position:absolute;" + full; S.appendChild(canvas);
+  var hookFront = V.add(S, "", full);
+
+  // ---- timeline, built from the thread
+  var HOOK = ep.hookLen, t = HOOK + .25, items = [], node = thread.start, pick = 0, botN = 0, pops = [], shoutAt = 0, taps = [];
+  while (node) {
+    var n = thread.nodes[node];
+    n.say.forEach(function (line) {
+      botN++;
+      var typing = t, at = t + .5;
+      items.push({ kind: "bot", text: line, typing: typing, at: at });
+      pops.push({ at: at, i: items.length - 1 });
+      if (botN === ep.shout.line) shoutAt = at + 1.0;
+      t = at + .65 + line.length * .021;
+    });
+    var chosen = n.options && n.options.find(function (o) { return o.id === ep.picks[pick]; });
+    if (!chosen) break;
+    pick++;
+    var tap = t + 1.15;
+    items.push({ kind: "opts", options: n.options, chosen: chosen.id, at: t, tap: tap, out: tap + .45 });
+    items.push({ kind: "me", text: chosen.label, at: tap + .5 });
+    pops.push({ at: tap + .5, i: items.length - 1 }); taps.push(tap);
+    t = tap + 1.4; node = chosen.next;
+  }
+  var END = t + 1.5, DUR = END + END_LEN;
+  window.DURATION = COVER_LEN + DUR + LOOP_LEN;
+
+  // ---- the opening scene
+  var world = WC.init(canvas);
+  var drawHook = HOOKS[ep.hook]({
+    back: hookBack, front: hookFront, add: V.add,
+    big: function (html, top, size, css) {
+      var el = V.add(hookFront, html, "left:0;width:1080px;text-align:center;top:" + top + "px;font-size:" + size + "px;font-weight:900;letter-spacing:-.02em;line-height:1.15;text-shadow:0 10px 40px rgba(0,0,0,.65);opacity:0;" + (css || ""));
+      var box = /(?:^|;)width:(\d+)px/.exec(css || "");
+      return html ? fit(el, box ? box[1] - 60 : 1020) : el;
+    },
+    text: function (i) { return esc(ep.hookText[i]); }, burst: ep.burst,
+    bot: function (o) { var pose = o.pose; o.pose = function (t) { return t >= 0 && t < HOOK ? pose(t) : null; }; return world.addBot(o); },
+  });
+
+  // ---- chat window
+  var title = V.add(S, ep.title.replace("<em>", '<span class="teal">').replace("</em>", "</span>"), "left:60px;width:960px;text-align:center;top:290px;font-size:62px;font-weight:900;white-space:nowrap;letter-spacing:-.02em");
+  var chat = V.add(S, "", "left:70px;top:420px;width:940px;height:1130px;border-radius:52px;background:#121826;border:3px solid #33405c;overflow:hidden;box-shadow:0 40px 90px rgba(0,0,0,.6)");
+  V.add(chat, '<img src="' + WC.portrait(ep.host[0], ep.host[1]) + '" style="position:absolute;left:24px;top:12px;width:124px;height:124px"><div style="position:absolute;left:160px;top:26px;font-size:44px;font-weight:800">Water cooler</div><div style="position:absolute;left:160px;top:84px;font-size:30px;color:#4ade80;font-weight:700">● online</div>' +
+    '<div style="position:absolute;right:32px;top:42px;padding:12px 28px;border-radius:40px;background:#243049;font-size:34px;font-weight:800">' + ep.icon + " " + ep.label + "</div>",
+    "left:0;top:0;width:940px;height:150px;background:#1b2333;border-bottom:3px solid #33405c");
+  var view = V.add(chat, "", "left:30px;top:150px;width:880px;height:974px;overflow:hidden");
+  items.forEach(function (it) {
+    var row = V.add(view, "", "", "row " + (it.kind === "me" ? "me" : ""));
+    if (it.kind === "opts") {
+      row.innerHTML = '<div class="opts"><div class="ask">What do you say?</div>' + it.options.map(function (o) { return '<div class="opt" data-id="' + o.id + '">' + esc(o.label) + "</div>"; }).join("") + "</div>";
+      it.box = row.firstChild; it.chosenEl = row.querySelector('[data-id="' + it.chosen + '"]');
+      it.finger = V.add(it.chosenEl, "👆", "right:40px;top:30px;font-size:110px;line-height:1;opacity:0");
+      it.ripple = V.add(it.chosenEl, "", "right:55px;top:-20px;width:120px;height:120px;border-radius:50%;border:8px solid #4fd1c5;opacity:0");
+    } else {
+      row.innerHTML = '<div class="bub ' + (it.kind === "bot" ? "bot-b" : "") + '"><span></span><span class="ghost"></span></div>' + (it.kind === "bot" ? '<div class="dots"><i></i><i></i><i></i></div>' : "");
+      it.box = row.firstChild; it.typed = it.box.children[0]; it.ghost = it.box.children[1]; it.dots = row.children[1];
+      it.ghost.textContent = it.text;
+    }
+    it.row = row; it.h = it.box.offsetHeight;
+  });
+
+  var emojis = [], rn = SB.rnd(41);
+  pops.forEach(function (p) {
+    for (var k = 0; k < 6; k++) emojis.push({ el: V.add(S, esc(ep.burst[(k + p.i) % ep.burst.length]), "font-size:" + Math.round(44 + rn() * 36) + "px;line-height:1;opacity:0"), at: p.at, i: p.i, a: -Math.PI * .5 * rn(), v: 140 + rn() * 260, spin: rn() * 120 - 60, x: rn() });
+  });
+  var shout = V.add(S, esc(ep.shout.text), "left:90px;width:900px;top:620px;height:150px;line-height:150px;text-align:center;font-size:84px;white-space:nowrap;font-weight:900;color:#0f1218;background:" + C.amber + ";border-radius:30px;opacity:0;box-shadow:0 20px 50px rgba(0,0,0,.5)");
+  fit(shout, 840);
+
+  // ---- end card: everything that must be read sits in the middle square (y 420..1500)
+  var end = V.add(S, "", "left:0;top:0;width:1080px;height:1920px;opacity:0");
+  var shadow = "text-shadow:0 8px 30px rgba(0,0,0,.75)";
+  var lines = [
+    V.add(end, 'Spark<span class="teal">Bots</span>', "top:440px;font-size:66px;font-weight:800"),
+    V.add(end, 'Chat with<br><span class="teal">your bots</span>', "top:525px;font-size:152px;line-height:1.02;font-weight:900;letter-spacing:-.035em"),
+    V.add(end, "for leisure,", "top:862px;font-size:62px;font-weight:800"),
+    V.add(end, "when you're bored,", "top:938px;font-size:62px;font-weight:800"),
+    V.add(end, '<span class="amber">or session limited.</span>', "top:1014px;font-size:70px;font-weight:900"),
+    V.add(end, '<span style="display:inline-flex;align-items:center;gap:22px;background:#fff;color:#14171f;text-shadow:none;padding:22px 40px;border-radius:70px;font-size:44px;font-weight:800;box-shadow:0 18px 50px rgba(0,0,0,.55)"><svg width="70" height="70" viewBox="0 0 16 16" fill="#14171f"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>github.com/rapttor/sparkbots</span>', "top:1135px"),
+    V.add(end, "Free &amp; open source · pre-written chats, zero tokens<br>For Claude Code, Codex &amp; OpenCode", "top:1268px;font-size:34px;line-height:1.5;font-weight:700;color:#c3cbdb"),
+  ];
+  lines.forEach(function (l) { l.style.cssText += ";left:0;width:1080px;text-align:center;" + shadow; });
+  var delays = [.15, .35, 1.0, 1.45, 1.9, 2.5, 3.0];
+
+  // ---- 3D bots under the chat (three listeners, the host in the middle) and the crowd of the end card
+  var TYPES = ["spark", "codex", "tars"], others = TYPES.filter(function (x) { return x !== ep.host[0]; });
+  var colors = [T, A, G, BL, R, PU, PI, WH];
+  function color(k) { return colors[(k + seed) % colors.length]; }
+  var peek = [[270, 1800, others[0], color(1)], [540, 1840, ep.host[0], ep.host[1]], [815, 1800, others[1], color(4)]];
+  peek.forEach(function (p, i) {
+    world.addBot({ sx: p[0], sy: p[1], px: i === 1 ? 205 : 180, type: p[2], color: p[3], pose: function (t) { // they listen: look around, hop when a message pops
+      var e = t - END;
+      if (t <= HOOK - .1 || e >= .2) return null;
+      var h = 0; pops.forEach(function (m) { var a = t - m.at - i * .06; if (a > 0 && a < .45) h = Math.sin(a / .45 * Math.PI) * .45; });
+      var up = E(P(t, HOOK + i * .15, HOOK + .6 + i * .15));
+      return { hop: h, dy: -(1 - up) * 2.4 - E(P(e, 0, .2)) * 2.4, turn: Math.sin(t * 1.7 + i * 2.1) * .65, armsUp: h * .25, legs: h, blink: ((t * .7 + i * .37) % 2.3) < .09, squash: h ? -h * .12 : .02 * Math.sin(t * 5 + i) };
+    } });
+  });
+  [[225, 1335, 235, 0, .45], [540, 1385, 320, 1, 0], [855, 1335, 235, 2, -.45]].forEach(function (c) { // the three on the cover, the host in front
+    var p = peek[c[3]];
+    world.addBot({ sx: c[0], sy: c[1], px: c[2], z: c[3] === 1 ? 1 : 0, type: p[2], color: p[3], pose: function (t) { return t < 0 ? { turn: c[4], tilt: -c[4] * .2, hop: c[3] === 1 ? .12 : 0 } : null; } });
+  });
+  var spotsC = [[150, 1665, 150, -2.5], [405, 1650, 150, -2.8], [680, 1655, 150, -2.8], [935, 1670, 150, -2.5], [230, 1800, 215, 1], [545, 1845, 235, 1.6], [860, 1795, 210, 1]];
+  var crowd = spotsC.map(function (p, j) {
+    return world.addBot({ sx: p[0], sy: p[1], px: p[2], z: p[3], type: TYPES[(j + seed) % 3], color: color(j * 3 + 2), pose: function (t) { // drop in, then jump, look around, spin
+      var a = t - END - .1 - j * .12;
+      if (a < 0) return null;
+      var drop = a < .5 ? (1 - Math.pow(a / .5, 2)) * 7 : 0;
+      var w = 5.2 + ((j + seed) % 3) * .9, s = Math.sin(a * w + j), jump = a > .6 ? Math.max(0, s) * (j > 3 ? .55 : .7) : 0;
+      var spin = (j + seed) % 3 === 0 && a > 1 ? SB.easeInOut(P((a + j * .4) % 3, 0, .7)) * Math.PI * 2 : 0;
+      return { hop: jump + drop, turn: Math.sin(a * 1.9 + j * 1.7) * .6 + spin, tilt: Math.sin(a * 3 + j) * .08, armsUp: jump * .3, arms: jump ? Math.sin(a * 14 + j) * .35 : 0, legs: jump * Math.sin(a * 12) * .8, squash: a > .6 && s < 0 ? -s * .1 : -jump * .1, blink: ((t * .7 + j * .53) % 2.3) < .09 };
+    } });
+  });
+
+  var chatter = ep.chatter.map(function (w, k) { return V.add(S, esc(w), "", "say"); });
+  // chat icons and words all over the screen, kept clear of the centre text
+  var spots = [[120, 130], [770, 100], [440, 215], [60, 320], [830, 300], [420, 1830], [60, 1810], [880, 1825], [250, 40], [520, 350]];
+  var floats = spots.map(function (s, k) { var w = k % 2 ? ep.chatter[k % ep.chatter.length] : ["💬", ep.icon, "☕", "😂", "🗯️"][(k / 2) % 5]; var d = V.add(S, esc(w), "left:" + s[0] + "px;top:" + s[1] + "px;font-size:" + (44 + (k % 3) * 12) + "px", "say"); if (d.offsetWidth > 270) d.style.fontSize = Math.floor(parseFloat(d.style.fontSize) * 270 / d.offsetWidth) + "px"; d.style.left = Math.min(s[0], 1040 - d.offsetWidth) + "px"; return d; });
+
+  function play(t) {
+    // opening scene
+    var hOut = P(t, HOOK - .25, HOOK);
+    drawHook(t);
+    hookBack.style.opacity = hookFront.style.opacity = 1 - hOut;
+    hookFront.style.transform = "scale(" + (1 + hOut * .25) + ")";
+    // chat window in, then out when the end card takes over
+    var cin = P(t, HOOK - .1, HOOK + .4), cout = E(P(t, END, END + .45));
+    var shake = 0; pops.forEach(function (p) { var a = t - p.at; if (a > 0 && a < .3) shake = Math.max(shake, (1 - a / .3)); });
+    var big = t > shoutAt - 1.0 && t < shoutAt + .6 ? 2.2 : 1;
+    var sx = Math.sin(t * 97) * 7 * shake * big, sy = Math.cos(t * 83) * 7 * shake * big;
+    chat.style.opacity = Math.min(1, cin * 2) * (1 - cout);
+    chat.style.transform = "translate(" + sx + "px," + ((1 - B(cin)) * 600 + sy - cout * 300) + "px) scale(" + (1 - .35 * cout) + ")";
+    title.style.opacity = P(t, HOOK, HOOK + .4) * (1 - cout); title.style.transform = "scale(" + (.9 + .1 * B(P(t, HOOK, HOOK + .5))) + ")";
+    // messages: each takes its room as it appears, the list scrolls so the newest stays visible
+    var y = 24;
+    items.forEach(function (it) {
+      var row = it.row, from = it.kind === "bot" ? it.typing : it.at;
+      var room = E(P(t, from, from + .25)), h = it.h;
+      if (it.kind === "opts") room *= 1 - E(P(t, it.out, it.out + .3));
+      if (it.kind === "bot") h = SB.lerp(80, it.h, E(P(t, it.at - .05, it.at + .2)));
+      row.style.top = y + "px"; it.y = y; row.style.opacity = Math.min(1, room * 1.5);
+      y += (h + 28) * room;
+      if (it.kind === "opts") {
+        var a = P(t, it.at, it.at + .4); it.box.style.transform = "scale(" + (.7 + .3 * B(a)) + ")";
+        var f = P(t, it.tap - .55, it.tap), on = t >= it.tap;
+        it.finger.style.opacity = f * (1 - P(t, it.out, it.out + .15));
+        it.finger.style.transform = "translate(" + (1 - E(f)) * 120 + "px," + (1 - E(f)) * 160 + "px) scale(" + (on ? .85 : 1) + ")";
+        it.chosenEl.style.background = on ? C.teal : "transparent"; it.chosenEl.style.color = on ? "#0f1218" : "#e8ecf8";
+        it.chosenEl.style.transform = "scale(" + (on ? 1 + .06 * Math.sin(P(t, it.tap, it.tap + .3) * Math.PI) : 1) + ")";
+        var r = P(t, it.tap, it.tap + .45); it.ripple.style.opacity = on ? 1 - r : 0; it.ripple.style.transform = "scale(" + (.4 + r * 2.4) + ")";
+      } else {
+        var q = P(t, it.at, it.at + .35), shown = t >= it.at;
+        it.box.style.opacity = shown ? 1 : 0;
+        it.box.style.transform = "scale(" + (.35 + .65 * B(q)) + ") rotate(" + (Math.sin(q * 9) * 3 * (1 - q)) + "deg)";
+        var chars = it.kind === "me" ? it.text.length : Math.round(it.text.length * P(t, it.at, it.at + Math.min(.7, it.text.length * .011)));
+        it.typed.textContent = it.text.slice(0, chars); it.ghost.textContent = it.text.slice(chars);
+        if (it.dots) { it.dots.style.opacity = shown ? 0 : 1; Array.from(it.dots.children).forEach(function (d, k) { d.style.transform = "translateY(" + Math.min(0, Math.sin(t * 14 - k * 1.1)) * 16 + "px)"; }); }
+      }
+    });
+    var scroll = Math.max(0, y - 960);
+    items.forEach(function (it) { it.row.style.top = (it.y - scroll) + "px"; });
+    // emoji bursts out of every new bubble
+    emojis.forEach(function (m) {
+      var a = t - m.at, it = items[m.i];
+      if (a < 0 || a > 1.1 || t > END) { m.el.style.opacity = 0; return; }
+      var side = it.kind === "me" ? -1 : 1, edge = it.kind === "me" ? 980 - it.box.offsetWidth - 70 : 100 + it.box.offsetWidth, ox = edge + side * m.x * 40, oy = 570 + Math.max(0, it.y - scroll) + m.x * it.h * .6;
+      m.el.style.opacity = Math.min(1, a * 8) * (1 - P(a, .6, 1.1));
+      m.el.style.transform = "translate(" + (ox + side * Math.cos(m.a) * m.v * a) + "px," + (oy + Math.sin(m.a) * m.v * a + 520 * a * a) + "px) rotate(" + m.spin * a * 3 + "deg) scale(" + (.5 + .5 * B(P(a, 0, .25))) + ")";
+    });
+    var sa = P(t, shoutAt, shoutAt + .35), so = P(t, shoutAt + 1.9, shoutAt + 2.2);
+    shout.style.opacity = Math.min(1, sa * 3) * (1 - so) * (1 - cout);
+    shout.style.transform = "rotate(" + (-5 + Math.sin(t * 22) * 2.5) + "deg) scale(" + (2.2 - 1.2 * B(sa)) + ")";
+
+    // end card
+    var e = t - END;
+    end.style.opacity = e > 0 ? 1 : 0;
+    lines.forEach(function (l, k) {
+      var a = P(e, delays[k], delays[k] + .4), beat = k === 5 && e > 3.6 ? 1 + .035 * Math.abs(Math.sin((e - 3.6) * 4)) : 1;
+      l.style.opacity = Math.min(1, a * 2.5); l.style.transform = "translateY(" + (1 - E(a)) * 60 + "px) scale(" + (.6 + .4 * B(a)) * beat + ")";
+    });
+    glow.style.opacity = .5 + .5 * P(e, 0, .6); glow.style.transform = "scale(" + (1 + .06 * Math.sin(t * 2)) + ")";
+
+    // bots
+    var heads = world.render(t);
+    // words popping out of the crowd
+    chatter.forEach(function (el, k) {
+      var head = heads[crowd[[0, 5, 3, 4, 2, 6, 1, 5][k % 8]]];
+      var cyc = (e - 1.0 - k * .45) % 3.6, a = e - 1.0 - k * .45;
+      if (!head || a < 0 || cyc > 1.5) { el.style.opacity = 0; return; }
+      el.style.fontSize = "42px";
+      el.style.opacity = Math.min(1, cyc * 6) * (1 - P(cyc, 1.15, 1.5));
+      var x = Math.max(30, Math.min(1050 - el.offsetWidth, head.x - el.offsetWidth / 2 + Math.sin(k * 5) * 50));
+      var yy = Math.max(1420, head.y - 80 - cyc * 40) + (k % 2) * 80;
+      el.style.left = x + "px"; el.style.top = yy + "px";
+      el.style.transform = "scale(" + (.3 + .7 * B(P(cyc, 0, .3))) + ") rotate(" + Math.sin(k * 3) * 8 + "deg)";
+    });
+    floats.forEach(function (el, k) {
+      var a = e - .6 - k * .22, cyc = a % 3.1;
+      if (a < 0 || cyc > 2.4) { el.style.opacity = 0; return; }
+      el.style.opacity = Math.min(1, cyc * 5) * (1 - P(cyc, 1.9, 2.4)) * .95;
+      el.style.transform = "translateY(" + (-cyc * 24) + "px) scale(" + (.3 + .7 * B(P(cyc, 0, .35))) + ") rotate(" + Math.sin(k * 7) * 10 + "deg)";
+    });
+  }
+
+  // ---- cover: a still picture on top of everything, with its text inside the middle square (y 420..1500)
+  world.render(-1);
+  var cover = V.add(S, "", "left:0;top:0;width:1080px;height:1920px;background-color:" + C.bg, "stage");
+  cover.style.position = "absolute";
+  V.add(cover, "", "left:-160px;top:380px;width:1400px;height:1400px", "glow");
+  var shot = new Image(); shot.src = canvas.toDataURL(); shot.style.cssText = "position:absolute;left:0;top:0;width:1080px;height:1920px"; cover.appendChild(shot);
+  var mid = "left:0;width:1080px;text-align:center;text-shadow:0 10px 40px rgba(0,0,0,.65);";
+  V.add(cover, '<span style="display:inline-block;padding:16px 44px;border-radius:60px;background:#243049;border:3px solid #46567a">' + ep.icon + " " + ep.label + " chat</span>", mid + "top:440px;font-size:54px;font-weight:800");
+  function headline(two, size) { return fit(V.add(cover, esc(two[0]) + '<br><span style="color:' + ep.accent + '">' + esc(two[1]) + "</span>", mid + "top:590px;font-size:" + size + "px;line-height:1.05;font-weight:900;letter-spacing:-.035em"), 1000); }
+  var title0 = headline(ep.cover, 140), hook1 = headline(ep.loop, 124);
+  var sub0 = V.add(cover, "Water cooler chats with your bots", mid + "top:920px;font-size:48px;font-weight:700;color:#c3cbdb");
+  var sub1 = V.add(cover, "🔁 &nbsp;&#8203;", mid + "top:920px;font-size:60px");
+  V.add(cover, 'Spark<span class="teal">Bots</span>', mid + "top:1405px;font-size:72px;font-weight:900");
+
+  window.setT = function (t) {
+    var a = t - COVER_LEN - DUR, looping = a >= 0; // a: seconds into the closing question
+    cover.style.display = t < COVER_LEN || looping ? "block" : "none";
+    cover.style.opacity = looping ? P(a, 0, .25) : 1;
+    title0.style.display = sub0.style.display = looping ? "none" : "block";
+    hook1.style.display = sub1.style.display = looping ? "block" : "none";
+    if (looping) {
+      var q = P(a, .1, .5);
+      hook1.style.transform = "scale(" + (.5 + .5 * B(q)) + ")"; hook1.style.opacity = Math.min(1, q * 3);
+      sub1.style.opacity = P(a, .6, .9); sub1.style.transform = "rotate(" + SB.easeInOut(P(a, .6, LOOP_LEN)) * 360 + "deg)";
+    }
+    // the bots hop twice and are back in their places exactly where the first frame has them
+    shot.style.transform = "translateY(" + (looping ? -Math.abs(Math.sin(P(a, .2, LOOP_LEN - .1) * Math.PI * 2)) * 45 : 0) + "px)";
+    play(Math.max(0, Math.min(DUR, t - COVER_LEN)));
+  };
+  setT(0);
+  return shot.decode();
+};
+</script></body></html>

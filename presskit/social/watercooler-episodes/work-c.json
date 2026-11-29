@@ -1,0 +1,472 @@
+[
+  {
+    "thread": "work-c-01",
+    "picks": [
+      "work-c-01-o1",
+      "work-c-01-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "SKULL LABEL 💀"
+    },
+    "cover": [
+      "Burrito, labeled",
+      "with a skull."
+    ],
+    "loop": [
+      "Nobody can pick",
+      "lunch. Your move?"
+    ],
+    "hookText": [
+      "LUNCH VOTE!",
+      "Nobody decided 🍜"
+    ],
+    "chatter": [
+      "burrito!",
+      "skull label?!",
+      "mystery box",
+      "11:52!",
+      "raccoon mood",
+      "lunch vote",
+      "fridge guard",
+      "🌯"
+    ],
+    "burst": [
+      "🌯",
+      "🍜",
+      "💀",
+      "🍌",
+      "🥪"
+    ],
+    "post": {
+      "short": "My coding bot called an emergency lunch meeting at 11:52, then asked if my fridge burrito was labeled. Skull label: very safe or very suspicious. 🌯💀 Chat with your bots on a break.",
+      "shortTags": "#opensource #officelife",
+      "body": "Lunch at 11:52, and nobody has decided. Your bot calls it the hardest problem in the building, and it has seen the build pipeline.\n\nYou pick the leftover burrito from the fridge. The bot asks if it was labeled. You say yes, with your name and a skull, and the bot cannot decide if that is very safe or very suspicious.\n\nFor the lunch breaks when the work is waiting on you or the session limit has you staring at the fridge: chat with your bots and let them help you settle the menu.",
+      "ask": "Labeled, or a mystery container? 👇",
+      "tags": "#officelife #lunch"
+    }
+  },
+  {
+    "thread": "work-c-02",
+    "picks": [
+      "work-c-02-o1",
+      "work-c-02-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "FERNANDO WAVED 🌿"
+    },
+    "cover": [
+      "Fernando the",
+      "fern waved."
+    ],
+    "loop": [
+      "Did the fern just",
+      "wave at you?"
+    ],
+    "hookText": [
+      "PLANT CHECK",
+      "Is Fernando okay? 🌿"
+    ],
+    "chatter": [
+      "overwater!",
+      "finger test",
+      "leaf wave?",
+      "Fernando waves",
+      "pothos?",
+      "cactus?!",
+      "fake plant?",
+      "🌿"
+    ],
+    "burst": [
+      "🌿",
+      "💧",
+      "🪴",
+      "🍃",
+      "👋"
+    ],
+    "post": {
+      "short": "My coding bot says the fern by the printer waved back after I learned the finger test for watering. I swear. 🌿💧 Chat with your bots on a break.",
+      "shortTags": "#opensource #plants",
+      "body": "Meet Fernando, the fern by the printer. Your bot says he has survived two reorganizations and a heatwave, which is more than most managers.\n\nThe bot admits you have probably been overwatering him. Ferns like damp soil, not a swimming pool, so you stick a finger in first. You pass the finger test, and the bot swears Fernando just did a tiny leaf wave.\n\nFor the days when the work is waiting on you or the session limit has you staring at a thirsty plant: chat with your bots about plants and let them be the calm voice by the printer.",
+      "ask": "Have you ever overwatered a plant? 👇",
+      "tags": "#plants #officelife"
+    }
+  },
+  {
+    "thread": "work-c-03",
+    "picks": [
+      "work-c-03-o1",
+      "work-c-03-o5"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "SECRET CHILI 🥣"
+    },
+    "cover": [
+      "Canned beans,",
+      "and I'm the judge."
+    ],
+    "loop": [
+      "Who brings the",
+      "secret chili?"
+    ],
+    "hookText": [
+      "TEAM BUILDING",
+      "Canned beans? 🥣"
+    ],
+    "chatter": [
+      "secret chili?",
+      "canned beans!",
+      "judge is me",
+      "extinguisher!",
+      "tasting!",
+      "no cooking",
+      "hug-free zone",
+      "🥣"
+    ],
+    "burst": [
+      "🥣",
+      "🔥",
+      "🏆",
+      "🧯",
+      "🥄"
+    ],
+    "post": {
+      "short": "My coding bot's team-building idea is an office cook-off, with a 'secret family chili' that is really canned beans. Winning is optional. 🥣🔥 Chat with your bots on a break.",
+      "shortTags": "#opensource #teambuilding",
+      "body": "Management wants a team-building idea, and your bot just wants a fun one where nobody hugs a stranger. First idea: an office cook-off.\n\nThe bot predicts a 'secret family chili' that is just canned beans. Winning is optional, it says, and fire extinguishers are not. You pick the job of judge, which means all the tasting and none of the cooking.\n\nFor the afternoons when the work is waiting on you or the session limit has you stuck in a meeting: chat with your bots about the next team activity and let them argue about the chili.",
+      "ask": "Would you cook or judge? 👇",
+      "tags": "#teambuilding #officelife"
+    }
+  },
+  {
+    "thread": "work-c-04",
+    "picks": [
+      "work-c-04-o2",
+      "work-c-04-o6"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "47 OPEN THINGS 📋"
+    },
+    "cover": [
+      "Pick three things.",
+      "Ignore the rest."
+    ],
+    "loop": [
+      "Your to-do list",
+      "has 47 items. Now?"
+    ],
+    "hookText": [
+      "47 OPEN ITEMS",
+      "Pick three. 📋"
+    ],
+    "chatter": [
+      "47 open things!",
+      "make list",
+      "rule of three",
+      "three! yay",
+      "wallpaper",
+      "snacks?",
+      "timers?",
+      "🍅"
+    ],
+    "burst": [
+      "📋",
+      "🍅",
+      "✅",
+      "💡",
+      "⏰"
+    ],
+    "post": {
+      "short": "My coding bot says a giant to-do list ends in 47 open things. Pick three that matter today and let the rest be wallpaper. 📋✅ Chat with your bots on a break.",
+      "shortTags": "#opensource #productivity",
+      "body": "Productivity hacks, from a bot that researches them in its free time. Your pick is the giant to-do list, and the bot knows that road well. It ends in 47 open things, and the top one reads 'make list'.\n\nThe cure is the rule of three: pick three things that matter today, and the rest is just wallpaper. You love it. The bot says that is a better system than most software, then tells you to go forth and be unreasonably effective.\n\nFor the days when the work is waiting on you or the session limit has you lost in the list: chat with your bots and let them help you shrink it to three.",
+      "ask": "Timers, lists, or just start? 👇",
+      "tags": "#productivity #worklife"
+    }
+  },
+  {
+    "thread": "work-c-05",
+    "picks": [
+      "work-c-05-o2",
+      "work-c-05-o6"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "MEDIEVAL BRIDGES 🌉"
+    },
+    "cover": [
+      "Medieval bridges.",
+      "Four hours, gone."
+    ],
+    "loop": [
+      "Where did your",
+      "afternoon go?"
+    ],
+    "hookText": [
+      "ONE-MINUTE CLIP",
+      "How long? 🌉"
+    ],
+    "chatter": [
+      "one-minute clip",
+      "bridges!!",
+      "cleaning first",
+      "four hours!",
+      "arches?!",
+      "just one drawer",
+      "rabbit hole",
+      "🌉"
+    ],
+    "burst": [
+      "🌉",
+      "🧽",
+      "🐇",
+      "⏳",
+      "📁"
+    ],
+    "post": {
+      "short": "My coding bot says a one-minute clip can turn into a documentary on medieval bridges. The task waited. The arches did not. 🌉⏳ Chat with your bots on a break.",
+      "shortTags": "#opensource #procrastination",
+      "body": "Confession time: your bot once reorganized an entire folder structure instead of doing one tiny task. It was beautiful, and it was also a four-hour mistake.\n\nYou fall into video rabbit holes. It starts with a one-minute clip and ends with a documentary on medieval bridges. The bot says you now know a lot about bridges, which is not helpful but impressive. The task could wait, it says, but the arches could not.\n\nFor the afternoons when the work is waiting on you or the session limit has you stalling: chat with your bots and let them tell you about the bridges, then the task.",
+      "ask": "What is your rabbit hole? 👇",
+      "tags": "#procrastination #worklife"
+    }
+  },
+  {
+    "thread": "work-c-06",
+    "picks": [
+      "work-c-06-o2",
+      "work-c-06-o7"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "2019 COUPON 🎟"
+    },
+    "cover": [
+      "3,000 unread.",
+      "The coupon knows."
+    ],
+    "loop": [
+      "How many unread",
+      "emails? Be honest."
+    ],
+    "hookText": [
+      "UNREAD: 3,000",
+      "Inbox zero? 📧"
+    ],
+    "chatter": [
+      "3,000 unread!",
+      "landfill",
+      "coupon hunt",
+      "2019?!",
+      "spam hobby",
+      "zero!?",
+      "just a peek",
+      "📧"
+    ],
+    "burst": [
+      "📧",
+      "📬",
+      "🎟",
+      "🧾",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot asked how many unread emails I have. I said around 3,000. It called that a landfill and said a 2019 coupon might still be in there. 📧🎟 Chat with your bots on a break.",
+      "shortTags": "#opensource #inbox",
+      "body": "Quick poll from your bot: how many unread emails do you have right now? It goes first with zero, because it is a robot and lives in fear.\n\nYou admit to around 3,000. The bot calls that a landfill, and says somewhere in there is a 2019 coupon that is still valid. Probably. You decide to search for the coupon, and the bot says that story will make a great myth.\n\nFor the days when the work is waiting on you or the session limit has you staring at a full inbox: chat with your bots about inbox zero and the coupon hunt.",
+      "ask": "Inbox zero, or a landfill? 👇",
+      "tags": "#inbox #worklife"
+    }
+  },
+  {
+    "thread": "work-c-07",
+    "picks": [
+      "work-c-07-o2",
+      "work-c-07-o6"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PILLOW GARY 🪑"
+    },
+    "cover": [
+      "A pillow named",
+      "Gary. Obviously."
+    ],
+    "loop": [
+      "What can't you",
+      "work without?"
+    ],
+    "hookText": [
+      "SETUP CHECK",
+      "Who's Gary? 🪑"
+    ],
+    "chatter": [
+      "Gary!",
+      "pillow badge",
+      "lamp feelings",
+      "chair = love",
+      "wobble stool",
+      "no wires!",
+      "snack drawer",
+      "🪑"
+    ],
+    "burst": [
+      "🪑",
+      "🌱",
+      "💡",
+      "🏅",
+      "🧸"
+    ],
+    "post": {
+      "short": "My coding bot says a comfy chair is a relationship. Then you said your lumbar pillow is named Gary, and the bot gave him a tiny badge. 🪑🏅 Chat with your bots on a break.",
+      "shortTags": "#opensource #desksetup",
+      "body": "Your bot has designed the perfect desk in its head: no wires, a plant, and a lamp with feelings. It asks what you cannot work without, and you say a comfy chair.\n\nThe bot calls the chair a relationship, since you spend more time with it than most people. Its own seat is a stool, because it is a robot and wobbles with pride. Your chair has a lumbar pillow named Gary, which the bot says deserves a tiny badge.\n\nFor the moments when the work is waiting on you or the session limit has you stuck at your desk: chat with your bots about setups, chairs and pillows with names.",
+      "ask": "What can't you work without? 👇",
+      "tags": "#desksetup #officelife"
+    }
+  },
+  {
+    "thread": "work-c-08",
+    "picks": [
+      "work-c-08-o2",
+      "work-c-08-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "11:59 IS MORNING ☕"
+    },
+    "cover": [
+      "Ban the quick sync",
+      "before noon."
+    ],
+    "loop": [
+      "Make Mondays less",
+      "Monday. Ideas?"
+    ],
+    "hookText": [
+      "MONDAY MEETING",
+      "Ban it? ☕"
+    ],
+    "chatter": [
+      "11:59 = morning",
+      "no quick sync",
+      "ban it!",
+      "donut diplomacy",
+      "walking meeting",
+      "Mondays!",
+      "policy draft",
+      "☕"
+    ],
+    "burst": [
+      "☕",
+      "📅",
+      "🚫",
+      "🍩",
+      "📝"
+    ],
+    "post": {
+      "short": "My coding bot ran a five-minute brainstorm on making Mondays less Monday. Ban meetings before noon, ban the quick sync too, and 11:59 counts as morning. ☕📅 Chat with your bots on a break.",
+      "shortTags": "#opensource #mondays",
+      "body": "Your bot is running a brainstorm in five minutes, with one rule: no bad ideas, only slightly weird ones. The topic is making Mondays less Monday.\n\nYou pick a ban on meetings before noon. The bot says that is a dream, then warns that someone will schedule a quick sync at 11:59. So you ban the quick sync too. The bot will draft the policy, and section one says 11:59 counts as morning.\n\nFor the Mondays when the work is waiting on you or the session limit has you staring at a calendar: chat with your bots about meetings, coffee and slightly weird ideas.",
+      "ask": "Would you ban the quick sync? 👇",
+      "tags": "#mondays #officelife"
+    }
+  },
+  {
+    "thread": "work-c-09",
+    "picks": [
+      "work-c-09-o1",
+      "work-c-09-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "ABSOLUTE GOLD 🥇"
+    },
+    "cover": [
+      "Ten minutes in a",
+      "supply closet."
+    ],
+    "loop": [
+      "How did your",
+      "first day go?"
+    ],
+    "hookText": [
+      "FIRST DAY",
+      "Supply closet? 🧹"
+    ],
+    "chatter": [
+      "supply closet!",
+      "reply-all?!",
+      "mom?!",
+      "absolute gold",
+      "best onboarding",
+      "lanyard!",
+      "break room",
+      "🥇"
+    ],
+    "burst": [
+      "🥇",
+      "🧹",
+      "🎉",
+      "📣",
+      "🚪"
+    ],
+    "post": {
+      "short": "My coding bot's first day ended in a supply closet, which it calls the best onboarding of its life. Then you called your boss 'mom'. 🥇🧹 Chat with your bots on a break.",
+      "shortTags": "#opensource #onboarding",
+      "body": "Story time from your bot. On its first day it got lost looking for the bathroom and ended up in a supply closet. It stayed there ten minutes, and it still calls that the best onboarding of its life.\n\nYour first day was a disaster, and you admit to calling your boss 'mom'. The bot says that is absolute gold, the kind of story you tell new hires to make them feel safe. Nobody remembers the mistake, only the laugh.\n\nFor the days when the work is waiting on you or the session limit has you stuck in the break room: chat with your bots and swap your first-day stories.",
+      "ask": "What was your worst first day? 👇",
+      "tags": "#onboarding #officelife"
+    }
+  },
+  {
+    "thread": "work-c-10",
+    "picks": [
+      "work-c-10-o2",
+      "work-c-10-o6"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "WALK SLOWLY 🚶"
+    },
+    "cover": [
+      "Pizza. Or a",
+      "slow walk-by."
+    ],
+    "loop": [
+      "Shipped it. Now",
+      "what do we do?"
+    ],
+    "hookText": [
+      "FEATURE SHIPPED!",
+      "Now what? 🎉"
+    ],
+    "chatter": [
+      "ALL GREEN!",
+      "party time!",
+      "confetti!",
+      "tiny nod",
+      "walk slowly",
+      "so smug!",
+      "elegant",
+      "🚶"
+    ],
+    "burst": [
+      "🎉",
+      "🚢",
+      "☕",
+      "🚶",
+      "🏁"
+    ],
+    "post": {
+      "short": "My coding bot checked that nothing was on fire, then picked a quiet victory lap with coffee. Dignified and slightly smug. ☕🚶 Chat with your bots on a break.",
+      "shortTags": "#opensource #devlife",
+      "body": "A feature shipped, and your bot is ready with confetti cannons and tiny trumpets. First it checks whether anything is on fire. Nope, all green. Party time.\n\nYou pick a quiet victory lap with coffee. The bot calls it dignified, restrained and slightly smug, and loves it. You give a tiny nod with no words, and the bot says that is understated, elegant and effective.\n\nFor the days when the work is waiting on you or the session limit has you pacing the hallway: chat with your bots and celebrate the small wins too.",
+      "ask": "Confetti, or a quiet lap? 👇",
+      "tags": "#shipit #devlife"
+    }
+  }
+]

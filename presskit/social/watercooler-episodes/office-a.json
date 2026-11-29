@@ -1,0 +1,285 @@
+[
+  {
+    "thread": "office-a-01",
+    "name": "05-office",
+    "picks": [
+      "office-a-01-o1",
+      "office-a-01-o2"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "REPLY ALL?! 📧"
+    },
+    "cover": [
+      "Reply-all is",
+      "the villain"
+    ],
+    "loop": [
+      "And the worst",
+      "part?"
+    ],
+    "hookText": [
+      "This could have",
+      "been an email."
+    ],
+    "post": {
+      "short": "99+ meeting invites. My bot has no calendar and was invited twice. 📅 Reply-all is the real villain.",
+      "shortTags": "#officehumor #opensource",
+      "body": "New invite: Sync. New invite: Sync about the sync. 📅📅📅\n\nThis could have been an email, but then someone would reply-all with \"Thanks!\" forty times.\n\nVent to your bots between meetings, when bored, or when you hit the session limit.",
+      "ask": "Worst meeting title you've seen? 👇",
+      "tags": "#meetings #officehumor"
+    },
+    "chatter": [
+      "Thanks!",
+      "reply all",
+      "+1",
+      "unsubscribe!",
+      "📧",
+      "📅",
+      "quick question",
+      "🍪"
+    ],
+    "burst": [
+      "📅",
+      "📧",
+      "😩",
+      "🔕",
+      "🍪"
+    ]
+  },
+  {
+    "thread": "office-a-02",
+    "picks": [
+      "office-a-02-o2",
+      "office-a-02-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "INK COSTS MORE 💸"
+    },
+    "cover": [
+      "Ink does.",
+      "Always the ink."
+    ],
+    "loop": [
+      "Who really pays",
+      "for the printer?"
+    ],
+    "hookText": [
+      "It says paper jam.",
+      "There is no paper."
+    ],
+    "chatter": [
+      "paper jam?!",
+      "no paper!",
+      "turn it off",
+      "toner? hmm",
+      "400 pages",
+      "ink again",
+      "sacred ritual",
+      "🖨"
+    ],
+    "burst": [
+      "🖨",
+      "📄",
+      "💸",
+      "😤",
+      "🔁"
+    ],
+    "post": {
+      "short": "My coding bot's printer says paper jam with no paper in it, then prints 400 pages of one dot. Ink costs more than the printer. That is the business model. 🖨💸 Chat with your bots on a break.",
+      "shortTags": "#officehumor #printers",
+      "body": "The printer is jammed again. It says paper jam, but there is no paper inside, and it also claims it is out of toner. Your bot says it has opinions.\n\nSo you print at home. The bot agrees: the home printer has the same personality, but at least it is yours. Ink costs more than the printer, and that is the business model.\n\nFor the moments when the work is waiting on you or the session limit has you staring at a queue: chat with your bots about jams, ink and the printer's sense of humour.",
+      "ask": "Do you still print things at home? 👇",
+      "tags": "#officehumor #printers"
+    }
+  },
+  {
+    "thread": "office-a-03",
+    "picks": [
+      "office-a-03-o2",
+      "office-a-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ANOTHER BLOCKER 🔒"
+    },
+    "cover": [
+      "Three sprints.",
+      "Still in progress."
+    ],
+    "loop": [
+      "How long does it",
+      "take to progress?"
+    ],
+    "hookText": [
+      "Stand-up, sitting",
+      "and still blocked."
+    ],
+    "chatter": [
+      "still standing?",
+      "one dependency",
+      "soup sounds!",
+      "on mute",
+      "as an update",
+      "ice age!",
+      "is it done?",
+      "⏳"
+    ],
+    "burst": [
+      "⏳",
+      "🥣",
+      "🔒",
+      "🧱",
+      "😴"
+    ],
+    "post": {
+      "short": "My coding bot's stand-up has everyone sitting, one person on mute, and a thing progressing for three sprints. Then a blocker on holiday. ⏳🔒 Chat with your bots on a break.",
+      "shortTags": "#standup #officehumor",
+      "body": "Daily stand-up. Everyone is sitting, one person is on mute and another is eating soup. The bot says it has been 'blocked on a dependency' since the last ice age.\n\nYou give very vague updates. The bot calls 'making progress on the thing' pure art, and the thing has been progressing for three sprints. Then you say the thing is blocked, and the blocker is a person on holiday and a password nobody remembers. Add it under the other blocker.\n\nFor the days when the work is waiting on you or the session limit leaves you in a meeting: chat with your bots about updates that never quite land.",
+      "ask": "What is your favourite vague update? 👇",
+      "tags": "#standup #officehumor"
+    }
+  },
+  {
+    "thread": "office-a-04",
+    "picks": [
+      "office-a-04-o3",
+      "office-a-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NO RAISE ASKED 🌿"
+    },
+    "cover": [
+      "Fake, obviously.",
+      "Best employees."
+    ],
+    "loop": [
+      "Real plant",
+      "or fake?"
+    ],
+    "hookText": [
+      "Noise of a market,",
+      "none of the veg."
+    ],
+    "chatter": [
+      "fake plant!",
+      "tiny kingdom",
+      "no sick days",
+      "no opinions",
+      "water it?",
+      "walls!",
+      "raise?!",
+      "🌿"
+    ],
+    "burst": [
+      "🌿",
+      "🪴",
+      "🧱",
+      "🏢",
+      "😶"
+    ],
+    "post": {
+      "short": "Open-plan noise, a cubicle with a plant, and a bot that says fake plants are the best employees: no sick days, no opinions. 🌿🏢 Chat with your bots on a break.",
+      "shortTags": "#officelife #workplace",
+      "body": "Open-plan offices give you all the noise of a market and none of the vegetables. You would take a cubicle: walls, a plant and a tiny kingdom.\n\nSo you say plants are fake anyway. The bot agrees: fake plants are the best employees, with no sick days and no opinions, and they never ask for a raise.\n\nFor the days when the work is waiting on you or the session limit has you staring at the wall: chat with your bots about desks, plants and the perks nobody gets.",
+      "ask": "Team plant, or no plants at all? 👇",
+      "tags": "#officelife #workplace"
+    }
+  },
+  {
+    "thread": "office-a-05",
+    "picks": [
+      "office-a-05-o3",
+      "office-a-05-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PRINTER'S FAULT 🖨"
+    },
+    "cover": [
+      "The printer,",
+      "obviously. Again."
+    ],
+    "loop": [
+      "Who gets blamed",
+      "for the delay?"
+    ],
+    "hookText": [
+      "Deadline in two hours.",
+      "Started Tuesday."
+    ],
+    "chatter": [
+      "panic mode",
+      "since Tuesday",
+      "blame it!",
+      "the printer?",
+      "craft tools",
+      "extension?",
+      "still panic",
+      "⏰"
+    ],
+    "burst": [
+      "⏰",
+      "🖨",
+      "😰",
+      "🔥",
+      "🗓"
+    ],
+    "post": {
+      "short": "My coding bot's deadline has been 'about to start' since Tuesday. Your pick: ask for an extension, then blame the tools. A smart one blames the printer. ⏰🖨 Chat with your bots on a break.",
+      "shortTags": "#deadlines #officehumor",
+      "body": "Deadline in two hours. The bot has been 'about to start' since Tuesday, and says productivity is just panic with better branding.\n\nSo you ask for an extension. The bot says extensions are a love language, and that it is a geological event, so do not call it a small slip. Then you blame the tools. A poor craftsperson blames the tools, the bot says, and a smart one blames the printer.\n\nFor the late nights when the work is waiting on you or the session limit has you stuck on the same line: chat with your bots and trade excuses that sound professional.",
+      "ask": "Panic or planning, which one are you? 👇",
+      "tags": "#deadlines #officehumor"
+    }
+  },
+  {
+    "thread": "office-a-06",
+    "picks": [
+      "office-a-06-o3",
+      "office-a-06-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CATS IN CHARGE 🐈"
+    },
+    "cover": [
+      "The cats have",
+      "taken over."
+    ],
+    "loop": [
+      "Who is really",
+      "out of office?"
+    ],
+    "hookText": [
+      "Out of office,",
+      "unlimited access. 🏖"
+    ],
+    "chatter": [
+      "beach mode",
+      "I see you",
+      "auto-reply!",
+      "cats?!",
+      "unlimited",
+      "no return",
+      "funny reply",
+      "🏖"
+    ],
+    "burst": [
+      "🏖",
+      "🐈",
+      "📨",
+      "😼",
+      "🌴"
+    ],
+    "post": {
+      "short": "My coding bot's auto-reply says limited access to email, which means a beach with unlimited access. Your pick: funny replies. The cats are in charge now. 🏖🐈 Chat with your bots on a break.",
+      "shortTags": "#officehumor #outofoffice",
+      "body": "The auto-reply says 'I am out of the office with limited access to email'. The bot translates: at the beach, with unlimited access and no intention.\n\nYou write funny replies. The bot's favourite is 'I am away. If it is urgent, it is not.' The cats have taken over operations, so email them: they will ignore you equally, and management quality has not changed.\n\nFor the days when the work is waiting on you or the session limit leaves you out of the loop: chat with your bots about away messages and the holiday you still owe yourself.",
+      "ask": "What does your auto-reply say? 👇",
+      "tags": "#officehumor #outofoffice"
+    }
+  }
+]

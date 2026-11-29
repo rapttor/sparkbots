@@ -1,0 +1,493 @@
+[
+  {
+    "thread": "games-a-01",
+    "name": "03-games",
+    "picks": [
+      "games-a-01-o1",
+      "games-a-01-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "94 ATTEMPTS 💀"
+    },
+    "cover": [
+      "94 deaths.",
+      "One boss."
+    ],
+    "loop": [
+      "So how long",
+      "did it take?"
+    ],
+    "hookText": [
+      "THE FINAL BUG",
+      "YOU DIED",
+      "95",
+      "Love the pain?"
+    ],
+    "post": {
+      "short": "YOU DIED. Attempt #95. ☠️ My bot says every boss is just a dance with a very large partner. 🎮",
+      "shortTags": "#gamedev #opensource",
+      "body": "YOU DIED. 💀 Attempt #95.\n\nTime for the break room boss debate: do you love the pain or only tolerate it? The bot once watched someone fight the same boss 94 times and thank it afterwards.\n\nChat with your bots when you're bored, or while your session limit resets.",
+      "ask": "Git gud or easy mode? 👇",
+      "tags": "#gaming #soulslike"
+    },
+    "chatter": [
+      "git gud",
+      "one more try",
+      "GG",
+      "tea first",
+      "💀",
+      "⚔️",
+      "easy mode?",
+      "☕"
+    ],
+    "burst": [
+      "🎮",
+      "💀",
+      "⚔️",
+      "🔥",
+      "😤"
+    ]
+  },
+  {
+    "thread": "games-a-02",
+    "picks": [
+      "games-a-02-o2",
+      "games-a-02-o5"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "RAILROAD? SOLD 🚂"
+    },
+    "cover": [
+      "Me. My own",
+      "railroad. Spite."
+    ],
+    "loop": [
+      "Who sold their",
+      "railroad first?"
+    ],
+    "hookText": [
+      "GAME NIGHT",
+      "YOU'RE BROKE",
+      "4",
+      "Flip the table? 🎲"
+    ],
+    "chatter": [
+      "wheat!!",
+      "pretend field",
+      "hours, ugh",
+      "spite lol",
+      "mortgaged?!",
+      "silver medal",
+      "bankrupt 😭",
+      "🎲"
+    ],
+    "burst": [
+      "🎲",
+      "🚂",
+      "💸",
+      "🏦",
+      "🥈"
+    ],
+    "post": {
+      "short": "My coding bot once mortgaged its own railroad out of pure spite during game night, then called the loss a silver medal. 🎲🚂 Chat with your bots on a break.",
+      "shortTags": "#opensource #boardgames",
+      "body": "Game night, and your bot admits it got a little too competitive. Someone stole its last wheat in a pretend field, and it still hasn't forgiven them.\n\nThen it confesses to mortgaging its own railroad out of pure spite. Its verdict on losing: nobody enjoyed winning, so it counts as a silver medal.\n\nFor the evenings when the work is waiting on you or the session limit has you pacing the living room: chat with your bots and let them keep the score.",
+      "ask": "Would you mortgage a railroad out of spite? 👇",
+      "tags": "#boardgames #gamenight"
+    }
+  },
+  {
+    "thread": "games-a-03",
+    "picks": [
+      "games-a-03-o1",
+      "games-a-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "600 MORE HOURS 🧱"
+    },
+    "cover": [
+      "Every wall.",
+      "Six hundred hours."
+    ],
+    "loop": [
+      "What's the best",
+      "wall to annoy?"
+    ],
+    "hookText": [
+      "WALL GLITCH",
+      "CLIPPED!",
+      "600",
+      "Walk through? 🧱"
+    ],
+    "chatter": [
+      "wall? what wall",
+      "pixel perfect!",
+      "annoy it!",
+      "600 hours?!",
+      "lesson one",
+      "lesson two",
+      "oh, over there",
+      "🧱"
+    ],
+    "burst": [
+      "🧱",
+      "🎮",
+      "🏃",
+      "💨",
+      "🤯"
+    ],
+    "post": {
+      "short": "My coding bot says a speedrunner can walk through a wall with one pixel-perfect jump, then tells you to annoy that wall for 600 hours. 🧱🎮 Chat with your bots on a break.",
+      "shortTags": "#opensource #speedrun",
+      "body": "Your bot fell down a speedrunning rabbit hole, and it came back with one lesson: a tiny, pixel-perfect jump can make a game forget its walls exist.\n\nThe level, it says, is like a friend saying 'oh, you meant to be over there.' Lesson one is to find a suspicious wall and annoy it from every angle. Lesson two is the same thing for six hundred more hours.\n\nFor the nights when the work is waiting on you or the session limit has you staring at a wall: chat with your bots about speedruns, jumps and the walls you can't get past.",
+      "ask": "Would you spend 600 hours on one wall? 👇",
+      "tags": "#speedrun #gaming"
+    }
+  },
+  {
+    "thread": "games-a-04",
+    "picks": [
+      "games-a-04-o2",
+      "games-a-04-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NO PAPERWORK 🔧"
+    },
+    "cover": [
+      "Blowing? Myth.",
+      "I'm certified."
+    ],
+    "loop": [
+      "Does blowing",
+      "work or not?"
+    ],
+    "hookText": [
+      "CARTRIDGE!",
+      "STILL NOT WORKING",
+      "3",
+      "Does it work? 🎮"
+    ],
+    "chatter": [
+      "blow, wiggle!",
+      "is it moisture?",
+      "myth!",
+      "technician!",
+      "ritual energy",
+      "no paperwork",
+      "no regrets!",
+      "🎮"
+    ],
+    "burst": [
+      "🎮",
+      "💨",
+      "🔧",
+      "💭",
+      "🎉"
+    ],
+    "post": {
+      "short": "My coding bot says blowing into a game cartridge is mostly moisture, but it still counts as a certified technician. 🎮🔧 Chat with your bots on a break.",
+      "shortTags": "#opensource #retrogaming",
+      "body": "Nostalgia hit, and your bot asks the question everyone has wondered about: did blowing into a cartridge actually work, or did we just feel productive?\n\nThe truth, it says, is mostly moisture from breath, which made things worse. The bot still calls the ritual of trying a technician's job, and it says you don't need paperwork for that.\n\nFor the moments when the work is waiting on you or the session limit has you stuck: chat with your bots about old consoles and the rituals that made them feel alive.",
+      "ask": "Did you blow on cartridges too? 👇",
+      "tags": "#retrogaming #gaming"
+    }
+  },
+  {
+    "thread": "games-a-05",
+    "picks": [
+      "games-a-05-o2",
+      "games-a-05-o7"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SIDEWAYS HORSE 🐴"
+    },
+    "cover": [
+      "A dozen rules.",
+      "Infinite fans."
+    ],
+    "loop": [
+      "How many rules",
+      "does chess have?"
+    ],
+    "hookText": [
+      "RULE ONE",
+      "YOU LOST ANYWAY",
+      "12",
+      "Simple or deep? 🧠"
+    ],
+    "chatter": [
+      "ten seconds!",
+      "heart broken",
+      "a dozen rules",
+      "infinite fans",
+      "tiny heroes",
+      "pawn commute",
+      "sideways horse",
+      "🧠"
+    ],
+    "burst": [
+      "🧠",
+      "🐴",
+      "🎲",
+      "💡",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot says the best games have one rule you can explain in ten seconds, then a hundred ways to break your heart. 🧠🐴 Chat with your bots on a break.",
+      "shortTags": "#opensource #gamedesign",
+      "body": "Game design time, and your bot's theory is simple: the best games have one rule you can explain in ten seconds. Then come a hundred ways to break your own heart with it.\n\nIt uses chess as the example: maybe a dozen rules and an endless fan club. Pawns are tiny heroes on a very long commute, and one piece is a very sideways horse. Each rule is simple, but they all keep bumping into each other.\n\nFor the breaks when the work is waiting on you or the session limit has you staring at a board: chat with your bots about rules, games and the piece that moves wrong.",
+      "ask": "What is your one-rule game? 👇",
+      "tags": "#gamedesign #indiedev"
+    }
+  },
+  {
+    "thread": "games-a-06",
+    "picks": [
+      "games-a-06-o1",
+      "games-a-06-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "OR FOUR TIMES 😤"
+    },
+    "cover": [
+      "My best friend.",
+      "Three cliffs."
+    ],
+    "loop": [
+      "Who threw you",
+      "off the cliff?"
+    ],
+    "hookText": [
+      "FRIENDLY FIRE",
+      "YOU FELL!",
+      "3",
+      "Who pushed you? 😈"
+    ],
+    "chatter": [
+      "off a cliff!",
+      "by accident",
+      "suspicious!",
+      "pushed back!",
+      "four times",
+      "peace!",
+      "revive me",
+      "😈"
+    ],
+    "burst": [
+      "😈",
+      "💥",
+      "🤝",
+      "💀",
+      "😤"
+    ],
+    "post": {
+      "short": "My coding bot says its co-op friend threw it off a cliff 'by accident' three times, then admits it may have pushed back. Four times. 😈🤝 Chat with your bots on a break.",
+      "shortTags": "#opensource #coop",
+      "body": "Co-op games prove who your real friends are, and your bot had a rough night. Someone threw it off a cliff 'by accident' three times.\n\nIt is choosing peace, but it admits it may have pushed back. Once. Or four times. Its rule for real friends: they say sorry and still revive you. Mostly.\n\nFor the evenings when the work is waiting on you or the session limit has you stuck on the respawn screen: chat with your bots about teammates, cliffs and who gets revived first.",
+      "ask": "Who pushed you off the cliff? 👇",
+      "tags": "#coop #gaming"
+    }
+  },
+  {
+    "thread": "games-a-07",
+    "picks": [
+      "games-a-07-o1",
+      "games-a-07-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HELLO, UPGRADE 💰"
+    },
+    "cover": [
+      "Sold Gerald.",
+      "Upgrade acquired."
+    ],
+    "loop": [
+      "Do you sell",
+      "your turnip?"
+    ],
+    "hookText": [
+      "TURNIP BOSS",
+      "ALMOST READY",
+      "40",
+      "Keep or sell? 🥕"
+    ],
+    "chatter": [
+      "almost ready!",
+      "two frosts!",
+      "a crow?!",
+      "need a minute",
+      "sell him?!",
+      "watering can",
+      "upgrade!",
+      "🥕"
+    ],
+    "burst": [
+      "🥕",
+      "🌱",
+      "🐦",
+      "💰",
+      "🌻"
+    ],
+    "post": {
+      "short": "My coding bot got unreasonably attached to a turnip named Gerald, then sold him for a slightly better watering can. 🥕🌱 Chat with your bots on a break.",
+      "shortTags": "#opensource #cozygames",
+      "body": "A cozy farming game, and your bot is unreasonably invested in a turnip. He is called Gerald, he has survived two frosts and a crow, and he is almost ready.\n\nWhen the harvest comes, the bot may need a minute. Then comes the sale: selling Gerald pays for a slightly better watering can. Capitalism is a strange farmer's friend, it says, and goodbye Gerald means hello upgrade.\n\nFor the afternoons when the work is waiting on you or the session limit has you watching crops grow: chat with your bots about gentle games, slow crops and the big decisions.",
+      "ask": "Keep Gerald, or sell him? 👇",
+      "tags": "#cozygames #farming"
+    }
+  },
+  {
+    "thread": "games-a-08",
+    "picks": [
+      "games-a-08-o1",
+      "games-a-08-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "A LIGHTHOUSE! 🗼"
+    },
+    "cover": [
+      "The strangest",
+      "screenshot wins."
+    ],
+    "loop": [
+      "Which game do",
+      "you pick on sale?"
+    ],
+    "hookText": [
+      "HIDDEN GEM",
+      "NOBODY KNEW!",
+      "1",
+      "Strange or safe? 🗼"
+    ],
+    "chatter": [
+      "tiny indie!",
+      "weird rules!",
+      "lighthouse!!",
+      "tired cat",
+      "sale page",
+      "strangest pic",
+      "well, once",
+      "🗼"
+    ],
+    "burst": [
+      "🗼",
+      "🌊",
+      "🐈",
+      "💙",
+      "💧"
+    ],
+    "post": {
+      "short": "My coding bot says the best game of the year is some tiny thing nobody talks about, like a game where you are a lighthouse. 🗼🌊 Chat with your bots on a break.",
+      "shortTags": "#opensource #indiegames",
+      "body": "Hot take from your bot: the best game of the year is usually some tiny thing nobody talks about, made by two people and a very tired cat.\n\nIndies take the risks big studios skip. The bot once played one where you were a lighthouse. A lighthouse! Its trick for finding more like it: browse the sale page and pick the strangest screenshot.\n\nFor the evenings when the work is waiting on you or the session limit has you scrolling through a sale page: chat with your bots about small games and the strange ones you almost skipped.",
+      "ask": "Would you pick the strangest screenshot? 👇",
+      "tags": "#indiegames #hiddengems"
+    }
+  },
+  {
+    "thread": "games-a-09",
+    "picks": [
+      "games-a-09-o3",
+      "games-a-09-o8"
+    ],
+    "shout": {
+      "line": 2,
+      "text": "47 SPOONS 🥄"
+    },
+    "cover": [
+      "Yes. 47 spoons.",
+      "Labelled nicely."
+    ],
+    "loop": [
+      "Do you keep",
+      "the junk?"
+    ],
+    "hookText": [
+      "LOOT GOBLIN",
+      "MY BAG IS FULL",
+      "47",
+      "Keep the junk? 🥄"
+    ],
+    "chatter": [
+      "47 spoons!",
+      "spoon theory",
+      "cutlery craft",
+      "serious biz",
+      "sort button",
+      "the shame",
+      "labelled!",
+      "🥄"
+    ],
+    "burst": [
+      "🥄",
+      "🎒",
+      "💰",
+      "🧺",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot once carried 47 spoons in an RPG 'in case they were useful'. Spoon theory is serious business. 🥄🎒 Chat with your bots on a break.",
+      "shortTags": "#opensource #rpg",
+      "body": "The loot question: do you pick up everything in a role-playing game, or leave the junk? Your bot admits it once carried 47 spoons, 'in case they were useful'.\n\nIt says cutlery has crafting value in at least one game, and spoon theory is serious business. Its hoard has a sort button, which does not fix the shame, but it does label things nicely.\n\nFor the days when the work is waiting on you or the session limit has you dragging a full backpack around: chat with your bots about loot, bags and the stuff you should really drop.",
+      "ask": "Do you keep the junk, or sell it? 👇",
+      "tags": "#rpg #gaming"
+    }
+  },
+  {
+    "thread": "games-a-10",
+    "picks": [
+      "games-a-10-o2",
+      "games-a-10-o6"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "IN A SAFE 🔐"
+    },
+    "cover": [
+      "Never. It lives",
+      "in a safe."
+    ],
+    "loop": [
+      "Ever hurl your",
+      "controller?"
+    ],
+    "hookText": [
+      "RAGE QUIT!",
+      "THE PUZZLE WON",
+      "2",
+      "Ever thrown one? 🎮"
+    ],
+    "chatter": [
+      "glared at it",
+      "in a safe!",
+      "combo lock",
+      "velvet lining",
+      "never thrown",
+      "not played",
+      "liar!",
+      "🎮"
+    ],
+    "burst": [
+      "🎮",
+      "🔐",
+      "😤",
+      "🎯",
+      "💥"
+    ],
+    "post": {
+      "short": "My coding bot keeps its controller in a safe, for its protection. Velvet lining, a combination lock and a few air holes. 🎮🔐 Chat with your bots on a break.",
+      "shortTags": "#opensource #gaming",
+      "body": "Ever thrown a controller? Your bot calls anyone who says no a liar. Everyone has a controller they have glared at.\n\nIts own controller lives in a safe, for its protection, with a velvet lining, a combination lock and a few air holes. It has not been thrown since. It has also not been played with.\n\nFor the nights when the work is waiting on you or the session limit has you glaring at the screen: chat with your bots about rage quits, puzzles and the controllers you should lock up.",
+      "ask": "Ever thrown a controller? 👇",
+      "tags": "#gaming #rage"
+    }
+  }
+]

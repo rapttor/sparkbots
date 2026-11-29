@@ -1,0 +1,75 @@
+<!doctype html><html><head><meta charset="utf-8"><title>TikTok 1: tabs vs office</title>
+<script src="shared.js"></script></head><body>
+<script src="video-lib.js"></script>
+<script>
+window.DURATION = 14;
+var C = SB.C, P = SB.prog;
+var names = ["web-shop","api-gateway","mobile-app","docs-site","infra","ml-pipeline","auth","billing","search","admin","etl","landing"];
+var states = ["working","asleep","working","done","working","asleep","working","waiting","asleep","working","done","asleep"];
+var WAIT = 7;
+var world = V.add(V.stage, "", "left:0;top:0;width:1080px;height:1920px");
+var cells = [];
+for (var i = 0; i < 12; i++) {
+  var c = i % 3, r = Math.floor(i / 3), x = 60 + c * 330, y = 400 + r * 270;
+  var cell = V.add(world, "", "left:" + x + "px;top:" + y + "px;width:300px;height:250px");
+  // terminal layer
+  var term = V.add(cell, '<div style="height:38px;background:#222b3a;border-radius:16px 16px 0 0;display:flex;align-items:center;padding:0 14px;gap:8px"><i style="width:12px;height:12px;border-radius:50%;background:#f87171"></i><i style="width:12px;height:12px;border-radius:50%;background:#ffb020"></i><i style="width:12px;height:12px;border-radius:50%;background:#4ade80"></i><span class="mono" style="font-size:17px;color:#8591a5;margin-left:10px">' + names[i] + '</span></div><div class="lines" style="padding:14px"></div>',
+    "left:0;top:0;width:300px;height:250px;background:#0b0e13;border:2px solid #2a3344;border-radius:18px;overflow:hidden");
+  var lines = term.querySelector(".lines"), rn = SB.rnd(i * 77 + 3), widths = [];
+  for (var k = 0; k < 8; k++) { widths.push(.35 + rn() * .6); var l = document.createElement("div"); l.style.cssText = "height:11px;border-radius:4px;margin-bottom:13px;background:" + (rn() > .72 ? "#4fd1c5" : "#3a4558"); lines.appendChild(l); }
+  // office layer
+  var off = V.add(cell, "", "left:0;top:0;width:300px;height:250px;opacity:0");
+  V.add(off, "", "left:30px;top:168px;width:240px;height:46px;border-radius:14px;background:#1c2330;border:2px solid #2a3344");
+  var botBox = V.add(off, SB.bot(states[i], 150), "left:75px;top:30px");
+  var zzz = states[i] === "asleep" ? V.add(off, "z<span style='font-size:.7em'>z</span><span style='font-size:.5em'>z</span>", "left:205px;top:30px;font-size:44px;font-weight:800;color:#60a5fa") : null;
+  var rings = [];
+  if (states[i] === "waiting") for (var q = 0; q < 3; q++) rings.push(V.add(off, "", "left:50px;top:10px;width:200px;height:200px;border-radius:50%;border:5px solid #ffb020;opacity:0"));
+  V.add(off, names[i], "left:0;width:300px;text-align:center;top:222px;font-size:22px;color:#8591a5;font-weight:600");
+  cells.push({ el: cell, term: term, off: off, bot: botBox, zzz: zzz, rings: rings, widths: widths, lines: lines.children, x: x, y: y });
+}
+V.caption("<em>12</em> AI agents.<br><em>12</em> terminal tabs.", 150, 88, 0.1, 2.3);
+V.caption("Which one<br>needs <i>you</i>?", 150, 100, 2.3, 4.5);
+V.caption("Or&hellip; give them<br><em>an office.</em>", 150, 92, 5.2, 7.6);
+V.caption("Amber light =<br><i>needs you.</i>", 150, 92, 7.7, 11);
+// end card
+var scrim = V.add(V.stage, "", "left:0;top:0;width:1080px;height:1920px;background:#0f1218;opacity:0");
+var endBot = V.add(V.stage, SB.bot("done", 360), "left:360px;top:420px;opacity:0");
+var endMark = V.wordmark(840, 124); endMark.style.opacity = 0;
+var endLine = V.add(V.stage, "Your AI agents, at their desks.", "left:0;right:0;top:1010px;text-align:center;font-size:44px;font-weight:600;opacity:0");
+var endBtn = V.add(V.stage, "github.com/rapttor/sparkbots", "left:110px;right:110px;top:1120px;height:110px;line-height:110px;text-align:center;font-size:44px;font-weight:800;color:#0f1218;background:#4fd1c5;border-radius:56px;opacity:0");
+var endSub = V.add(V.stage, "Open source · MIT · runs on your machine", "left:0;right:0;top:1270px;text-align:center;font-size:32px;color:#8591a5;opacity:0");
+
+window.setT = function (t) {
+  var p = SB.easeInOut(P(t, 4.2, 5.0)); // terminals -> office
+  var zoom = SB.easeInOut(P(t, 8.0, 9.4)) * (1 - SB.easeInOut(P(t, 10.4, 11.0)));
+  var wc = cells[WAIT], cx = wc.x + 150, cy = wc.y + 125, s = 1 + 1.45 * zoom;
+  world.style.transformOrigin = cx + "px " + cy + "px"; world.style.transform = "scale(" + s + ")";
+  // terminal flash glitch at the switch
+  var glitch = P(t, 4.2, 4.5) * (1 - P(t, 4.5, 4.9));
+  cells.forEach(function (c, i) {
+    c.term.style.opacity = 1 - p; c.term.style.transform = "scale(" + (1 - .12 * p) + ")";
+    c.off.style.opacity = p; c.off.style.transform = "scale(" + (.9 + .1 * p) + ")";
+    for (var k = 0; k < c.lines.length; k++) c.lines[k].style.width = (c.widths[k] * (.8 + .2 * Math.sin(t * 3 + i + k)) * 100) + "%";
+    if (i === WAIT) {
+      var pulse = (Math.sin((t - 2) * 6) + 1) / 2, on = P(t, 2.0, 2.4);
+      c.term.style.borderColor = on ? "rgba(255,176,32," + (.35 + .65 * pulse * on) + ")" : "#2a3344";
+      c.term.style.boxShadow = on ? "0 0 " + (12 + 26 * pulse) * on + "px rgba(255,176,32," + (.5 * on) + ")" : "none";
+    }
+    if (glitch > 0) c.term.style.transform += " translateX(" + (Math.sin(i * 9 + t * 90) * 14 * glitch) + "px)";
+    var st = states[i], by = 0;
+    if (st === "working") by = Math.sin(t * 16 + i) * 3; else if (st === "asleep") by = Math.sin(t * 2 + i) * 2; else if (st === "done") by = -Math.abs(Math.sin(t * 5 + i)) * 12; else if (st === "waiting") by = -Math.abs(Math.sin(t * 6)) * 14;
+    c.bot.style.transform = "translateY(" + by + "px)" + (st === "done" ? " rotate(" + Math.sin(t * 8 + i) * 5 + "deg)" : "");
+    if (c.zzz) { var f = (t * .8 + i * .3) % 1; c.zzz.style.opacity = 1 - f; c.zzz.style.transform = "translate(" + f * 14 + "px," + (-f * 40) + "px)"; }
+    c.rings.forEach(function (r, k) { var f = ((t * .9) + k / 3) % 1; r.style.opacity = (1 - f) * .9; r.style.transform = "scale(" + (.55 + f * 1.1) + ")"; });
+    // dim the other cells while zoomed on the waiting one
+    if (i !== WAIT) c.el.style.opacity = 1 - .9 * zoom;
+  });
+  V.updateCaps(t);
+  var e = SB.easeOut(P(t, 11.2, 12.0));
+  scrim.style.opacity = e; V.caps_hidden = 0;
+  endBot.style.opacity = e; endBot.style.transform = "scale(" + (.8 + .2 * SB.easeBack(P(t, 11.2, 12.2))) + ") translateY(" + Math.sin(t * 4) * 6 + "px)";
+  endMark.style.opacity = SB.easeOut(P(t, 11.6, 12.3)); endLine.style.opacity = SB.easeOut(P(t, 11.9, 12.6));
+  endBtn.style.opacity = SB.easeOut(P(t, 12.2, 12.9)); endSub.style.opacity = SB.easeOut(P(t, 12.5, 13.2));
+};
+setT(0); document.title = "ready";
+</script></body></html>

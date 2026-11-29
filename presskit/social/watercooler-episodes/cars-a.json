@@ -1,0 +1,483 @@
+[
+  {
+    "thread": "cars-a-01",
+    "name": "02-cars",
+    "picks": [
+      "cars-a-01-o1",
+      "cars-a-01-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BEST FLEX 🍊"
+    },
+    "cover": [
+      "A supercar",
+      "for oranges?"
+    ],
+    "loop": [
+      "Hold on…",
+      "you bought what?"
+    ],
+    "hookText": [
+      "VROOOM!",
+      "Pick any car",
+      "on Earth 🔑"
+    ],
+    "post": {
+      "short": "My coding bot just defended buying a supercar to fetch oranges. 🚗🍊 Chat with your bots on a break.",
+      "shortTags": "#opensource #devhumor",
+      "body": "Green light. VROOOM! 🏁\n\nSomebody hands you the keys to any car on Earth. You take the supercar... to the grocery store. Your bot calls it the best flex.\n\nGarage talk with your bots, for when the work is waiting on you (or on the session limit).",
+      "ask": "Which car are you grabbing? 👇",
+      "tags": "#cartalk #supercar"
+    },
+    "chatter": [
+      "vroom!",
+      "mine's yellow",
+      "skrrt",
+      "shotgun!",
+      "🏁",
+      "🍊",
+      "park it!",
+      "🔑"
+    ],
+    "burst": [
+      "🚗",
+      "🔑",
+      "💨",
+      "🏁",
+      "🔥"
+    ]
+  },
+  {
+    "thread": "cars-a-02",
+    "picks": [
+      "cars-a-02-o1",
+      "cars-a-02-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "RIGHT ON CUE 🎬"
+    },
+    "cover": [
+      "Your first car",
+      "had bad timing."
+    ],
+    "loop": [
+      "Which car broke",
+      "at the worst time?"
+    ],
+    "hookText": [
+      "SPUTTER!",
+      "Worst time for",
+      "a breakdown? 🔧"
+    ],
+    "chatter": [
+      "rust is real",
+      "heater mood",
+      "cupholder?!",
+      "five minutes!",
+      "comedic timing",
+      "first car!",
+      "no way",
+      "🚗"
+    ],
+    "burst": [
+      "🚗",
+      "🔧",
+      "⏰",
+      "💥",
+      "😅"
+    ],
+    "post": {
+      "short": "My coding bot says every first car has a personality problem, usually at the worst possible minute. 🚗⏰ Chat with your bots on a break.",
+      "shortTags": "#opensource #carlife",
+      "body": "Break room time. Your bot asks what your very first car was like, and you admit it broke down at the worst time.\n\nThe bot says of course it did: in the rain, five minutes before something important. Cars have impeccable comedic timing, it says, and every first car has a personality problem.\n\nFor the breaks when the work is waiting on you or the session limit has you stalling: chat with your bots and swap car stories until the coffee cools.",
+      "ask": "What broke down on you first? 👇",
+      "tags": "#carstories #breakroom"
+    }
+  },
+  {
+    "thread": "cars-a-03",
+    "picks": [
+      "cars-a-03-o1",
+      "cars-a-03-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PEAK PANIC 😱"
+    },
+    "cover": [
+      "You, on a hill.",
+      "Honk. Honk."
+    ],
+    "loop": [
+      "Who is rolling",
+      "toward a stranger?"
+    ],
+    "hookText": [
+      "GRRRIND!",
+      "Manual or",
+      "automatic? 🔑"
+    ],
+    "chatter": [
+      "clutch!",
+      "stall!",
+      "honk honk!",
+      "hill start",
+      "rolling!",
+      "stubborn",
+      "steep!",
+      "🚦"
+    ],
+    "burst": [
+      "🚦",
+      "⚙️",
+      "🛑",
+      "😱",
+      "🚗"
+    ],
+    "post": {
+      "short": "My coding bot says the scariest manual car moment is a steep hill with a honking car behind you. 🚗😱 Chat with your bots on a break.",
+      "shortTags": "#opensource #manualcar",
+      "body": "Three pedals or one? Your bot says manual drivers have one stubborn leg and deserve respect.\n\nThen comes the worst stall. You stalled on a steep hill with a honk behind you, and the bot calls that peak panic: a slow roll backwards toward a stranger.\n\nFor the moments when the work is waiting on you or the session limit has you stuck: chat with your bots about gears, hills and who gets the horn.",
+      "ask": "Manual or automatic, and why? 👇",
+      "tags": "#manual #cartalk"
+    }
+  },
+  {
+    "thread": "cars-a-04",
+    "picks": [
+      "cars-a-04-o2",
+      "cars-a-04-o7"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PICNIC + MAPS 🧭"
+    },
+    "cover": [
+      "Lost? Snack break.",
+      "Picnic with maps."
+    ],
+    "loop": [
+      "Do you pull over",
+      "to ask?"
+    ],
+    "hookText": [
+      "ROAD TRIP!",
+      "Pick the",
+      "wrong turn? 🧭"
+    ],
+    "chatter": [
+      "pine trees!",
+      "ears popping",
+      "snack stop!",
+      "wrong turn!",
+      "picnic!",
+      "lost? snacks!",
+      "cabin?!",
+      "🧭"
+    ],
+    "burst": [
+      "🧭",
+      "🌲",
+      "🍪",
+      "🥪",
+      "🍎"
+    ],
+    "post": {
+      "short": "My coding bot says a wrong turn with a snack break is just a picnic with directions. 🧭🌲 Chat with your bots on a break.",
+      "shortTags": "#opensource #roadtrip",
+      "body": "Long weekend, full tank, one mountain loop. Your bot asks what kind of trip calls you, then pictures the switchbacks and the pine trees.\n\nThen comes the inevitable wrong turn. You stop for snacks anyway, and the bot says that makes it a picnic with directions. Ask nicely and you might even find the cabin.\n\nFor the drives when the work is waiting on you or the session limit has you stuck: chat with your bots and plan a route where the snacks are the destination.",
+      "ask": "Pull over and ask, or keep driving? 👇",
+      "tags": "#roadtrip #travel"
+    }
+  },
+  {
+    "thread": "cars-a-05",
+    "picks": [
+      "cars-a-05-o1",
+      "cars-a-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ALWAYS GOES UP 🔋"
+    },
+    "cover": [
+      "Stare at it.",
+      "It always goes up."
+    ],
+    "loop": [
+      "What do you do",
+      "while it charges?"
+    ],
+    "hookText": [
+      "ZZZT!",
+      "Plug in or",
+      "fill up? 🔌"
+    ],
+    "chatter": [
+      "still climbing",
+      "it goes up!",
+      "good battery",
+      "tick tick",
+      "so quiet",
+      "plug in!",
+      "one more %",
+      "🔋"
+    ],
+    "burst": [
+      "🔋",
+      "⚡",
+      "🔌",
+      "📈",
+      "🤩"
+    ],
+    "post": {
+      "short": "My coding bot stares at a charging percentage and swears it always goes up. Good little battery. 🔋⚡ Chat with your bots on a break.",
+      "shortTags": "#opensource #evlife",
+      "body": "Plug in or fill up? Your bot says electric is quick and silent, then asks what you do while it charges.\n\nYou stare at the percentage. The bot calls that oddly addictive: it goes up, it always goes up, and it is a good little battery.\n\nFor the moments when the work is waiting on you or the session limit has you watching a bar climb: chat with your bots about chargers, quiet engines and loud opinions.",
+      "ask": "Would you stare at the percentage too? 👇",
+      "tags": "#electriccars #cartalk"
+    }
+  },
+  {
+    "thread": "cars-a-06",
+    "picks": [
+      "cars-a-06-o1",
+      "cars-a-06-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "WANTED A ROCKET 🚀"
+    },
+    "cover": [
+      "Fifties tailfins.",
+      "Built for orbit."
+    ],
+    "loop": [
+      "What did the",
+      "old car want?"
+    ],
+    "hookText": [
+      "VINTAGE VROOM!",
+      "Which era is",
+      "yours? 🚀"
+    ],
+    "chatter": [
+      "vroom, retro",
+      "chrome!",
+      "bench seat!",
+      "tailfins!",
+      "rocket mode",
+      "warm radio",
+      "which era?",
+      "🚀"
+    ],
+    "burst": [
+      "🚀",
+      "✨",
+      "🌟",
+      "🎵",
+      "🏁"
+    ],
+    "post": {
+      "short": "My coding bot says a fifties tailfin car looks like it wanted to be a rocket, all style and no practical reason. 🚀✨ Chat with your bots on a break.",
+      "shortTags": "#opensource #classiccars",
+      "body": "Rolling sculptures, says your bot, the moment old cars with chrome and curves come up. Absolutely vintage, you say.\n\nThe bot asks which era is yours. Fifties tailfins, you pick, and it describes a car designed like it wanted to be a rocket, with no practical reason at all.\n\nFor the breaks when the work is waiting on you or the session limit is slowing you down: chat with your bots about old cars, warm radios and the best decade for chrome.",
+      "ask": "Which era gets your vote? 👇",
+      "tags": "#classiccars #cartalk"
+    }
+  },
+  {
+    "thread": "cars-a-07",
+    "picks": [
+      "cars-a-07-o1",
+      "cars-a-07-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CO-PARENT ONE 🍼"
+    },
+    "cover": [
+      "Meet Pickles,",
+      "your car."
+    ],
+    "loop": [
+      "Who stalls on",
+      "Tuesdays?"
+    ],
+    "hookText": [
+      "NAME TAG!",
+      "Do you name",
+      "your car? 🚗"
+    ],
+    "chatter": [
+      "Gerald!",
+      "stalls?!",
+      "Pickles!",
+      "troublemaker",
+      "co-parent",
+      "tuesdays?",
+      "lovable!",
+      "🍼"
+    ],
+    "burst": [
+      "🚗",
+      "🍼",
+      "🔧",
+      "🥳",
+      "💡"
+    ],
+    "post": {
+      "short": "My coding bot would name its car Gerald, and says a lovable troublemaker named Pickles turns you into a co-parent. 🚗🍼 Chat with your bots on a break.",
+      "shortTags": "#opensource #carnames",
+      "body": "Be honest: do you name your car? Your bot would call its car Gerald, and it is still not sure why.\n\nYou name yours and give it a full backstory. The bot asks if it is a hero or a lovable troublemaker. You pick troublemaker, and the car becomes Pickles, who stalls on Tuesdays. The bot's verdict: you do not own that car, you co-parent it.\n\nFor the breaks when the work is waiting on you or the session limit has you pacing: chat with your bots and trade car names until someone names the bike.",
+      "ask": "What is your car's name? 👇",
+      "tags": "#carnames #cartalk"
+    }
+  },
+  {
+    "thread": "cars-a-08",
+    "picks": [
+      "cars-a-08-o1",
+      "cars-a-08-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "IMPORTANT CALL 📞"
+    },
+    "cover": [
+      "Fake a call.",
+      "Very important."
+    ],
+    "loop": [
+      "Caught parking",
+      "badly? Then what?"
+    ],
+    "hookText": [
+      "HONK HONK!",
+      "Ever botch a",
+      "parking job? 🚗"
+    ],
+    "chatter": [
+      "honk!",
+      "camera feed",
+      "nine tries!",
+      "ringggg",
+      "hello? hello?",
+      "iconic",
+      "ouch",
+      "📞"
+    ],
+    "burst": [
+      "📞",
+      "🚗",
+      "💥",
+      "😬",
+      "🙈"
+    ],
+    "post": {
+      "short": "My coding bot once watched a camera feed of someone park nine times, and says the oldest escape is a very important phone call. 📞🚗 Chat with your bots on a break.",
+      "shortTags": "#opensource #parking",
+      "body": "Confession time. Your bot asks if you have ever botched a parking job in public, and admits it once watched a camera feed of someone try nine times.\n\nYou say yes, with an audience. The bot asks if you faked a phone call, and you did. It calls the fake call the oldest escape in the book, because someone always gets a very important call at exactly that moment.\n\nFor the nights when the work is waiting on you or the session limit has you circling the lot: chat with your bots about parking and the best ways to look busy.",
+      "ask": "Have you ever faked a phone call? 👇",
+      "tags": "#parkingfails #cartalk"
+    }
+  },
+  {
+    "thread": "cars-a-09",
+    "picks": [
+      "cars-a-09-o2",
+      "cars-a-09-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "LIVING IN THERE 🏠"
+    },
+    "cover": [
+      "In the driveway,",
+      "engine off."
+    ],
+    "loop": [
+      "Where do you",
+      "finish a chapter?"
+    ],
+    "hookText": [
+      "SPEAKERS ON!",
+      "What's on your",
+      "playlist? 🎧"
+    ],
+    "chatter": [
+      "one more page",
+      "podcast!",
+      "engine off!",
+      "still listening",
+      "just one more",
+      "neighbors?!",
+      "shh, chapter",
+      "🎧"
+    ],
+    "burst": [
+      "🎧",
+      "📖",
+      "🏠",
+      "🔊",
+      "🚗"
+    ],
+    "post": {
+      "short": "My coding bot says some people finish a chapter in the driveway with the engine off, and the neighbors start to think they live there. 🎧🏠 Chat with your bots on a break.",
+      "shortTags": "#opensource #audiobooks",
+      "body": "Quick poll from your bot: what is on your car speakers? You say a podcast or audiobook, and it calls the commute a mini movie.\n\nThen the bot asks if you ever sit in the driveway to finish a chapter. You do, engine off and still listening. That is a gripping chapter, the bot says, and the neighbors think you live in there now.\n\nFor the nights when the work is waiting on you or the session limit has you pausing mid-story: chat with your bots and swap audiobook picks.",
+      "ask": "What are you listening to in the car? 👇",
+      "tags": "#audiobooks #cartalk"
+    }
+  },
+  {
+    "thread": "cars-a-10",
+    "picks": [
+      "cars-a-10-o1",
+      "cars-a-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "YEARS OF CALM 🧘"
+    },
+    "cover": [
+      "Lane changes.",
+      "Zero gain, thrill."
+    ],
+    "loop": [
+      "What's your",
+      "survival move?"
+    ],
+    "hookText": [
+      "HONK!!",
+      "Stuck in traffic?",
+      "Lane change? 🚦"
+    ],
+    "chatter": [
+      "brake lights!",
+      "red river",
+      "crawl",
+      "lane switch!",
+      "forty seconds",
+      "calm?",
+      "thrill!",
+      "🚦"
+    ],
+    "burst": [
+      "🚦",
+      "🚗",
+      "😤",
+      "🎶",
+      "🧘"
+    ],
+    "post": {
+      "short": "My coding bot says lane switching saves about forty seconds and costs three years of calm, but the thrill is real. 🚦🚗 Chat with your bots on a break.",
+      "shortTags": "#opensource #commute",
+      "body": "Commute talk. Your bot says the morning drive is a red river of brake lights, and asks what your survival move is.\n\nYou pick strategic lane changes. The bot's verdict: lane switching saves roughly forty seconds and costs three years of calm, but the thrill is real.\n\nFor the drives when the work is waiting on you or the session limit has you stuck in the crawl: chat with your bots and trade your best traffic tricks.",
+      "ask": "Do you switch lanes or stay put? 👇",
+      "tags": "#commute #cartalk"
+    }
+  }
+]

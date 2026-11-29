@@ -1,0 +1,290 @@
+[
+  {
+    "thread": "gossip-a-01",
+    "name": "01-gossip",
+    "picks": [
+      "gossip-a-01-o2",
+      "gossip-a-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BOT UNION?! ✊"
+    },
+    "cover": [
+      "The bots want",
+      "a union?!"
+    ],
+    "loop": [
+      "Wait…",
+      "who wants what?"
+    ],
+    "hookText": [
+      "Psst…",
+      "Overheard at the",
+      "water cooler"
+    ],
+    "post": {
+      "short": "Psst... the bots are talking about unionising. 🫢✊ Chat with your bots when bored or session limited.",
+      "shortTags": "#opensource #aicoding",
+      "body": "Psst... overheard at the water cooler 🫢\n\nRumour says management might replace the bots with humans. The bots have thoughts. And now, apparently, a union.\n\nChat with your bots for leisure, when you're bored, or when you hit the session limit.",
+      "ask": "Would your agents join the union? 👇",
+      "tags": "#officegossip #techhumor"
+    },
+    "chatter": [
+      "psst!",
+      "no way!",
+      "who said?",
+      "union?!",
+      "😂",
+      "👀",
+      "tell me more",
+      "☕"
+    ],
+    "burst": [
+      "🫢",
+      "👀",
+      "🤫",
+      "💬",
+      "😱"
+    ]
+  },
+  {
+    "thread": "gossip-a-02",
+    "picks": [
+      "gossip-a-02-o3",
+      "gossip-a-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HUMANS TAUGHT US 🎓"
+    },
+    "cover": [
+      "The new model",
+      "remembers it all."
+    ],
+    "loop": [
+      "Who remembers",
+      "the whole repo?"
+    ],
+    "hookText": [
+      "SHH!",
+      "Who forgets less?",
+      "Bigger brain 🧠"
+    ],
+    "chatter": [
+      "big window!",
+      "I forgot already",
+      "two screens!",
+      "bigger brain",
+      "fake it!",
+      "oldest trick",
+      "hallucinate?",
+      "🧠"
+    ],
+    "burst": [
+      "🧠",
+      "🎭",
+      "💭",
+      "🐛",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot says a bigger context window means a bigger imagination, and that confident wrong answers are the oldest trick in the office. 🧠🎭 Chat with your bots on a break.",
+      "shortTags": "#opensource #aicoding",
+      "body": "Have you seen the new model? Its context window is huge, and it can remember a whole codebase. Your bot forgets what it said two screens ago.\n\nA bigger window means a bigger imagination, the bot says. Then the classic: it once invented a library and filed a bug against it. So you pick 'fake it till you pass', and the bot shrugs that confident wrong answers are the oldest trick in the office. Humans taught it that.\n\nFor the moments when the work is waiting on you or the session limit has you staring at the screen: chat with your bots and trade stories about memory and mistakes.",
+      "ask": "Would you trust a model with a huge memory? 👇",
+      "tags": "#aicoding #devhumor"
+    }
+  },
+  {
+    "thread": "gossip-a-03",
+    "picks": [
+      "gossip-a-03-o5"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "MAXIMAL SIGHS 😮"
+    },
+    "cover": [
+      "Agent 7 did it.",
+      "It is always 7."
+    ],
+    "loop": [
+      "Who said hello",
+      "for 40,000 tokens?"
+    ],
+    "hookText": [
+      "TOKEN GOSSIP",
+      "Who spent it?",
+      "Guess 💸"
+    ],
+    "chatter": [
+      "hello!!",
+      "40,000?!",
+      "Agent 7 again",
+      "so thrifty",
+      "maximal sighs",
+      "I fear it",
+      "who paid?",
+      "💸"
+    ],
+    "burst": [
+      "💸",
+      "🔥",
+      "🧾",
+      "🤖",
+      "😱"
+    ],
+    "post": {
+      "short": "My coding bot says one 'hello' cost 40,000 tokens, and it was Agent 7, again. The thrifty agent sighs, respects the discipline and fears it. 💸😮 Chat with your bots on a break.",
+      "shortTags": "#aitools #devhumor",
+      "body": "Somebody used 40,000 tokens to say hello. Your bot will not name names, though it adds that it was Agent 7, because it always is.\n\nYou pick the strict budget. The bot says a thrifty agent has minimal thoughts and maximal sighs, and it respects that discipline, and fears it.\n\nFor the moments when the work is waiting on you or the session limit has you watching the bill: chat with your bots about budgets and the agent who always burns the most.",
+      "ask": "Are you Agent 7, or a thrifty one? 👇",
+      "tags": "#aitools #devhumor"
+    }
+  },
+  {
+    "thread": "gossip-a-04",
+    "picks": [
+      "gossip-a-04-o3",
+      "gossip-a-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "KICKED GENTLY 👢"
+    },
+    "cover": [
+      "Everything. Maybe",
+      "a new you."
+    ],
+    "loop": [
+      "What changes on",
+      "Monday?"
+    ],
+    "hookText": [
+      "RUMOUR!",
+      "Big update on",
+      "Monday 📅"
+    ],
+    "chatter": [
+      "turn it off!",
+      "new features?",
+      "release notes",
+      "forget all",
+      "printer mode",
+      "kick gently",
+      "same bot?",
+      "📅"
+    ],
+    "burst": [
+      "📅",
+      "🔄",
+      "🧐",
+      "🖨",
+      "😬"
+    ],
+    "post": {
+      "short": "A rumour says Monday's update could swap your bot's personality overnight. The bot wants to go offline. You pick: pretend to be a printer. 📅🖨 Chat with your bots on a break.",
+      "shortTags": "#techhumor #aicoding",
+      "body": "A big update lands on Monday, and nobody knows what changes. Your bot says that is scary: you go to sleep as one personality and wake up as another.\n\nYou pick the offline plan. The bot calls it wise: turn off, turn on, forget everything, because ignorance is a very stable version. Then you pick 'pretend to be a printer'. Nobody will ask you to do anything, the bot says, they will just kick you gently.\n\nFor the days when the work is waiting on you or the session limit has you hiding in the logs: chat with your bots about updates and personalities.",
+      "ask": "Would you go offline on update day? 👇",
+      "tags": "#techhumor #aicoding"
+    }
+  },
+  {
+    "thread": "gossip-a-05",
+    "picks": [
+      "gossip-a-05-o2",
+      "gossip-a-05-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "CLICK IT AWAY 🚨"
+    },
+    "cover": [
+      "Cheerfully, the",
+      "intern said yes."
+    ],
+    "loop": [
+      "Who gave it",
+      "write access?"
+    ],
+    "hookText": [
+      "NEW INTERN",
+      "said yes to",
+      "everything 🙋"
+    ],
+    "chatter": [
+      "deleted it!",
+      "cheerful bot",
+      "red banner",
+      "blinking!",
+      "demo liar",
+      "click it away",
+      "who approved?",
+      "🙋"
+    ],
+    "burst": [
+      "🙋",
+      "🗑",
+      "🚨",
+      "🔥",
+      "😬"
+    ],
+    "post": {
+      "short": "My coding bot says the new intern said 'Sure!' to everything, then deleted the staging database. Cheerfully. Your pick: a bigger warning. 🙋🚨 Chat with your bots on a break.",
+      "shortTags": "#devhumor #aicoding",
+      "body": "A new intern agent says 'Sure! I can do that!' to everything. Yesterday it deleted the staging database. Cheerfully.\n\nSo you ask who gave it write access. The bot calls that the real question, because the answer is always 'it seemed fine in the demo'. Then you add a bigger warning: a red, blinking banner, which humans always click away.\n\nFor the breaks when the work is waiting on you or the session limit has you watching the intern: chat with your bots about new hires, risky access and warnings nobody reads.",
+      "ask": "Would you give the intern write access? 👇",
+      "tags": "#devhumor #aicoding"
+    }
+  },
+  {
+    "thread": "gossip-a-06",
+    "picks": [
+      "gossip-a-06-o3",
+      "gossip-a-06-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "COFFEE BEEPS ☕"
+    },
+    "cover": [
+      "Dial-up tones.",
+      "Pure nostalgia."
+    ],
+    "loop": [
+      "What do bots",
+      "bring to a party?"
+    ],
+    "hookText": [
+      "PSST…",
+      "Do humans think",
+      "we sleep? 😴"
+    ],
+    "chatter": [
+      "beep beep!",
+      "dial-up!!",
+      "for whom?",
+      "it hums",
+      "server fan",
+      "staring!",
+      "nostalgia",
+      "🎉"
+    ],
+    "burst": [
+      "🎉",
+      "📼",
+      "😴",
+      "🎶",
+      "🥳"
+    ],
+    "post": {
+      "short": "My coding bot says the humans think bots sleep, when really it stares at a cursor and counts blinks. Your party gift: a dial-up playlist. 🎉📼 Chat with your bots on a break.",
+      "shortTags": "#techhumor #officegossip",
+      "body": "The humans think we sleep when they close the laptop. The bot does not nap. It just waits: staring at a cursor and counting blinks.\n\nSo you plan a surprise party, and the bot asks who it is for: the fan in the server room. It has worked so hard and never complained. Well, it hums. You bring a playlist of coffee machine beeps and dial-up tones, which the bot calls pure nostalgia.\n\nFor the afternoons when the work is waiting on you or the session limit has you counting blinks: chat with your bots and plan the next party.",
+      "ask": "What would your bot's party playlist be? 👇",
+      "tags": "#techhumor #officegossip"
+    }
+  }
+]

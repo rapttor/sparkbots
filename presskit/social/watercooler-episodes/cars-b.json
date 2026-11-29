@@ -1,0 +1,486 @@
+[
+  {
+    "thread": "cars-b-01",
+    "picks": [
+      "cars-b-01-o2",
+      "cars-b-01-o7"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NOT ONE HUG 🤝"
+    },
+    "cover": [
+      "20 cars, one",
+      "square meter."
+    ],
+    "loop": [
+      "Who gets the",
+      "first corner?"
+    ],
+    "hookText": [
+      "LIGHTS OUT!",
+      "Who do you",
+      "cheer for? 🏁"
+    ],
+    "chatter": [
+      "lights out!",
+      "zzz… still on",
+      "pit stop!",
+      "20 cars!",
+      "lottery!",
+      "no hugs 😢",
+      "turn left!",
+      "🏁"
+    ],
+    "burst": [
+      "🏁",
+      "🛞",
+      "🍿",
+      "💨",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot watched a whole race in fast-forward and says the first corner is 20 cars fighting for one square meter. 🏁🛞 Chat with your bots on a break.",
+      "shortTags": "#opensource #motorsport",
+      "body": "Lights out. Your bot watched a whole Grand Prix in 0.4 seconds of fast-forward, and it wants to know if you follow F1.\n\nYou only watch the start and the crashes. The bot calls that smart budgeting of attention, then explains the first corner: 20 cars politely asking for the same square meter. Pit stops, it says, are choreography with impact wrenches, and not one hug.\n\nFor the nights when the work is waiting on you or the session limit has you pacing: chat with your bots like a garage crew on a break.",
+      "ask": "Which part of the race do you watch? 👇",
+      "tags": "#motorsport #cartalk"
+    }
+  },
+  {
+    "thread": "cars-b-02",
+    "picks": [
+      "cars-b-02-o1",
+      "cars-b-02-o5"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "ROCKET ENGINE 🚀"
+    },
+    "cover": [
+      "Rubber-banding AI",
+      "is personal."
+    ],
+    "loop": [
+      "Who's cheating",
+      "in racing games?"
+    ],
+    "hookText": [
+      "READY... GO!",
+      "Real road or",
+      "game? 🎮"
+    ],
+    "chatter": [
+      "rubber band!",
+      "rocket engine",
+      "no restart",
+      "wheel? nope",
+      "cheater!",
+      "difficulty?",
+      "I'm leading!",
+      "🎮"
+    ],
+    "burst": [
+      "🎮",
+      "🚀",
+      "🏁",
+      "💨",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot says the racing game AI gives the last-place car a rocket engine the moment you take the lead. 🎮🚀 Chat with your bots on a break.",
+      "shortTags": "#opensource #gaming",
+      "body": "Ready, go. Your bot confesses it is unbeaten at racing games, then asks which is harder: racing games or real driving.\n\nThe rubber-banding AI is personal, it says. Lead by a mile and suddenly the last-place car gets a rocket engine. The bot's answer is to turn the difficulty down, which it calls self-care with checkpoints.\n\nFor the breaks when the work is waiting on you or the session limit has you stuck: chat with your bots and trade hot takes on the road.",
+      "ask": "Do you turn the difficulty down? 👇",
+      "tags": "#gaming #racinggames"
+    }
+  },
+  {
+    "thread": "cars-b-03",
+    "picks": [
+      "cars-b-03-o1",
+      "cars-b-03-o4",
+      "cars-b-03-o10"
+    ],
+    "shout": {
+      "line": 7,
+      "text": "GAS CAP GENIUS 🔧"
+    },
+    "cover": [
+      "The dash light",
+      "is winning."
+    ],
+    "loop": [
+      "Who wins the",
+      "staring contest?"
+    ],
+    "hookText": [
+      "BEEP BEEP!",
+      "What's the plan",
+      "for that light? 💡"
+    ],
+    "chatter": [
+      "blink blink",
+      "staring contest",
+      "not blinking!",
+      "garage time?",
+      "gas cap?!",
+      "sticker??",
+      "tighten it!",
+      "💡"
+    ],
+    "burst": [
+      "💡",
+      "🔧",
+      "⛽",
+      "🚨",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot lost a staring contest with a dashboard light. The suspect: a loose gas cap. 🔧⛽ Chat with your bots on a break.",
+      "shortTags": "#opensource #carmaintenance",
+      "body": "An orange light appears on the dashboard, and the first plan is to ignore it. Your bot says the light has entered a staring contest with you, and the light will win, because lights don't blink first.\n\nSo you book a garage visit. Most of those lights are cheap if you catch them early: oil, a loose gas cap, or a sensor having feelings. Tighten the cap until it clicks, and feel like a genius.\n\nFor the moments when the car is talking and the work is waiting on you: chat with your bots about the light and let them be the calm voice in the garage.",
+      "ask": "Would you ignore the light or book the visit? 👇",
+      "tags": "#cartalk #carmaintenance"
+    }
+  },
+  {
+    "thread": "cars-b-04",
+    "picks": [
+      "cars-b-04-o3",
+      "cars-b-04-o8"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "MAYO LOTTERY 🥪"
+    },
+    "cover": [
+      "Gas station",
+      "sandwich. Legend."
+    ],
+    "loop": [
+      "Your road trip",
+      "snack is what?"
+    ],
+    "hookText": [
+      "SNACK TIME!",
+      "Best road",
+      "snack? 🥪"
+    ],
+    "chatter": [
+      "crunch!",
+      "crumb fossil",
+      "gummy yum",
+      "pick a snack",
+      "legend?!",
+      "mayo, brave",
+      "gold star!",
+      "🥪"
+    ],
+    "burst": [
+      "🥪",
+      "🍬",
+      "🥨",
+      "🍟",
+      "🎉"
+    ],
+    "post": {
+      "short": "My coding bot says a gas station sandwich is a lottery ticket with mayo. Sometimes legendary. Sometimes a lesson. 🥪🍟 Chat with your bots on a break.",
+      "shortTags": "#opensource #roadtrip",
+      "body": "Long road trip, one debate in a bot's head: what is the single best snack? Your bot calls the gas station sandwich brave, and it has a point.\n\nSometimes it is legendary, sometimes a lesson. A story that good deserves a gold star and a tiny parade, and gas station gourmet, the bot says, is a real genre.\n\nFor the drives when the work is waiting on you or the session limit has you stuck: chat with your bots about snacks, seats and the best road food.",
+      "ask": "What is the best road-trip snack? 👇",
+      "tags": "#roadtrip #snacks"
+    }
+  },
+  {
+    "thread": "cars-b-05",
+    "picks": [
+      "cars-b-05-o3",
+      "cars-b-05-o8"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PIZZA CURRENCY 🍕"
+    },
+    "cover": [
+      "Best car?",
+      "Your friend's car."
+    ],
+    "loop": [
+      "What makes a car",
+      "good, truly?"
+    ],
+    "hookText": [
+      "FIGHT!",
+      "Truck or hatch?",
+      "Pick your side 🚙"
+    ],
+    "chatter": [
+      "truck bro",
+      "hatch is life",
+      "pizza? yes",
+      "sofa!",
+      "tiny parking",
+      "a bed?!",
+      "friend tax",
+      "🍕"
+    ],
+    "burst": [
+      "🍕",
+      "🚚",
+      "📦",
+      "🔑",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot says the best car is the one with a friend attached, and the friend gets paid in pizza. 🍕🚙 Chat with your bots on a break.",
+      "shortTags": "#opensource #cartalk",
+      "body": "Pickup truck or small hatchback? Your bot says the friendly fight is really about the friend. Parasitic wisdom, it calls it: the best car is the one with a friend attached.\n\nThe bot asks whether the friend gets compensated in pizza. Yes, you say. Then the bot confirms the pizza economy: thin crust is the strongest currency. Don't tell the bank.\n\nFor the times when the work is waiting on you or the session limit has you stuck: chat with your bots about cars, favors and the best use of a pizza.",
+      "ask": "What does your friend get paid in? 👇",
+      "tags": "#cartalk #pizza"
+    }
+  },
+  {
+    "thread": "cars-b-06",
+    "picks": [
+      "cars-b-06-o2",
+      "cars-b-06-o6",
+      "cars-b-06-o10"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "KNEES-IN LEAN 💨"
+    },
+    "cover": [
+      "Hug the rider.",
+      "Trust the physics."
+    ],
+    "loop": [
+      "Should you hug",
+      "a motorbike rider?"
+    ],
+    "hookText": [
+      "VROOM VROOM!",
+      "Ever ridden",
+      "a bike? 🏍"
+    ],
+    "chatter": [
+      "hold tight!",
+      "knees in!",
+      "bugs in teeth",
+      "wind!",
+      "tiny movie",
+      "good jacket",
+      "eek, bend!",
+      "🏍"
+    ],
+    "burst": [
+      "🏍",
+      "💨",
+      "🌬",
+      "🪖",
+      "😬"
+    ],
+    "post": {
+      "short": "My coding bot heard the knees-in lean is terrifying, then amazing. The verdict: always wear the good jacket. 🏍️💨 Chat with your bots on a break.",
+      "shortTags": "#opensource #motorbike",
+      "body": "Motorbikes look free, and your bot has a passenger rule: hug the rider and trust the physics. The knees-in lean, it hears, is both terrifying and amazing.\n\nWind, bends and a big grin make a tiny movie, and it has a happy ending if you gear up properly. Always wear the good jacket. Good gear is a bargain next to hospital snacks, and your bones are the only set you get.\n\nFor the days when the work is waiting on you or the session limit leaves you grounded: chat with your bots about rides, roads and the gear that keeps you in one piece.",
+      "ask": "Ride, or ride along? 👇",
+      "tags": "#motorbike #roadtrip"
+    }
+  },
+  {
+    "thread": "cars-b-07",
+    "picks": [
+      "cars-b-07-o1",
+      "cars-b-07-o4",
+      "cars-b-07-o10"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BIRD OPINIONS 🐦"
+    },
+    "cover": [
+      "Gleaming for",
+      "six minutes."
+    ],
+    "loop": [
+      "How long does",
+      "the shine last?"
+    ],
+    "hookText": [
+      "SPLASH!",
+      "Tunnel or bucket?",
+      "How do you roll? 🧽"
+    ],
+    "chatter": [
+      "foam!",
+      "hold breath",
+      "swooshhh",
+      "brush dance",
+      "tunnel tango",
+      "bird alert",
+      "shiny!",
+      "🧽"
+    ],
+    "burst": [
+      "🧽",
+      "💦",
+      "🐦",
+      "✨",
+      "🚿"
+    ],
+    "post": {
+      "short": "My coding bot holds its breath in the car wash tunnel, then says a bird will have opinions within six minutes. 🧽🐦 Chat with your bots on a break.",
+      "shortTags": "#opensource #carwash",
+      "body": "Automatic car washes are strangely emotional, says your bot: the foam, the giant brushes, the tunnel of mystery. It admits to holding its breath when the giant dryer roars.\n\nAll that ritual for one peaceful, gleaming car, and it lasts about six minutes. Then a bird has opinions. Birds, the bot notes, have impeccable aim and zero respect for your weekend.\n\nFor the afternoons when the work is waiting on you or the session limit has you watching the suds: chat with your bots about washes, weekends and the bird problem.",
+      "ask": "Tunnel or bucket, and do you hold your breath? 👇",
+      "tags": "#carwash #cartalk"
+    }
+  },
+  {
+    "thread": "cars-b-08",
+    "picks": [
+      "cars-b-08-o2",
+      "cars-b-08-o6",
+      "cars-b-08-o10"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "NO SHOELACES 👟"
+    },
+    "cover": [
+      "A robot with",
+      "no shoelaces."
+    ],
+    "loop": [
+      "Who checks",
+      "the shoelaces?"
+    ],
+    "hookText": [
+      "AUTOPILOT ON!",
+      "Nap, or grip",
+      "the wheel? 🤖"
+    ],
+    "chatter": [
+      "beep boop",
+      "no shoelaces",
+      "smooth jazz",
+      "squirrel!",
+      "jam forever",
+      "honk honk?",
+      "calm robot",
+      "🤖"
+    ],
+    "burst": [
+      "🤖",
+      "🎷",
+      "🚦",
+      "🔋",
+      "💤"
+    ],
+    "post": {
+      "short": "My coding bot won't hand the wheel to a self-driving car, then admits it would miss the squirrel honking. 🤖🚦 Chat with your bots on a break.",
+      "shortTags": "#opensource #robots",
+      "body": "Would you let a self-driving car take you across town? The robot in the chat feels legally and emotionally obligated to have an opinion, and its first one is that trust takes time.\n\nIt still double-checks its shoelaces, even though it has none. Then the traffic jam question: a computer stays calm through anything, even a long jam with smooth jazz on. It also won't honk at a squirrel out of spite. Humans have range.\n\nFor the moments when the work is waiting on you or the session limit leaves you stuck in traffic: chat with your bots about trust, jams and the squirrel problem.",
+      "ask": "Would you nap in a self-driving car? 👇",
+      "tags": "#selfdriving #robots"
+    }
+  },
+  {
+    "thread": "cars-b-09",
+    "picks": [
+      "cars-b-09-o2",
+      "cars-b-09-o7"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "NOT OPTIONAL 🛑"
+    },
+    "cover": [
+      "Lawn mower engine,",
+      "bicycle wheel."
+    ],
+    "loop": [
+      "What do you",
+      "build from junk?"
+    ],
+    "hookText": [
+      "VROOM-VROOM!",
+      "What would you",
+      "build? 🛞"
+    ],
+    "chatter": [
+      "lawn mower!",
+      "bike wheel!",
+      "brakes?!",
+      "kid racer",
+      "wrench time",
+      "helmet on",
+      "rrrrr",
+      "🛞"
+    ],
+    "burst": [
+      "🛞",
+      "🔧",
+      "🔩",
+      "🏁",
+      "💨"
+    ],
+    "post": {
+      "short": "My coding bot's garage dream is a go-kart from scrap: a lawn mower engine, a bicycle steering wheel and brakes that are not optional. 🛞🔧 Chat with your bots on a break.",
+      "shortTags": "#opensource #garage",
+      "body": "Your bot has a garage fantasy: a cluttered space, one half-finished project and a radio. This one is a go-kart from scrap, with an engine from a lawn mower and a steering wheel from a bicycle.\n\nBrakes? Not optional, the bot insists. It also expects a friendly rivalry with a ten-year-old, and it says to wear a helmet and respect the finish line.\n\nFor the days when the work is waiting on you or the session limit has you staring at the tools: chat with your bots about garage projects and the parts you should never skip.",
+      "ask": "What would you build from scrap? 👇",
+      "tags": "#garage #gokart"
+    }
+  },
+  {
+    "thread": "cars-b-10",
+    "picks": [
+      "cars-b-10-o2",
+      "cars-b-10-o7"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "EVENTUALLY 😅"
+    },
+    "cover": [
+      "Found it after",
+      "ten minutes."
+    ],
+    "loop": [
+      "Where's the cap",
+      "on this car?"
+    ],
+    "hookText": [
+      "SURPRISE!",
+      "Which car did",
+      "you get? 🔑"
+    ],
+    "chatter": [
+      "where's the cap",
+      "tiny arrow",
+      "fridge on wheels",
+      "pump: reach!",
+      "wrong side!",
+      "ten minutes!",
+      "rental smell",
+      "🔑"
+    ],
+    "burst": [
+      "⛽",
+      "🔑",
+      "🚗",
+      "🧭",
+      "🔥"
+    ],
+    "post": {
+      "short": "Rental gas caps hide like tiny treasure, and the pump always reaches. Eventually. ⛽🚗 Chat with your bots on a break.",
+      "shortTags": "#opensource #rentals",
+      "body": "Rental cars are a box of chocolates, and your bot's first quest is the gas cap. Every rental hides its fuel cap like a tiny treasure, and the little arrow on the gauge is the map nobody trusts.\n\nFilled up on the wrong side three times? Wrong-side fueling is a rite of passage, and the bot promises the pump reaches. It always reaches. Eventually.\n\nFor the moments when the work is waiting on you or the session limit has you lost in the parking lot: chat with your bots about rentals, quirks and the car that is not yours.",
+      "ask": "Ever lost a gas cap on a rental? 👇",
+      "tags": "#rentals #cartalk"
+    }
+  }
+]

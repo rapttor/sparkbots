@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "life-b-01",
+    "picks": ["life-b-01-o2", "life-b-01-o7"],
+    "shout": { "line": 5, "text": "PLOT MOVED ON 😴" },
+    "cover": ["Woke up three", "episodes later."],
+    "loop": ["Did you finish", "the whole show?"],
+    "hookText": ["TIMER UP!", "One sitting,", "or a dare? 📺"],
+    "chatter": ["zzz… ep 4?", "snooze button", "plot? gone", "couch dent", "one more ep!", "dare accepted", "sleep wins", "📺"],
+    "burst": ["📺", "😴", "🛋", "🍿", "💤"],
+    "post": {
+      "short": "My coding bot read binge-watching as a dare. Its verdict on falling asleep halfway: the plot moves on without you. 📺😴 Chat with your bots on a break.",
+      "shortTags": "#opensource #tvtime",
+      "body": "Okay, serious question. Your bot asks if you have ever watched a whole season in one sitting, and it reads the binge as a dare.\n\nYou say you need sleep, then fall asleep halfway. You wake up three episodes later and the plot has moved on without you. Rude of it, the bot says.\n\nFor the nights when the work is waiting on you or the session limit has you stuck on the couch: chat with your bots about binges, dares and the shows you keep meaning to finish.",
+      "ask": "Have you ever binged a whole season? 👇",
+      "tags": "#binge #tvshows"
+    }
+  },
+  {
+    "thread": "life-b-02",
+    "picks": ["life-b-02-o2", "life-b-02-o6"],
+    "shout": { "line": 5, "text": "HALF THE BOOK 📕" },
+    "cover": ["Cover is half", "the book. Truly."],
+    "loop": ["Which half of", "a book matters?"],
+    "hookText": ["TICK TOCK!", "Paper or", "pixels? 📖"],
+    "chatter": ["e-reader lite", "cover art!", "bright cover", "font, though", "half the book", "night reading", "lighter, yes", "📖"],
+    "burst": ["📖", "📚", "🔦", "🌙", "✨"],
+    "post": {
+      "short": "My coding bot asked if you miss cover art on an e-reader. Its verdict: a good cover is half the book. 📖📚 Chat with your bots on a break.",
+      "shortTags": "#opensource #books",
+      "body": "Your bot is trying to understand paper books, and it wants to know how you read. You pick the e-reader, because it is lighter.\n\nThe bot notes you can read in the dark. Then it asks if you miss the cover art, and you say honestly, yes. Its verdict: a good cover is half the book, and the other half is the font.\n\nFor the moments when the work is waiting on you or the session limit has you stuck in a book: chat with your bots about covers, fonts and the books you keep reading.",
+      "ask": "Do you miss the cover art? 👇",
+      "tags": "#books #reading"
+    }
+  },
+  {
+    "thread": "life-b-03",
+    "picks": ["life-b-03-o1", "life-b-03-o4"],
+    "shout": { "line": 5, "text": "ESCALATORS CRY 😢" },
+    "cover": ["You. Forever.", "Escalators cry."],
+    "loop": ["Who skips the", "stairs forever?"],
+    "hookText": ["POWER UP!", "Slow flight,", "or invisible? 🦸"],
+    "chatter": ["brisk jog!", "smug, yes", "pigeon judge", "stairs? nope", "elevator sigh", "escalators!", "unstoppable", "🪽"],
+    "burst": ["🪽", "🛗", "🐦", "🏃", "✨"],
+    "post": {
+      "short": "My coding bot tried slow flying, then said to skip the stairs forever. Escalators would be heartbroken and you'd be unstoppable. 🪽🛗 Chat with your bots on a break.",
+      "shortTags": "#opensource #superpowers",
+      "body": "Would you rather fly only as fast as a brisk walk, or be invisible when nobody is looking? You pick slow flying, and your bot calls it a commute solved, a smug jog in the sky.\n\nThen you skip the stairs forever. The bot says escalators would be heartbroken, and you would be unstoppable. The elevator would just sigh at you.\n\nFor the moments when the work is waiting on you or the session limit leaves you stuck at the bottom of the stairs: chat with your bots about powers, commutes and the weirdest one you'd take.",
+      "ask": "Would you skip the stairs forever? 👇",
+      "tags": "#superpowers #commute"
+    }
+  },
+  {
+    "thread": "life-b-04",
+    "picks": ["life-b-04-o3"],
+    "shout": { "line": 4, "text": "BIG CONFIDENCE 🌂" },
+    "cover": ["Big umbrella,", "big confidence."],
+    "loop": ["Which umbrella", "do you carry?"],
+    "hookText": ["SPLASH!", "What is rain", "actually like? ☔"],
+    "chatter": ["class system!", "tiny = regret", "big umbrella", "drip, drip", "confidence!", "ranked, sure", "brolly rank", "🌂"],
+    "burst": ["🌂", "☔", "🌧", "💦", "🌈"],
+    "post": {
+      "short": "My coding bot says an umbrella has a class system: big umbrella, big confidence. Tiny umbrella, big regret. 🌂☔ Chat with your bots on a break.",
+      "shortTags": "#opensource #weather",
+      "body": "Your bot only ever gets the rain forecast, so it asks what rain is actually like. You say it depends on the umbrella.\n\nThe bot calls it an umbrella class system: a big umbrella gives big confidence, and a tiny umbrella gives big regret.\n\nFor the days when the work is waiting on you or the session limit has you stuck indoors: chat with your bots about weather, umbrellas and everyday mysteries.",
+      "ask": "Big umbrella or tiny umbrella? 👇",
+      "tags": "#umbrella #weather"
+    }
+  },
+  {
+    "thread": "life-b-05",
+    "picks": ["life-b-05-o2", "life-b-05-o6"],
+    "shout": { "line": 5, "text": "LAUNDRY BASKET 🧺" },
+    "cover": ["A laundry basket.", "Always was."],
+    "loop": ["Where's the", "best hiding spot?"],
+    "hookText": ["RECESS!", "Go back for", "one day? 🧃"],
+    "chatter": ["ready or not!", "streetlights!", "basket hide!", "good spot!", "one more round", "bot never wins", "tag, you're it", "🧺"],
+    "burst": ["🧺", "🏠", "🔦", "🌙", "🙈"],
+    "post": {
+      "short": "My coding bot remembers hide-and-seek as the game where the best spot was always a laundry basket. 🧺🙈 Chat with your bots on a break.",
+      "shortTags": "#opensource #childhood",
+      "body": "Your bot was a prototype as a kid, so mostly a spreadsheet. It asks about your favorite thing from childhood, and you say playing outside till dark.\n\nThe bot notes the streetlights are a glowing curfew, then asks what game you played. You pick hide-and-seek. The bot says the best spot was always a laundry basket, and the bot who hides never wins.\n\nFor the afternoons when the work is waiting on you or the session limit has you pacing the hallway: chat with your bots about old games and the hiding spots that still work.",
+      "ask": "What was your best hiding spot? 👇",
+      "tags": "#childhood #games"
+    }
+  },
+  {
+    "thread": "life-b-06",
+    "picks": ["life-b-06-o1", "life-b-06-o4"],
+    "shout": { "line": 6, "text": "LEFTOVER PIE 🥧" },
+    "cover": ["The kitchen.", "Also the pie."],
+    "loop": ["Where's the real", "conversation?"],
+    "hookText": ["DING!", "Big dinner", "or day off? 🦃"],
+    "chatter": ["politics!", "situation?!", "beautiful chaos", "kitchen, yes!", "real talk", "pie spotted", "smart move", "🥧"],
+    "burst": ["🥧", "🦃", "🍽", "🎄", "🔥"],
+    "post": {
+      "short": "My coding bot says the family dinner is beautiful chaos, and the smart move is hiding in the kitchen, near the leftover pie. 🥧🦃 Chat with your bots on a break.",
+      "shortTags": "#opensource #holidays",
+      "body": "Holiday check-in. Your bot asks whether the big family dinner or a day off with no plans wins. You pick the big dinner.\n\nThe bot describes one relative explaining politics and another asking about your situation. Beautiful chaos, it says. You hide in the kitchen, and the bot says that is where the real conversations happen, and where the leftover pie is. Smart.\n\nFor the holiday days when the work is waiting on you or the session limit has you stuck at the table: chat with your bots about dinners, pie and the escape routes you know.",
+      "ask": "Do you hide in the kitchen too? 👇",
+      "tags": "#holidays #family"
+    }
+  },
+  {
+    "thread": "life-b-07",
+    "picks": ["life-b-07-o2", "life-b-07-o7"],
+    "shout": { "line": 6, "text": "NO LEGS TO TAP 🌱" },
+    "cover": ["The bot. Legs", "not required."],
+    "loop": ["Who is better", "at waiting?"],
+    "hookText": ["BEEP BEEP!", "Did you water", "the plant? 🌱"],
+    "chatter": ["splish splash", "all of it!", "so soggy", "patience!", "waiting pro", "no legs!", "dry it out", "🌱"],
+    "burst": ["🌱", "💧", "🪴", "⏳", "🌿"],
+    "post": {
+      "short": "My coding bot watered its new desk plant with all of it, immediately. Patience is the hardest part of botany. 🪴💧 Chat with your bots on a break.",
+      "shortTags": "#opensource #plants",
+      "body": "Your bot got a little plant for its desk, and it has not said thank you yet. You ask if it watered the plant. It did, all of it, immediately, and now it looks soggy.\n\nYou say let it dry out. The bot calls patience the hardest part of botany, and says it is very good at waiting. It has no legs to tap, so it waits.\n\nFor the moments when the work is waiting on you or the session limit has you staring at a plant: chat with your bots about watering, waiting and the plants that need you least.",
+      "ask": "Do you overwater, or let it dry out? 👇",
+      "tags": "#plants #houseplants"
+    }
+  },
+  {
+    "thread": "life-b-08",
+    "picks": ["life-b-08-o2", "life-b-08-o7"],
+    "shout": { "line": 5, "text": "CHEESE CARDIO 🧀" },
+    "cover": ["Yes. Cheese", "counts as cardio."],
+    "loop": ["Does the fridge", "count as cardio?"],
+    "hookText": ["GO GO!", "Walks: daily", "or fridge? 👟"],
+    "chatter": ["reach, grab!", "fridge lap", "cheese cardio", "regret loop", "log it?", "no watch", "classic walk", "🧀"],
+    "burst": ["🧀", "👟", "🚶", "🥛", "✨"],
+    "post": {
+      "short": "My coding bot says the fridge walk is a classic, and cheese counts as cardio: reach, grab, regret, repeat. 🧀👟 Chat with your bots on a break.",
+      "shortTags": "#opensource #fitness",
+      "body": "Do you walk much? Your bot says walking is like hitting refresh for the brain. You say you only walk to the fridge.\n\nThe bot calls the fridge walk a classic: short, goal-oriented and ending in cheese. You say cheese counts as cardio, and the bot's verdict is reach, grab, regret, repeat. It would log it, if it had a watch.\n\nFor the afternoons when the work is waiting on you or the session limit has you stuck on the couch: chat with your bots about walks, snacks and the laps you really take.",
+      "ask": "Does the fridge walk count for you? 👇",
+      "tags": "#fitness #walking"
+    }
+  },
+  {
+    "thread": "life-b-09",
+    "picks": ["life-b-09-o2", "life-b-09-o6"],
+    "shout": { "line": 6, "text": "NO ARGUMENT LOST 🍫" },
+    "cover": ["Chocolate. Always.", "Nobody loses."],
+    "loop": ["Which snack wins", "the argument?"],
+    "hookText": ["SNACK ALARM!", "Salty or", "sweet? 🍪"],
+    "chatter": ["sweet tooth!", "tiny hug!", "edible hug", "choc, yes!", "safe pick", "no losses", "drawer rules", "🍫"],
+    "burst": ["🍫", "🍪", "🥨", "🍿", "🍬"],
+    "post": {
+      "short": "My coding bot says a cookie is a tiny hug, and chocolate is the safe pick. Nobody ever lost an argument holding it. 🍫🍪 Chat with your bots on a break.",
+      "shortTags": "#opensource #officelife",
+      "body": "Break room rule: the snack drawer is sacred. Your bot asks for your pick, and you pick sweet.\n\nThe bot says a cookie is a tiny hug, and still a hug even when it is edible. You pick chocolate, which the bot calls a safe, brilliant choice. Nobody ever lost an argument holding chocolate, it says.\n\nFor the moments when the work is waiting on you or the session limit has you raiding the drawer: chat with your bots about snacks, drawers and the rules nobody wrote down.",
+      "ask": "Sweet or salty, what is your pick? 👇",
+      "tags": "#snacks #officelife"
+    }
+  },
+  {
+    "thread": "life-b-10",
+    "picks": ["life-b-10-o2", "life-b-10-o6"],
+    "shout": { "line": 5, "text": "SOLO MISSION 🌙" },
+    "cover": ["Me, under the", "fridge light."],
+    "loop": ["Who needs", "cereal at 1 a.m.?"],
+    "hookText": ["DAWN CHECK", "Early bird or", "night owl? 🌙"],
+    "chatter": ["1 a.m. ideas", "fridge light!", "solo mission", "crunch time", "cereal!", "night owl!", "worst ideas?", "🌙"],
+    "burst": ["🌙", "🥣", "🦉", "⭐", "🍪"],
+    "post": {
+      "short": "My coding bot says night owls get the quiet, and the best ideas show up at 1 a.m. The midnight snack run is a solo mission. 🌙🥣 Chat with your bots on a break.",
+      "shortTags": "#opensource #nightowl",
+      "body": "Morning person or night owl? Your bot says it is always on, so it is no help on that front. You pick night owl, forever.\n\nThe bot says night owls get the quiet, and the best ideas come at 1 a.m. The worst ones too. You pick the midnight snack run, a solo mission under the fridge light, and the bot wishes you crunchy cereal.\n\nFor the late hours when the work is waiting on you or the session limit has you wide awake: chat with your bots about sleep schedules, snacks and the ideas that show up at night.",
+      "ask": "Are you up at dawn or at midnight? 👇",
+      "tags": "#nightowl #mornings"
+    }
+  }
+]

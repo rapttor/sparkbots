@@ -1,0 +1,71 @@
+<!doctype html><html><head><meta charset="utf-8"><title>TikTok 3: a day in the life</title>
+<script src="shared.js"></script></head><body>
+<script src="video-lib.js"></script>
+<script>
+window.DURATION = 16.5;
+var C = SB.C, P = SB.prog;
+var ACTS = [ // [name, bot state, start, label colour]
+  ["ASLEEP", "asleep", 0, "#60a5fa"], ["IDLE", "idle", 1.3, "#8591a5"], ["RESEARCHING", "working", 2.6, "#4fd1c5"], ["CODING", "working", 4.0, "#4fd1c5"],
+  ["TESTING", "working", 5.4, "#4fd1c5"], ["SHIPPING", "working", 6.8, "#4fd1c5"], ["NEEDS YOU", "waiting", 8.2, "#ffb020"], ["DONE", "done", 9.6, "#4ade80"]];
+var END_A = 11.0;
+var scene = V.add(V.stage, "", "left:0;top:0;width:1080px;height:1920px");
+V.add(scene, "", "left:230px;top:1060px;width:620px;height:60px;border-radius:20px;background:#1c2330;border:3px solid #2a3344");
+V.add(scene, "", "left:300px;top:1120px;width:16px;height:150px;background:#2a3344;border-radius:6px");
+V.add(scene, "", "left:764px;top:1120px;width:16px;height:150px;background:#2a3344;border-radius:6px");
+V.add(scene, "", "left:410px;top:990px;width:260px;height:56px;border-radius:12px;background:#222b3a;border:3px solid #34425a");
+var bots = {}; ["asleep", "idle", "working", "waiting", "done"].forEach(function (s) { bots[s] = V.add(scene, SB.bot(s, 340), "left:370px;top:650px;display:none"); });
+var zzz = V.add(scene, "z<span style='font-size:.72em'>z</span><span style='font-size:.5em'>z</span>", "left:690px;top:660px;font-size:90px;font-weight:800;color:#60a5fa;opacity:0");
+var holo = V.add(scene, '<div style="width:230px;height:260px;border:4px solid #4fd1c5;border-radius:16px;background:rgba(79,209,197,.14);padding:22px"><div class="hl"></div></div>', "left:735px;top:640px;opacity:0");
+var hl = holo.querySelector(".hl"); for (var i = 0; i < 8; i++) hl.insertAdjacentHTML("beforeend", '<div style="height:14px;border-radius:5px;margin-bottom:16px;background:#4fd1c5;width:' + (50 + (i * 37) % 50) + '%;opacity:.75"></div>');
+var code = V.add(scene, '<div class="mono" style="font-size:30px;line-height:1.5;color:#4fd1c5"></div>', "left:60px;top:700px;width:340px;padding:26px;background:#0b0e13;border:3px solid #2a3344;border-radius:20px;opacity:0");
+var CODE = ["function ship() {", "  runTests();", "  return true;", "}"];
+var flask = V.add(scene, '<svg width="150" height="190" viewBox="0 0 60 76"><path d="M22 4h16v18l16 38a8 8 0 0 1-7 12H13a8 8 0 0 1-7-12l16-38z" fill="#1c2b36" stroke="#4fd1c5" stroke-width="3"/><path d="M12 56h36l5 11a5 5 0 0 1-4 7H11a5 5 0 0 1-4-7z" fill="#4fd1c5" opacity=".85"/></svg>', "left:790px;top:700px;opacity:0");
+var sparks = []; for (var s = 0; s < 8; s++) sparks.push(V.add(scene, "", "width:16px;height:16px;border-radius:3px;background:#ffb020;opacity:0"));
+var box = V.add(scene, '<div style="width:170px;height:140px;background:#c98f55;border:4px solid #8a5d33;border-radius:10px;position:relative"><div style="position:absolute;left:62px;top:0;width:34px;height:100%;background:#e8c392"></div></div>', "left:455px;top:520px;opacity:0");
+var rings = []; for (var r = 0; r < 3; r++) rings.push(V.add(scene, "", "left:250px;top:560px;width:580px;height:580px;border-radius:50%;border:7px solid #ffb020;opacity:0"));
+var label = V.add(V.stage, "", "left:0;right:0;top:1330px;text-align:center;font-size:74px;font-weight:900;letter-spacing:.02em");
+// grid scene
+var grid = V.add(V.stage, "", "left:0;top:0;width:1080px;height:1920px;opacity:0"); var gb = [];
+var rn = SB.rnd(11), STS = ["asleep", "working", "working", "done", "idle", "asleep", "working", "waiting"];
+for (var gy = 0; gy < 6; gy++) for (var gx = 0; gx < 5; gx++) { var st = STS[Math.floor(rn() * STS.length)]; if (gx === 2 && gy === 3) st = "waiting"; gb.push({ st: st, el: V.add(grid, SB.bot(st, 130), "left:" + (91 + gx * 192) + "px;top:" + (400 + gy * 190) + "px") }); }
+V.caption("A day in the life<br>of <em>one agent.</em>", 150, 84, .1, 4.5);
+V.caption("Every one of them.<br><i>At once.</i>", 150, 92, 11.4, 14.6);
+var scrim = V.add(V.stage, "", "left:0;top:0;width:1080px;height:1920px;background:#0f1218;opacity:0");
+var endBot = V.add(V.stage, SB.bot("done", 330), "left:375px;top:470px;opacity:0");
+var endMark = V.wordmark(840, 124); endMark.style.opacity = 0;
+var endLine = V.add(V.stage, "Your AI agents, at their desks.", "left:0;right:0;top:1010px;text-align:center;font-size:44px;font-weight:600;opacity:0");
+var endBtn = V.add(V.stage, "github.com/rapttor/sparkbots", "left:110px;right:110px;top:1120px;height:110px;line-height:110px;text-align:center;font-size:44px;font-weight:800;color:#0f1218;background:#4fd1c5;border-radius:56px;opacity:0");
+window.setT = function (t) {
+  var ai = 0; for (var i = 0; i < ACTS.length; i++) if (t >= ACTS[i][2]) ai = i;
+  var a = ACTS[ai], since = t - a[2], name = a[0];
+  Object.keys(bots).forEach(function (k) { bots[k].style.display = k === a[1] ? "block" : "none"; });
+  var b = bots[a[1]], by = 0, rot = 0;
+  if (name === "ASLEEP") by = Math.sin(t * 2) * 5; else if (name === "IDLE") by = Math.sin(t * 3) * 8;
+  else if (name === "RESEARCHING") by = Math.sin(t * 3) * 4; else if (name === "CODING") by = Math.sin(t * 40) * 3;
+  else if (name === "TESTING") by = Math.sin(t * 14) * 4; else if (name === "SHIPPING") by = Math.sin(t * 10) * 5;
+  else if (name === "NEEDS YOU") by = -Math.abs(Math.sin(t * 6)) * 30; else if (name === "DONE") { by = -Math.abs(Math.sin(t * 7)) * 40; rot = Math.sin(t * 9) * 8; }
+  b.style.transform = "translateY(" + by + "px) rotate(" + rot + "deg)";
+  var pop = SB.easeBack(P(since, 0, .3));
+  label.innerHTML = '<span style="display:inline-block;transform:scale(' + (.85 + .15 * pop) + ');padding:14px 44px;border-radius:999px;border:5px solid ' + a[3] + ';color:' + a[3] + ';background:' + a[3] + '1f">' + name + '</span>';
+  zzz.style.opacity = name === "ASLEEP" ? 1 - ((t * .8) % 1) : 0; zzz.style.transform = "translate(" + ((t * .8) % 1) * 20 + "px," + (-((t * .8) % 1) * 60) + "px)";
+  holo.style.opacity = name === "RESEARCHING" ? SB.easeOut(P(since, 0, .3)) : 0; holo.style.transform = "translateY(" + Math.sin(t * 4) * 12 + "px)";
+  for (var h = 0; h < hl.children.length; h++) hl.children[h].style.opacity = .35 + .6 * ((Math.sin(t * 6 - h) + 1) / 2);
+  code.style.opacity = name === "CODING" ? SB.easeOut(P(since, 0, .25)) : 0;
+  var chars = Math.floor(since * 22), txt = CODE.join("\n"), shown = txt.slice(0, name === "CODING" ? chars : 0);
+  code.firstChild.textContent = shown + (Math.floor(t * 4) % 2 ? "▌" : ""); code.firstChild.style.whiteSpace = "pre";
+  flask.style.opacity = name === "TESTING" ? 1 : 0; flask.style.transform = "rotate(" + Math.sin(t * 8) * 14 + "deg)";
+  sparks.forEach(function (sp, i) { var f = ((t * 2.2) + i / sparks.length) % 1, an = i * 2.4; sp.style.opacity = name === "TESTING" ? 1 - f : 0; sp.style.left = (860 + Math.cos(an) * 90 * f) + "px"; sp.style.top = (730 - f * 110 + Math.sin(an) * 30) + "px"; });
+  box.style.opacity = name === "SHIPPING" ? 1 : 0; box.style.transform = "translateY(" + (Math.sin(t * 10) * 6 - SB.easeOut(P(since, 0, .5)) * 30) + "px)";
+  rings.forEach(function (rg, i) { var f = ((t * .9) + i / 3) % 1; rg.style.opacity = name === "NEEDS YOU" ? (1 - f) * .9 : 0; rg.style.transform = "scale(" + (.5 + f * .9) + ")"; });
+  // scene A -> grid
+  var toGrid = SB.easeInOut(P(t, END_A, END_A + .8));
+  scene.style.opacity = 1 - toGrid; label.style.opacity = 1 - toGrid; scene.style.transform = "scale(" + (1 - .35 * toGrid) + ")"; scene.style.transformOrigin = "540px 900px";
+  grid.style.opacity = toGrid;
+  gb.forEach(function (g, i) { var e = SB.easeBack(P(t, END_A + .2 + i * .018, END_A + .8 + i * .018)); g.el.style.transform = "scale(" + e + ") translateY(" + (g.st === "working" ? Math.sin(t * 14 + i) * 3 : g.st === "done" ? -Math.abs(Math.sin(t * 6 + i)) * 12 : g.st === "waiting" ? -Math.abs(Math.sin(t * 6)) * 10 : 0) + "px)"; });
+  V.updateCaps(t);
+  var e = SB.easeOut(P(t, 14.6, 15.3));
+  scrim.style.opacity = e; endBot.style.opacity = e; endBot.style.transform = "translateY(" + Math.sin(t * 4) * 6 + "px)";
+  endMark.style.opacity = SB.easeOut(P(t, 14.9, 15.5)); endLine.style.opacity = SB.easeOut(P(t, 15.2, 15.8)); endBtn.style.opacity = SB.easeOut(P(t, 15.5, 16.1));
+};
+setT(0); document.title = "ready";
+</script></body></html>

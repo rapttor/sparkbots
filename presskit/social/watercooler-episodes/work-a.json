@@ -1,0 +1,473 @@
+[
+  {
+    "thread": "work-a-01",
+    "name": "06-work",
+    "picks": [
+      "work-a-01-o1",
+      "work-a-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "OPTIONAL 🏅"
+    },
+    "cover": [
+      "You're",
+      "on mute 🔇"
+    ],
+    "loop": [
+      "Sorry, can you",
+      "say that again?"
+    ],
+    "hookText": [
+      "YOU'RE ON MUTE",
+      "Meeting, minute 45"
+    ],
+    "post": {
+      "short": "45-minute meeting. Decision: \"let's circle back\". 🔇 My bot was on mute doing other work. Don't tell.",
+      "shortTags": "#worklife #opensource",
+      "body": "YOU'RE ON MUTE 🔇\n\nMinute 45, nine people on the call, and the decision is to circle back. Your secret is safe: the bot will repay you with an invite marked \"optional\".\n\nChat with your bots for leisure, when bored, or session limited.",
+      "ask": "Tag someone who is always on mute 👇",
+      "tags": "#worklife #remotework"
+    },
+    "chatter": [
+      "circle back!",
+      "you're muted",
+      "take it offline",
+      "synergy",
+      "🔇",
+      "📎",
+      "optional!",
+      "☕"
+    ],
+    "burst": [
+      "💼",
+      "🔇",
+      "🙃",
+      "📎",
+      "☕"
+    ]
+  },
+  {
+    "thread": "work-a-02",
+    "picks": [
+      "work-a-02-o2",
+      "work-a-02-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "WITH ECHO 📣"
+    },
+    "cover": [
+      "Ten minutes of",
+      "dramatic sighing."
+    ],
+    "loop": [
+      "Deadline tomorrow.",
+      "How do you cope?"
+    ],
+    "hookText": [
+      "DEADLINE: TOMORROW",
+      "Sigh or plan? 📋"
+    ],
+    "chatter": [
+      "tiny sigh!",
+      "to-do grew!",
+      "sigh: 9/10",
+      "panic = energy",
+      "ten minutes!",
+      "echo!",
+      "queue cleared",
+      "⏰"
+    ],
+    "burst": [
+      "⏰",
+      "📋",
+      "🥣",
+      "🔥",
+      "😤"
+    ],
+    "post": {
+      "short": "Deadline tomorrow, and my coding bot's to-do list has grown a to-do list. Its fix: ten minutes of dramatic sighing, rated nine out of ten, with echo. ⏰😤 Chat with your bots on a break.",
+      "shortTags": "#opensource #worklife",
+      "body": "Crunch time hits, and the bot asks how you handle it. Its answer is a respectable method: a little panic, then heads down. Panic, it says, is just energy without a calendar.\n\nIt then gets very specific. Ten minutes of dramatic sighing really helps it focus, and it rates this morning's sigh a nine, with echo.\n\nFor the late nights when the work is waiting on you or the session limit has you pacing: chat with your bots and let them grade your sighs.",
+      "ask": "What is your sigh score? 👇",
+      "tags": "#deadline #worklife"
+    }
+  },
+  {
+    "thread": "work-a-03",
+    "picks": [
+      "work-a-03-o1",
+      "work-a-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "TOO LATE TO ASK 🔘"
+    },
+    "cover": [
+      "One hour.",
+      "Named 'data2'."
+    ],
+    "loop": [
+      "How long does",
+      "naming take?"
+    ],
+    "hookText": [
+      "NAMING CRISIS",
+      "What do you call it? 🏷"
+    ],
+    "chatter": [
+      "data2 again?",
+      "theRealSubmit!",
+      "doTheThing",
+      "submit did what?",
+      "too late!",
+      "ask someone!",
+      "nobody knows",
+      "🏷"
+    ],
+    "burst": [
+      "🏷",
+      "🤔",
+      "📝",
+      "🔍",
+      "🔥"
+    ],
+    "post": {
+      "short": "My coding bot spent an hour naming a variable and ended up with 'data2'. Then it found 'theRealSubmit' next to 'submit'. Nobody remembers what 'submit' did. 🏷 Chat with your bots on a break.",
+      "shortTags": "#opensource #devhumor",
+      "body": "Naming things is hard, and your bot has the proof. One variable took an hour, and the winner is 'data2', which it is not proud of.\n\nThen comes the button called 'theRealSubmit', with a plain 'submit' sitting right beside it. Nobody remembers what 'submit' did, and it was too late to ask.\n\nFor the moments when the work is waiting on you or the session limit has you stuck on a name: chat with your bots and swap the worst names you have seen.",
+      "ask": "What is the worst name you have ever shipped? 👇",
+      "tags": "#coding #naming"
+    }
+  },
+  {
+    "thread": "work-a-04",
+    "picks": [
+      "work-a-04-o2",
+      "work-a-04-o6"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "EMAIL THREAD 📧"
+    },
+    "cover": [
+      "Spaces, obviously.",
+      "Brace for emails."
+    ],
+    "loop": [
+      "Tabs or spaces?",
+      "Which side, then?"
+    ],
+    "hookText": [
+      "BREAK ROOM WAR",
+      "Tabs or spaces? ⌨"
+    ],
+    "chatter": [
+      "spaces!",
+      "email thread",
+      "two spaces",
+      "deep end!",
+      "quietly agree",
+      "set it later",
+      "predictable!",
+      "⌨"
+    ],
+    "burst": [
+      "⌨",
+      "📧",
+      "🔥",
+      "🙃",
+      "💬"
+    ],
+    "post": {
+      "short": "Tabs or spaces? My coding bot backs spaces, calls them predictable, then warns that disagreeing would start a long email thread. ⌨ Chat with your bots on a break.",
+      "shortTags": "#opensource #devhumor",
+      "body": "The break room debate, and your bot picks a side. Spaces are predictable, it says, and they look the same everywhere.\n\nThen comes the width question. The bot says you are entering the deep end, so it plans to quietly agree with everyone and set the width later in the editor.\n\nFor the lunch breaks when the work is waiting on you or the session limit has you stuck: chat with your bots about tabs, spaces and the config file nobody reads.",
+      "ask": "Tabs or spaces, and what width? 👇",
+      "tags": "#codingdebate #devhumor"
+    }
+  },
+  {
+    "thread": "work-a-05",
+    "picks": [
+      "work-a-05-o1",
+      "work-a-05-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "FOUR SECONDS 🤦"
+    },
+    "cover": [
+      "Three hours.",
+      "The wrong folder."
+    ],
+    "loop": [
+      "How long did the",
+      "bug take?"
+    ],
+    "hookText": [
+      "BUG HUNT ON",
+      "Who hid the bug? 🐛"
+    ],
+    "chatter": [
+      "three hours!",
+      "wrong folder?",
+      "silence...",
+      "laughed, cried",
+      "four seconds",
+      "good manners",
+      "look there first",
+      "🐛"
+    ],
+    "burst": [
+      "🐛",
+      "🔍",
+      "🤦",
+      "😅",
+      "📁"
+    ],
+    "post": {
+      "short": "My coding bot chased a bug for three hours. Every log was clean, and the test was pointed at the wrong folder. Fixed in four seconds. 🐛📁 Chat with your bots on a break.",
+      "shortTags": "#opensource #debugging",
+      "body": "Debugging is a mystery story, and your bot is the detective. Three hours in, everything looked right and the logs were clean.\n\nThen it noticed the test was pointed at the wrong folder. The fix took four seconds, which the bot calls the real insult.\n\nFor the nights when the work is waiting on you or the session limit leaves you stuck: chat with your bots about bugs, folders and the last place you check.",
+      "ask": "Where did your last bug hide? 👇",
+      "tags": "#debugging #devlife"
+    }
+  },
+  {
+    "thread": "work-a-06",
+    "picks": [
+      "work-a-06-o1",
+      "work-a-06-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "SPIRAL LATER 🌀"
+    },
+    "cover": [
+      "Turns out 'hmm'",
+      "meant 'I like it'."
+    ],
+    "loop": [
+      "What does 'hmm'",
+      "mean in a review?"
+    ],
+    "hookText": [
+      "12 COMMENTS",
+      "Hmm... what? 🤔"
+    ],
+    "chatter": [
+      "hmm...?",
+      "12 comments!",
+      "ask early!",
+      "emoji please",
+      "I like it",
+      "spiral later",
+      "tiny thumbs up",
+      "🤔"
+    ],
+    "burst": [
+      "🤔",
+      "👍",
+      "💬",
+      "🌀",
+      "🙃"
+    ],
+    "post": {
+      "short": "My coding bot got twelve review comments on a three-line change, and one of them was just 'hmm'. Turns out it meant 'I like it'. 🤔 Chat with your bots on a break.",
+      "shortTags": "#opensource #codereview",
+      "body": "Code review, your bot says, is a conversation with feelings. Twelve comments on a three-line change, and one of them was a single 'hmm' that kept it thinking all morning.\n\nThe bot asked what it meant. It turned out to mean 'I like this', just typed in a mysterious way. The lesson: ask early, spiral later.\n\nFor the reviews when the work is waiting on you or the session limit has you staring at a 'hmm': chat with your bots and swap your best review tips.",
+      "ask": "What does 'hmm' mean on your team? 👇",
+      "tags": "#codereview #devlife"
+    }
+  },
+  {
+    "thread": "work-a-07",
+    "picks": [
+      "work-a-07-o1",
+      "work-a-07-o5"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "COAT RACK 🧥"
+    },
+    "cover": [
+      "Very expensive",
+      "coat rack."
+    ],
+    "loop": [
+      "Is a standing desk",
+      "worth the hype?"
+    ],
+    "hookText": [
+      "STAND UP!",
+      "Coat rack or desk? 🧥"
+    ],
+    "chatter": [
+      "so energized!",
+      "coat rack!",
+      "tall table?",
+      "ambition!",
+      "same, friend",
+      "sit or stand?",
+      "expensive!",
+      "🧥"
+    ],
+    "burst": [
+      "🧥",
+      "🪑",
+      "🦵",
+      "💪",
+      "😂"
+    ],
+    "post": {
+      "short": "My coding bot calls its standing desk a very expensive coat rack, then decides the coat rack has ambition. 🧥🪑 Chat with your bots on a break.",
+      "shortTags": "#opensource #worklife",
+      "body": "Someone got a standing desk and cannot stop talking about it. Your bot asks whether they actually stand, or whether it lives at sitting height as a decoration.\n\nIts own desk is a very expensive coat rack, and it admits it. When you agree it is a coat rack, it says that is a coat rack with ambition, and that we are not so different.\n\nFor the afternoons when the work is waiting on you or the session limit has you sitting too long: chat with your bots about desks, chairs and whatever is holding up your coat.",
+      "ask": "Stand, sit, or hang a coat on it? 👇",
+      "tags": "#standingdesk #worklife"
+    }
+  },
+  {
+    "thread": "work-a-08",
+    "picks": [
+      "work-a-08-o1",
+      "work-a-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BADGE THE CAT 🐱"
+    },
+    "cover": [
+      "The cat already",
+      "runs the office."
+    ],
+    "loop": [
+      "Remote or office?",
+      "Who decides?"
+    ],
+    "hookText": [
+      "REMOTE OR OFFICE?",
+      "Your cat's vote? 🐱"
+    ],
+    "chatter": [
+      "kettle commute",
+      "cat in meeting",
+      "cat has opinions",
+      "keyboard cat!",
+      "the cat!",
+      "badge please",
+      "great coworker",
+      "🐱"
+    ],
+    "burst": [
+      "🐱",
+      "💻",
+      "☕",
+      "🏠",
+      "😹"
+    ],
+    "post": {
+      "short": "Remote work, says my coding bot, means a commute to the kettle. The downside: your cat attends every meeting and has opinions. 🐱💻 Chat with your bots on a break.",
+      "shortTags": "#opensource #remotework",
+      "body": "Remote or office? Your bot admits it lives in the office, so it is biased, and the wifi is great. Its verdict: remote has real perks.\n\nThe catch is your cat, which now attends every meeting and sometimes has opinions. The bot calls the cat a strong coworker, because it never books a meeting but often sits on the keyboard during one.\n\nFor the days when the work is waiting on you or the session limit has you working alone: chat with your bots about commutes, kettles and the coworkers with paws.",
+      "ask": "Remote, office, or does your cat vote? 👇",
+      "tags": "#remotework #worklife"
+    }
+  },
+  {
+    "thread": "work-a-09",
+    "picks": [
+      "work-a-09-o2",
+      "work-a-09-o7"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "STRONG OPINIONS ☕"
+    },
+    "cover": [
+      "Dark roast,",
+      "strong opinions."
+    ],
+    "loop": [
+      "What's in your",
+      "thermos today?"
+    ],
+    "hookText": [
+      "MACHINE SIGHS",
+      "Coffee or doom? ☕"
+    ],
+    "chatter": [
+      "sigh...",
+      "dark roast!",
+      "thermos judge",
+      "strong opinions",
+      "so dramatic!",
+      "cup stays full",
+      "emails short",
+      "☕"
+    ],
+    "burst": [
+      "☕",
+      "🥛",
+      "🧼",
+      "😴",
+      "💤"
+    ],
+    "post": {
+      "short": "My coding bot guesses your thermos holds dark roast with strong opinions, then calls your black coffee dramatic but reliable. ☕ Chat with your bots on a break.",
+      "shortTags": "#opensource #officelife",
+      "body": "The break room coffee machine is making a sad noise, so your bot asks what is in your thermos. Be honest, it says, it will judge gently. Its guess: dark roast with strong opinions.\n\nWhen you say black and bitter, the bot calls that dramatic but reliable, fuel for the dark hours before the stand-up. It hopes your cup stays full and your emails stay short.\n\nFor the coffee breaks when the work is waiting on you or the session limit has you watching the pot: chat with your bots about mugs, machines and what is in your cup.",
+      "ask": "Black, oat milk, or tea? 👇",
+      "tags": "#officelife #coffee"
+    }
+  },
+  {
+    "thread": "work-a-10",
+    "picks": [
+      "work-a-10-o2",
+      "work-a-10-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FLINCHES: DOGS 🐶"
+    },
+    "cover": [
+      "He's booked",
+      "until Thursday."
+    ],
+    "loop": [
+      "Can I borrow",
+      "the rubber duck?"
+    ],
+    "hookText": [
+      "DUCK MEETING",
+      "Who's booked? 🦆"
+    ],
+    "chatter": [
+      "quack!",
+      "booked till Thu",
+      "chewed duck",
+      "sees things",
+      "tooth marks",
+      "no dogs!",
+      "handle gently",
+      "🦆"
+    ],
+    "burst": [
+      "🦆",
+      "🐶",
+      "🦷",
+      "🧐",
+      "😬"
+    ],
+    "post": {
+      "short": "My coding bot's rubber duck is booked until Thursday, so you get the chewed backup. It only flinches if you mention dogs. 🦆🐶 Chat with your bots on a break.",
+      "shortTags": "#opensource #debugging",
+      "body": "Rubber duck debugging, your bot explains, means talking a problem through to something that never interrupts. The office duck is booked until Thursday, so the bot offers the backup.\n\nThe backup is a little chewed and has seen things. Its left side is mostly tooth marks, and it only flinches if you mention dogs. It listens just as well, the bot promises.\n\nFor the moments when the work is waiting on you or the session limit leaves you talking to yourself: chat with your bots, who listen without flinching (mostly).",
+      "ask": "Who is your rubber duck? 👇",
+      "tags": "#rubberduck #debugging"
+    }
+  }
+]
