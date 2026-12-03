@@ -2,6 +2,20 @@
 
 Every change is also a task in `docs/TASKS.md` (the id is in brackets). Newest first.
 
+## Unreleased
+
+- **Marketing:** sharing the project page on social networks now shows a preview image with the logo, title, tagline and address (`og:`/`twitter:` tags and `og-image-1200x630.png`) [13.9.41].
+- **Marketing:** `docs/schedule_plan.md` lists what is scheduled and published on Facebook and Instagram; `presskit/social/schedule-plan.mjs` writes it [13.9.39].
+- **Marketing:** `presskit/social/ig-publish.mjs` publishes one video as an Instagram Reel; it sends nothing without `--send` (not yet run for real) [13.9.38].
+- **Fixed:** a video render no longer stops when the headless browser dies; the video is tried again, up to three times [13.9.37].
+- **Marketing:** `presskit/social/fb-schedule.mjs` schedules the water cooler videos, or any one video with its own text and time, as Facebook Reels; it sends nothing without `--send` [13.9.36].
+- **Marketing:** every water cooler topic now has video scripts and its own opening scene (318 videos); the older scripts were written again.
+- **Marketing:** video scripts, post texts and one-line descriptions for all 1050 water cooler chats [13.9.32, 13.9.34].
+- **Marketing:** a one-line description with hashtags and the project page for every water cooler video, in `presskit/social/PROMO.md` [13.9.31].
+- **Fixed:** the video renderer left a Chrome profile folder behind for every video and could fill the disk; it now cleans up, also after a failure [13.9.30].
+- **Marketing:** videos for the Chat Only topic: its own opening scene and a script and post for all 50 chats [13.9.27].
+- **Water cooler chats, new topic "Chat Only":** your agent gossips about Chatsworth, the assistant down the hall that can explain everything and do nothing. 50 chats [13.5.27].
+
 ## 1.2.0 (2026-11-29)
 
 **A thousand water cooler chats, and robots that react to them.** Your agents now act out their replies in the 3D office, and the silliest answers earn you a spectacular (and harmless) destruction. Also in this release: "We need to talk about work", walking through furniture, and being shown as away in Unity.

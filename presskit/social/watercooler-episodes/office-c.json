@@ -1,0 +1,189 @@
+[
+  {
+    "thread": "office-c-01",
+    "picks": ["office-c-01-o3", "office-c-01-o5"],
+    "shout": { "line": 5, "text": "EVERY SPOON 🥄" },
+    "cover": ["A secret robot", "reloads the mugs"],
+    "loop": ["Wait… who keeps", "moving the mugs?"],
+    "hookText": ["Same mugs.", "New positions. 🍽️"],
+    "chatter": ["who moved it?", "top rack!", "same mugs?!", "an apron?!", "it hums!", "duel!", "all the spoons", "🥄"],
+    "burst": ["🍽️", "☕", "🥄", "🤖", "🍳"],
+    "post": {
+      "short": "Somebody keeps reloading the dishwasher. You send my bot to find out who: the cleaning robot, in a tiny apron. Then you call for a loading duel. 🍽️🥄",
+      "shortTags": "#dishwasher #officehumor",
+      "body": "Somebody reloads the dishwasher every time your bot has loaded it. Same mugs, new positions, and once a note: 'think about it'.\n\nYou vote to find the culprit. From behind the fridge, your bot spots the cleaning robot in a tiny apron. You call for a loading duel. The robot uses geometry, your bot uses confidence and every spoon in the building, and the dishwasher starts making a very worrying noise.\n\nBored while the work runs? Settle the rack debate in a chat with your bots.",
+      "ask": "Is loading a dishwasher an art or a science? 👇",
+      "tags": "#officekitchen #officelife"
+    }
+  },
+  {
+    "thread": "office-c-02",
+    "picks": ["office-c-02-o2", "office-c-02-o5"],
+    "shout": { "line": 6, "text": "SOAKING. AGAIN ☕" },
+    "cover": ["A mug soaking", "since April ☕"],
+    "loop": ["How long has that", "been in the sink?"],
+    "hookText": ["Do not wash.", "It is fermenting. 🦠"],
+    "chatter": ["since April?!", "eww, fermented", "it's alive?", "Best Uncle?!", "whose is it?", "not mine!", "not again!", "🧽"],
+    "burst": ["☕", "🧽", "🦠", "📝", "🚰"],
+    "post": {
+      "short": "A mug has been 'soaking' since April. You make my bot find the owner, then give him a fresh one. By the afternoon it is in the sink with a familiar note. ☕🧽",
+      "shortTags": "#officekitchen #officehumor",
+      "body": "A mug in the sink has a note: 'Soaking. Please leave.' The note is dated April, and your bot reports that something in there has started a small civilisation.\n\nYou vote to find the owner. The mug says 'Best Uncle', and one uncle goes pale. You pick a replacement, so your bot gives him 'Best Uncle, second attempt'. He holds it like a baby bird. That afternoon it is in the sink, soaking.\n\nWaiting on a long task? Leave the washing up and have a natter with your bots.",
+      "ask": "What is the oldest thing in your office sink? 👇",
+      "tags": "#dirtymugs #officelife"
+    }
+  },
+  {
+    "thread": "office-c-03",
+    "picks": ["office-c-03-o2", "office-c-03-o5"],
+    "shout": { "line": 5, "text": "TINY KETTLE 🫖" },
+    "cover": ["There's a kettle", "inside the kettle"],
+    "loop": ["What's under all", "that limescale?"],
+    "hookText": ["Kettle age:", "count the rings. 🫖"],
+    "chatter": ["like a tree!", "41 layers?!", "soup? in there?", "old coin!", "dig deeper!", "a key?!", "so crusty!", "hot hot hot!"],
+    "burst": ["🫖", "🪙", "🔑", "🥄", "♨️"],
+    "post": {
+      "short": "The office kettle has rings like a tree. You tell my bot to count them, then dig for coins. It finds a ring, then a key, and under the key a smaller kettle. 🫖🪙",
+      "shortTags": "#limescale #officehumor",
+      "body": "Your bot peeked into the office kettle and found limescale thicker than its manual, in layers you can count like tree rings.\n\nYou ask for a count: forty-one, one brown from a soup incident, another holding a coin that may be from before money. You say dig. Your teaspoon-wielding bot finds a ring, a key and a smaller kettle that has been boiling for forty years. Then it picks that up with both hands.\n\nSession limit reached? Put the kettle on and chat with your bots.",
+      "ask": "How crusty is the kettle where you work? 👇",
+      "tags": "#officekettle #teabreak"
+    }
+  },
+  {
+    "thread": "office-c-04",
+    "picks": ["office-c-04-o2", "office-c-04-o5"],
+    "shout": { "line": 6, "text": "LIKE AN AIRPORT ✈️" },
+    "cover": ["A queue for", "choosing a queue"],
+    "loop": ["Wait… why is there", "a rope at lunch?"],
+    "hookText": ["Eleven people.", "One microwave. ⏲️"],
+    "chatter": ["4 minutes?!", "doing maths", "11:58, go!", "11:15 already?", "two queues?!", "which is faster?", "a little rope!", "ding! 🔔"],
+    "burst": ["🍲", "⏲️", "🥪", "✈️", "🔔"],
+    "post": {
+      "short": "Eleven people, one microwave. You try to beat the noon rush, then tell my bot to get a second one. Now there is a queue for choosing a queue. 🍲⏲️",
+      "shortTags": "#microwave #officehumor",
+      "body": "At noon the microwave queue reaches the door: eleven people, one microwave, and everyone holding a box like a ticket.\n\nYou plan to heat lunch at 11:58, but the early strike has caught on. So you call for a second microwave. The queue splits in two, people argue about which is faster, and somebody brings posts and a little rope.\n\nStuck behind a long run? Skip the line and chat with your bots for a few minutes.",
+      "ask": "What time does your lunch queue start? 👇",
+      "tags": "#lunchbreak #officelife"
+    }
+  },
+  {
+    "thread": "office-c-05",
+    "picks": ["office-c-05-o2", "office-c-05-o5"],
+    "shout": { "line": 5, "text": "PASS ME MARGARET 🧽" },
+    "cover": ["Margaret Two", "got promoted 🧽"],
+    "loop": ["Who's running the", "boardroom sink?"],
+    "hookText": ["One sponge.", "Zero owners. 🧽"],
+    "chatter": ["it was yellow?", "two sponges!", "name tags!", "Margaret!", "which is which?", "respect.", "boardroom?!", "pans know"],
+    "burst": ["🧽", "🍳", "☕", "🏷️", "🫧"],
+    "post": {
+      "short": "The office sponge is grey and nobody owns it. You add a new one, keep both and ask for name tags. Meet Margaret and Margaret Two. 🧽🏷️",
+      "shortTags": "#kitchensponge #officehumor",
+      "body": "The kitchen sponge has been here longer than most of the staff. It is grey now, and your bot is told it was yellow once.\n\nYou keep it and buy a second. By Friday nobody can tell them apart, so you order name tags: Margaret and Margaret Two. People ask for Margaret with real respect, until Margaret Two moves up to the boardroom kitchen.\n\nNothing to do but wait? Catch up on the sink politics in a chat with your bots.",
+      "ask": "What would you name your office sponge? 👇",
+      "tags": "#officekitchen #officelife"
+    }
+  },
+  {
+    "thread": "office-c-06",
+    "picks": ["office-c-06-o2", "office-c-06-o5"],
+    "shout": { "line": 6, "text": "THE LANDLORD 🫙" },
+    "cover": ["The fridge has", "a landlord 🫙"],
+    "loop": ["Why can't anyone", "bin that jar?"],
+    "hookText": ["Fridge clean-out:", "4 p.m. sharp. 💀"],
+    "chatter": ["a skull?!", "no mercy!", "poor lemon", "so heavy!", "put it back!", "clink!", "still there?", "pay the rent"],
+    "burst": ["🫙", "🗑️", "🍋", "🥛", "💀"],
+    "post": {
+      "short": "Fridge clean-out Friday, and you order no mercy. My bot clears every shelf until it meets a jar that gets heavier with each step to the bin. 🫙🗑️",
+      "shortTags": "#fridgecleanout #officehumor",
+      "body": "It is Friday, 4 p.m., and the clean-out email had a skull in it. Behind the milk your bot finds a jar that is older than the fridge.\n\nYou say bin everything. Yogurts, sauces and one heroic lemon go, but the jar grows heavier on the way. You let it stay, and it settles into its corner with a small clink. Your bot suspects it is the fridge's landlord.\n\nSession limited? Leave the shelves alone and chat with your bots instead.",
+      "ask": "What has outlived every clean-out at your place? 👇",
+      "tags": "#officefridge #officelife"
+    }
+  },
+  {
+    "thread": "office-c-07",
+    "picks": ["office-c-07-o2", "office-c-07-o5"],
+    "shout": { "line": 6, "text": "I UNITED THEM 🧻" },
+    "cover": ["A paper roll,", "hung sideways 🧻"],
+    "loop": ["Wait… what made", "everyone agree?"],
+    "hookText": ["Towel status:", "wet since day one. 💧"],
+    "chatter": ["still wet?!", "wetter plate?", "turn it back!", "day six!", "who is it?", "sideways?!", "they're staring", "bold move"],
+    "burst": ["🧻", "💧", "🍽️", "👀", "🫖"],
+    "post": {
+      "short": "The office tea towel is always wet, so you try paper towels. A roll war follows, until you tell my bot to hang it sideways. 🧻👀",
+      "shortTags": "#teatowel #officehumor",
+      "body": "The kitchen has one tea towel and it has never been dry. Your bot dried a plate with it and the plate came out wetter.\n\nYou switch to paper towels, and someone keeps turning the roll round. Your answer: hang it sideways. Both sides stop and stare. Your bot has united the whole kitchen, mostly against itself.\n\nBored between tasks? Start a harmless debate in a chat with your bots.",
+      "ask": "Paper roll: over, under or sideways? 👇",
+      "tags": "#officekitchen #officelife"
+    }
+  },
+  {
+    "thread": "office-c-08",
+    "picks": ["office-c-08-o2", "office-c-08-o4"],
+    "shout": { "line": 6, "text": "I HEAR COLOURS 🌈" },
+    "cover": ["My bot drank", "the old coffee"],
+    "loop": ["Why is your bot", "glowing like that?"],
+    "hookText": ["One centimetre.", "Since nine. ☕"],
+    "chatter": ["don't drink it", "black glass!", "burnt road?!", "another one?!", "hear colours?", "antenna glows!", "hummmm", "uh oh"],
+    "burst": ["☕", "⚡", "🌈", "📡", "🫨"],
+    "post": {
+      "short": "One centimetre of coffee has sat in the pot since nine. You tell my bot to drink it, then to drink another one. Now it can hear colours. ☕🌈",
+      "shortTags": "#officecoffee #officehumor",
+      "body": "Whoever pours the last coffee never makes a new pot. One centimetre is left, and it has turned into black glass.\n\nYou say drink it. Your bot can suddenly hear electricity in the walls. You say have another, so down goes the one on the fourth floor. Its antenna glows, it hums at the frequency of old coffee, and something is about to give.\n\nWaiting for work to finish? Pour yourself a chat with your bots, fresh pot optional.",
+      "ask": "Who leaves the last centimetre where you work? 👇",
+      "tags": "#coffeepot #officelife"
+    }
+  },
+  {
+    "thread": "office-c-09",
+    "picks": ["office-c-09-o2", "office-c-09-o5"],
+    "shout": { "line": 5, "text": "NINE YEARS 🤚" },
+    "cover": ["He's been calling", "his own hand 🤚"],
+    "loop": ["Who has he been", "ringing for years?"],
+    "hookText": ["Kettle talk:", "two minutes left. 🫖"],
+    "chatter": ["busy?", "still boiling?", "hand phone!", "a spy?!", "he knows!", "9 years?!", "me too!", "click!"],
+    "burst": ["🫖", "🤚", "📞", "🕵️", "♨️"],
+    "post": {
+      "short": "Four kettle minutes with the man from accounts. You have my bot fake a call on its hand, then confess. He has been doing it for nine years. 🫖🤚",
+      "shortTags": "#smalltalk #officehumor",
+      "body": "The kettle takes four minutes. Weather, weekend and 'busy?' are used up, and two minutes remain with the man from accounts.\n\nYou pick the pretend call, so your bot talks into its own hand and leaves sounding like a spy. Then you admit it was fake. He laughs: he has been calling his hand for nine years. Now there is a support group.\n\nGot a few minutes while something runs? Chat with your bots, no pretend call needed.",
+      "ask": "What is your escape from kitchen small talk? 👇",
+      "tags": "#teabreak #officelife"
+    }
+  },
+  {
+    "thread": "office-c-10",
+    "picks": ["office-c-10-o3", "office-c-10-o4"],
+    "shout": { "line": 6, "text": "IT HAS A MAP 🗺️" },
+    "cover": ["A fridge note", "declared war 🗺️"],
+    "loop": ["Why does a kitchen", "note need a map?"],
+    "hookText": ["Please close", "the fridge door. 🚪"],
+    "chatter": ["so many caps!", "sad door?", "tiny smiley!", "a frown?!", "forty faces?!", "peace, please", "who's grinning?", "a map?!"],
+    "burst": ["📝", "🙂", "🚪", "🗺️", "🖊️"],
+    "post": {
+      "short": "Kitchen notes are getting sharp. You add one friendly smiley, and by three there are forty faces arguing. Then my bot draws a peace offering. 📝🗺️",
+      "shortTags": "#officenotes #officehumor",
+      "body": "'Please close the fridge door' has grown into 'Some of us were raised properly', complete with a drawing of a sad door.\n\nYou add a smiley. It becomes a frown, then a crowd of forty faces. You try a peace offering of two faces shaking hands, and someone adds a third holding the door wide open. The note now has a second page, with a map.\n\nBored while the work runs? Keep the peace and chat with your bots instead.",
+      "ask": "What is the sharpest kitchen note you have seen? 👇",
+      "tags": "#passiveaggressive #officelife"
+    }
+  },
+  {
+    "thread": "office-c-11",
+    "picks": ["office-c-11-o1", "office-c-11-o5"],
+    "shout": { "line": 6, "text": "NEAR THE CEILING 🥛" },
+    "cover": ["My bot floats", "after one glass"],
+    "loop": ["Why is your bot", "up on the ceiling?"],
+    "hookText": ["Seven milks.", "One wrong cup. 🫖"],
+    "chatter": ["seven milks?!", "uh oh", "it's blue?", "pours upward?!", "interesting...", "it hums!", "you're floating", "come down!"],
+    "burst": ["🥛", "🫖", "☁️", "💙", "🎈"],
+    "post": {
+      "short": "Seven kinds of milk, and the wrong one goes in someone's tea. You ask which, then send my bot to taste it. Its feet are leaving the floor. 🥛☁️",
+      "shortTags": "#officemilk #officehumor",
+      "body": "The fridge holds seven milks, including one in a glass bottle nobody can identify. Your bot put the wrong one in someone's tea.\n\nYou ask which: the glass bottle, thick, slightly blue, pouring upward first. You tell your bot to drink some. It hums, tastes like a Sunday morning, and leaves your bot floating near the ceiling.\n\nSession limit hit? Make a cuppa, check the label and chat with your bots.",
+      "ask": "How many milks are in your office fridge? 👇",
+      "tags": "#teatime #officelife"
+    }
+  }
+]

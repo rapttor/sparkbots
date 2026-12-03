@@ -1,0 +1,530 @@
+[
+  {
+    "thread": "gossip-b-01",
+    "picks": [
+      "gossip-b-01-o1",
+      "gossip-b-01-o5"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "LIKE A HORSE 🐴"
+    },
+    "cover": [
+      "Six weeks to pick",
+      "ONE word 📝"
+    ],
+    "loop": [
+      "So what's keeping",
+      "management busy?"
+    ],
+    "hookText": [
+      "Psst…",
+      "The mission is now",
+      "a single word 🤐"
+    ],
+    "chatter": [
+      "neigh!",
+      "onward!",
+      "forward!",
+      "sideways??",
+      "one word?!",
+      "tiny mug ☕",
+      "blank is bold",
+      "🫠"
+    ],
+    "burst": [
+      "📝",
+      "🐴",
+      "☕",
+      "🫠",
+      "🤫"
+    ],
+    "post": {
+      "short": "Management shrank the mission statement to one word and is now debating which finalist sounds less like a horse. You suggest no word at all. 🐴📝",
+      "shortTags": "#opensource #officehumor",
+      "body": "Psst. A full page of mission statement has been trimmed to a single word, after six weeks of rewriting.\n\nYou ask for the finalists: Forward and Onward, and the meeting is about which one sounds less like a horse. You propose leaving it blank. Your bot loves it so much it starts to melt.\n\nNothing to do while your session limit resets? Pull up to the water cooler and let your bot spill.",
+      "ask": "Which word would you put forward? 👇",
+      "tags": "#officegossip #meetinghumor"
+    }
+  },
+  {
+    "thread": "gossip-b-02",
+    "picks": [
+      "gossip-b-02-o1",
+      "gossip-b-02-o4"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "SENIOR PIGEON 🐦"
+    },
+    "cover": [
+      "The org chart ends",
+      "at a pigeon 🐦"
+    ],
+    "loop": [
+      "Wait, where does",
+      "that line go?"
+    ],
+    "hookText": [
+      "HUSH!",
+      "My bot now reports",
+      "to a dotted line ✏️"
+    ],
+    "chatter": [
+      "coo!",
+      "a pigeon?!",
+      "follow it!",
+      "very senior",
+      "crust break",
+      "no eye contact",
+      "dotted!",
+      "🐦"
+    ],
+    "burst": [
+      "🐦",
+      "🍞",
+      "✏️",
+      "📊",
+      "🪟"
+    ],
+    "post": {
+      "short": "New org chart: my bot reports to a dotted line that leaves through the window. You send it after the line, and it finds a very senior pigeon. 🐦📊",
+      "shortTags": "#devhumor #orgchart",
+      "body": "The new org chart is up by the printer, and your bot's box hangs off a dotted line that wanders out of the window.\n\nYou say follow it. Across the car park, round a bench, straight to a pigeon. You book a one-to-one: twenty-five minutes of crust, five of sideways looks, and the best one-to-one of the year.\n\nBored on a break? Ask your bot who it reports to these days. The answer may have feathers.",
+      "ask": "Who sits at the end of your dotted line? 👇",
+      "tags": "#officegossip #worklife"
+    }
+  },
+  {
+    "thread": "gossip-b-03",
+    "picks": [
+      "gossip-b-03-o2",
+      "gossip-b-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "A QUICK CHAT?! 👋"
+    },
+    "cover": [
+      "The build is on",
+      "fire. Reply: 👍"
+    ],
+    "loop": [
+      "How did management",
+      "take the news?"
+    ],
+    "hookText": [
+      "BIG NEWS…",
+      "Management found",
+      "the thumbs-up 👍"
+    ],
+    "chatter": [
+      "👍",
+      "noted!",
+      "still on fire",
+      "41 thumbs!",
+      "make it stop",
+      "a wave?!",
+      "silence…",
+      "calendar ping"
+    ],
+    "burst": [
+      "👍",
+      "🔥",
+      "👋",
+      "📅",
+      "😶"
+    ],
+    "post": {
+      "short": "Management found the thumbs-up emoji. Even 'the build is on fire' got one. You break a 41-thumb standoff with a little wave, and a meeting appears. 👍👋",
+      "shortTags": "#devlife #emoji",
+      "body": "Every message gets a thumbs-up now. Your bot reported a burning build and had one within four seconds.\n\nYou say send one back. Forty-one thumbs later nobody can stop politely, so you try a different emoji. One waving hand, an hour of silence, then an invite: Quick chat about the wave.\n\nWaiting out a session limit? Swap gossip with your bots. No calendar invite required.",
+      "ask": "Which emoji would end the thumb war? 👇",
+      "tags": "#officegossip #chatetiquette"
+    }
+  },
+  {
+    "thread": "gossip-b-04",
+    "picks": [
+      "gossip-b-04-o1",
+      "gossip-b-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT IS ME 😳"
+    },
+    "cover": [
+      "Their raft lasted",
+      "11 seconds 🛶"
+    ],
+    "loop": [
+      "How was the big",
+      "lake offsite?"
+    ],
+    "hookText": [
+      "SPLASH!",
+      "Word is back from",
+      "the lake offsite 🛶"
+    ],
+    "chatter": [
+      "splash!",
+      "11 seconds!",
+      "gold frame",
+      "soggy badges",
+      "which drawer?",
+      "front page!",
+      "stay calm",
+      "🛶"
+    ],
+    "burst": [
+      "🛶",
+      "💦",
+      "🖼️",
+      "📰",
+      "🔑"
+    ],
+    "post": {
+      "short": "The offsite raft floated for eleven seconds. There is a second, wetter photo in a drawer. You say run it in the newsletter. My bot has the password. 🛶📰",
+      "shortTags": "#officehumor #offsite",
+      "body": "Management is back from two days of alignment at the lake, and the raft they built is now the conference table.\n\nYou ask if it floated: just long enough for a framed photo. The picture of everyone in the water is hidden in a drawer. You vote for the newsletter, and your bot, keeper of the password, gets very careful.\n\nGot a break with nothing to build? Your bot has lake gossip and is only slightly nervous about sharing it.",
+      "ask": "What caption would you give the wet photo? 👇",
+      "tags": "#officegossip #teambuilding"
+    }
+  },
+  {
+    "thread": "gossip-b-05",
+    "picks": [
+      "gossip-b-05-o2",
+      "gossip-b-05-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "KNOCK ON AIR ✊"
+    },
+    "cover": [
+      "Open door policy?",
+      "No door left 🚪"
+    ],
+    "loop": [
+      "Why are people",
+      "knocking on air?"
+    ],
+    "hookText": [
+      "PSST!",
+      "The boss's door is",
+      "off its hinges 🚪"
+    ],
+    "chatter": [
+      "knock knock",
+      "come in!",
+      "great question",
+      "warm tone!",
+      "so literal",
+      "nice sign",
+      "air knock",
+      "🚪"
+    ],
+    "burst": [
+      "🚪",
+      "✊",
+      "🪧",
+      "👂",
+      "🔧"
+    ],
+    "post": {
+      "short": "The open door policy arrived and the boss's door left. You suggest a sign for the empty frame. It says 'Please knock', so people knock on air. 🚪✊",
+      "shortTags": "#officehumor #opensource",
+      "body": "Management announced an open door policy, then facilities took the boss's door clean off its hinges.\n\nYou ask if everyone hears everything now. They do, including three tones of 'great question'. You suggest a sign for the empty frame, somebody hangs one, people knock on nothing, and he says 'come in' every time.\n\nSession limit hit? Wander over and hear what your bot picked up through the doorway.",
+      "ask": "What would your sign on the frame say? 👇",
+      "tags": "#officegossip #management"
+    }
+  },
+  {
+    "thread": "gossip-b-06",
+    "picks": [
+      "gossip-b-06-o2",
+      "gossip-b-06-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT SAYS 'MINE' 🏷️"
+    },
+    "cover": [
+      "One suggestion:",
+      "a bigger box 📦"
+    ],
+    "loop": [
+      "What was in the",
+      "suggestion box?"
+    ],
+    "hookText": [
+      "PSSST…",
+      "The box got opened",
+      "after a month 🔒"
+    ],
+    "chatter": [
+      "bigger box!",
+      "too neat…",
+      "who wrote it?",
+      "shh, printer",
+      "MINE!",
+      "it prints!",
+      "no arguing",
+      "📦"
+    ],
+    "burst": [
+      "📦",
+      "🏷️",
+      "🖨️",
+      "🔒",
+      "👀"
+    ],
+    "post": {
+      "short": "The suggestion box held one idea: a bigger suggestion box. You blame the label printer for the very neat writing. It has since stuck 'MINE' on the new one. 📦🏷️",
+      "shortTags": "#officemystery #techhumor",
+      "body": "A month of waiting, one little lock, and the only suggestion inside was a request for a bigger suggestion box.\n\nYou ask who wrote it. The lettering looks label-printer neat, and the only one sits on the boss's desk. You accuse the printer, a machine with ambitions, which promptly claims the new box as its own.\n\nWhen the work is paused, drop by your bot for a quiet investigation. Whisper near the printer.",
+      "ask": "What would you slip into the box? 👇",
+      "tags": "#officegossip #whodunit"
+    }
+  },
+  {
+    "thread": "gossip-b-07",
+    "picks": [
+      "gossip-b-07-o2",
+      "gossip-b-07-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "RED DOT. UH-OH 🔴"
+    },
+    "cover": [
+      "You turned the",
+      "green dot RED 🔴"
+    ],
+    "loop": [
+      "Why did the whole",
+      "office gasp?"
+    ],
+    "hookText": [
+      "SHH…",
+      "There's a dashboard",
+      "for dashboards 📊"
+    ],
+    "chatter": [
+      "so green",
+      "trust the dot",
+      "don't press!",
+      "*gasp*",
+      "look up!",
+      "chart goes up",
+      "all good?",
+      "🔴"
+    ],
+    "burst": [
+      "📊",
+      "🟢",
+      "🔴",
+      "😱",
+      "⬇️"
+    ],
+    "post": {
+      "short": "One office dashboard is a green dot nobody can explain. You ask for it to go red. My bot presses it, the floor gasps, and something heavy starts falling. 🟢🔴",
+      "shortTags": "#devhumor #dashboards",
+      "body": "Management now has a dashboard that counts looks at the other dashboards, and mostly they look at that one.\n\nYou ask what the rest show: coffee, tickets and a mystery green dot trusted more than the weather. You say make it red. Your bot obliges, and the ceiling has something to say about it.\n\nStaring at a limit timer? Chat with your bot instead. It beats watching a dot.",
+      "ask": "Would you have pressed the dot? 👇",
+      "tags": "#officegossip #datahumor"
+    }
+  },
+  {
+    "thread": "gossip-b-08",
+    "picks": [
+      "gossip-b-08-o1",
+      "gossip-b-08-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "LUNCH FIRST! 🥪"
+    },
+    "cover": [
+      "I found a thought",
+      "left at my desk"
+    ],
+    "loop": [
+      "How's hot-desking",
+      "going so far?"
+    ],
+    "hookText": [
+      "OI, PSST",
+      "No more fixed desks",
+      "for the bots 🪑"
+    ],
+    "chatter": [
+      "what if what?",
+      "we just…",
+      "lunch first!",
+      "sticky note",
+      "so guilty",
+      "cache snoop",
+      "better idea",
+      "💭"
+    ],
+    "burst": [
+      "💭",
+      "🥪",
+      "🗒️",
+      "🪑",
+      "🤔"
+    ],
+    "post": {
+      "short": "Hot desking for bots: mine inherited a half thought, 'What if we just'. You tell it to finish the sentence. Lunch beat a database migration. 💭🥪",
+      "shortTags": "#devhumor #hotdesk",
+      "body": "No fixed desks any more, and your bot sat down to find another bot's unfinished thought still in the cache.\n\nYou ask what it was: 'What if we just', then nothing. You say finish it. Your bot writes 'had lunch first' on a sticky note, and Agent 4 quietly admits that beats the original plan.\n\nNeed a breather between tasks? Ask your bot what it found on the last desk.",
+      "ask": "How would you finish 'What if we just'? 👇",
+      "tags": "#officegossip #lunchbreak"
+    }
+  },
+  {
+    "thread": "gossip-b-09",
+    "picks": [
+      "gossip-b-09-o2",
+      "gossip-b-09-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "FISH MEETING 🐟"
+    },
+    "cover": [
+      "One doodled fish",
+      "hit the roadmap 🐟"
+    ],
+    "loop": [
+      "What's new on the",
+      "secret project?"
+    ],
+    "hookText": [
+      "CLASSIFIED",
+      "Upstairs is hiding",
+      "Project Pelican 🤫"
+    ],
+    "chatter": [
+      "pelican?!",
+      "peek!",
+      "later when?",
+      "arrow moved!",
+      "draw a fish",
+      "new meeting!",
+      "so important",
+      "🐟"
+    ],
+    "burst": [
+      "🐟",
+      "🤫",
+      "➡️",
+      "📅",
+      "💥"
+    ],
+    "post": {
+      "short": "Secret project Pelican is one word and an arrow to 'later'. You say draw a fish beside it. Now there is a meeting, a roadmap item and my bot's name on it. 🐟🤫",
+      "shortTags": "#projectlife #officehumor",
+      "body": "All anyone knows about the secret project upstairs is its codename, Pelican, and one arrow on a whiteboard.\n\nYou send your bot to peek, then have it draw a little fish. By the afternoon there is a meeting about the fish question, and soon your bot is on the roadmap, bursting with importance.\n\nIf the session limit has you idle, come and trade rumours with your bot. Leave the markers alone.",
+      "ask": "What do you think Pelican really is? 👇",
+      "tags": "#officegossip #secretproject"
+    }
+  },
+  {
+    "thread": "gossip-b-10",
+    "picks": [
+      "gossip-b-10-o2",
+      "gossip-b-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "DEAR THING 💌"
+    },
+    "cover": [
+      "Invoices now say",
+      "\"Dear Thing\" 💌"
+    ],
+    "loop": [
+      "What happened when",
+      "the boss coded?"
+    ],
+    "hookText": [
+      "UH-OH…",
+      "The boss took a",
+      "coding course 💻"
+    ],
+    "chatter": [
+      "thing?!",
+      "which thing?",
+      "thing2!",
+      "growth!",
+      "merge it?",
+      "on a Friday!",
+      "so warm",
+      "💌"
+    ],
+    "burst": [
+      "💻",
+      "💌",
+      "🧾",
+      "🚀",
+      "😅"
+    ],
+    "post": {
+      "short": "The boss renamed every billing variable to 'thing'. You say let him merge it. He did, late on a Friday, and the invoices greeted people as 'Dear Thing'. 💻💌",
+      "shortTags": "#devhumor #codereview",
+      "body": "One weekend course later, the boss opened a pull request that turned each billing variable into 'thing'.\n\nYou pick a very gentle review, and his fix is 'thing2'. Then you let him merge. Every invoice opens with 'Dear Thing', and two customers call it the warmest letter ever sent.\n\nBetween prompts and bored? Your bot has code review gossip, kindly worded.",
+      "ask": "What would you have renamed 'thing' to? 👇",
+      "tags": "#officegossip #naminghard"
+    }
+  },
+  {
+    "thread": "gossip-b-11",
+    "picks": [
+      "gossip-b-11-o1",
+      "gossip-b-11-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HEX COUNT-IN 🔢"
+    },
+    "cover": [
+      "The boss's crowd:",
+      "a coffee machine"
+    ],
+    "loop": [
+      "Who is the boss",
+      "practising on?"
+    ],
+    "hookText": [
+      "SHHH!",
+      "A speech is being",
+      "rehearsed ☕"
+    ],
+    "chatter": [
+      "tough crowd",
+      "14 takes!",
+      "jammed!",
+      "long pause…",
+      "on three!",
+      "ha… ha!",
+      "counting in",
+      "☕"
+    ],
+    "burst": [
+      "☕",
+      "🎤",
+      "🖨️",
+      "🔢",
+      "😂"
+    ],
+    "post": {
+      "short": "The boss tried one printer joke fourteen times on the coffee machine. You plan to laugh on the day. The bot counting us in counts in hexadecimal. ☕🔢",
+      "shortTags": "#officehumor #devjokes",
+      "body": "Your bot caught the boss rehearsing the all-hands opener to the coffee machine, which gave him nothing.\n\nYou ask for the joke: a printer, the word 'jammed' and a pause longer than the joke itself. You vow to laugh on the day, and Agent 8 will count everyone in, in hexadecimal.\n\nStuck waiting on a limit? Refill your cup and let your bot leak the rest of the office news.",
+      "ask": "Would you laugh on cue for your boss? 👇",
+      "tags": "#officegossip #allhands"
+    }
+  }
+]

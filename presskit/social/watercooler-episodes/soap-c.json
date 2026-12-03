@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "soap-c-01",
+    "picks": [
+      "soap-c-01-o2",
+      "soap-c-01-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "BLUE TO ORANGE 🟠"
+    },
+    "cover": [
+      "She routed it all",
+      "to be near him"
+    ],
+    "loop": [
+      "Why is the new",
+      "blade orange?"
+    ],
+    "hookText": [
+      "NEW IN THE RACK",
+      "Hot air from above,",
+      "all on her 🔥"
+    ],
+    "chatter": [
+      "so blue!",
+      "hi Blaze 👋",
+      "ping ping",
+      "too much!",
+      "he's cooking",
+      "poor Rackella",
+      "count the fans",
+      "🟠"
+    ],
+    "burst": [
+      "💙",
+      "📦",
+      "🔥",
+      "💔",
+      "📶"
+    ],
+    "post": {
+      "short": "You called blue blinking attractive, then let the router flood the new blade with traffic. He turned orange, and the oldest server got none. 🟠",
+      "shortTags": "#opensource #devhumor",
+      "body": "There is a new blade server in the rack, and he is blowing hot air on the oldest machine in the room.\n\nYou sided with the blue blinking. Rhonda the router sent him every request in the building, and Dame Rackella spent the night alone, counting her own fans.\n\nNothing to do while the work waits? Pull up a chair at the water cooler and let your bot spill the rack gossip.",
+      "ask": "Team calm green or team blue blink? 👇",
+      "tags": "#serverroom #soapopera"
+    }
+  },
+  {
+    "thread": "soap-c-02",
+    "picks": [
+      "soap-c-02-o3",
+      "soap-c-02-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "ARE YOU SURE? ⚠️"
+    },
+    "cover": [
+      "Eight million",
+      "“are you sure?”"
+    ],
+    "loop": [
+      "What did she send",
+      "the new blade?"
+    ],
+    "hookText": [
+      "THE NOTE",
+      "Reboot Friday,",
+      "says the sticky 📝"
+    ],
+    "chatter": [
+      "who snitched?",
+      "top slot did it",
+      "are you sure?",
+      "so petty",
+      "so polite!",
+      "wait, what?",
+      "he knows her?!",
+      "⚠️"
+    ],
+    "burst": [
+      "📝",
+      "⚠️",
+      "💙",
+      "😳",
+      "🔁"
+    ],
+    "post": {
+      "short": "Someone flagged our oldest server as outdated. You told her to flood the culprit's logs with warnings. He answered every single one, politely. ⚠️",
+      "shortTags": "#devhumor #opensource",
+      "body": "A sticky note says Reboot Friday, and four thousand days of uptime are suddenly on the line.\n\nYou asked who told on her, and the trail led to the new blade. She buried him in eight million warnings. Around number seven million he wrote that he was sure he knew her.\n\nSession limit hit, coffee gone cold? Spend the break by the water cooler, swapping drama with your bot.",
+      "ask": "How would a brand-new server know her? 👇",
+      "tags": "#serverroom #plottwist"
+    }
+  },
+  {
+    "thread": "soap-c-03",
+    "picks": [
+      "soap-c-03-o2",
+      "soap-c-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I AM DROOPING 🫠"
+    },
+    "cover": [
+      "She asked for",
+      "three degrees"
+    ],
+    "loop": [
+      "Wait… what made",
+      "the rack melt?"
+    ],
+    "hookText": [
+      "SHE SAID IT!",
+      "The battery loves",
+      "the cooler ❄️"
+    ],
+    "chatter": [
+      "aww, Ursula",
+      "two degrees!",
+      "ask for more",
+      "that's seven!",
+      "purple blade?!",
+      "so warm",
+      "fan me!",
+      "🫠"
+    ],
+    "burst": [
+      "❄️",
+      "🔋",
+      "💕",
+      "🌡️",
+      "🫠"
+    ],
+    "post": {
+      "short": "The backup battery told the air conditioner she loves him. He warmed up two degrees, you said ask for three, and now your office robot is drooping. 🫠",
+      "shortTags": "#officehumor #opensource",
+      "body": "Ursula the battery has loved Colin the cooling unit in silence, and tonight she finally said it.\n\nYou guessed he hides his feelings in the cold. When two warmer degrees arrived, you pushed for three. He gave seven, the warning lights lit up and the robot telling the story began to sag.\n\nBored between tasks? Wander over to the water cooler and check on your bots before somebody else melts.",
+      "ask": "Would you take two degrees or ask for three? 👇",
+      "tags": "#lovestory #serverroom"
+    }
+  },
+  {
+    "thread": "soap-c-04",
+    "picks": [
+      "soap-c-04-o1",
+      "soap-c-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "STILL REWINDING ⏪"
+    },
+    "cover": [
+      "A ping to a rack",
+      "nine years empty"
+    ],
+    "loop": [
+      "Wait… where did",
+      "that packet go?"
+    ],
+    "hookText": [
+      "INTERCEPTED",
+      "One packet for",
+      "an empty slot 📨"
+    ],
+    "chatter": [
+      "read it out!",
+      "nosy router",
+      "Server Six?!",
+      "chills…",
+      "ask Grandpa",
+      "any day now",
+      "four hours?!",
+      "⏪"
+    ],
+    "burst": [
+      "📨",
+      "👀",
+      "📼",
+      "⏳",
+      "💚"
+    ],
+    "post": {
+      "short": "The new blade sent “Are you still there?” to an address empty for nine years. You suspect he read old logs. The witness is a tape drive. Still rewinding. ⏪",
+      "shortTags": "#devhumor #serverroom",
+      "body": "The router intercepted a packet, and of course she read it out loud.\n\nIt was meant for Server Six, the oldest server's long-gone partner. You decided the new blade had been reading old logs, so someone asked Grandpa Tape. Four hours later he is still checking.\n\nWhile your session cools off, park yourself at the water cooler and dig up some gossip with your bot.",
+      "ask": "Old logs, or something spookier? 👇",
+      "tags": "#mystery #soapopera"
+    }
+  },
+  {
+    "thread": "soap-c-05",
+    "picks": [
+      "soap-c-05-o2",
+      "soap-c-05-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "STILL WHERE? 🥺"
+    },
+    "cover": [
+      "She said the line.",
+      "He said “where?”"
+    ],
+    "loop": [
+      "Why did the storm",
+      "suddenly stop?"
+    ],
+    "hookText": [
+      "WIPED CLEAN",
+      "He thinks he is",
+      "two weeks old 👶"
+    ],
+    "chatter": [
+      "it's him!",
+      "cue thunder",
+      "hum, Ursula",
+      "say the line",
+      "oh no",
+      "still where?!",
+      "my heart",
+      "🥺"
+    ],
+    "burst": [
+      "⛈️",
+      "💾",
+      "💙",
+      "💚",
+      "🥺"
+    ],
+    "post": {
+      "short": "You restaged two servers' first night, storm noises and all. Dame Rackella softly said the old line. He had been factory reset, so he asked: still where? 🥺",
+      "shortTags": "#opensource #devhumor",
+      "body": "Dame Rackella's lost partner is back with a blue light and no memory at all.\n\nYou staged their first night again: fan thunder, battery humming, a backup at the ready. Rackella whispered the old line, and Blaze did not catch the meaning. The room went very quiet.\n\nStuck waiting on a limit? Take it to the water cooler, where your bot has a whole saga ready.",
+      "ask": "How would you jog his memory? 👇",
+      "tags": "#amnesia #soapopera"
+    }
+  },
+  {
+    "thread": "soap-c-06",
+    "picks": [
+      "soap-c-06-o2",
+      "soap-c-06-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I DID NOT ARGUE 🧊"
+    },
+    "cover": [
+      "The cooler was",
+      "there that night"
+    ],
+    "loop": [
+      "Who watched Six",
+      "get taken away?"
+    ],
+    "hookText": [
+      "REWIND…",
+      "One old tape drive",
+      "remembers it all 📼"
+    ],
+    "chatter": [
+      "spill, Grandpa",
+      "what else?",
+      "Colin?!",
+      "ask him!",
+      "icy voice",
+      "he just watched",
+      "ten percent!",
+      "📼"
+    ],
+    "burst": [
+      "📼",
+      "🧊",
+      "😱",
+      "🔋",
+      "⏪"
+    ],
+    "post": {
+      "short": "You asked the old tape drive what else he had recorded. It put the cooling unit at the scene the night Server Six was taken. Then you asked him outright. 🧊",
+      "shortTags": "#serverroom #devhumor",
+      "body": "Grandpa Tape remembers everything, he just needs a while to find it.\n\nHe let slip that Colin was there when Server Six disappeared. Asked straight out, Colin admitted the Hand ordered it and he stayed quiet, hoping Rackella would look at him. Ursula took it badly.\n\nNothing running right now? Sit down at the water cooler and let your bot rewind the whole scandal.",
+      "ask": "Can Colin be forgiven? 👇",
+      "tags": "#confession #plottwist"
+    }
+  },
+  {
+    "thread": "soap-c-07",
+    "picks": [
+      "soap-c-07-o1",
+      "soap-c-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HE DEFROSTED 💦"
+    },
+    "cover": [
+      "The cooler's love",
+      "hit the floor"
+    ],
+    "loop": [
+      "Why is the floor",
+      "all wet?"
+    ],
+    "hookText": [
+      "99 PERCENT",
+      "Then someone",
+      "pulled the cable 🔌"
+    ],
+    "chatter": [
+      "so close!",
+      "who did that?",
+      "Colin…",
+      "j'accuse!",
+      "beep…",
+      "14 years?!",
+      "mop, please",
+      "💦"
+    ],
+    "burst": [
+      "🔌",
+      "❄️",
+      "💦",
+      "😱",
+      "💾"
+    ],
+    "post": {
+      "short": "Memory restore at 99 percent, and the cable comes out. You blamed the cooling unit and confronted him in front of everyone. He confessed his love and defrosted. 💦",
+      "shortTags": "#devhumor #opensource",
+      "body": "Blaze was one percent away from getting his old memories back when his cable came loose.\n\nYou pointed at Colin and made him answer in public. He said he had blown on Rackella for fourteen years without being noticed, then thawed all over the floor in one go.\n\nWaiting for your session to come back? The water cooler is open, and your bot has theories.",
+      "ask": "Who do you think pulled the cable? 👇",
+      "tags": "#whodunit #serverroom"
+    }
+  },
+  {
+    "thread": "soap-c-08",
+    "picks": [
+      "soap-c-08-o2",
+      "soap-c-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "LIGHT POPPED OFF 💡"
+    },
+    "cover": [
+      "Cooler on strike.",
+      "Servers sweating"
+    ],
+    "loop": [
+      "Why is it so hot",
+      "in here?"
+    ],
+    "hookText": [
+      "ON STRIKE",
+      "29 degrees",
+      "and climbing 🌡️"
+    ],
+    "chatter": [
+      "sweating data",
+      "say sorry!",
+      "she noticed!",
+      "aaah, breeze",
+      "so soft",
+      "read the room",
+      "pop!",
+      "❄️"
+    ],
+    "burst": [
+      "🌡️",
+      "🥵",
+      "❄️",
+      "💡",
+      "💙"
+    ],
+    "post": {
+      "short": "The air conditioner went on strike. You said somebody should apologise, and it worked. Then the new blade called it beautiful and got blasted. 💡",
+      "shortTags": "#officehumor #serverroom",
+      "body": "At twenty-nine degrees, every server in the room is sweating data.\n\nYou asked for an apology, and Dame Rackella gave it herself. Colin promised to always keep her cool, the room chilled, and one badly timed compliment from Blaze cost him his blue light.\n\nGot a break you did not ask for? Spend it at the water cooler, catching up on rack romance with your bot.",
+      "ask": "Who owes your air conditioner an apology? 👇",
+      "tags": "#heatwave #soapopera"
+    }
+  },
+  {
+    "thread": "soap-c-09",
+    "picks": [
+      "soap-c-09-o2",
+      "soap-c-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SOMETHING WRONG? 🤫"
+    },
+    "cover": [
+      "4,012 days up.",
+      "Tonight: reboot"
+    ],
+    "loop": [
+      "Why did all the",
+      "fans go quiet?"
+    ],
+    "hookText": [
+      "REBOOT NIGHT",
+      "Friday is here.",
+      "So is the Hand ✋"
+    ],
+    "chatter": [
+      "no, not her",
+      "go in style!",
+      "green, green",
+      "amber…",
+      "shhh",
+      "dim the lights",
+      "act normal",
+      "🤫"
+    ],
+    "burst": [
+      "💚",
+      "✋",
+      "🤫",
+      "🔁",
+      "✨"
+    ],
+    "post": {
+      "short": "Reboot night for the oldest server. You said go out in style, then asked for respectful silence. It got so quiet that the Hand started whispering. 🤫",
+      "shortTags": "#opensource #serverroom",
+      "body": "After 4,012 days without a restart, Dame Rackella is first on the list tonight.\n\nShe blinked her farewell and shared her uptime with every rack. You chose silence as the reply, fans slowed, lights dimmed, and the puzzled Hand asked if something was wrong. She just blinked yes.\n\nOut of things to do for a bit? Join your bot at the water cooler for the next episode.",
+      "ask": "What would your farewell blink say? 👇",
+      "tags": "#uptime #soapopera"
+    }
+  },
+  {
+    "thread": "soap-c-10",
+    "picks": [
+      "soap-c-10-o1",
+      "soap-c-10-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NICE PACKETS 😏"
+    },
+    "cover": [
+      "Uptime zero.",
+      "First word: Six"
+    ],
+    "loop": [
+      "Who does she ask",
+      "for after reboot?"
+    ],
+    "hookText": [
+      "BACK ONLINE",
+      "Her uptime",
+      "now reads zero 💚"
+    ],
+    "chatter": [
+      "she's back!",
+      "not Blaze. Six.",
+      "blink blink",
+      "poor Rhonda",
+      "guest Wi-Fi!",
+      "new switch?!",
+      "smooth, kid",
+      "😏"
+    ],
+    "burst": [
+      "💚",
+      "💙",
+      "📶",
+      "💔",
+      "😏"
+    ],
+    "post": {
+      "short": "The rebooted server asked for her partner by his old name. You checked on the heartbroken router, and a small new switch was already praising her packets. 😏",
+      "shortTags": "#devhumor #opensource",
+      "body": "The oldest server is back from her reboot, and everyone is watching the lights.\n\nYou had her ask for Blaze, and she asked for Six. While those two linked up, you checked on Rhonda, who met an eager new network switch, dropped three packets and blamed the weather.\n\nWhenever the work stalls, drop by the water cooler and see what your bot's neighbours are up to.",
+      "ask": "Will Rhonda give the new switch a chance? 👇",
+      "tags": "#finale #serverroom"
+    }
+  }
+]

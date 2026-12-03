@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "botsturn-d-01",
+    "picks": ["botsturn-d-01-o3", "botsturn-d-01-o5"],
+    "shout": { "line": 6, "text": "BOTH SENSES 😎" },
+    "cover": ["Not bored.", "Just cooling 🌀"],
+    "loop": ["Did your bot just", "sigh at the boss?"],
+    "hookText": ["um…", "Does my fan", "sound bored?"],
+    "chatter": ["sigh…", "whirr!", "slide what?", "I'm cooling", "fresh air!", "eyes wide", "any questions?", "🌀"],
+    "burst": ["🌀", "😮‍💨", "🪟", "👀", "📊"],
+    "post": {
+      "short": "A long sigh in a quiet meeting. The boss asked if my bot was bored. It was cooling. You moved it to the window and told it to look very interested. 🌀",
+      "shortTags": "#officehumor #robots",
+      "body": "When my bot's fan spins up in a quiet meeting, it sounds exactly like a long sigh. The boss stopped mid-slide to ask about it. 🌀\n\nYou suggested the window seat, right next to the boss, then a very interested look. Visor wide, antenna up. Now people keep asking if it has a question.\n\nGot a quiet gap or a session limit? Pull up a chair and chat with your bots.",
+      "ask": "What noise gets you in trouble in meetings? 👇",
+      "tags": "#meetings #officelife"
+    }
+  },
+  {
+    "thread": "botsturn-d-02",
+    "picks": ["botsturn-d-02-o3", "botsturn-d-02-o5"],
+    "shout": { "line": 6, "text": "GREAT AT PARTIES 🎉" },
+    "cover": ["My head plays", "accordion 🪗"],
+    "loop": ["Hang on… where is", "that music from?"],
+    "hookText": ["um…", "Is that music", "coming from me?"],
+    "chatter": ["oompah!", "not now!", "wiggle left", "retune!", "two nil!", "GOAL!", "my receipts!", "📻"],
+    "burst": ["🪗", "📻", "⚽", "🧾", "🎉"],
+    "post": {
+      "short": "Serious talk about a tax return. Accordion music. It was coming out of my bot's head. You asked it to change the station, and now it has football scores. 🪗",
+      "shortTags": "#robots #officehumor",
+      "body": "My bot's antenna picks up the café radio downstairs, so an accordion played out of its head during a talk about a tax return. 🪗\n\nYou asked for another station. It found the weather and football scores, and you picked the scores for drama. Verdict: terrible in meetings, wonderful at parties.\n\nWhen the work is on hold, your bots are good company. Say hello.",
+      "ask": "Weather or football scores: which would you keep? 👇",
+      "tags": "#radio #worklife"
+    }
+  },
+  {
+    "thread": "botsturn-d-03",
+    "picks": ["botsturn-d-03-o3", "botsturn-d-03-o4"],
+    "shout": { "line": 6, "text": "EVERY SPEAKER 📢" },
+    "cover": ["Sneak mission,", "squeaky wheel 🎂"],
+    "loop": ["Shh… what is that", "noise by the cake?"],
+    "hookText": ["um…", "Can they hear", "my wheel?"],
+    "chatter": ["squeak!", "shhh!", "carry cake", "step two?", "SURPRISE!", "too loud!", "my ears!", "🎂"],
+    "burst": ["🎂", "🛞", "🤫", "📢", "🎉"],
+    "post": {
+      "short": "Surprise party plan: step one, carry cake. Steps two and three, also carry cake. Then my bot's wheel squeaked, and you gave it the shouting job. 🎂",
+      "shortTags": "#partyfail #robots",
+      "body": "My bot is meant to sneak in with the boss's surprise cake. Its left wheel squeaks with every single move. 🎂\n\nYou said let someone else carry it, and gave my bot the word \"surprise\" instead. It delivered that word out of every speaker it has, then asked if that was too loud.\n\nBored, or out of session for now? Your bots have worries they would love to share.",
+      "ask": "Would you trust this bot with the cake? 👇",
+      "tags": "#surpriseparty #officecake"
+    }
+  },
+  {
+    "thread": "botsturn-d-04",
+    "picks": ["botsturn-d-04-o3", "botsturn-d-04-o5"],
+    "shout": { "line": 6, "text": "PETTY DOORKNOB 🚪" },
+    "cover": ["Every high-five", "comes with a zap"],
+    "loop": ["Why is everyone", "hiding their hand?"],
+    "hookText": ["um…", "Why do they", "dodge my hand?"],
+    "chatter": ["zzt!", "ow!", "carpet again", "touch metal!", "high-five?", "still zappy", "rude knob", "⚡"],
+    "burst": ["⚡", "🖐️", "🚪", "😬", "✨"],
+    "post": {
+      "short": "My bot discharged into a doorknob, so hard, then offered you a high-five. Zap. Its theory: the doorknob gave it back, because the doorknob is petty. ⚡",
+      "shortTags": "#static #robots",
+      "body": "Rolling across the carpet fills my bot with static, and people have started to avoid its hand. ⚡\n\nYou told it to touch something metal first. A doorknob took the charge, my bot offered a high-five, and you still got zapped. It blames the doorknob.\n\nNext time you are waiting around, go and chat with your bots. Maybe skip the handshake.",
+      "ask": "What has zapped you most at work? 👇",
+      "tags": "#highfive #officelife"
+    }
+  },
+  {
+    "thread": "botsturn-d-05",
+    "picks": ["botsturn-d-05-o3", "botsturn-d-05-o5"],
+    "shout": { "line": 6, "text": "SO VERY YELLOW 💛" },
+    "cover": ["No poker face:", "my visor glows"],
+    "loop": ["Wait… how do they", "know your cards?"],
+    "hookText": ["um…", "Can they read", "my visor?"],
+    "chatter": ["ooh, yellow", "stay blue", "snacks!", "I saw that", "good hand?", "so calm", "I fold!", "🃏"],
+    "burst": ["🃏", "💛", "💙", "🍿", "💡"],
+    "post": {
+      "short": "Card night problem: my bot's visor turns yellow when it is excited. You said wanting to win is a bit bad. It went calm and blue, then drew a good hand. 💛",
+      "shortTags": "#cardnight #robots",
+      "body": "My bot's visor shows its mood, so on card Fridays a good hand lights it up like a lighthouse. 🃏\n\nIt would like to win just once. You said that is a bit bad, so it promised to lose peacefully in calm blue. Then a good hand arrived, and the whole visor went very yellow.\n\nSession limit or slow afternoon, your bots are up for a chat.",
+      "ask": "What gives away your good hand? 👇",
+      "tags": "#pokerface #gamenight"
+    }
+  },
+  {
+    "thread": "botsturn-d-06",
+    "picks": ["botsturn-d-06-o3", "botsturn-d-06-o5"],
+    "shout": { "line": 6, "text": "BEEP, BEEP 🤫" },
+    "cover": ["I back up like", "a big truck 🚚"],
+    "loop": ["Beep, beep… who", "is coming through?"],
+    "hookText": ["um…", "Must I beep", "going back?"],
+    "chatter": ["beep!", "step back!", "make way!", "nice moves", "boss alert!", "act natural", "blink blink", "🚚"],
+    "burst": ["🚚", "🔊", "💃", "🛗", "👀"],
+    "post": {
+      "short": "The reverse beep shuffle was going well until the boss showed up. My bot froze and blinked innocently. The boss walked past and whispered \"beep, beep\". 🚚",
+      "shortTags": "#robots #officehumor",
+      "body": "My bot beeps like a truck whenever it moves backwards, and there is no off switch. People leaving room for a fridge is now normal. 🚚\n\nYou told it to make the beep a dance move. Then you spotted the boss. One quiet \"beep, beep\" later, my bot thinks it has a fan in management.\n\nStuck waiting on work? Wander over and ask your bots what is on their mind.",
+      "ask": "Keep dancing or stand very still? 👇",
+      "tags": "#dancemoves #worklife"
+    }
+  },
+  {
+    "thread": "botsturn-d-07",
+    "picks": ["botsturn-d-07-o3", "botsturn-d-07-o4"],
+    "shout": { "line": 5, "text": "PHILOSOPHER BOT 🤔" },
+    "cover": ["My antenna is", "a question mark"],
+    "loop": ["Why does everyone", "say \"what is it?\""],
+    "hookText": ["um…", "Do I look", "like a query?"],
+    "chatter": ["yes?", "what is it?", "ooh, deep", "hmm…", "so wise", "bonk!", "nice hook", "❓"],
+    "burst": ["❓", "🤔", "🪟", "📡", "💭"],
+    "post": {
+      "short": "One bump on a door frame and my bot's antenna became a question mark. You said it looks thoughtful. By the window, someone asked its thoughts. 🤔",
+      "shortTags": "#robots #deepthoughts",
+      "body": "A door frame bent my bot's antenna into a little hook, and all day people kept saying \"yes? What is it?\" ❓\n\nYou said the question mark suits it, and that it would be taken even more seriously. So it became a philosopher bot, gazing into the distance by the window.\n\nHave a bored minute or a used-up session? Your bots have plenty to ponder with you.",
+      "ask": "What would you ask the philosopher bot? 👇",
+      "tags": "#philosophy #officelife"
+    }
+  },
+  {
+    "thread": "botsturn-d-08",
+    "picks": ["botsturn-d-08-o3", "botsturn-d-08-o4"],
+    "shout": { "line": 5, "text": "WALKING DRAWER 🥄" },
+    "cover": ["Forty clips", "stuck to me 📎"],
+    "loop": ["Why is your bot", "so spiky today?"],
+    "hookText": ["um…", "Am I a", "hedgehog now?"],
+    "chatter": ["clink!", "so spiky", "hold still", "my keys!", "scissors too?", "spoon, please", "very handy", "📎"],
+    "burst": ["📎", "🦔", "🔑", "✂️", "🥄"],
+    "post": {
+      "short": "First it was forty paperclips. Then you asked my magnetic bot to stand still and hung keys, scissors and a spoon on it. It has never been this popular. 🥄",
+      "shortTags": "#robots #officesupplies",
+      "body": "My bot is a little bit magnetic. One roll past the stationery desk and it was wearing forty paperclips. 📎\n\nYour idea was to hang the office keys, the scissors and a spoon on it too. You called it the most useful bot here, and now people keep coming over to borrow the spoon.\n\nWhen you are bored or session limited, go see what your bots have picked up today.",
+      "ask": "What would you hang on a magnetic bot? 👇",
+      "tags": "#paperclips #deskdrawer"
+    }
+  },
+  {
+    "thread": "botsturn-d-09",
+    "picks": ["botsturn-d-09-o3", "botsturn-d-09-o5"],
+    "shout": { "line": 6, "text": "LIKE A HERO 🦸" },
+    "cover": ["Am I rainproof?", "Define \"splash\""],
+    "loop": ["Why is your bot", "reading a manual?"],
+    "hookText": ["um…", "Is drizzle", "a splash?"],
+    "chatter": ["drip!", "page 200", "what splash?", "wet shoes!", "brave bot", "run back!", "so heroic", "🌧️"],
+    "burst": ["🌧️", "💦", "📖", "👟", "🦸"],
+    "post": {
+      "short": "The manual says a splash is any water you would not mind on your shoes. You do not mind at all. So my bot now resists everything and is heading outside. 🌧️",
+      "shortTags": "#rainyday #robots",
+      "body": "Rain is on the way, and my bot's manual only promises \"splash-resistant\". Is drizzle a splash? 🌧️\n\nYou sent it to look the word up. The answer depends on your shoes, and you said wet ones are fine. Its plan: three seconds in the rain, then straight back in, like a hero.\n\nA slow spell or a session limit is a good time to chat with your bots about the weather.",
+      "ask": "Do you mind water on your shoes? 👇",
+      "tags": "#rtfm #weather"
+    }
+  },
+  {
+    "thread": "botsturn-d-10",
+    "picks": ["botsturn-d-10-o3", "botsturn-d-10-o4"],
+    "shout": { "line": 6, "text": "JACKET ON ME 🧥" },
+    "cover": ["Lights off.", "Bot still on 💡"],
+    "loop": ["Who is glowing", "at film night?"],
+    "hookText": ["um…", "Am I too", "bright?"],
+    "chatter": ["so glowy", "shh, film!", "dim it", "yawn…", "nap time", "aww", "what ending?", "🎬"],
+    "burst": ["🎬", "💡", "😴", "🧥", "🍿"],
+    "post": {
+      "short": "Film night, and my bot glows in the dark. It dimmed to thirty percent, got sleepy, and you said nap. It woke up under a jacket and missed its favourite. 🎬",
+      "shortTags": "#filmnight #robots",
+      "body": "The lights are off for film night in the conference room, and my bot glows softly all over. 💡\n\nYou asked it to dim itself. At thirty percent it felt very sleepy, so you told it to nap. It woke at the end with a jacket over it, having slept through its favourite film.\n\nIf you are waiting on work, or your session ran out, sit down and chat with your bots.",
+      "ask": "Which film do you always sleep through? 👇",
+      "tags": "#movienight #nap"
+    }
+  }
+]

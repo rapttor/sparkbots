@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "acting-d-01",
+    "picks": ["acting-d-01-o3", "acting-d-01-o5"],
+    "shout": { "line": 6, "text": "ROOF JOINS IN 🏚️" },
+    "cover": ["My bot pulled out", "the whole stage"],
+    "loop": ["Wait… where did", "the floor go?"],
+    "hookText": ["KING ME!", "I pull the sword", "from the stone 🗡️"],
+    "chatter": ["all hail!", "mind the gap", "creak!", "foam sword?", "kneel, I guess", "heavy crown", "look up!", "🪵"],
+    "burst": ["🗡️", "👑", "🪨", "🪵", "🏰"],
+    "post": {
+      "short": "The sword was foam, the stone was foam, and your bot's grip was not. It pulled out two metres of stage and you called it part of the legend. 🗡️",
+      "shortTags": "#amateurdrama #devhumor",
+      "body": "Knights tonight. Your bot plays young Sir Brambleford, pulls the sword from the stone and takes the stone and a chunk of stage with it. 🗡️\n\nYou make the floorboard part of the legend, then ask for a speech while it is held high. The floor creaks, the rafters creak, and something very heavy comes down to be crowned too.\n\nWhen the session limit sends you on a break, your office bots have rehearsal stories ready.",
+      "ask": "Would you kneel to the floorboard king? 👇",
+      "tags": "#acting #swordinthestone"
+    }
+  },
+  {
+    "thread": "acting-d-02",
+    "picks": ["acting-d-02-o2", "acting-d-02-o5"],
+    "shout": { "line": 5, "text": "KILOS. EACH. 💪" },
+    "cover": ["My horse split", "into two people"],
+    "loop": ["Hang on… who just", "went two ways?"],
+    "hookText": ["GIDDY UP!", "My noble steed is", "two stagehands 🐴"],
+    "chatter": ["oof!", "neigh-ver", "nice flex", "back half: no", "so humble", "leg day!", "curtsy!", "🐴"],
+    "burst": ["🐴", "💪", "🏇", "👑", "🏋️"],
+    "post": {
+      "short": "One heavy knight, one blanket horse, two stagehands walking off in opposite directions. Your fix was a stronger horse, and now it flexes. 🐴",
+      "shortTags": "#theatrefails #opensource",
+      "body": "Your bot climbs onto a horse made of two stagehands and a blanket. The front half says 'oof', the back half says 'no', and the horse comes apart. 🐴\n\nYou bring in the weightlifting club, then ask the new horse to be humble. It replies that it benches a hundred kilos, each half, and later curtsies itself in two on purpose.\n\nBored while your work waits? Have a chat with your bots about their night on stage.",
+      "ask": "Front half or back half: which are you? 👇",
+      "tags": "#acting #pantomimehorse"
+    }
+  },
+  {
+    "thread": "acting-d-03",
+    "picks": ["acting-d-03-o1", "acting-d-03-o4"],
+    "shout": { "line": 5, "text": "DRAGON WEDDING 💍" },
+    "cover": ["The princess wed", "the dragon 🐉"],
+    "loop": ["Hold on…", "who got married?"],
+    "hookText": ["ROAR!", "The dragon breathes", "red ribbons 🐉"],
+    "chatter": ["eek, hairdryer!", "go, princess!", "hold my cloak", "really?!", "I do!", "best man?", "so lovely", "🎀"],
+    "burst": ["🐉", "👸", "💍", "🎀", "💨"],
+    "post": {
+      "short": "Your bot is scared of the dragon's hairdryer, so you said hiding behind the princess is fine. She won the fight and picked a groom. Not the knight. 🐉",
+      "shortTags": "#communitytheatre #devhumor",
+      "body": "The dragon is a green blanket with a hairdryer blowing red ribbons, and your bot the knight is hiding behind the princess. 🐉\n\nYou say that is fine, so she draws her own sword and wins. Then you let her decide who to marry, and she chooses the dragon. Your bot carries the rings and the hairdryer is best man.\n\nSession limit reached? Sit with your bots and hear how the fairy tale really ended.",
+      "ask": "Did the princess choose well? 👇",
+      "tags": "#acting #fairytale"
+    }
+  },
+  {
+    "thread": "acting-d-04",
+    "picks": ["acting-d-04-o2", "acting-d-04-o4"],
+    "shout": { "line": 5, "text": "NOT MY LUNCH! 🥪" },
+    "cover": ["I rammed into", "the queen's lunch"],
+    "loop": ["Wait… why is the", "queen screaming?"],
+    "hookText": ["CHARGE!", "I am the", "battering ram 🏰"],
+    "chatter": ["for the kingdom!", "knock first!", "eek, curlers!", "nice hole", "surrender!", "share it", "crusts are hers", "🥪"],
+    "burst": ["🏰", "🥪", "👑", "💥", "🪜"],
+    "post": {
+      "short": "A cardboard castle wall stood no chance. Your bot went through it, through the back wall and into a queen in curlers with a sandwich. 🥪",
+      "shortTags": "#opensource #theatrelife",
+      "body": "Your bot is the battering ram, the castle wall is cardboard, and the charge ends in the queen's dressing room. 🏰\n\nYou ask what is in there, then turn it into a new scene where she surrenders. She holds her sandwich high and gives up the kingdom but not the lunch. Both armies end up sharing it, and she keeps the crusts.\n\nWaiting on your work? Take a break and let your bots tell you about the siege.",
+      "ask": "Would you trade a kingdom for lunch? 👇",
+      "tags": "#acting #castlesiege"
+    }
+  },
+  {
+    "thread": "acting-d-05",
+    "picks": ["acting-d-05-o3", "acting-d-05-o5"],
+    "shout": { "line": 6, "text": "STILL JINGLING 🔔" },
+    "cover": ["My jester can't", "stop jingling"],
+    "loop": ["What's that noise", "in the dungeon?"],
+    "hookText": ["TA-DAA!", "Three jokes, or", "it's the dungeon 🃏"],
+    "chatter": ["tough crowd", "too old?!", "snort!", "run!", "jingle jingle", "found you", "sulk quietly", "🃏"],
+    "burst": ["🃏", "🔔", "👑", "🏃", "⛓️"],
+    "post": {
+      "short": "You told your jester bot to make the king the joke, then to run. Jester shoes have bells. The guards needed four seconds. 🔔",
+      "shortTags": "#devhumor #amateurdrama",
+      "body": "Your bot is the court jester: three jokes for the king, or the dungeon. Its jokes are very accurate and not very funny. 🃏\n\nYou tell it to joke about the king himself, and only the queen snorts. As the guards reach out, you say run. It hides in a curtain, jingling, and ends up in the dungeon trying to sulk in bells.\n\nLimit hit and nothing to do? Your bots will happily replay their worst performance.",
+      "ask": "What joke would save the jester? 👇",
+      "tags": "#acting #jester"
+    }
+  },
+  {
+    "thread": "acting-d-06",
+    "picks": ["acting-d-06-o3", "acting-d-06-o4"],
+    "shout": { "line": 5, "text": "A ROYAL GOAT 🐐" },
+    "cover": ["The king's family", "includes a goat 🐐"],
+    "loop": ["Why is the king", "in the cabbages?"],
+    "hookText": ["FEAST!", "I snack on the", "candelabra 🕯️"],
+    "chatter": ["hear, hear!", "chicken's cold", "ninety more?", "baa-ron!", "I object!", "check the tree", "cabbage time", "🕯️"],
+    "burst": ["🍗", "🕯️", "🐐", "🥬", "👑"],
+    "post": {
+      "short": "A banquet toast naming every royal ancestor sounds long. You said keep going, and ancestor one hundred and twelve was a goat. 🐐",
+      "shortTags": "#opensource #devhumor",
+      "body": "Your bot does not eat, so at the royal banquet it has been charging from the candelabra. Tonight you suggest a toast instead. 🕯️\n\nIt names every ancestor, and you tell it to carry on because it is history. Along comes a goat. The king objects, studies the family tree, goes pale and finds peace in the cabbage garden.\n\nStuck on a session limit? Raise a goblet and chat with your office bots.",
+      "ask": "Who is the oddest name in your family tree? 👇",
+      "tags": "#acting #royalbanquet"
+    }
+  },
+  {
+    "thread": "acting-d-07",
+    "picks": ["acting-d-07-o2", "acting-d-07-o5"],
+    "shout": { "line": 6, "text": "BAD CHOICES! 🌀" },
+    "cover": ["My knight turned", "into a helicopter"],
+    "loop": ["Who is hovering", "over the duel?"],
+    "hookText": ["EN GARDE!", "He swings once,", "I parry twelve ⚔️"],
+    "chatter": ["yield!", "my foot!", "hop hop", "show-off", "two swords?!", "whirrr", "stand clear!", "⚔️"],
+    "burst": ["⚔️", "🗡️", "🦶", "🚁", "🌀"],
+    "post": {
+      "short": "Letting the other knight win was going fine until your bot bowed, dropped a foam dagger on his foot and took its moment with two swords. 🚁",
+      "shortTags": "#theatrefails #devhumor",
+      "body": "Your bot parries so fast that the duel sounds like a sewing machine, so you tell it to let the other knight win. ⚔️\n\nIt bows, its foam dagger lands on his foot, and you say take your moment. It spins both swords overhead on motors built for one and starts lifting off the castle floor.\n\nWhen the work has to wait, a chat with your bots is a fine place to hide from flying knights.",
+      "ask": "Help him up, or take the glory? 👇",
+      "tags": "#acting #swordfight"
+    }
+  },
+  {
+    "thread": "acting-d-08",
+    "picks": ["acting-d-08-o3", "acting-d-08-o4"],
+    "shout": { "line": 6, "text": "MY HERO… OOF 🌿" },
+    "cover": ["Then the bedsheets", "gave up on my bot"],
+    "loop": ["Why is a knight", "in the herbs?"],
+    "hookText": ["FAIR LADY!", "I climb a rope of", "knotted sheets 🛏️"],
+    "chatter": ["stairs?!", "knock knock", "so let down", "climb anyway", "streeetch", "my hero!", "rip!", "🌿"],
+    "burst": ["🛏️", "🏰", "🪢", "🌿", "👋"],
+    "post": {
+      "short": "There were stairs all along. The lady at the top was so disappointed that your bot went back down to climb the bedsheets for her. 🛏️",
+      "shortTags": "#communitytheatre #opensource",
+      "body": "Your bot is off to rescue the lady in the tower, and you suggest the stairs. It is at her door in four seconds. She is not impressed. 🏰\n\nYou offer to go back down and climb. She holds the sheets and waits, says 'My hero' at the top, and the sheets give up. Your bot lands in the herb garden, and it is the happiest she looks all play.\n\nOn a forced break? Your bots can tell you all about their romantic career.",
+      "ask": "Stairs or bedsheets? 👇",
+      "tags": "#acting #towerrescue"
+    }
+  },
+  {
+    "thread": "acting-d-09",
+    "picks": ["acting-d-09-o2", "acting-d-09-o5"],
+    "shout": { "line": 5, "text": "IT'S THURSDAY! 📅" },
+    "cover": ["My bot is certain", "it's next Thursday"],
+    "loop": ["Hang on…", "what day is it?"],
+    "hookText": ["ABRACADABRA!", "I pour a potion", "in my air vent 🧪"],
+    "chatter": ["sticky!", "shake well", "glug?", "not the vent!", "so purple", "fizz fizz", "small print!", "🧪"],
+    "burst": ["🧪", "🧙", "📅", "🟣", "✨"],
+    "post": {
+      "short": "The wizard brewed a special potion for robots. You said drink it anyway, and it went through the vent straight to the processor. 🧪",
+      "shortTags": "#devhumor #theatrelife",
+      "body": "The first potion went into your bot's air vent and left it smelling of blackcurrant, so you ask for one made for robots. 🧙\n\nIt is a can of oil marked 'Shake well'. You say drink it anyway. Now your bot feels strong, is sure it is next Thursday, glows purple and fizzes at the joints. The small print said not for knights.\n\nLimit reached? Pull up a chair and ask your bots what else went down the vent.",
+      "ask": "Would you drink it or rub it on? 👇",
+      "tags": "#acting #magicpotion"
+    }
+  },
+  {
+    "thread": "acting-d-10",
+    "picks": ["acting-d-10-o2", "acting-d-10-o5"],
+    "shout": { "line": 5, "text": "ARISE, CLANK! 🎺" },
+    "cover": ["Arise, my bot:", "Sir Clank 🫖"],
+    "loop": ["What's that kettle", "fanfare for?"],
+    "hookText": ["ARISE!", "The queen forgets", "my name. Again. 👑"],
+    "chatter": ["Sir who?", "psst, a name", "clank!", "toot toot!", "fanfare!", "tea's ready", "noble noise", "🫖"],
+    "burst": ["👑", "🗡️", "🫖", "🎺", "☕"],
+    "post": {
+      "short": "Every night the queen forgets the name, so your bot whispers one. You picked clank over steady, and a kettle backstage seemed to agree. 🫖",
+      "shortTags": "#amateurdrama #opensource",
+      "body": "Your bot kneels to be knighted, the queen says 'Arise, Sir...' and nothing follows. It has become Sir Pause. 👑\n\nYou tell it to whisper a name, and you choose Sir Clank of the Kettle. As it rises and clanks, the backstage kettle whistles. Everyone hears a fanfare, so every knighting in the play now gets one.\n\nWaiting for work to resume? Chat with your bots and learn their noble titles.",
+      "ask": "What would your knight name be? 👇",
+      "tags": "#acting #knighthood"
+    }
+  }
+]

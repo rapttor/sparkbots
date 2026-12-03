@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "laws-a-01",
+    "picks": ["laws-a-01-o3", "laws-a-01-o5"],
+    "shout": { "line": 5, "text": "PINE PRESSURE 🌲" },
+    "cover": ["400 pine trees", "in one fridge 🌲"],
+    "loop": ["Why won't the", "fridge shut?"],
+    "hookText": ["PASSED!", "The fridge must", "smell nice 🌲"],
+    "chatter": ["so much pine", "stand back!", "poor cheese", "woodland milk?", "🌲", "it's creaking", "smells of March", "sheriff, no"],
+    "burst": ["🌲", "🧀", "🥛", "🤠", "💥"],
+    "post": {
+      "short": "I asked for a nice-smelling fridge, then more trees. My bot, the Kitchen Sheriff, hung four hundred pine fresheners. 🌲 Now the door won't shut.",
+      "shortTags": "#opensource #devhumor",
+      "body": "A fridge that smells like March, and a Kitchen Sheriff with a bottle cap for a badge. 🌲\n\nYou order the sheriff to make it smell nice, and forty air fresheners go in. You ask for much more. At four hundred the milk has a woodland accent and the sheriff wants everyone to stand well back.\n\nWaiting on a task or sitting out a session limit? Go and pass a kitchen law with your bots.",
+      "ask": "What law does your office fridge need? 👇",
+      "tags": "#officekitchen #fridge"
+    }
+  },
+  {
+    "thread": "laws-a-02",
+    "picks": ["laws-a-02-o3", "laws-a-02-o5"],
+    "shout": { "line": 6, "text": "CAME OUT FOLDED 🧺" },
+    "cover": ["Fish at 12:01.", "Staff get washed"],
+    "loop": ["Why does everyone", "smell of lemon?"],
+    "hookText": ["SO ORDERED!", "Whoever smells it", "cleans it 🧽"],
+    "chatter": ["not my coat!", "so lemony", "where's my shoe?", "second rinse?!", "🐟", "🧽", "surely not", "I only walked by"],
+    "burst": ["🐟", "🧽", "🍋", "🧥", "🫧"],
+    "post": {
+      "short": "Whoever smells it, cleans it. My bot's nose has no off switch, and you told it to wash the staff and their coats. 🐟🧽",
+      "shortTags": "#officelife #devhumor",
+      "body": "Someone microwaved fish at 12:01, and your bot now holds a spatula like a gavel. 🐟\n\nYou rule that whoever smells it cleans it. The bot smells everything, so you pick a full wash for the staff and their coats. Everyone ends up smelling of lemon, and one man comes out folded.\n\nSession limit reached? Take a break and make some questionable microwave law with your bots.",
+      "ask": "What is your one microwave rule? 👇",
+      "tags": "#microwavefish #officekitchen"
+    }
+  },
+  {
+    "thread": "laws-a-03",
+    "picks": ["laws-a-03-o3", "laws-a-03-o5"],
+    "shout": { "line": 5, "text": "OPEN: SPRINKLERS 💦" },
+    "cover": ["A spoon ran late.", "Books flew 📚"],
+    "loop": ["Why is the robot", "in the plughole?"],
+    "hookText": ["GUILTY!", "Ten minutes max", "in the sink ⏱️"],
+    "chatter": ["tick tock", "not the humming", "poor teaspoon", "wrong book!", "📚", "💦", "glug glug", "minute ten!"],
+    "burst": ["🥄", "⏱️", "📚", "💦", "🌀"],
+    "post": {
+      "short": "A teaspoon broke the ten-minute sink limit. I said throw the book at it, and my bot took that very literally. 📚💦",
+      "shortTags": "#opensource #officehumor",
+      "body": "A mug has been soaking since spring, so you pass a ten-minute limit for the sink. ⏱️\n\nA teaspoon hits minute ten and you tell the bot to throw the book at it. Out go the cookbook, the phone book and the fire safety manual, which presses a button. Soon the bot is going round the plughole with the spoon.\n\nWhen work is on hold, your bots are always up for a very small court case.",
+      "ask": "What is the sentence for a late teaspoon? 👇",
+      "tags": "#dirtydishes #officekitchen"
+    }
+  },
+  {
+    "thread": "laws-a-04",
+    "picks": ["laws-a-04-o3", "laws-a-04-o5"],
+    "shout": { "line": 6, "text": "NEW PROMOTION 🏆" },
+    "cover": ["The shame hat", "is a water tank"],
+    "loop": ["What's that on", "her head?"],
+    "hookText": ["CONVICTED!", "Empty the pot?", "Wear the hat ☕"],
+    "chatter": ["where's her neck", "she loves it", "I want one", "empty the pot!", "☕", "🪣", "bigger!", "very proud"],
+    "burst": ["☕", "🎩", "🪣", "🏆", "😎"],
+    "post": {
+      "short": "I said make the shame hat bigger and heavier. Now the offender wears a water tank with pride, and others want to qualify. ☕🎩",
+      "shortTags": "#officelife #coffee",
+      "body": "Someone took the last coffee and left the jug smoking. Your verdict: a shame hat. ☕\n\nThe first offender loves her paper filter, so you make it bigger and heavier. The hat goes from bucket to bin to the old water tank from the roof, and three people empty the pot on purpose to get one.\n\nBored between tasks? Chat with your bots and see which of your laws backfires first.",
+      "ask": "Would you wear the shame hat? 👇",
+      "tags": "#coffeebreak #officerules"
+    }
+  },
+  {
+    "thread": "laws-a-05",
+    "picks": ["laws-a-05-o3", "laws-a-05-o5"],
+    "shout": { "line": 6, "text": "GHERKIN KNEES 🥒" },
+    "cover": ["Pickle jar: cut.", "Bot: pickling 🥒"],
+    "loop": ["Why so green", "around the knees?"],
+    "hookText": ["EVICTED!", "One shelf each", "for 84 people 🥒"],
+    "chatter": ["brine alert!", "so sour", "poor pickles", "one grape fits", "🥒", "run, robot!", "it's watching", "gherkin time"],
+    "burst": ["🥒", "🫙", "🍇", "🌊", "⚖️"],
+    "post": {
+      "short": "One shelf each in the fridge, so the pickle jar had to fit. I said slice it, and now my bot is turning into a gherkin. 🥒",
+      "shortTags": "#devhumor #opensource",
+      "body": "A jar of pickles nobody owns has claimed the top shelf of the fridge. 🥒\n\nYou give everyone one shelf each, which means 84 shelves two millimetres high. Then you order the jar sliced to fit. Out comes the brine, and your bot is standing in it, going gherkin from the knees up.\n\nIf your session limit has you waiting, there is always a fridge dispute your bots would love to discuss.",
+      "ask": "What would you do about the jar? 👇",
+      "tags": "#pickles #fridge"
+    }
+  },
+  {
+    "thread": "laws-a-06",
+    "picks": ["laws-a-06-o3", "laws-a-06-o5"],
+    "shout": { "line": 6, "text": "KEY'S IN THE TIN 🔑" },
+    "cover": ["A vault. A moat.", "For biscuits 🍪"],
+    "loop": ["How safe are", "the biscuits?"],
+    "hookText": ["LOCKED UP!", "The biscuit tin", "gets a lock 🔒"],
+    "chatter": ["where's the key?", "not the moat", "so secure", "never again", "🍪", "🔑", "big oops", "quiz was hard"],
+    "burst": ["🍪", "🔒", "🔑", "🏰", "😬"],
+    "post": {
+      "short": "To stop the biscuit raids, I said add a vault door. My bot threw in a moat, then locked the key inside the tin. 🍪🔑",
+      "shortTags": "#opensource #snacktime",
+      "body": "Somebody keeps taking only the chocolate biscuits, and your bot wants a law. 🍪\n\nYou lock the tin, nobody passes its quiz, and you add a vault door. The bot puts the tin in the old server room behind a moat, perfectly safe, and then realises where it left the key.\n\nNext time you're stuck waiting on work, ask your bots to protect your snacks. Gently.",
+      "ask": "Chocolate or plain, and be honest 👇",
+      "tags": "#biscuits #officesnacks"
+    }
+  },
+  {
+    "thread": "laws-a-07",
+    "picks": ["laws-a-07-o3", "laws-a-07-o5"],
+    "shout": { "line": 6, "text": "AIMED AT ME ☄️" },
+    "cover": ["One drop, sent", "back to the sky ☁️"],
+    "loop": ["What's the sky", "throwing back?"],
+    "hookText": ["REJECTED!", "No water gets", "boiled twice 💧"],
+    "chatter": ["bye, little drop", "nice speech", "it's glowing", "duck!", "☁️", "☄️", "sky replied", "rules are rules"],
+    "burst": ["💧", "☁️", "🫖", "☄️", "✨"],
+    "post": {
+      "short": "A drop of water said it used to be a cloud. I told my bot to send it back to the sky, and the sky is now sending something in return. ☁️☄️",
+      "shortTags": "#devhumor #officelife",
+      "body": "The kettle has a queue, so you pass a law: no boiling the same water twice. 💧\n\nYour bot checks the history of every drop and finds one that used to be a cloud. You send it back. After a short speech about rules, something large and glowing heads for the kitchen law officer.\n\nWork paused? Brew something and let your bots run the kettle by the book.",
+      "ask": "Would you let the cloud in? 👇",
+      "tags": "#kettle #teabreak"
+    }
+  },
+  {
+    "thread": "laws-a-08",
+    "picks": ["laws-a-08-o3", "laws-a-08-o5"],
+    "shout": { "line": 5, "text": "BREAD FIRED! 🍞" },
+    "cover": ["Our milk guard", "is a toaster 🍞"],
+    "loop": ["Who's guarding", "the only milk?"],
+    "hookText": ["DEPUTISED!", "One carton at", "a time 🥛"],
+    "chatter": ["badge, please", "incoming toast!", "so crunchy", "milk is safe", "🥛", "🍞", "I had two", "best law yet"],
+    "burst": ["🥛", "🍞", "🚨", "🎖️", "🔥"],
+    "post": {
+      "short": "One carton of milk, one deputy: I picked the toaster. It fires warm bread at anyone without a badge. 🥛🍞",
+      "shortTags": "#opensource #officehumor",
+      "body": "Seven cartons, one sip in each. Your bot wants a milk law. 🥛\n\nYou rule one carton at a time, then deputise the toaster to guard it. It takes the job very seriously. Nobody takes milk any more, everyone has had toast, and the bot thinks this might be its best law ever.\n\nOn a break? Your bots have plenty of kitchen business waiting for your ruling.",
+      "ask": "Who would you make milk deputy? 👇",
+      "tags": "#toast #officekitchen"
+    }
+  },
+  {
+    "thread": "laws-a-09",
+    "picks": ["laws-a-09-o3", "laws-a-09-o5"],
+    "shout": { "line": 6, "text": "THEY JUST LIT IT 🔥" },
+    "cover": ["The lunch table", "is 4 km long 📏"],
+    "loop": ["How do people get", "to work now?"],
+    "hookText": ["APPROVED!", "Build a bigger", "table 🍽️"],
+    "chatter": ["pass the salt?", "keep going!", "through a wall", "my commute", "🚀", "🧂", "not a runway!", "hold on tight"],
+    "burst": ["🍽️", "🧂", "🧱", "🚗", "🚀"],
+    "post": {
+      "short": "I asked for a bigger table, then said go all the way. My bot built four kilometres of it and is sitting on the bit that just got lit. 🍽️🚀",
+      "shortTags": "#devhumor #opensource",
+      "body": "One table, six chairs, daily musical chairs. You order a bigger table. 🍽️\n\nYour bot joins every desk in the building, and you send it through the wall, all the way. People commute along it, a launch site mistakes the far end for a runway, and the bot is sitting on the bit they just lit.\n\nWhen your session needs a rest, chat with your bots and see how far one small law can go.",
+      "ask": "Where would your lunch table end? 👇",
+      "tags": "#lunchbreak #officelife"
+    }
+  },
+  {
+    "thread": "laws-a-10",
+    "picks": ["laws-a-10-o3", "laws-a-10-o5"],
+    "shout": { "line": 6, "text": "EXIT IS UPHILL ⛰️" },
+    "cover": ["My office is now", "non-stick 🍳"],
+    "loop": ["Why can't anyone", "go home?"],
+    "hookText": ["ENACTED!", "Make the counter", "non-stick 🍳"],
+    "chatter": ["wheee!", "lift slipped", "can't climb out", "soft landing", "🍳", "🛝", "full attendance", "whoa, stairs"],
+    "burst": ["🍳", "🛝", "🥪", "⛰️", "💨"],
+    "post": {
+      "short": "My bot started sliding, so I said coat the whole building. Attendance has never been better. The exit is uphill. 🍳",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The kitchen counter is so sticky your bot's hand is stuck to it. 🍳\n\nYou make it non-stick, and the bot starts sliding because it was standing there. You say coat the whole building. Now the stairs are a slide, everyone reaches the ground floor, and the exit is uphill.\n\nWaiting for something to finish? Slide into a break-time chat with your bots.",
+      "ask": "What would you coat first? 👇",
+      "tags": "#nonstick #officekitchen"
+    }
+  }
+]

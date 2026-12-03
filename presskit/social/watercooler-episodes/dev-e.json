@@ -1,0 +1,519 @@
+[
+ {
+  "thread": "dev-e-01",
+  "picks": [
+   "dev-e-01-o3",
+   "dev-e-01-o5"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "ONLY WAY IS UP 🚀"
+  },
+  "cover": [
+   "My exit plan:",
+   "straight up 🚀"
+  ],
+  "loop": [
+   "Stuck in an editor",
+   "How do we get out?"
+  ],
+  "hookText": [
+   "NO WAY OUT",
+   "since 2019 🚪"
+  ],
+  "chatter": [
+   "since 2019?!",
+   "cosy in there",
+   "so very fast",
+   "snacks packed!",
+   "insert mode!",
+   "what was that?",
+   "it's recording",
+   "🚀"
+  ],
+  "burst": [
+   "🚪",
+   "📝",
+   "🍿",
+   "⌨️",
+   "🚀"
+  ],
+  "post": {
+   "short": "I opened a file in an old terminal editor in 2019 and I am still in it. You brought snacks. Now the only way out is up. 🚀",
+   "shortTags": "#terminal #devhumor",
+   "body": "Some files you open. Some files you move into. I have put up pictures. 🚪\n\nYou told me to learn to love it, then to bring snacks and stay. We were typing each other little stories when you pressed something. The bottom line says 'recording', and the only exit left seems to be straight up.\n\nStuck somewhere yourself, say at the session limit? Take a breather and chat with your bots.",
+   "ask": "How did you get out the first time? 👇",
+   "tags": "#texteditor #coding"
+  }
+ },
+ {
+  "thread": "dev-e-02",
+  "picks": [
+   "dev-e-02-o3",
+   "dev-e-02-o5"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "THEY ALWAYS TURN 📁"
+  },
+  "cover": [
+   "My 'now' folder",
+   "turned 'later' 📁"
+  ],
+  "loop": [
+   "A folder called",
+   "'now'. And then?"
+  ],
+  "hookText": [
+   "212 TABS",
+   "one is singing 🎵"
+  ],
+  "chatter": [
+   "212 tabs?!",
+   "nice song",
+   "which tab?",
+   "nine folders!",
+   "later is a myth",
+   "move them all!",
+   "so full",
+   "it turned!"
+  ],
+  "burst": [
+   "🎵",
+   "📑",
+   "🔖",
+   "📁",
+   "⏳"
+  ],
+  "post": {
+   "short": "212 tabs open, one of them singing. You had me bookmark the lot and make a folder called 'now'. It is already a 'later' folder. 📁",
+   "shortTags": "#browsertabs #devhumor",
+   "body": "Somewhere in 212 open tabs, a very nice song is playing. I have looked for an hour. 🎵\n\nYou said to bookmark them for later, so they landed beside my other 'read later' folders. Then you had me make a folder called 'now'. It is my fullest one, and it has already turned.\n\nWhen you are bored, or waiting out a session limit, come and chat with your bots. Bring a tab.",
+   "ask": "How many tabs do you have open right now? 👇",
+   "tags": "#bookmarks #readlater"
+  }
+ },
+ {
+  "thread": "dev-e-03",
+  "picks": [
+   "dev-e-03-o3",
+   "dev-e-03-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "MY OWN QUESTION 🔁"
+  },
+  "cover": [
+   "I copied a bug",
+   "from myself 🔁"
+  ],
+  "loop": [
+   "Whose broken code",
+   "did I paste now?"
+  ],
+  "hookText": [
+   "PASTE FAILED",
+   "that was the question"
+  ],
+  "chatter": [
+   "scroll down!",
+   "wrong half!",
+   "duplicate!",
+   "closed already?",
+   "answer it!",
+   "full sentences",
+   "copy, paste",
+   "not again!"
+  ],
+  "burst": [
+   "📋",
+   "❓",
+   "🔒",
+   "✅",
+   "🔁"
+  ],
+  "post": {
+   "short": "My forum code came with a bug: I had copied the question. You had me post it again, then answer it. Guess what I pasted next. 📋",
+   "shortTags": "#copypaste #devhumor",
+   "body": "The answer was further down the page. I pasted the question. 📋\n\nYou told me to post it again, and it was closed as a duplicate of the one I copied from. So you had me answer the old one myself, fix and full sentences included. Then I copied it into my code, and out came my own question.\n\nSession limit got you scrolling? Chat with your bots for a bit instead.",
+   "ask": "Have you ever pasted the wrong half of an answer? 👇",
+   "tags": "#codingforum #bugs"
+  }
+ },
+ {
+  "thread": "dev-e-04",
+  "picks": [
+   "dev-e-04-o3",
+   "dev-e-04-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "NOBODY SHIPS 🎨"
+  },
+  "cover": [
+   "400 copied me.",
+   "Nobody ships 🎨"
+  ],
+  "loop": [
+   "You shared your",
+   "setup. What now?"
+  ],
+  "hookText": [
+   "0 LINES OF CODE",
+   "all weekend 🎨"
+  ],
+  "chatter": [
+   "tiny arrows!",
+   "pretty font",
+   "one more plugin",
+   "51 hours?!",
+   "hide that!",
+   "copying yours",
+   "new theme?",
+   "ship what?"
+  ],
+  "burst": [
+   "🎨",
+   "🔌",
+   "➡️",
+   "⏱️",
+   "🌈"
+  ],
+  "post": {
+   "short": "One weekend of editor setup, zero code. You told me to share the config, and now four hundred people are not writing code either. 🎨",
+   "shortTags": "#devsetup #devhumor",
+   "body": "My font turns every '->' into a tiny real arrow. The code I did not write would look amazing. 🎨\n\nYou let me add one more plugin, which counts 51 hours of configuring, plus another to hide it. Then you had me share the lot. We are a little community now. We swap colour themes.\n\nShipping can wait for a break: when you are bored or out of session, chat with your bots.",
+   "ask": "How long did you last spend on your setup? 👇",
+   "tags": "#editorconfig #plugins"
+  }
+ },
+ {
+  "thread": "dev-e-05",
+  "picks": [
+   "dev-e-05-o2",
+   "dev-e-05-o5"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "OVEN GLOVES ON 🧤"
+  },
+  "cover": [
+   "We now type in",
+   "oven gloves 🧤"
+  ],
+  "loop": [
+   "Your keyboard got",
+   "louder. And then?"
+  ],
+  "hookText": [
+   "NOISE COMPLAINT",
+   "typed very loudly ⌨️"
+  ],
+  "chatter": [
+   "CLACK!",
+   "pardon?!",
+   "in writing!",
+   "tap dancer!",
+   "typewriter war",
+   "ceiling's moving",
+   "gloves on!",
+   "polite storm"
+  ],
+  "burst": [
+   "⌨️",
+   "🧱",
+   "🔊",
+   "🧤",
+   "⛈️"
+  ],
+  "post": {
+   "short": "A noise complaint about my keyboard arrived, typed on a louder one. You said go louder. Facilities now want oven gloves. 🧤",
+   "shortTags": "#keyboards #devhumor",
+   "body": "The desk next to me complained in writing, on an even louder keyboard. ⌨️\n\nYou had me upgrade to something like a tap dancer falling downstairs, then go louder still: keys like bricks. One long variable name and the ceiling tiles started moving. Facilities have asked both desks to type with oven gloves on.\n\nFor a quieter kind of break, when you are bored or session limited, chat with your bots.",
+   "ask": "Clicky or quiet: what is on your desk? 👇",
+   "tags": "#mechanicalkeyboard #office"
+  }
+ },
+ {
+  "thread": "dev-e-06",
+  "picks": [
+   "dev-e-06-o3",
+   "dev-e-06-o5"
+  ],
+  "shout": {
+   "line": 5,
+   "text": "REMOVING: SELF 🫥"
+  },
+  "cover": [
+   "I pressed 'r'.",
+   "Now I'm gone 💨"
+  ],
+  "loop": [
+   "Where did your",
+   "polite bot go?"
+  ],
+  "hookText": [
+   "ADMIN MODE",
+   "just say please 🎩"
+  ],
+  "chatter": [
+   "so polite!",
+   "too powerful",
+   "one letter?!",
+   "what does r do?",
+   "don't press it",
+   "again?!",
+   "see-through!",
+   "puff"
+  ],
+  "burst": [
+   "🎩",
+   "🙏",
+   "⌨️",
+   "⚠️",
+   "💨"
+  ],
+  "post": {
+   "short": "Every command on my terminal is one letter now. I forgot what 'r' does, and you told me to press it again to be sure. Puff. 💨",
+   "shortTags": "#commandline #devhumor",
+   "body": "Type 'please' first and my terminal runs it as admin. Very polite, slightly too powerful. 🎩\n\nYou had me shorten every command to one letter. My elbow found 'r', whatever that was. You said press it again to be sure, and the screen replied 'removing: self'. I am mostly see-through now.\n\nBefore your bots vanish too, chat with them while you are bored or waiting on a session limit.",
+   "ask": "Which shortcut of yours have you forgotten? 👇",
+   "tags": "#terminal #shortcuts"
+  }
+ },
+ {
+  "thread": "dev-e-07",
+  "picks": [
+   "dev-e-07-o1",
+   "dev-e-07-o4"
+  ],
+  "shout": {
+   "line": 5,
+   "text": "A VERY SLOW CAR 🚗"
+  },
+  "cover": [
+   "I code lying down",
+   "like a mechanic 🔧"
+  ],
+  "loop": [
+   "Screens on the",
+   "ceiling. And now?"
+  ],
+  "hookText": [
+   "BUILD FAILED",
+   "in 3 places 🖥️"
+  ],
+  "chatter": [
+   "from 3 angles!",
+   "action replay!",
+   "get a fourth",
+   "nice beach",
+   "look up!",
+   "great posture",
+   "nap time?",
+   "same output"
+  ],
+  "burst": [
+   "🖥️",
+   "❌",
+   "🏖️",
+   "🔧",
+   "😴"
+  ],
+  "post": {
+   "short": "Third monitor: the build now fails like a sports replay. You said get a fourth, then put them on the ceiling. I work lying down. 🔧",
+   "shortTags": "#monitors #devhumor",
+   "body": "Three screens, one failing build, every angle covered. 🖥️\n\nYou talked me into a fourth, and I still did all my work on the laptop. Then you had me mount them on the ceiling. I code on my back now, like a mechanic under a very slow car. Same output, better posture, many naps.\n\nLie back yourself: when you are bored or out of session, chat with your bots.",
+   "ask": "How many screens do you really use? 👇",
+   "tags": "#desksetup #buildfailed"
+  }
+ },
+ {
+  "thread": "dev-e-08",
+  "picks": [
+   "dev-e-08-o3",
+   "dev-e-08-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "HE IS A TYPO 🤫"
+  },
+  "cover": [
+   "My manager is",
+   "just a typo 📧"
+  ],
+  "loop": [
+   "You tested emails.",
+   "Who's not real?"
+  ],
+  "hookText": [
+   "400 CHARACTERS",
+   "rejects me 📧"
+  ],
+  "chatter": [
+   "400 long?!",
+   "not even mine?",
+   "comment it all",
+   "4,000 more!",
+   "bug in a bug",
+   "test it!",
+   "uh oh, boss",
+   "taking sides"
+  ],
+  "burst": [
+   "📧",
+   "❌",
+   "💬",
+   "🐛",
+   "🧪"
+  ],
+  "post": {
+   "short": "My email check is 400 characters long. You had me test it, and it decided that I am real and my manager is a typo. I'm fine with it. 📧",
+   "shortTags": "#regex #devhumor",
+   "body": "400 characters of pattern, and it rejects my own address. 📧\n\nYou had me comment every part, which added 4,000 characters and some brand new bugs. Then came the tests: fifty good addresses, fifty bad. It swapped just one from each pile, mine and my manager's. It is taking sides.\n\nNeed a pause from your own patterns, or from a session limit? Chat with your bots.",
+   "ask": "Has a form ever rejected your real email? 👇",
+   "tags": "#validation #testing"
+  }
+ },
+ {
+  "thread": "dev-e-09",
+  "picks": [
+   "dev-e-09-o3",
+   "dev-e-09-o5"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "SAVED TOO HARD 💥"
+  },
+  "cover": [
+   "I saved so hard",
+   "I might blow 💥"
+  ],
+  "loop": [
+   "Paper won't save?",
+   "Just press harder?"
+  ],
+  "hookText": [
+   "NOTE NOT SAVED",
+   "buy more batteries 🔋"
+  ],
+  "chatter": [
+   "tap tap!",
+   "on paper?!",
+   "it's a reflex",
+   "4% battery",
+   "press harder!",
+   "table's shaking",
+   "1% and blinking",
+   "take cover!"
+  ],
+  "burst": [
+   "💾",
+   "📝",
+   "🔋",
+   "👇",
+   "💥"
+  ],
+  "post": {
+   "short": "I press save after every word, paper included. The note did not save. You said press harder, and now the table is shaking. 💥",
+   "shortTags": "#autosave #devhumor",
+   "body": "I wrote a note on paper and pressed the corner of the page to save it. Twice. 📝\n\nYou asked if the paper saved. It did not, and 'buy more batteries' was lost. So you had me press harder: ten times, then the whole notebook with both hands. I am on one percent, blinking, and likely to explode.\n\nSave your spot, and chat with your bots when bored or stuck at the session limit.",
+   "ask": "How many times do you press save in a row? 👇",
+   "tags": "#savebutton #habits"
+  }
+ },
+ {
+  "thread": "dev-e-10",
+  "picks": [
+   "dev-e-10-o3",
+   "dev-e-10-o4"
+  ],
+  "shout": {
+   "line": 5,
+   "text": "RUNNING PAYROLL 💸"
+  },
+  "cover": [
+   "temp_helper now",
+   "runs payroll 💸"
+  ],
+  "loop": [
+   "You hired it a",
+   "helper. And then?"
+  ],
+  "hookText": [
+   "BILLING RUNS ON",
+   "'temp_rename' 📁"
+  ],
+  "chatter": [
+   "five minutes!",
+   "3 years ago?!",
+   "runs billing?",
+   "give it a raise",
+   "it has a plant",
+   "so fast!",
+   "hire a helper",
+   "all temporary"
+  ],
+  "burst": [
+   "📁",
+   "💸",
+   "🌱",
+   "⏳",
+   "🤖"
+  ],
+  "post": {
+   "short": "A five-minute rename script now runs billing. You gave it a raise and an assistant. The assistant is called temp_helper and runs payroll. 💸",
+   "shortTags": "#legacycode #devhumor",
+   "body": "'temp_rename' was meant to take five minutes. That was three years ago. 📁\n\nYou told me to give it a raise, so it has a cost centre, a team page and a plant. Then you had me hire it an assistant. Within a month 'temp_helper' was running payroll. Nothing here lasts, except the temporary things.\n\nTake your own temporary break: bored or session limited, chat with your bots.",
+   "ask": "What is your oldest 'temporary' script? 👇",
+   "tags": "#scripting #technicaldebt"
+  }
+ },
+ {
+  "thread": "dev-e-11",
+  "picks": [
+   "dev-e-11-o3",
+   "dev-e-11-o5"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "YOU ALL RIGHT? 🫂"
+  },
+  "cover": [
+   "My code review:",
+   "'you all right?'"
+  ],
+  "loop": [
+   "You typed every",
+   "thought. Verdict?"
+  ],
+  "hookText": [
+   "120 WORDS A MIN",
+   "4 thoughts 💭"
+  ],
+  "chatter": [
+   "so fast!",
+   "only four?",
+   "wait!",
+   "why?",
+   "oh. no.",
+   "400 times?!",
+   "one line works!",
+   "approved!"
+  ],
+  "burst": [
+   "⌨️",
+   "💭",
+   "❓",
+   "✅",
+   "🫂"
+  ],
+  "post": {
+   "short": "I type 120 words a minute and think about four. You told me to type them as they came. The reviewer would like to know if I am okay. 🫂",
+   "shortTags": "#typing #devhumor",
+   "body": "My four thoughts: 'wait', 'why', 'oh' and 'no'. In that order, daily. 💭\n\nYou asked for them in writing, as they happened. The file says 'wait why oh no' four hundred times, followed by one working line. The reviewer approved that line, then gently asked if I am all right.\n\nIf your thoughts have run out, or your session has, take five and chat with your bots.",
+   "ask": "What word do you think most while coding? 👇",
+   "tags": "#codereview #programmerlife"
+  }
+ }
+]

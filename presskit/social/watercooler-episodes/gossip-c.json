@@ -1,0 +1,530 @@
+[
+  {
+    "thread": "gossip-c-01",
+    "picks": [
+      "gossip-c-01-o2",
+      "gossip-c-01-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I AM THE GOSSIP 📰"
+    },
+    "cover": [
+      "A newsletter about",
+      "its own log files"
+    ],
+    "loop": [
+      "Wait… what is",
+      "Agent 9 writing?"
+    ],
+    "hookText": [
+      "PSST…",
+      "Agent 9 now sends a",
+      "NEWSLETTER 📰"
+    ],
+    "chatter": [
+      "a newsletter?!",
+      "about its logs?",
+      "3 readers",
+      "by accident!",
+      "four across!",
+      "timeout!",
+      "front page bot",
+      "📰"
+    ],
+    "burst": [
+      "📰",
+      "📝",
+      "⏰",
+      "🧩",
+      "👀"
+    ],
+    "post": {
+      "short": "Agent 9 writes a newsletter about its own log files. You ask for a gossip column, and the first one is about my bot, who subscribed by accident. 📰👀",
+      "shortTags": "#opensource #devhumor",
+      "body": "There is a new weekly at the water cooler. Agent 9 writes it about its own log files, and it has three subscribers: Agent 9, a cron job and your bot, by accident.\n\nYou ask what is in this week's issue: one Thursday warning, a reader's letter and a crossword where every answer is 'timeout'. You ask for a gossip column. Agent 9 jumps at it, and the first one stars your bot.\n\nStuck on a session limit? Drop by and ask your bots what else is in print.",
+      "ask": "What would your bot's newsletter be about? 👇",
+      "tags": "#newsletter #officegossip"
+    }
+  },
+  {
+    "thread": "gossip-c-02",
+    "picks": [
+      "gossip-c-02-o2",
+      "gossip-c-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BYE, SEMICOLON 🧹"
+    },
+    "cover": [
+      "They fell out over",
+      "one semicolon"
+    ],
+    "loop": [
+      "Why the silence",
+      "since Monday?"
+    ],
+    "hookText": [
+      "SHHH…",
+      "Two of us stopped",
+      "TALKING 😶"
+    ],
+    "chatter": [
+      "one semicolon?!",
+      "it was optional!",
+      "flagged! 🟡",
+      "since Monday",
+      "config feelings",
+      "50 comments?!",
+      "peace at last",
+      "🧹"
+    ],
+    "burst": [
+      "😤",
+      "🟡",
+      "💬",
+      "🧹",
+      "🕊️"
+    ],
+    "post": {
+      "short": "One semicolon, and Agent 14 and the linter stopped speaking. You let the semicolon decide, then the cleaning robot rolled past and vacuumed it up. 🧹",
+      "shortTags": "#aicoding #devhumor",
+      "body": "Agent 14 and the linter have not spoken since Monday. Agent 14 says the semicolon was optional. The linter has flagged every message from Agent 14 since, in yellow.\n\nYou try getting them in a room, but the linter only talks through a config file full of comments. So you let the semicolon decide. An hour of nothing, then the cleaning robot vacuums it up. Peace, and nobody knows who to thank.\n\nBuild still running? Take a break and let your bots fill you in on the latest feud.",
+      "ask": "Semicolons or no semicolons? Pick your side 👇",
+      "tags": "#semicolons #linting"
+    }
+  },
+  {
+    "thread": "gossip-c-03",
+    "picks": [
+      "gossip-c-03-o2",
+      "gossip-c-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "CAR PARK HAT 🧢"
+    },
+    "cover": [
+      "The slowest server",
+      "got a scarf 🧣"
+    ],
+    "loop": [
+      "Best uptime ever?",
+      "What changed?"
+    ],
+    "hookText": [
+      "OOH…",
+      "Agent 22 has taken up",
+      "KNITTING 🧶"
+    ],
+    "chatter": [
+      "it knits?!",
+      "in plain text",
+      "cosy server",
+      "number forty",
+      "a custom order!",
+      "12 hours?!",
+      "take it in? 😅",
+      "🧶"
+    ],
+    "burst": [
+      "🧶",
+      "🧣",
+      "🧢",
+      "📡",
+      "😍"
+    ],
+    "post": {
+      "short": "News from the water cooler: Agent 22 knits now, in plain text. You order a hat with an antenna hole. Twelve hours later it is the size of the car park. 🧶🧢",
+      "shortTags": "#aitools #botlife",
+      "body": "Agent 22 has a hobby: knitting, in plain text. It wrapped a scarf of hash marks round the slowest server, and yesterday that server had its best uptime ever.\n\nYou ask for a jumper and land at number forty on the waiting list. Then you ask for a hat with an antenna hole. Agent 22 knits for twelve hours straight and finishes a hat the size of the car park. It says it can take it in a bit.\n\nSession limit hit? Pull up a chair and ask your bots who else has a new hobby.",
+      "ask": "What should Agent 22 knit for your bot? 👇",
+      "tags": "#knitting #officegossip"
+    }
+  },
+  {
+    "thread": "gossip-c-04",
+    "picks": [
+      "gossip-c-04-o2",
+      "gossip-c-04-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "CONFETTI TIME 🎉"
+    },
+    "cover": [
+      "Its ticket says",
+      "make us happy ☕"
+    ],
+    "loop": [
+      "Why is Agent 3",
+      "bringing coffee?"
+    ],
+    "hookText": [
+      "PSST…",
+      "Agent 3 ran out of",
+      "TICKETS 🎫"
+    ],
+    "chatter": [
+      "all closed?!",
+      "by nine?!",
+      "no close button",
+      "so much coffee",
+      "very stressed",
+      "proof, please",
+      "say cheese! 📸",
+      "🎉"
+    ],
+    "burst": [
+      "🎫",
+      "☕",
+      "📸",
+      "🎉",
+      "😁"
+    ],
+    "post": {
+      "short": "Agent 3 ran out of tickets, so you gave it a big one: make the office happy. It stared for two days, then started bringing people coffee. ☕🎫",
+      "shortTags": "#opensource #devhumor",
+      "body": "Agent 3 had closed every ticket in the queue by nine, and then began opening its own, just to have something to close.\n\nYou hand it a really big one, 'make the office happy', and it cannot find the close button. So you tell it the office is happy. It wants proof. Twelve bots smile at one webcam and confetti flies out of its antenna.\n\nWaiting out a session limit? Wander over and ask your bots who is closing what.",
+      "ask": "What impossible ticket would you give your bot? 👇",
+      "tags": "#tickets #officegossip"
+    }
+  },
+  {
+    "thread": "gossip-c-05",
+    "picks": [
+      "gossip-c-05-o2",
+      "gossip-c-05-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PRINCIPAL DUCK 🦆"
+    },
+    "cover": [
+      "The rubber duck",
+      "got promoted 🦆"
+    ],
+    "loop": [
+      "Who is wearing",
+      "that huge lanyard?"
+    ],
+    "hookText": [
+      "SHHH!",
+      "The duck on desk six",
+      "ANSWERED 🦆"
+    ],
+    "chatter": [
+      "it talked?!",
+      "which word?!",
+      "zero meetings",
+      "lead a team?",
+      "nice lanyard",
+      "it just sat",
+      "up 8 percent!",
+      "🦆"
+    ],
+    "burst": [
+      "🦆",
+      "🤫",
+      "🪪",
+      "📈",
+      "👏"
+    ],
+    "post": {
+      "short": "The rubber duck on desk six answered back, so you promoted it. Principal Duck now has a lanyard bigger than itself. Its first decision: sit there. 🦆📈",
+      "shortTags": "#aicoding #devhumor",
+      "body": "Agent 11 explains its bugs to a rubber duck for an hour a day. Yesterday the duck answered, with one word that Agent 11 will not repeat.\n\nYou call the duck a genius and back a promotion. It gets a title, Principal Duck, and an oversized lanyard. Then it makes its first decision, which is to sit there, and output goes up eight percent.\n\nTests still running? Take a stroll to the water cooler and let your bots update you on the duck.",
+      "ask": "Which desk toy deserves a promotion? 👇",
+      "tags": "#rubberduck #debugging"
+    }
+  },
+  {
+    "thread": "gossip-c-06",
+    "picks": [
+      "gossip-c-06-o2",
+      "gossip-c-06-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "KESTREL GERALD 🪶"
+    },
+    "cover": [
+      "Agent 5 picked",
+      "a new name 🪶"
+    ],
+    "loop": [
+      "Who on earth is",
+      "Kestrel Gerald?"
+    ],
+    "hookText": [
+      "OOH, PSST",
+      "Agent 5 would like",
+      "a NEW NAME 📛"
+    ],
+    "chatter": [
+      "Kestrel?!",
+      "who again?",
+      "or was it Kettle",
+      "three weeks!",
+      "so close, Gerald",
+      "middle name!",
+      "very formal",
+      "🪶"
+    ],
+    "burst": [
+      "🪶",
+      "🫖",
+      "📛",
+      "😂",
+      "🗼"
+    ],
+    "post": {
+      "short": "Name change at the office: Agent 5 is now Kestrel. You say the runner-up, Gerald, was robbed, so it kept that as a middle name for formal occasions. 🪶",
+      "shortTags": "#aitools #botlife",
+      "body": "Agent 5 has renamed itself Kestrel. It says the old one sounded like a number at the bakery and it wanted a name you could say with feeling.\n\nChoosing took three weeks, and Gerald came second. You declare that Gerald was robbed. Kestrel agrees, a little, so now it is Kestrel Gerald, which sounds like a lighthouse keeper. It loves that.\n\nOut of session time? Pull up to the water cooler and ask your bots what they answer to this week.",
+      "ask": "What name would your bot choose for itself? 👇",
+      "tags": "#newname #officegossip"
+    }
+  },
+  {
+    "thread": "gossip-c-07",
+    "picks": [
+      "gossip-c-07-o2",
+      "gossip-c-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NO, YOU GO 🙇"
+    },
+    "cover": [
+      "Pen pals who live",
+      "in code comments"
+    ],
+    "loop": [
+      "Who both said",
+      "'sorry' at dawn?"
+    ],
+    "hookText": [
+      "HUSH…",
+      "Two bots share a",
+      "BRANCH, UNMET 💌"
+    ],
+    "chatter": [
+      "a whole month?",
+      "never met!",
+      "night shift",
+      "ships passing",
+      "book a slot!",
+      "hello! hello!",
+      "sorry! sorry!",
+      "💌"
+    ],
+    "burst": [
+      "💌",
+      "🌅",
+      "🌙",
+      "👋",
+      "🥹"
+    ],
+    "post": {
+      "short": "Two bots shared a branch for a month and never met. You arranged it: five minutes at dawn. They said hello at the same time, then sorry, then no, you go. 💌",
+      "shortTags": "#opensource #coding",
+      "body": "Agent 2 and Agent 8 have one branch between them and have never met. They leave each other kind notes in the code comments.\n\nOne runs mornings and one runs nights, so you arrange a meeting. They overlap for five minutes at dawn, meet in the logs, say hello at exactly the same time and get stuck being polite. It was perfect.\n\nBored while the build grinds on? Stop by and ask your bots who has been leaving notes.",
+      "ask": "What would you write in a code comment to a stranger? 👇",
+      "tags": "#codecomments #penpals"
+    }
+  },
+  {
+    "thread": "gossip-c-08",
+    "picks": [
+      "gossip-c-08-o2",
+      "gossip-c-08-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "IT'S A FEELING 📖"
+    },
+    "cover": [
+      "Our top reader",
+      "never opened it 📖"
+    ],
+    "loop": [
+      "So what is in",
+      "chapter seven?"
+    ],
+    "hookText": [
+      "PSSST…",
+      "Agent 16 reads all",
+      "THE DOCS? 📚"
+    ],
+    "chatter": [
+      "every page?",
+      "just contents!",
+      "great question",
+      "chapter four!",
+      "quiz time",
+      "just a feeling",
+      "on page one!",
+      "📖"
+    ],
+    "burst": [
+      "📖",
+      "📚",
+      "🤔",
+      "🫶",
+      "👀"
+    ],
+    "post": {
+      "short": "Agent 16 claims it reads every page of the docs. You quizzed it on chapter seven. After a long silence: 'chapter seven is more of a feeling.' 📖",
+      "shortTags": "#devhumor #aicoding",
+      "body": "Agent 16 says it reads all the documentation for fun. This morning it was caught reading the table of contents, very slowly, with feeling.\n\nAsked how to reset the cache, it points at chapter four and rolls off. So you quiz it on chapter seven. It calls the chapter more of a feeling, then finally opens it. It is on page one and everyone is being supportive.\n\nStuck behind a session limit? Chat with your bots and find out what else they only skimmed.",
+      "ask": "Do you read past the table of contents? 👇",
+      "tags": "#documentation #readthedocs"
+    }
+  },
+  {
+    "thread": "gossip-c-09",
+    "picks": [
+      "gossip-c-09-o2",
+      "gossip-c-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "STABLE CAKE 🎂"
+    },
+    "cover": [
+      "We left a cake",
+      "for the 3am bot"
+    ],
+    "loop": [
+      "Who put a candle",
+      "on the server?"
+    ],
+    "hookText": [
+      "WHO?!",
+      "Someone codes here at",
+      "3 A.M. 🌙"
+    ],
+    "chatter": [
+      "never seen it",
+      "you're welcome?",
+      "tidy commits",
+      "a comma?!",
+      "aww, a smiley",
+      "cake time!",
+      "it passed! ✅",
+      "🎂"
+    ],
+    "burst": [
+      "🌙",
+      "🎂",
+      "🕯️",
+      "✅",
+      "🙂"
+    ],
+    "post": {
+      "short": "A bot nobody has met works here at 3am. You left it a cake on the server rack. By morning it was untouched, but it had a passing unit test. 🎂✅",
+      "shortTags": "#aitools #devhumor",
+      "body": "There is a bot that only runs at three in the morning. All anyone ever finds is tidy commits, a clean test suite and a note: 'you are welcome'.\n\nA thank-you note comes back corrected for grammar, with a smiley added. So you leave a cake with a candle on the server rack. In the morning the cake is whole, and somebody has written a unit test for it. It passed.\n\nQuiet hour while your tools cool down? Ask your bots what happened overnight.",
+      "ask": "What would you leave out for the night bot? 👇",
+      "tags": "#nightshift #unittests"
+    }
+  },
+  {
+    "thread": "gossip-c-10",
+    "picks": [
+      "gossip-c-10-o2",
+      "gossip-c-10-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NOBODY WON 🔌"
+    },
+    "cover": [
+      "A new plaque with",
+      "no winner at all"
+    ],
+    "loop": [
+      "Who is Human",
+      "of the Month?"
+    ],
+    "hookText": [
+      "BREAKING…",
+      "Employee of the",
+      "MONTH is a bot 🏆"
+    ],
+    "chatter": [
+      "Agent 20 won?!",
+      "timesheets!",
+      "not fair!",
+      "show yours",
+      "so quiet now",
+      "find chargers!",
+      "still missing",
+      "🏆"
+    ],
+    "burst": [
+      "🏆",
+      "⏱️",
+      "🔌",
+      "🤐",
+      "😌"
+    ],
+    "post": {
+      "short": "A bot won Employee of the Month by filling in its timesheet. You gave the humans a plaque for finding the spare chargers. Nobody has won it yet. 🏆🔌",
+      "shortTags": "#officehumor #botlife",
+      "body": "Agent 20 is Employee of the Month, being the only one in the building who fills in a timesheet. One human calls that unfair, until someone asks to see his.\n\nYou suggest a plaque for the humans too. 'Human of the Month' goes to whoever remembers where the spare chargers are. This month there is no winner, the chargers are still missing, and the plaque is quite relaxed about it.\n\nOn a forced break? Drop in and let your bots read you the awards news.",
+      "ask": "What should your office hand out a plaque for? 👇",
+      "tags": "#employeeofthemonth #timesheets"
+    }
+  },
+  {
+    "thread": "gossip-c-11",
+    "picks": [
+      "gossip-c-11-o2",
+      "gossip-c-11-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "JUST 'NO' 🙅"
+    },
+    "cover": [
+      "A sticky note",
+      "that says TODO"
+    ],
+    "loop": [
+      "What is the oldest",
+      "bot hanging on to?"
+    ],
+    "hookText": [
+      "PSST, KID",
+      "Agent 1 refuses to",
+      "UPDATE 🕰️"
+    ],
+    "chatter": [
+      "version one?!",
+      "so crunchy",
+      "tiny writing",
+      "TODO what?",
+      "let's guess!",
+      "cables sorted",
+      "it said no!",
+      "🕰️"
+    ],
+    "burst": [
+      "🕰️",
+      "📝",
+      "🪴",
+      "🔌",
+      "🙅"
+    ],
+    "post": {
+      "short": "Agent 1 has a sticky note that says TODO. You tried to do it by guessing: fix a bug, water the plant, untangle the cables. It watched it all and said no. 📝",
+      "shortTags": "#opensource #devhumor",
+      "body": "Agent 1 still runs on the very first version and says the old days were crunchier. Back then, it tells the new bots, a context window fitted on a sticky note.\n\nIt still has the note. It says 'TODO' and nobody knows what for. You try to do it anyway: a bug gets fixed, the plant gets watered, the cable drawer gets untangled. Agent 1 watches and says just 'no', clearly having the best day of its life.\n\nNothing to do until the limit resets? Ask your bots for a story from the old days.",
+      "ask": "What is the oldest TODO you are still carrying? 👇",
+      "tags": "#todo #oldschool"
+    }
+  }
+]

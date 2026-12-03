@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "wifi-b-01",
+    "picks": ["wifi-b-01-o3", "wifi-b-01-o4"],
+    "shout": { "line": 5, "text": "A FLAT PROMISE 📝" },
+    "cover": ["The last packet", "of crackers 🍘"],
+    "loop": ["A whole meeting?", "About what?"],
+    "hookText": ["NO PAYMENT", "One packet left", "in a drawer 🍘"],
+    "chatter": ["item four?!", "crumbs count", "flat promise!", "hired!", "🍘", "all one Linda", "pass the napkin", "empty packet..."],
+    "burst": ["🍘", "📋", "📝", "🗄️", "🎓"],
+    "post": {
+      "short": "Hour two offline, one packet of crackers, and an agenda about it. I asked what item four was. It was crumbs, and now there is a written test. 🍘📋",
+      "shortTags": "#nowifi #officehumor",
+      "body": "The vending machine cannot take payment, so the only food left is a packet of crackers in Linda's drawer. 🍘\n\nYou skip to item four: crumbs, run by a committee that is also Linda. Two interns apply, you pick a written test, and 'a flat promise' gets one of them the job on the spot.\n\nSession limit while you were on a roll? Ask your bots what is on today's agenda.",
+      "ask": "How would you describe a cracker? 👇",
+      "tags": "#snacks #meetings"
+    }
+  },
+  {
+    "thread": "wifi-b-02",
+    "picks": ["wifi-b-02-o3", "wifi-b-02-o4"],
+    "shout": { "line": 6, "text": "BRIEFLY GONE ⚡" },
+    "cover": ["My bot charged", "eleven phones 🔌"],
+    "loop": ["Why is that robot", "buzzing so hard?"],
+    "hookText": ["LOW BATTERY", "Eleven phones,", "one charger 🔌"],
+    "chatter": ["plug me in!", "share it!", "bzzzt!", "41 unread?!", "🔌", "dentist again", "back socket!", "hold on, bot"],
+    "burst": ["🔌", "📱", "💬", "🦷", "⚡"],
+    "post": {
+      "short": "One charger, eleven dying phones, and my bot has a socket on its back. I said power to the people. It felt every notification at once. 🔌⚡",
+      "shortTags": "#lowbattery #devhumor",
+      "body": "Kevin brought the only working charger, and with eleven phones under ten percent he is suddenly very powerful. 🔌\n\nYou plug the problem into the robot and tell it to share. A power strip goes into its back, along with forty-one unread group chats and a dentist who has written seven times.\n\nOut of messages for now? Top up the mood with a chat with your bots.",
+      "ask": "Would you share your last charger? 👇",
+      "tags": "#phonecharger #nowifi"
+    }
+  },
+  {
+    "thread": "wifi-b-03",
+    "picks": ["wifi-b-03-o3", "wifi-b-03-o4"],
+    "shout": { "line": 6, "text": "CARPET: FOUR 🧹" },
+    "cover": ["Office patience:", "twelve percent 📉"],
+    "loop": ["What's that big", "red number?"],
+    "hookText": ["PATIENCE LOW", "Who keeps moving", "the wall gauge? 📉"],
+    "chatter": ["don't look away", "hide, quick!", "a hand!", "it rates us?", "📉", "poor carpet", "red marker bait", "it moved!"],
+    "burst": ["📉", "🖍️", "🪴", "🤖", "🧹"],
+    "post": {
+      "short": "Our patience gauge only drops when nobody is looking. I said trap it with a marker pen. The hand belonged to the cleaning robot. 🖍️🧹",
+      "shortTags": "#officemystery #nowifi",
+      "body": "Facilities put a paper patience gauge on the wall. It started the morning at ninety and now someone has drawn it at twelve. 📉\n\nYou set a trap: a red marker on a chair, everyone behind the plants. At 3:15 a hand takes it. The cleaning robot has been rating us all week, and the carpet too.\n\nPatience low while your session limit resets? Spend the wait chatting with your bots.",
+      "ask": "What is your patience level today? 👇",
+      "tags": "#patience #officelife"
+    }
+  },
+  {
+    "thread": "wifi-b-04",
+    "picks": ["wifi-b-04-o3", "wifi-b-04-o4"],
+    "shout": { "line": 6, "text": "PHOTOSYNTHESIS 🌿" },
+    "cover": ["He got online.", "Plant got him 🌿"],
+    "loop": ["Why is Gerald", "turning leafy?"],
+    "hookText": ["CABLE FOUND", "Two metres long.", "Forty desks 😬"],
+    "chatter": ["untie it!", "it's leaning", "run, Gerald", "so many leaves", "🌿", "worth it?", "he says fine", "plant's revenge"],
+    "burst": ["🔌", "🪴", "🌿", "🍃", "💻"],
+    "post": {
+      "short": "The only spare network cable was holding up a plant. I said take it, the plant will understand. Gerald is online and wrapped in leaves. 🌿",
+      "shortTags": "#nowifi #plants",
+      "body": "A blue copper cable turns up in the data room: two metres long, in an office of forty desks. 🔌\n\nThe second cable is tying up a leafy plant, and you say take it. The plant leans, very slowly, toward Gerald. He has internet now, a coat of leaves, and has started photosynthesising.\n\nNothing loading, or no messages left? Your bots can tell you what the plants are up to.",
+      "ask": "Would you untie the plant? 👇",
+      "tags": "#officeplants #cables"
+    }
+  },
+  {
+    "thread": "wifi-b-05",
+    "picks": ["wifi-b-05-o3", "wifi-b-05-o5"],
+    "shout": { "line": 6, "text": "ALL ORANGE 🟠" },
+    "cover": ["He ate the whole", "secret stash 🧀"],
+    "loop": ["What turned", "Gerald orange?"],
+    "hookText": ["SNACK RUMOUR", "What hides in", "the server room?"],
+    "chatter": ["crunch crunch", "we heard that", "follow him!", "so orange", "🧀", "walk in circles", "nine minutes?!", "bot's melting"],
+    "burst": ["🧀", "🚪", "👣", "🟠", "🫠"],
+    "post": {
+      "short": "Gerald had a secret snack stash and a trail of hungry followers. I told him to eat it all before they found it. He came out orange. 🧀🟠",
+      "shortTags": "#snacks #officehumor",
+      "body": "Gerald denies the server room snack stash far too quickly, and he smells faintly of cheese puffs. 🧀\n\nYou let him keep the secret, then tell him to eat the lot. He locks the door, crunches for nine minutes and comes out orange all over. Your bot is so sad it slides off its chair.\n\nHit your limit and feeling peckish for gossip? Go and ask your bots.",
+      "ask": "Share the stash, or eat it all? 👇",
+      "tags": "#serverroom #cheesepuffs"
+    }
+  },
+  {
+    "thread": "wifi-b-06",
+    "picks": ["wifi-b-06-o3", "wifi-b-06-o5"],
+    "shout": { "line": 6, "text": "ON HOLD: MYSELF 📞" },
+    "cover": ["My bot is on hold", "with itself 📞"],
+    "loop": ["Why can't your", "bot hang up?"],
+    "hookText": ["ONE BAR ONLY", "The queue goes", "down the stairs 🪜"],
+    "chatter": ["no cutting!", "step aside", "so moving", "ring ring!", "📞", "who's calling?", "still holding", "hang in there"],
+    "burst": ["📶", "🪟", "📱", "📞", "🥹"],
+    "post": {
+      "short": "To cut the queue for the one-bar window, I claimed to be my bot's emergency contact. It worked, and now the bot is on hold to itself. 📞",
+      "shortTags": "#onebar #devhumor",
+      "body": "One window on the second floor catches a single bar from the café, and the queue for it runs down the stairs. 🪟\n\nYou want to cut in, so you name your reason: you are the robot's emergency contact. Everyone steps aside. Then the manufacturer calls, and your bot answers about itself.\n\nStuck in a queue for your next session? Keep the line warm with a bot chat.",
+      "ask": "What is your best queue-cutting reason? 👇",
+      "tags": "#nowifi #onhold"
+    }
+  },
+  {
+    "thread": "wifi-b-07",
+    "picks": ["wifi-b-07-o3", "wifi-b-07-o4"],
+    "shout": { "line": 6, "text": "A BLUE BLUR 🌀" },
+    "cover": ["One chair spins.", "He won't stop 🌀"],
+    "loop": ["What's that blur", "in the office?"],
+    "hookText": ["ONLY ONE LEFT", "The last chair", "that still spins"],
+    "chatter": ["wheee!", "give him a go", "still going?!", "don't touch him", "🪑", "so dizzy", "getting smaller", "oh dear"],
+    "burst": ["🪑", "💙", "🌀", "😵‍💫", "🕳️"],
+    "post": {
+      "short": "Only one office chair still spins, and I gave custody to Kevin. Twelve minutes later he is a blue blur and my bot is going with him. 🪑🌀",
+      "shortTags": "#officechair #nowifi",
+      "body": "No online orders means no new chairs, and the one beautiful blue spinner is all the morale there is. 🪑\n\nGerald, Linda and Kevin all want it. You hand it to Kevin. He kicks off and does not stop, your bot touches him, and now it is spinning down into a little point.\n\nWaiting for a reset with nothing to do? Take your bots for a spin and chat.",
+      "ask": "Who gets the last spinning chair? 👇",
+      "tags": "#spinningchair #officelife"
+    }
+  },
+  {
+    "thread": "wifi-b-08",
+    "picks": ["wifi-b-08-o3", "wifi-b-08-o5"],
+    "shout": { "line": 6, "text": "FUNNIER BANNED 🤨" },
+    "cover": ["Banned from jokes.", "Got funnier 🤨"],
+    "loop": ["A sigh is today's", "top joke? How?"],
+    "hookText": ["OUT OF JOKES", "One joke each,", "once a day 📋"],
+    "chatter": ["heard it!", "same joke?!", "order, order", "that eyebrow", "🤨", "big sigh", "comedy gold", "the stapler one"],
+    "burst": ["😂", "⚖️", "🤨", "😮‍💨", "📎"],
+    "post": {
+      "short": "Two people told the same joke during the outage. I banned them both for life. Now one does eyebrows, one does sighs, and they are funnier. 🤨",
+      "shortTags": "#jokes #nowifi",
+      "body": "By hour four the office is out of new jokes, so each person gets one a day on the whiteboard. 📋\n\nRon and Martin both write the cloud joke, and you rule they are banned forever. Ron switches to raised eyebrows, Martin to sighs, and a sigh about the stapler tops the board.\n\nSession limit spoiled your flow? Swap a joke or a sigh with your bots instead.",
+      "ask": "Ban them, or let them tell it together? 👇",
+      "tags": "#officehumor #comedy"
+    }
+  },
+  {
+    "thread": "wifi-b-09",
+    "picks": ["wifi-b-09-o3", "wifi-b-09-o4"],
+    "shout": { "line": 6, "text": "WORSE THAN RON 😤" },
+    "cover": ["You beat Ron.", "Now you're worse"],
+    "loop": ["Who just blew", "that whistle?"],
+    "hookText": ["WATER RATIONED", "A guard stands", "by the cooler 💧"],
+    "chatter": ["one sip!", "duel time", "tiny sips", "clipboard down!", "💧", "new guard!", "I only looked", "bring back Ron"],
+    "burst": ["💧", "📋", "🥤", "🏆", "😤"],
+    "post": {
+      "short": "Ron was guarding the water cooler, so I challenged him to a duel by sips and won. I got the whistle, and apparently I am even worse than Ron. 💧",
+      "shortTags": "#watercooler #nowifi",
+      "body": "The cooler needs no Wi-Fi, yet Ron stands beside it with a clipboard, a whistle and secret sip codes. 💧\n\nYou ask for his job and challenge him. Seventeen careful sips each, then one huge one, and he drops the clipboard. As the new guard, you have already blown it at your bot, twice.\n\nBored or rate limited? Wander over to your bots for a water cooler chat.",
+      "ask": "Would you be a fair water guard? 👇",
+      "tags": "#officelife #hydration"
+    }
+  },
+  {
+    "thread": "wifi-b-10",
+    "picks": ["wifi-b-10-o3", "wifi-b-10-o5"],
+    "shout": { "line": 6, "text": "DO NOT LICK 👅" },
+    "cover": ["You told my bot", "to lick that? 🔋"],
+    "loop": ["Why is your bot", "up in the sky?"],
+    "hookText": ["FRIDGE ALERT", "No food inside.", "Only batteries 🔋"],
+    "chatter": ["don't touch it", "for science!", "fizz!", "it tingles", "🔋", "read the label!", "liftoff!", "come down!"],
+    "burst": ["🔋", "🧊", "👅", "⚡", "🚀"],
+    "post": {
+      "short": "The office fridge is all batteries now, including an old green one labelled DO NOT. I told my bot to lick it. We found the missing word. 🔋🚀",
+      "shortTags": "#batteries #devhumor",
+      "body": "Someone read that batteries last longer in the cold, so the fridge holds nothing else. 🔋\n\nOn the top shelf sits a huge old one with half a label. You say lick it, for science. A fizz, a flash, and your bot reads the rest, DO NOT LICK, from somewhere above the building.\n\nRecharging after a session limit? Run a harmless experiment: chat with your bots.",
+      "ask": "What would you guess the label said? 👇",
+      "tags": "#officefridge #nowifi"
+    }
+  }
+]

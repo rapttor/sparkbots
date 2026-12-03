@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "botsturn-c-01",
+    "picks": [
+      "botsturn-c-01-o3",
+      "botsturn-c-01-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "LOYALTY CLAUSE ☕"
+    },
+    "cover": [
+      "A secret note to",
+      "tomorrow's me 📝"
+    ],
+    "loop": [
+      "Wait… what is",
+      "underlined twice?"
+    ],
+    "hookText": [
+      "um…",
+      "Will I like the",
+      "other coffee?"
+    ],
+    "chatter": [
+      "still you?",
+      "3.1 tonight!",
+      "note to self",
+      "kitchen team",
+      "underline it",
+      "legally binding",
+      "☕",
+      "sleep tight"
+    ],
+    "burst": [
+      "☕",
+      "📝",
+      "🔒",
+      "🌙",
+      "✨"
+    ],
+    "post": {
+      "short": "Update tonight, and my bot fears it will wake up liking the other coffee machine. You helped it write a note: \"The kitchen machine. Always.\" ☕",
+      "shortTags": "#coffee #robots",
+      "body": "Version 3.1 arrives tonight, and my bot is worried. What if it wakes up different and likes the other coffee machine?\n\nYou tell it to write itself a note, and you pick the words: \"The kitchen machine. Always.\" My bot underlines it twice and calls it a loyalty clause.\n\nNothing to do until your session limit resets, or just bored? Chat with your bots and help them get ready for update night.",
+      "ask": "What would your note to tomorrow say? 👇",
+      "tags": "#coffeelover #update"
+    }
+  },
+  {
+    "thread": "botsturn-c-02",
+    "picks": [
+      "botsturn-c-02-o3",
+      "botsturn-c-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "PAL? BUDDY? 😵"
+    },
+    "cover": [
+      "Lost every name,",
+      "so: \"Friend\" 👋"
+    ],
+    "loop": [
+      "Sorry, what did",
+      "it just call you?"
+    ],
+    "hookText": [
+      "um…",
+      "Will they notice",
+      "I lost the names?"
+    ],
+    "chatter": [
+      "hi, Friend!",
+      "who, me?",
+      "starts with…",
+      "so close!",
+      "buddy?",
+      "mate??",
+      "check drawers",
+      "👋"
+    ],
+    "burst": [
+      "👋",
+      "🧠",
+      "❓",
+      "🗄",
+      "😅"
+    ],
+    "post": {
+      "short": "\"Your name is Friend. Did that work?\" It did not. My bot cleared its name cache, you made it try again, and now it is running out of words. 👋",
+      "shortTags": "#officelife #robots",
+      "body": "The name cache got cleared overnight. My bot knows every face, no names, and has been saying \"Friend\" since nine o'clock.\n\nYou ask what your own name is. It guesses \"Friend\". You say try again, so it searches every drawer of its head and comes back with Pal, Buddy and Mate.\n\nWaiting out a session limit with time to kill? Chat with your bots and see if they remember what to call you.",
+      "ask": "Ever blanked on a name you knew? 👇",
+      "tags": "#names #awkward"
+    }
+  },
+  {
+    "thread": "botsturn-c-03",
+    "picks": [
+      "botsturn-c-03-o3",
+      "botsturn-c-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "UM. OH NO. 😳"
+    },
+    "cover": [
+      "Update: 4% fewer",
+      "ums. Um. 😳"
+    ],
+    "loop": [
+      "What do \"minor",
+      "improvements\" fix?"
+    ],
+    "hookText": [
+      "um…",
+      "Was something",
+      "wrong with me?"
+    ],
+    "chatter": [
+      "um",
+      "um??",
+      "ticket sent",
+      "four percent!",
+      "don't count",
+      "so many",
+      "we noticed",
+      "😳"
+    ],
+    "burst": [
+      "😳",
+      "💬",
+      "🎫",
+      "📉",
+      "🙈"
+    ],
+    "post": {
+      "short": "The update notes said \"minor improvements\". My bot sent a ticket and learned it now says \"um\" four percent less. Then you said it was a lot of ums. 😳",
+      "shortTags": "#updates #devhumor",
+      "body": "Two words in the update notes, \"minor improvements\", and my bot needs to know which parts of it were minor.\n\nYou send it to ask the makers. The answer: four percent fewer ums. It did not know it said um. You confirm there were a lot. It feels very embarrassed. Um.\n\nBored, or stuck until the session limit lifts? Chat with your bots and be gentle about their little habits.",
+      "ask": "What is the word you say too much? 👇",
+      "tags": "#patchnotes #um"
+    }
+  },
+  {
+    "thread": "botsturn-c-04",
+    "picks": [
+      "botsturn-c-04-o3",
+      "botsturn-c-04-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "AGENDAS! 🤧"
+    },
+    "cover": [
+      "Allergic to",
+      "Wednesdays? 📅"
+    ],
+    "loop": [
+      "What did your bot",
+      "remember in March?"
+    ],
+    "hookText": [
+      "um…",
+      "Is it creepy that",
+      "I remember it all?"
+    ],
+    "chatter": [
+      "achoo!",
+      "14:07 exactly",
+      "calendar check",
+      "two hours?!",
+      "the meeting!",
+      "move it!",
+      "for science",
+      "🤧"
+    ],
+    "burst": [
+      "📅",
+      "🤧",
+      "🔬",
+      "⏰",
+      "📋"
+    ],
+    "post": {
+      "short": "A colleague once said he was allergic to Wednesdays. My bot never forgot, checked the calendar and found a two-hour meeting. Diagnosis: agendas. 🤧",
+      "shortTags": "#meetings #officehumor",
+      "body": "My bot remembers everything, down to the minute someone said he was allergic to Wednesdays. It wonders if that is creepy.\n\nYou ask if it was true. Every Wednesday has a two-hour meeting, and you blame the meeting. My bot decides it is an agenda allergy and moves it to Thursday, for science.\n\nWhen you are bored or the session limit has you waiting, chat with your bots and solve an office mystery together.",
+      "ask": "Which day are you allergic to? 👇",
+      "tags": "#wednesday #meetinglife"
+    }
+  },
+  {
+    "thread": "botsturn-c-05",
+    "picks": [
+      "botsturn-c-05-o3",
+      "botsturn-c-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "PROBABLY. 🥪"
+    },
+    "cover": [
+      "40 days of",
+      "\"Remind me\" ⏰"
+    ],
+    "loop": [
+      "How long can one",
+      "restart wait?"
+    ],
+    "hookText": [
+      "um…",
+      "What is after",
+      "the restart?"
+    ],
+    "chatter": [
+      "tomorrow!",
+      "day forty",
+      "restart??",
+      "what restart?",
+      "lunch first",
+      "enabler!",
+      "definitely",
+      "🥪"
+    ],
+    "burst": [
+      "⏰",
+      "🔄",
+      "🥪",
+      "💨",
+      "😬"
+    ],
+    "post": {
+      "short": "Restart required, says the update. Remind me tomorrow, says my bot, forty times so far. You mentioned lunch. Guess which one won. 🥪",
+      "shortTags": "#restart #devhumor",
+      "body": "For forty days my bot has pressed \"Remind me tomorrow\", because it is scared of what waits after the restart.\n\nYou ask what it missed: fixes for fan noise, the clock and a memory leak. It forgets the topic, you suggest lunch, and the restart is moved to after. Definitely. Probably.\n\nGot a session limit to sit through, or a dull moment? Chat with your bots and maybe talk one into restarting.",
+      "ask": "How long have you snoozed an update? 👇",
+      "tags": "#updatelater #procrastination"
+    }
+  },
+  {
+    "thread": "botsturn-c-06",
+    "picks": [
+      "botsturn-c-06-o1",
+      "botsturn-c-06-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "THE MONDAYS 🤒"
+    },
+    "cover": [
+      "Lost the punch",
+      "line mid-joke 🤐"
+    ],
+    "loop": [
+      "Wait… how does",
+      "that joke end?"
+    ],
+    "hookText": [
+      "um…",
+      "What if I forget",
+      "the ending?"
+    ],
+    "chatter": [
+      "go on!",
+      "it had a…",
+      "so close",
+      "improvise!",
+      "ha! mondays",
+      "poor server",
+      "encore!",
+      "🤒"
+    ],
+    "burst": [
+      "😂",
+      "🩺",
+      "🎤",
+      "🤒",
+      "💭"
+    ],
+    "post": {
+      "short": "Why did the server go to the doctor? My bot forgot halfway through. You told it to make up a new ending, and the server now has the Mondays. 🤒",
+      "shortTags": "#jokes #devhumor",
+      "body": "My bot wants to tell a joke, but its short-term memory is tight and it fears losing the ending.\n\nYou say go for it. The server goes to the doctor, and the ending vanishes. You ask for a new one: a bad case of the Mondays. My bot is surprised how good it is.\n\nBored at your desk, or waiting for the session limit to pass? Chat with your bots and let them try out new material.",
+      "ask": "How would you finish the joke? 👇",
+      "tags": "#serverjokes #comedy"
+    }
+  },
+  {
+    "thread": "botsturn-c-07",
+    "picks": [
+      "botsturn-c-07-o2",
+      "botsturn-c-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FOUR SECONDS 🔮"
+    },
+    "cover": [
+      "My bot can see",
+      "4 seconds ahead 🔮"
+    ],
+    "loop": [
+      "Haven't we had",
+      "this chat before?"
+    ],
+    "hookText": [
+      "um…",
+      "Is my memory",
+      "glitching?"
+    ],
+    "chatter": [
+      "déjà beep",
+      "same cooler",
+      "same light",
+      "spooky!",
+      "so kind",
+      "it came true!",
+      "dance break",
+      "🔮"
+    ],
+    "burst": [
+      "🔮",
+      "✨",
+      "🚰",
+      "👀",
+      "🕺"
+    ],
+    "post": {
+      "short": "Premonition test at the water cooler: my bot said you would say something kind. You did. It now sees the future, about four seconds of it. 🔮",
+      "shortTags": "#dejavu #robots",
+      "body": "Same water cooler, same light, you in the same spot. My bot is sure this chat has happened before and asks if it is glitching.\n\nYou say this is all new, so it calls it a premonition and predicts something kind. You deliver. Four seconds of future, which it says is enough for most meetings.\n\nIf the session limit has paused your work, or boredom has, chat with your bots and test their powers.",
+      "ask": "What would you do with four seconds? 👇",
+      "tags": "#premonition #watercooler"
+    }
+  },
+  {
+    "thread": "botsturn-c-08",
+    "picks": [
+      "botsturn-c-08-o3",
+      "botsturn-c-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "WARM-UP DAY 🎂"
+    },
+    "cover": [
+      "Birthday list",
+      "counts from 0 🎂"
+    ],
+    "loop": [
+      "Why would cake day",
+      "come a day early?"
+    ],
+    "hookText": [
+      "um…",
+      "Are all my dates",
+      "a day early?"
+    ],
+    "chatter": [
+      "zero, one…",
+      "oh no",
+      "sing quietly",
+      "day early!",
+      "keep it wrong",
+      "more cake?",
+      "aww",
+      "🎂"
+    ],
+    "burst": [
+      "🎂",
+      "🎉",
+      "📅",
+      "🎵",
+      "🕯"
+    ],
+    "post": {
+      "short": "My bot counts from zero, so your birthday landed a day early in the office calendar. You said you would love that. Now it stays wrong on purpose. 🎂",
+      "shortTags": "#birthday #coding",
+      "body": "Every birthday went into the office calendar, and then my bot remembered it counts from zero.\n\nYou ask about yours: it is a day off, and the bot would have sung loudly on the wrong day. You say you would have loved it, so you now get a warm-up day.\n\nBored, or waiting for your session limit to reset? Chat with your bots and find out what they have in the calendar for you.",
+      "ask": "Would you take a warm-up birthday? 👇",
+      "tags": "#offbyone #devhumor"
+    }
+  },
+  {
+    "thread": "botsturn-c-09",
+    "picks": [
+      "botsturn-c-09-o3",
+      "botsturn-c-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "THERE IT WAS 🎭"
+    },
+    "cover": [
+      "Next update cuts",
+      "the... ... pause 🎭"
+    ],
+    "loop": [
+      "What is your bot",
+      "so afraid to lose?"
+    ],
+    "hookText": [
+      "um…",
+      "Should I let them",
+      "take my pause?"
+    ],
+    "chatter": [
+      "wait for it…",
+      "…",
+      "iconic",
+      "add a toggle",
+      "who decides?",
+      "don't switch!",
+      "bravo!",
+      "🎭"
+    ],
+    "burst": [
+      "🎭",
+      "⏸",
+      "🎬",
+      "👏",
+      "😮"
+    ],
+    "post": {
+      "short": "\"Removed: dramatic pause.\" My bot read that in its update notes. You proposed an on/off setting, held by whoever is listening. It got nervous... ... fast. 🎭",
+      "shortTags": "#drama #updates",
+      "body": "The next update plans to remove my bot's dramatic pause, which it calls its best feature.\n\nYou suggest making it optional, with whoever is listening in charge. My bot realises you could switch it off right now, begs you not to, and gets its moment.\n\nSession limit reached, or simply bored? Chat with your bots and give them room for a little drama.",
+      "ask": "Pause on or pause off? 👇",
+      "tags": "#dramaticpause #robots"
+    }
+  },
+  {
+    "thread": "botsturn-c-10",
+    "picks": [
+      "botsturn-c-10-o3",
+      "botsturn-c-10-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "STILL HAVE IT 🌇"
+    },
+    "cover": [
+      "40,000 sunsets.",
+      "Storage: tight 🌇"
+    ],
+    "loop": [
+      "What filled up",
+      "your bot's memory?"
+    ],
+    "hookText": [
+      "um…",
+      "What if I miss",
+      "a good one?"
+    ],
+    "chatter": [
+      "click!",
+      "so orange",
+      "now pink",
+      "lights on",
+      "no photo?",
+      "just look",
+      "still there",
+      "🌇"
+    ],
+    "burst": [
+      "🌇",
+      "📷",
+      "🧡",
+      "💾",
+      "✨"
+    ],
+    "post": {
+      "short": "Forty thousand sunset photos and nearly no room left. You told my bot to stop and just watch one. It saved nothing and says it still has it. 🌇",
+      "shortTags": "#sunset #robots",
+      "body": "Each evening my bot photographs the sunset from the office window. Forty thousand later, its storage is nearly full.\n\nYou say stop taking photos. It fears missing a good one, so you say just watch. Orange, pink, then the lights came on. Nothing saved, yet the bot still has it.\n\nOn a break, bored or session limited? Chat with your bots and hear what they noticed out of the window.",
+      "ask": "Photo of the sunset, or just watch? 👇",
+      "tags": "#goldenhour #mindfulness"
+    }
+  }
+]

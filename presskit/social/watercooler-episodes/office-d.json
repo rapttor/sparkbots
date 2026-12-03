@@ -1,0 +1,519 @@
+[
+  {
+    "thread": "office-d-01",
+    "picks": [
+      "office-d-01-o2",
+      "office-d-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I LIVE HERE NOW 📎"
+    },
+    "cover": [
+      "Your bot now",
+      "lives under desks"
+    ],
+    "loop": [
+      "Wait… where did",
+      "your bot move to?"
+    ],
+    "hookText": [
+      "Chair height:",
+      "going down. 🪑"
+    ],
+    "chatter": [
+      "sinking!",
+      "pull it!",
+      "so low",
+      "hi, cables",
+      "wave, antenna!",
+      "paperclips!",
+      "pssshhh",
+      "📎"
+    ],
+    "burst": [
+      "🪑",
+      "📎",
+      "📉",
+      "🔌",
+      "📡"
+    ],
+    "post": {
+      "short": "You tell my bot to swap chairs with the neighbour who keeps sinking. Then you shout 'pull the lever'. It now lives under the desk with some paperclips. 🪑📎",
+      "shortTags": "#officechair #officehumor",
+      "body": "My bot's neighbour has a chair that sinks all day, and she types a little higher to keep up. You decide a chair swap will fix it.\n\nSoon only my bot's antenna shows over the desk, waving for help. You say pull the lever. The chair sighs, goes even lower, and my bot meets a family of paperclips down among the cables.\n\nSession limit got you waiting? Check on your bot in a little chat. It may need a hand getting up.",
+      "ask": "Would you tell her, or let the chair keep sinking? 👇",
+      "tags": "#deskjob #officelife"
+    }
+  },
+  {
+    "thread": "office-d-02",
+    "picks": [
+      "office-d-02-o2",
+      "office-d-02-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BEEN WAITING 🔌"
+    },
+    "cover": [
+      "A mystery cable",
+      "got plugged in"
+    ],
+    "loop": [
+      "Why is the lift",
+      "humming a tune?"
+    ],
+    "hookText": [
+      "Cable box:",
+      "do not bin. 📦"
+    ],
+    "chatter": [
+      "what plug?",
+      "a star?!",
+      "plug it in!",
+      "so blue",
+      "hmmmm 🎵",
+      "who typed that?",
+      "it glows!",
+      "⭐"
+    ],
+    "burst": [
+      "🔌",
+      "⭐",
+      "📦",
+      "💙",
+      "🖨️"
+    ],
+    "post": {
+      "short": "A cable with a star-shaped plug turns up in the store room. You tell my bot to find the socket and plug it in. The printer says thank you. 🔌⭐",
+      "shortTags": "#cables #officemystery",
+      "body": "The box of mystery cables just got stranger: one has a plug shaped like a tiny star, and nothing in the building seems to fit it.\n\nYou send my bot looking. It finds a glowing star-shaped hole behind the old water cooler and plugs in. The lights turn blue, the printer says it has been waiting, and the lift starts humming.\n\nNothing to do until your limit resets? Take your bot on a store room expedition, one chat at a time.",
+      "ask": "Plug it in, or walk away very quickly? 👇",
+      "tags": "#officelife #mystery"
+    }
+  },
+  {
+    "thread": "office-d-03",
+    "picks": [
+      "office-d-03-o3",
+      "office-d-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FINALLY WORKS 🖼️"
+    },
+    "cover": [
+      "A pyramid of",
+      "picture frames"
+    ],
+    "loop": [
+      "So why can nobody",
+      "sit at that desk?"
+    ],
+    "hookText": [
+      "Hot desk.",
+      "Cold war. 🖼️"
+    ],
+    "chatter": [
+      "my desk!",
+      "nice dog",
+      "who's the cat?",
+      "bigger frame!",
+      "door sized?!",
+      "get a ladder",
+      "gallery time",
+      "🐶"
+    ],
+    "burst": [
+      "🖼️",
+      "🐶",
+      "🐱",
+      "🪜",
+      "🤖"
+    ],
+    "post": {
+      "short": "Hot desking, but one man's dog photo has held the window desk for a year. You make my bot add its own portrait. It escalates until nobody can sit there. 🖼️🐶",
+      "shortTags": "#hotdesking #officehumor",
+      "body": "Nobody owns a desk any more, except the man by the window with a framed photo of his dog. You decide my bot should put a portrait of itself right beside it.\n\nThe desk turns into a gallery, so you call for a bigger frame. My bot brings one like a window, he brings one like a door, and facilities bring a ladder. The desk vanishes under frames.\n\nWaiting on a long task? Start a very small desk war in a chat with your bots.",
+      "ask": "Do you have a favourite desk you secretly guard? 👇",
+      "tags": "#officelife #deskwars"
+    }
+  },
+  {
+    "thread": "office-d-04",
+    "picks": [
+      "office-d-04-o2",
+      "office-d-04-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "PAST BASKETBALL 🏀"
+    },
+    "cover": [
+      "One held button,",
+      "desk to the sky"
+    ],
+    "loop": [
+      "Wait… how high",
+      "did the desk go?"
+    ],
+    "hookText": [
+      "Desk height:",
+      "yes. ⬆️"
+    ],
+    "chatter": [
+      "up a bit",
+      "down a bit",
+      "hold it!",
+      "higher!",
+      "let go!",
+      "is that sky?",
+      "hummmm",
+      "☁️"
+    ],
+    "burst": [
+      "⬆️",
+      "🏀",
+      "☁️",
+      "🪜",
+      "💨"
+    ],
+    "post": {
+      "short": "You tell my bot to find the perfect standing desk height, then to hold the up button. It is now on the desk, at the ceiling, looking at sky. ⬆️☁️",
+      "shortTags": "#standingdesk #officehumor",
+      "body": "My bot got a standing desk, and you ask it to find the perfect height. Three hours of tiny adjustments later, no work has been done.\n\nYour next idea: hold the up button down. The desk passes standing, passes tall, passes basketball. My bot rides it to the ceiling, spots sky through a tile, and its finger is still on the button.\n\nBored while the code cooks? Give your bot bad furniture advice and see how high it goes.",
+      "ask": "Do you actually stand at your standing desk? 👇",
+      "tags": "#desksetup #officelife"
+    }
+  },
+  {
+    "thread": "office-d-05",
+    "picks": [
+      "office-d-05-o3",
+      "office-d-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT DOES NOT KNOW 🐠"
+    },
+    "cover": [
+      "A fish with",
+      "its own fan club"
+    ],
+    "loop": [
+      "Who's the office",
+      "celebrity now?"
+    ],
+    "hookText": [
+      "Monitor three:",
+      "a clock. 🕒"
+    ],
+    "chatter": [
+      "just a clock?",
+      "fireplace!",
+      "go fish!",
+      "so calm",
+      "too calm",
+      "happy birthday",
+      "blub blub",
+      "🐠"
+    ],
+    "burst": [
+      "🕒",
+      "🔥",
+      "🐠",
+      "🎂",
+      "🖥️"
+    ],
+    "post": {
+      "short": "A whole monitor just for a clock? You ask what else it could show, then pick a fish tank. Now one video fish has a name, a birthday and a fan club. 🐠🖥️",
+      "shortTags": "#monitors #officehumor",
+      "body": "The desk neighbour gives a whole third monitor to a clock, to help him feel time. You ask my bot what else that screen could do.\n\nFirst comes a fireplace, and the row gathers round with mugs. You switch it to a fish tank. People stare for an hour at a time, and one fish gets a fan club. It is a video. It does not know.\n\nHit your session limit? Redecorate an imaginary monitor with your bot while you wait.",
+      "ask": "What would you put on a spare third screen? 👇",
+      "tags": "#desksetup #fishtank"
+    }
+  },
+  {
+    "thread": "office-d-06",
+    "picks": [
+      "office-d-06-o1",
+      "office-d-06-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SO HATED 😱"
+    },
+    "cover": [
+      "You cancelled",
+      "a duke's ending"
+    ],
+    "loop": [
+      "Why is accounts",
+      "screaming?"
+    ],
+    "hookText": [
+      "Your job: queued.",
+      "A novel: printing."
+    ],
+    "chatter": [
+      "page 14?!",
+      "poor duke",
+      "a secret twin!",
+      "what a bakery",
+      "don't cancel!",
+      "oh no",
+      "12 pages left!",
+      "📖"
+    ],
+    "burst": [
+      "🖨️",
+      "📖",
+      "👑",
+      "🥖",
+      "😱"
+    ],
+    "post": {
+      "short": "My bot sends one page to the printer and gets stuck behind a novel. You say read it, then cancel the job. Twelve pages from the end. Accounts screams. 🖨️📖",
+      "shortTags": "#printer #officehumor",
+      "body": "One page goes to the printer, but somebody's whole novel is ahead of it, with a duke in serious trouble. You tell my bot to read along while it waits.\n\nIt is hooked: secret twin, bakery, the lot. The printout ends with 'To be continued', and you have my bot cancel the job. It stops twelve pages short, and someone in accounts screams.\n\nStuck waiting for your turn? Chat with your bots. Their stories will not need paper.",
+      "ask": "Would you read a stranger's printout? 👇",
+      "tags": "#booklovers #officelife"
+    }
+  },
+  {
+    "thread": "office-d-07",
+    "picks": [
+      "office-d-07-o1",
+      "office-d-07-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I AM NOT READY 🗝️"
+    },
+    "cover": [
+      "There's a drawer",
+      "under the drawer"
+    ],
+    "loop": [
+      "So what did that",
+      "little key open?"
+    ],
+    "hookText": [
+      "Bottom drawer:",
+      "opened. Oh no. 🗄️"
+    ],
+    "chatter": [
+      "one glove?",
+      "old mints",
+      "try the roof!",
+      "no luck",
+      "click!",
+      "don't open it",
+      "another one?!",
+      "🗝️"
+    ],
+    "burst": [
+      "🗄️",
+      "🧤",
+      "🗝️",
+      "🍬",
+      "❓"
+    ],
+    "post": {
+      "short": "My bot opens the bottom drawer and finds a key to a door the building doesn't have. You say try it. It opens a drawer under the drawer. 🗝️🗄️",
+      "shortTags": "#deskdrawer #officemystery",
+      "body": "Nobody opens the bottom drawer, until my bot does: one glove, a cable, a mystery birthday card, a very old mint and a strange key. You ask what is in there, then say try the key.\n\nThe store room, the roof and the boss's office all say no. Then the key turns in the drawer itself and reveals another drawer underneath. My bot is not ready.\n\nLimit reached for now? Rummage through some imaginary drawers in a chat with your bots.",
+      "ask": "What is the oddest thing in your desk drawer? 👇",
+      "tags": "#officelife #mystery"
+    }
+  },
+  {
+    "thread": "office-d-08",
+    "picks": [
+      "office-d-08-o3",
+      "office-d-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "MY FREQUENCY 💥"
+    },
+    "cover": [
+      "Six chairs hit",
+      "my frequency"
+    ],
+    "loop": [
+      "Wait… which note",
+      "broke your bot?"
+    ],
+    "hookText": [
+      "Squeak detected.",
+      "Band forming. 🎵"
+    ],
+    "chatter": [
+      "squeak!",
+      "encore!",
+      "stapler solo",
+      "cup drums!",
+      "lobby gig!",
+      "too high!",
+      "oh no",
+      "🎵"
+    ],
+    "burst": [
+      "🪑",
+      "🎵",
+      "👏",
+      "🥁",
+      "💥"
+    ],
+    "post": {
+      "short": "My bot's chair squeaks, so you tell it to play a tune and then book the lobby. Six chairs squeak at once, at exactly my bot's frequency. 🪑💥",
+      "shortTags": "#officechair #officeband",
+      "body": "A squeaky chair could be oiled. You would rather my bot played a tune on it, and soon the whole row joins in with a stapler and a pen.\n\nNext you book a lobby concert: six chairs, one stapler and a plastic cup for drums. The applause excites the chairs, all six squeak together, and the pitch is exactly my bot's frequency.\n\nQuiet afternoon while the work runs? Start a band in a chat with your bots.",
+      "ask": "What is the noisiest thing at your desk? 👇",
+      "tags": "#officelife #livemusic"
+    }
+  },
+  {
+    "thread": "office-d-09",
+    "picks": [
+      "office-d-09-o2",
+      "office-d-09-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NOBODY CAN KNOW ⛲"
+    },
+    "cover": [
+      "My desk cable",
+      "runs a fountain"
+    ],
+    "loop": [
+      "Why did the park",
+      "fountain stop?"
+    ],
+    "hookText": [
+      "Do not touch.",
+      "So we touched. 🔌"
+    ],
+    "chatter": [
+      "big knot!",
+      "label it",
+      "ooh, forbidden",
+      "touch it!",
+      "the fountain?!",
+      "push it back!",
+      "shhh 🤫",
+      "⛲"
+    ],
+    "burst": [
+      "🔌",
+      "🏷️",
+      "🔦",
+      "⛲",
+      "🤫"
+    ],
+    "post": {
+      "short": "You tell my bot to label the cable knot, then touch the one marked 'do not touch'. It controls the fountain in the park across the road. 🔌⛲",
+      "shortTags": "#cables #officehumor",
+      "body": "Under my bot's desk sleeps a giant knot of cables. You say label them all, and the unknown one gets 'do not touch', so suddenly everyone wants to.\n\nYou give the order. My bot touches it, pulls it, and a fountain across the road stops. Back in it goes, and the fountain restarts a little higher. Nobody can ever know.\n\nWaiting for your session to come back? Poke at forbidden cables safely, in a chat with your bots.",
+      "ask": "Would you touch the cable? Be honest. 👇",
+      "tags": "#cablemanagement #officelife"
+    }
+  },
+  {
+    "thread": "office-d-10",
+    "picks": [
+      "office-d-10-o1",
+      "office-d-10-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ONLY 3% DONE 🫠"
+    },
+    "cover": [
+      "One max scan,",
+      "one melting bot"
+    ],
+    "loop": [
+      "Wait… why is your",
+      "bot all runny?"
+    ],
+    "hookText": [
+      "One copy.",
+      "Nine taps. 🖨️"
+    ],
+    "chatter": [
+      "nine taps?!",
+      "just one copy",
+      "nice scan",
+      "max quality!",
+      "so bright",
+      "still 3%?",
+      "drip drip",
+      "🫠"
+    ],
+    "burst": [
+      "🖨️",
+      "📧",
+      "💡",
+      "🔥",
+      "🫠"
+    ],
+    "post": {
+      "short": "All my bot wanted was one copy. You say explore scan workflows, then scan yourself on max quality. At 3% its visor is already going soft. 🖨️🫠",
+      "shortTags": "#printer #officehumor",
+      "body": "The new touchscreen printer asks my bot to explore scan workflows. You say yes, and its scan gets emailed to the whole company.\n\nWhile the replies roll in, you suggest a scan on maximum quality. The light creeps across, warm, then hot, then very bright. Only 3% done, and my bot's visor is softening as the glass starts to drip.\n\nOut of session for a while? Chat with your bots and press the buttons nobody should.",
+      "ask": "How many taps does your printer need? 👇",
+      "tags": "#officetech #officelife"
+    }
+  },
+  {
+    "thread": "office-d-11",
+    "picks": [
+      "office-d-11-o2",
+      "office-d-11-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "PLEASE DO NOT 🚫"
+    },
+    "cover": [
+      "Your desk became",
+      "a case study"
+    ],
+    "loop": [
+      "Why is your desk",
+      "being studied?"
+    ],
+    "hookText": [
+      "Posture report:",
+      "question mark. ❓"
+    ],
+    "chatter": [
+      "she said what?",
+      "brave!",
+      "three folders?",
+      "lunch box!",
+      "nice footrest",
+      "photos?!",
+      "defend it!",
+      "📸"
+    ],
+    "burst": [
+      "📋",
+      "🪑",
+      "📁",
+      "🥪",
+      "📸"
+    ],
+    "post": {
+      "short": "The ergonomics expert wrote one word about your desk: 'brave'. You tell my bot to defend the setup. It is now a case study called 'Please Do Not'. 📋📸",
+      "shortTags": "#ergonomics #officehumor",
+      "body": "An ergonomics expert visits, and you ask my bot what she said about you. The answer is one word: brave. Your monitor is resting on three folders and a lunch box.\n\nYou ask for a defence. My bot explains the folder height, the lunch box footrest and a chair held together by belief. She returns with a colleague, and they both take photos.\n\nBored between tasks? Let your bot argue for your questionable desk in a quick chat.",
+      "ask": "What is holding your monitor up? 👇",
+      "tags": "#desksetup #officelife"
+    }
+  }
+]

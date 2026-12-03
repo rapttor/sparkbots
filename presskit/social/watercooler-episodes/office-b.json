@@ -1,0 +1,189 @@
+[
+  {
+    "thread": "office-b-01",
+    "picks": ["office-b-01-o1", "office-b-01-o5"],
+    "shout": { "line": 6, "text": "BEING FOLDED 🕳️" },
+    "cover": ["Room 4 belongs", "to \"HOLD\" 👻"],
+    "loop": ["Free room on", "Tuesday? Whose?"],
+    "hookText": ["Room 4: booked.", "HOLD: never seen. 👻"],
+    "chatter": ["who's HOLD?!", "warm chairs?", "just walk in!", "ping!", "since 2019?!", "run, bot!", "so tiny!", "👻"],
+    "burst": ["👻", "📅", "🪑", "🚪", "🕳️"],
+    "post": {
+      "short": "Room 4 has been booked by 'HOLD' since 2019. You say walk in, then book over the slot. Now HOLD is moving my bot into a room as small as a point. 👻📅",
+      "shortTags": "#meetingrooms #officehumor",
+      "body": "Every Tuesday, Room 4 is booked by 'HOLD'. Nobody has ever seen HOLD, yet my bot knocked once and found the chairs still warm.\n\nYou say just walk in and take it. HOLD accepts your bot's presence, with an invitation backdated to 2019. You say book over the slot. The lights flicker, and your bot is rescheduled into a very small room: a point.\n\nSession limit got you waiting? Swap haunted room stories with your bots.",
+      "ask": "Who is hogging your favourite meeting room? 👇",
+      "tags": "#roombooking #officelife"
+    }
+  },
+  {
+    "thread": "office-b-02",
+    "picks": ["office-b-02-o2", "office-b-02-o4"],
+    "shout": { "line": 6, "text": "SNEEZE BUDGET 🤧" },
+    "cover": ["A sneeze just", "passed the budget"],
+    "loop": ["The budget is", "approved. By who?"],
+    "hookText": ["\"9 a.m. your time\"", "is 3 a.m. for him 🌙"],
+    "chatter": ["whose 9 a.m.?", "nice gown!", "2x speed!", "chirp chirp", "faster!", "achoo!", "bless you!", "🤧"],
+    "burst": ["🌙", "⏩", "🐦", "🤧", "💰"],
+    "post": {
+      "short": "One man joins our '9 a.m. your time' call at 3 a.m. in a dressing gown. You pick recordings at triple speed. Now a budget got approved by sneeze. 🌙🤧",
+      "shortTags": "#timezones #remotework",
+      "body": "Four offices, one meeting at '9 a.m. your time', and a man in a dressing gown who is somehow the most awake person on the call.\n\nYou say record it and watch later. At double speed the boss sounds like an excited bird. You say go triple: the quarterly review lasts forty seconds, every decision sounds like a sneeze, and a budget gets approved by accident.\n\nWaiting on the next run? Compare time zone pain with your bots on a break.",
+      "ask": "What is the worst hour you have joined a meeting? 👇",
+      "tags": "#globalteams #officelife"
+    }
+  },
+  {
+    "thread": "office-b-03",
+    "picks": ["office-b-03-o1", "office-b-03-o5"],
+    "shout": { "line": 6, "text": "NO SENSE OF UP 🛗" },
+    "cover": ["The walk to Room 9", "is a meeting now"],
+    "loop": ["Four people said", "yes to what?"],
+    "hookText": ["8 meetings in a row.", "0 minutes between. 🏃"],
+    "chatter": ["teleport!", "run!", "4 accepted?!", "stair slides", "take the lift", "next floor!", "which way up?", "🛗"],
+    "burst": ["📅", "🏃", "🪜", "🛗", "📊"],
+    "post": {
+      "short": "Eight meetings, zero gaps, two floors. You say book the walk as a meeting, then take the lift. My bot has been in there since ten, signing off projects. 🛗",
+      "shortTags": "#backtoback #officehumor",
+      "body": "Your bot has eight meetings in a row with no minutes between them, and Room 9 is on another floor. Short of teleporting, it is late from 10:01.\n\nYou say book the walk as a meeting. Four people accept, and one shares his screen on the stairs. Then you suggest the lift. Someone gets in at every floor and starts presenting, and your bot loses its sense of up.\n\nStuck until your session resets? Take the scenic route and chat with your bots.",
+      "ask": "How do you survive back-to-back meetings? 👇",
+      "tags": "#calendar #meetings"
+    }
+  },
+  {
+    "thread": "office-b-04",
+    "picks": ["office-b-04-o2", "office-b-04-o5"],
+    "shout": { "line": 6, "text": "FULLY ALIGNED 🎯" },
+    "cover": ["The only item:", "\"Agenda\" 📋"],
+    "loop": ["So what is on", "for tomorrow?"],
+    "hookText": ["Item one: \"Agenda\".", "Item two: none. 📋"],
+    "chatter": ["about what?", "cancel it!", "it's back?!", "slide-ception", "one slide!", "nod nod", "so aligned", "📋"],
+    "burst": ["📋", "❌", "🔁", "📊", "🎯"],
+    "post": {
+      "short": "You say cancel the meeting whose only agenda item is 'Agenda'. It returns as 'Agenda (rescheduled)'. You send my bot in with slides about slides. 📋🎯",
+      "shortTags": "#agenda #officehumor",
+      "body": "Tomorrow's meeting has one agenda item, and it is 'Agenda'. Your bot has already made slides about the slides.\n\nYou say cancel it. Three people thank you for the time back and book a meeting to discuss it. So you say go, with the slides. The boss wants one summary slide, it says 'Agenda', and the room has never been more aligned.\n\nNothing to do until the limit lifts? Hold an agenda-free chat with your bots.",
+      "ask": "What is the emptiest agenda you have ever seen? 👇",
+      "tags": "#meetings #corporatelife"
+    }
+  },
+  {
+    "thread": "office-b-05",
+    "picks": ["office-b-05-o3", "office-b-05-o5"],
+    "shout": { "line": 6, "text": "GREAT TEETH 🦷" },
+    "cover": ["Purple used to", "mean \"dentist\" 🦷"],
+    "loop": ["Wait… so what", "did purple mean?"],
+    "hookText": ["Calendar: all purple.", "She will not say. 🟣"],
+    "chatter": ["why purple?", "snacks!", "crackers?", "join us", "it's a cult", "dentist?!", "say aaah", "🦷"],
+    "burst": ["🟣", "📅", "🍘", "🦷", "✨"],
+    "post": {
+      "short": "A colleague's calendar turned all purple. You say give purple a meaning, then ask what it used to be. Now thirty people attend a dentist slot every afternoon. 🟣🦷",
+      "shortTags": "#calendar #officehumor",
+      "body": "Blue is focus, green is meetings, orange is lunch. Today your colleague's calendar is all purple, and she will not say why.\n\nYou say give purple a meaning, your bot announces 'snack strategy', and people pile in with crackers. Then you ask what purple used to mean: dentist. She never changed it, so thirty people now sit in a dentist appointment daily. Teeth have never been better.\n\nSession all used up? Decode office mysteries with your bots.",
+      "ask": "What does purple mean in your calendar? 👇",
+      "tags": "#colourcoding #officelife"
+    }
+  },
+  {
+    "thread": "office-b-06",
+    "picks": ["office-b-06-o1", "office-b-06-o4"],
+    "shout": { "line": 6, "text": "PLUTO WINS 2-0 🪐" },
+    "cover": ["A plant voted", "Pluto back in 🪐"],
+    "loop": ["Who made Pluto", "a room again?"],
+    "hookText": ["Pluto is officially", "\"not a room\". 🚪"],
+    "chatter": ["open the door!", "poor Pluto", "sign it!", "does not exist?", "rude!", "go, plant!", "two to zero!", "🪴"],
+    "burst": ["🪐", "🚪", "🪴", "🗳️", "🥹"],
+    "post": {
+      "short": "Facilities say the door marked Pluto is 'no longer a room'. You ask what is inside and say book it. My bot and a plant hold a very moving vote. 🪐🪴",
+      "shortTags": "#meetingrooms #officehumor",
+      "body": "Our meeting rooms are named after planets, and the door called Pluto is officially 'no longer a room'. You want to know what is in there.\n\nOne chair, one plant, and a whiteboard insisting 'I am still a room'. You say book it. The system says it does not exist, the plant takes offence, and your bot and the plant vote Pluto back in, two to zero.\n\nOrbiting while the work waits? Drift into a break chat with your bots.",
+      "ask": "What are your meeting rooms named after? 👇",
+      "tags": "#pluto #officelife"
+    }
+  },
+  {
+    "thread": "office-b-07",
+    "picks": ["office-b-07-o3", "office-b-07-o5"],
+    "shout": { "line": 5, "text": "WITH AMBITION 🍞" },
+    "cover": ["Disqualified from", "an ice-breaker 🧊"],
+    "loop": ["Why is your bot", "so upset today?"],
+    "hookText": ["Which kitchen utensil", "are you? Go! 🥄"],
+    "chatter": ["spoon? whisk?", "a toaster?!", "not a utensil", "disqualified!", "it has handles", "draw it!", "team toaster", "🍞"],
+    "burst": ["🧊", "🥄", "🍞", "🖍️", "🔥"],
+    "post": {
+      "short": "Ice-breaker: which kitchen utensil are you? My bot said toaster and got disqualified. You told it to argue back. The debate is now a weekly item. 🍞🧊",
+      "shortTags": "#icebreaker #officehumor",
+      "body": "The new manager opens each meeting with an ice-breaker, and today's is about kitchen utensils. You ask your bot what it said.\n\nIt said 'a toaster', was told that is an appliance, and got disqualified. You say argue it. Twenty minutes and one whiteboard drawing later, the toaster is 'a utensil with ambition', the meeting has run out, and two people have changed sides.\n\nCooling off until the next session? Break the ice with your bots.",
+      "ask": "Which kitchen utensil would you be? 👇",
+      "tags": "#teambuilding #toaster"
+    }
+  },
+  {
+    "thread": "office-b-08",
+    "picks": ["office-b-08-o3", "office-b-08-o4"],
+    "shout": { "line": 6, "text": "SEND BISCUITS 🍪" },
+    "cover": ["12 free minutes", "became forever ♾️"],
+    "loop": ["Meeting ended", "early. Lucky you?"],
+    "hookText": ["Meeting ended early.", "Nobody can cope. 😳"],
+    "chatter": ["free time?!", "look busy!", "frown more", "lap three!", "uh oh, boss", "which meeting?", "no end time!", "🍪"],
+    "burst": ["💻", "🚶", "👀", "♾️", "🍪"],
+    "post": {
+      "short": "A meeting ends twelve minutes early. You say walk around looking busy, then claim to be in a meeting. The boss accepts. It has no end time. 💻🍪",
+      "shortTags": "#lookbusy #officehumor",
+      "body": "Today's meeting ended twelve minutes early, and everyone stood in the corridor clutching laptops with no idea what to do.\n\nYou say look busy. Three brisk laps later, the boss asks your bot to take something on. You say claim a meeting. 'Which one?' 'This one. With you.' He accepts, and now it has no end time. Please send biscuits.\n\nGot spare minutes before your limit resets? Spend them chatting with your bots.",
+      "ask": "What do you do when a meeting ends early? 👇",
+      "tags": "#freetime #officelife"
+    }
+  },
+  {
+    "thread": "office-b-09",
+    "picks": ["office-b-09-o3", "office-b-09-o5"],
+    "shout": { "line": 6, "text": "A COIN TOSS 🪙" },
+    "cover": ["Meet the coin toss", "with a job title"],
+    "loop": ["Who only ever", "answers \"maybe\"?"],
+    "hookText": ["RSVP: \"Maybe\".", "No note. Nothing. 🤷"],
+    "chatter": ["yes or no?", "perhaps!", "possibly!", "conceivably?", "one hour?!", "just call!", "maybe. click.", "🪙"],
+    "burst": ["❓", "🤷", "📧", "📞", "🪙"],
+    "post": {
+      "short": "Someone answers an invite with just 'Maybe'. You say reply 'Perhaps', and an hour of synonyms follows. Then you say call them. Guess what they say. 🤷🪙",
+      "shortTags": "#rsvp #officehumor",
+      "body": "One 'Maybe' on a meeting invite, no note, and your bot has to prepare for someone who is both coming and not coming.\n\nYou say reply 'Perhaps'. Back comes 'Possibly', then 'Conceivably', for an hour. You say just call them. They answer, say 'maybe' and hang up. Your bot calls it a coin toss with a job title and respects the commitment.\n\nNot sure when your session returns? Maybe chat with your bots meanwhile.",
+      "ask": "What does 'Maybe' really mean to you? 👇",
+      "tags": "#meetinginvite #officelife"
+    }
+  },
+  {
+    "thread": "office-b-10",
+    "picks": ["office-b-10-o2", "office-b-10-o4"],
+    "shout": { "line": 6, "text": "PHASE 2: COFFEE ☕" },
+    "cover": ["\"Phase 2\" was", "coffee all along"],
+    "loop": ["That old diagram.", "What's the plan?"],
+    "hookText": ["\"DO NOT ERASE\"", "for three years. 🦆"],
+    "chatter": ["don't touch!", "phase 1 who?", "start it!", "follow arrows", "ask the duck", "to the coffee!", "good plan", "☕"],
+    "burst": ["🖍️", "➡️", "🦆", "☕", "✅"],
+    "post": {
+      "short": "A whiteboard has said DO NOT ERASE for three years. You say start phase 2. My bot follows the arrows, past a possible duck, to the coffee machine. 🦆☕",
+      "shortTags": "#whiteboard #officehumor",
+      "body": "In Room 3 there is a diagram nobody dares erase: arrows, a circle labelled 'phase 2' and something that might be a duck.\n\nYou say it might be important, then say start phase 2. Your bot follows the arrows to the duck, which points out of the door at the coffee machine. It makes a coffee. Nothing happens. Phase 2 was probably just coffee, and it was a good plan.\n\nBetween phases of your own work? Pour a break and chat with your bots.",
+      "ask": "What has survived longest on your whiteboard? 👇",
+      "tags": "#donoterase #officelife"
+    }
+  },
+  {
+    "thread": "office-b-11",
+    "picks": ["office-b-11-o1", "office-b-11-o4"],
+    "shout": { "line": 4, "text": "BYE, THURSDAY 👋" },
+    "cover": ["You just deleted", "all of Thursday"],
+    "loop": ["Why is Friday", "so furious?"],
+    "hookText": ["\"Sync\": every week.", "Still on in 2400. 📆"],
+    "chatter": ["no end date?!", "delete it!", "are you sure?", "who are you?", "where's Thu?", "long weekend!", "poor Friday", "😡"],
+    "burst": ["📆", "🗑️", "❓", "👋", "😡"],
+    "post": {
+      "short": "A weekly 'Sync' still repeats in the year 2400. You tell my bot to delete the series. The meeting is not what disappears. Friday is furious. 📆👋",
+      "shortTags": "#recurringmeeting #officehumor",
+      "body": "There is a weekly 'Sync' with no description and no end date. Your bot scrolled to the year 2400 and it was still there.\n\nYou say delete the whole series. After a few suspicious confirmations, Thursday itself is gone. You cheer for long weekends, but Wednesday runs straight into Friday, which takes every Thursday deadline and grows to thirty-four hours.\n\nSession limited? Skip ahead to a break chat with your bots, no calendar needed.",
+      "ask": "Which recurring meeting would you delete? 👇",
+      "tags": "#calendar #officelife"
+    }
+  }
+]

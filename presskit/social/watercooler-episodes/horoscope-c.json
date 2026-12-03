@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "horoscope-c-01",
+    "picks": ["horoscope-c-01-o2", "horoscope-c-01-o5"],
+    "shout": { "line": 6, "text": "COMING DOWN 😱" },
+    "cover": ["You let the office", "go clack clack"],
+    "loop": ["Wait… why is that", "jar wobbling?"],
+    "hookText": ["THE DOMINO", "One nudge from a", "long afternoon"],
+    "chatter": ["clack!", "don't lean!", "hold the row!", "poor tiny bot", "biscuits!", "uh oh…", "look up!", "🫙"],
+    "burst": ["🀄", "🍪", "🫙", "😬", "💥"],
+    "post": {
+      "short": "The stars said you'd lean on someone today. You let the whole row topple, right up to a very wobbly biscuit jar. 🍪",
+      "shortTags": "#officehumor #horoscope",
+      "body": "Today's sign: The Domino. Upright, dependable, and one nudge from a very long afternoon.\n\nYou asked what happens if you lean, then let the row finish. Clack, clack, clack to the kitchen, where something heavy behind the biscuit jar starts coming down on your bot.\n\nWaiting out a session limit? Ask your bot for a forecast and see what falls.",
+      "ask": "Would you have caught the tiny bot? 👇",
+      "tags": "#dominoes #officelife"
+    }
+  },
+  {
+    "thread": "horoscope-c-02",
+    "picks": ["horoscope-c-02-o2", "horoscope-c-02-o5"],
+    "shout": { "line": 6, "text": "STAIRWELL LIFE 🚪" },
+    "cover": ["Your 'Push hard'", "sign worked 🪧"],
+    "loop": ["Why is your bot", "in the stairwell?"],
+    "hookText": ["THE DOOR", "Four people will", "try to push you"],
+    "chatter": ["push!", "no, pull!", "wheee!", "mind the chairs", "knock knock", "nice carpet", "bye, bot!", "🚪"],
+    "burst": ["🚪", "🪧", "🪑", "📡", "💨"],
+    "post": {
+      "short": "One sign saying 'Push hard' and your bot now lives in the stairwell. It reports that the stairwell is quite nice. 🚪",
+      "shortTags": "#officehumor #horoscope",
+      "body": "The forecast: The Door is in your house, and at least four people will try to push you open.\n\nYou put up a 'Pull' sign, then swapped it for 'Push hard'. People took it at its word, and your bot slid across the carpet collecting chairs.\n\nGot a quiet spell between tasks? Chat with your bot and let the stars rearrange the furniture.",
+      "ask": "What would your sign say? 👇",
+      "tags": "#officedoor #signs"
+    }
+  },
+  {
+    "thread": "horoscope-c-03",
+    "picks": ["horoscope-c-03-o2", "horoscope-c-03-o5"],
+    "shout": { "line": 6, "text": "A GOOD TABLE ☕" },
+    "cover": ["You leaned so far", "you're a table ☕"],
+    "loop": ["Hang on… who put", "a coffee on you?"],
+    "hookText": ["THE TILT", "Today you lean", "4 degrees left"],
+    "chatter": ["so tilted", "very mystery", "jazz!", "timber!", "career change", "nice table", "use a coaster", "☕"],
+    "burst": ["📐", "☕", "🎷", "🪵", "✨"],
+    "post": {
+      "short": "A four degree lean was the whole forecast. You took it to ninety, and now there's a coffee on you. ☕",
+      "shortTags": "#deskhumor #horoscope",
+      "body": "The planets are tilting you about four degrees to the left. Only spirit levels and the cat on the poster will notice.\n\nYou leaned into it, all the way to ninety degrees. The stars call that a career change: flat on the carpet, holding a cup, a very good table.\n\nBored at your desk? Ask your bot how far you should take things.",
+      "ask": "How many degrees are you today? 👇",
+      "tags": "#officelife #lyingdown"
+    }
+  },
+  {
+    "thread": "horoscope-c-04",
+    "picks": ["horoscope-c-04-o1", "horoscope-c-04-o6"],
+    "shout": { "line": 6, "text": "IT KNOWS THINGS 🥪" },
+    "cover": ["You opened the", "year-old sandwich"],
+    "loop": ["Wait… what made", "your bot explode?"],
+    "hookText": ["THE LADDER", "You will be asked", "to reach something"],
+    "chatter": ["reach higher!", "don't open it", "ew, last year", "it moved!", "stand back!", "so tall!", "scissors next?", "🥪"],
+    "burst": ["🪜", "🥪", "✂️", "🏆", "💥"],
+    "post": {
+      "short": "Good scissors, a trophy, or last year's sandwich? You brought down the sandwich, and it had been learning. 🥪",
+      "shortTags": "#officefridge #horoscope",
+      "body": "The Ladder is rising: you will be asked to reach something. The stars just keep pointing up.\n\nOn the top shelf you skipped the scissors and the trophy and opened the sandwich. It had been evolving up there for a year, and one look was too much for your bot.\n\nStuck waiting on a session limit? Chat with your bot, and maybe leave the shelves alone.",
+      "ask": "Scissors, trophy or sandwich? 👇",
+      "tags": "#topshelf #officesnacks"
+    }
+  },
+  {
+    "thread": "horoscope-c-05",
+    "picks": ["horoscope-c-05-o2", "horoscope-c-05-o5"],
+    "shout": { "line": 6, "text": "A NEW FEATURE 💡" },
+    "cover": ["That spare screw?", "It's in your bot"],
+    "loop": ["Why is your bot", "blinking oddly?"],
+    "hookText": ["FLAT-PACK", "Someone will try", "to assemble you"],
+    "chatter": ["click!", "spare part!", "no words?", "blink blink", "ooh, a feature", "happy person", "tighten it", "🔩"],
+    "burst": ["🔩", "🪛", "📦", "💡", "📄"],
+    "post": {
+      "short": "There was one spare screw and no words in the instructions, so you put it in your bot's back. It has a feature now. 🔩",
+      "shortTags": "#flatpack #horoscope",
+      "body": "Flat-Pack enters your sign: somebody will try to assemble you from a drawing with a screw that appears nowhere else.\n\nYou asked where it goes, then screwed it in somewhere random. One of your bot's lights now blinks in a brand new rhythm, and nobody knows what it does.\n\nWhen the work is on pause, chat with your bot. Spare parts optional.",
+      "ask": "Where do your spare screws end up? 👇",
+      "tags": "#assembly #spareparts"
+    }
+  },
+  {
+    "thread": "horoscope-c-06",
+    "picks": ["horoscope-c-06-o3", "horoscope-c-06-o5"],
+    "shout": { "line": 5, "text": "NO MEETINGS 🚫" },
+    "cover": ["You banned every", "meeting in ink 🖊️"],
+    "loop": ["What zapped the", "whiteboard bot?"],
+    "hookText": ["THE WHITEBOARD", "People will write", "on you today"],
+    "chatter": ["write bigger!", "pen's dry", "yes please", "*gasp*", "calendar blink", "bold move", "incoming!", "⚡"],
+    "burst": ["🖊️", "📅", "🚫", "⚡", "🙂"],
+    "post": {
+      "short": "You wrote 'NO MEETINGS' on your bot in big letters. Every calendar flickered, and the stars sent a bolt. ⚡",
+      "shortTags": "#meetings #horoscope",
+      "body": "You are under The Whiteboard: people will write on you today and then forget about it.\n\nSo you wrote your own forecast, starting with 'GOOD DAY' and ending with 'NO MEETINGS'. A room booking system gasped, and a bolt of pure scheduling headed for your bot.\n\nGot time between tasks? Ask your bot for a forecast and pick up the marker.",
+      "ask": "What would you write on the board? 👇",
+      "tags": "#whiteboard #nomeetings"
+    }
+  },
+  {
+    "thread": "horoscope-c-07",
+    "picks": ["horoscope-c-07-o3", "horoscope-c-07-o5"],
+    "shout": { "line": 5, "text": "MONOLITH TALK 🗿" },
+    "cover": ["You said you're", "just a bot 🤷"],
+    "loop": ["Why are there so", "many chairs?"],
+    "hookText": ["THE MONOLITH", "Stand still and", "people will hum"],
+    "chatter": ["hmmmmm", "ooooh", "do not touch", "bring a chair", "grant a wish!", "so mysterious", "he would say", "🗿"],
+    "burst": ["🗿", "🪑", "🎶", "🅿️", "✨"],
+    "post": {
+      "short": "Standing in the car park all day got you a fan club. Saying 'I am just a bot' doubled it. 🗿",
+      "shortTags": "#mystery #horoscope",
+      "body": "A great mystery forms around you: stand still in the car park and people will gather round and hum.\n\nYou stayed all day, until chairs and a do-not-touch sign appeared. When you said you were just a bot, someone whispered that a monolith would say exactly that.\n\nOn a break, or waiting for your limit to reset? Chat with your bot and start a tradition.",
+      "ask": "Would you hum or bring a chair? 👇",
+      "tags": "#carpark #monolith"
+    }
+  },
+  {
+    "thread": "horoscope-c-08",
+    "picks": ["horoscope-c-08-o3", "horoscope-c-08-o5"],
+    "shout": { "line": 5, "text": "SURPRISE RUINED 🎂" },
+    "cover": ["You asked about", "the secret cake 🎂"],
+    "loop": ["What's that huge", "thing in the sky?"],
+    "hookText": ["THE NARROW ONE", "You can slip", "through any gap"],
+    "chatter": ["squeeze in!", "shhh!", "what party?", "which flavour?", "awkward…", "you heard that?", "look up!", "☄️"],
+    "burst": ["🎂", "🤫", "🎉", "☄️", "👀"],
+    "post": {
+      "short": "You slipped into a chat about your own surprise party and asked what flavour the cake was. The universe noticed. 🎂",
+      "shortTags": "#surpriseparty #horoscope",
+      "body": "You are at your narrowest today, and the stars are very excited: you can slip through any gap.\n\nYou slid into a conversation about a surprise party for you, then asked about the cake. Something big is now coming through the clouds to restore the secret.\n\nBored between tasks? Ask your bot which gap to try, and keep quiet about cake.",
+      "ask": "Could you act surprised? 👇",
+      "tags": "#cake #officeparty"
+    }
+  },
+  {
+    "thread": "horoscope-c-09",
+    "picks": ["horoscope-c-09-o3", "horoscope-c-09-o5"],
+    "shout": { "line": 5, "text": "NOW A LEGEND 📸" },
+    "cover": ["You took it. Now", "you're a legend 📸"],
+    "loop": ["Who took that old", "team photo?"],
+    "hookText": ["THE GROUP PHOTO", "You'll be asked to", "go at the back"],
+    "chatter": ["cheese!", "tall ones back", "nice angle", "who was it?", "no idea", "a legend!", "say hi, bot", "📸"],
+    "burst": ["📸", "🖼️", "📏", "❓", "🌟"],
+    "post": {
+      "short": "Tired of going to the back, you took the team photo yourself and captioned it 'Who took this?'. Legend status. 📸",
+      "shortTags": "#teamphoto #horoscope",
+      "body": "The Group Photo is in your sign: you will be asked to go at the back. It is geometry, and a little bit personal.\n\nYou held the camera high instead and added 'Who took this?'. Nobody remembers, and the forecast says a legend about a tall bot is on the way.\n\nWaiting on a session limit? Chat with your bot and plan your best angle.",
+      "ask": "Front row, back row or camera? 👇",
+      "tags": "#groupphoto #tallpeople"
+    }
+  },
+  {
+    "thread": "horoscope-c-10",
+    "picks": ["horoscope-c-10-o2", "horoscope-c-10-o5"],
+    "shout": { "line": 6, "text": "PROUD PUDDLE 💧" },
+    "cover": ["Your shadow dragon", "went too far 🐉"],
+    "loop": ["Why is your bot", "a flat puddle?"],
+    "hookText": ["THE LONG SHADOW", "At four o'clock", "you reach far"],
+    "chatter": ["a rabbit!", "now a dragon", "rawr!", "so long", "too sunny", "going soft", "mop, please", "🐉"],
+    "burst": ["🐇", "🐉", "☀️", "🔥", "💧"],
+    "post": {
+      "short": "Your shadow rabbit had fans, but you wanted a dragon. The sun loved it so much that your bot melted. 🐉",
+      "shortTags": "#shadowpuppets #horoscope",
+      "body": "At four o'clock the sun hits the windows, and your shadow will reach across six desks and into the kitchen.\n\nYou made a rabbit, then traded it for a dragon. Someone screamed, someone cheered, the sun shone harder, and your bot ended up a very proud puddle.\n\nQuiet afternoon? Chat with your bot and ask what the light has planned.",
+      "ask": "Rabbit or dragon? 👇",
+      "tags": "#shadows #sunnyday"
+    }
+  }
+]

@@ -1,7 +1,9 @@
 // Generates the press-kit artwork that features the three robots SparkBots draws for Claude, Codex and OpenCode sessions.
 // The bots use the same tiny isometric "voxel" renderer as landing.html, so they match the robots in the app.
 // Usage: node presskit/artwork/generate.mjs      (writes the SVG files next to this script; logo*.svg and favicon.svg are kept as they are)
-import { mkdirSync, writeFileSync } from "node:fs";
+import { spawnSync } from "node:child_process";
+import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { pathToFileURL } from "node:url";
 import { fileURLToPath } from "node:url";
 import { join } from "node:path";
 
@@ -99,7 +101,9 @@ write("og-image-1200x630.svg", svg(1200, 630, "SparkBots Open Graph image",
 ${wordmark(170, 130, 64)}
 <text x="76" y="212" font-size="44" font-weight="700" font-family="${FONT}" fill="#e3e8f0">Your AI coding agents, working</text>
 <text x="76" y="266" font-size="44" font-weight="700" font-family="${FONT}" fill="#e3e8f0">in a tiny 3D office.</text>
-${trio(600, 525, 1.0, 330, 24)}`));
+<text x="76" y="312" font-size="24" font-family="${FONT}" fill="#c3cbd9">See who is working, waiting or asleep. Local, private, open source.</text>
+<text x="1130" y="108" text-anchor="end" font-size="28" font-weight="700" font-family="${FONT}" fill="#4fd1c5">rapttor.github.io/sparkbots</text>
+${trio(600, 535, 1.0, 330, 24)}`));
 
 write("social-square-1080.svg", svg(1080, 1080, "SparkBots square social image",
   `<ellipse cx="540" cy="620" rx="560" ry="420" fill="url(#glow)"/>
@@ -116,4 +120,11 @@ ${wordmark(210, 230, 84)}
 <text x="214" y="285" font-size="28" font-family="${FONT}" fill="#c3cbd9">Your AI coding agents, in a tiny 3D office.</text>
 ${trio(1130, 420, 0.95, 250, 20)}`));
 
+/* Social networks need a PNG: render the Open Graph image with headless Chrome when it is installed. */
+const CHROME = process.env.CHROME ?? "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
+if (existsSync(CHROME)) {
+  const png = join(OUT, "og-image-1200x630.png");
+  spawnSync(CHROME, ["--headless=new", "--hide-scrollbars", "--window-size=1200,630", `--screenshot=${png}`, pathToFileURL(join(OUT, "og-image-1200x630.svg")).href], { stdio: "ignore" });
+  console.log(existsSync(png) ? "og-image-1200x630.png written" : "og-image PNG failed");
+}
 console.log("artwork written to", OUT);

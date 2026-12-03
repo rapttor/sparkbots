@@ -129,6 +129,29 @@ var HOOKS = (function () {
       };
     },
 
+    // someone asks a chat window to do something; it only explains how, and the bots find that hilarious
+    howto: function (h) {
+      var win = h.add(h.back, '<div style="height:110px;background:#1b2333;border-bottom:3px solid #33405c;font-size:40px;font-weight:800;line-height:110px;padding-left:40px">🪟 Chatsworth <span style="color:#8591a5;font-size:30px">chat only</span></div>', "left:80px;top:290px;width:920px;height:900px;border-radius:44px;background:#121826;border:3px solid #33405c;overflow:hidden");
+      var ask = h.add(win, h.text(0), "right:36px;top:150px;max-width:800px;padding:24px 36px;border-radius:40px 40px 10px 40px;background:#3b82f6;color:#fff;font-size:54px;font-weight:800;white-space:nowrap;opacity:0;transform-origin:100% 100%");
+      var steps = ["Great question! Here’s how:", "1. First, locate the thing.", "2. Carefully consider it.", "3. Please be careful.", "4. Would you like a list?"].map(function (s, k) {
+        return h.add(win, s, "left:36px;top:" + (300 + k * 108) + "px;padding:18px 30px;border-radius:34px;background:#fff;color:#14171f;font-size:40px;font-weight:700;white-space:nowrap;opacity:0;transform-origin:0 100%");
+      });
+      var done = h.big(h.text(1) + "<br>" + h.text(2), 620, 150, "line-height:1.05;background:" + C.amber + ";color:#0f1218;text-shadow:none;margin:0 80px;width:920px;padding:44px 0;border-radius:50px;box-shadow:0 30px 80px rgba(0,0,0,.7)");
+      [["spark", C.teal, 220, 0], ["codex", PINK, 540, 1], ["tars", WHITE, 860, 2]].forEach(function (d) {
+        var k = d[3];
+        h.bot({ type: d[0], color: d[1], px: 240, sx: d[2], sy: 1730, pose: function (t) {
+          var laugh = P(t, 1.5 + k * .08, 1.9 + k * .08), j = Math.abs(Math.sin(t * 13 + k));
+          return { hop: j * .45 * laugh, armsUp: .3 * laugh, arms: Math.sin(t * 20 + k) * .35 * laugh, legs: j * .5 * laugh, turn: (1 - k) * .45 * (1 - laugh) + Math.sin(t * 6 + k) * .3 * laugh, tilt: laugh ? Math.sin(t * 9 + k) * .14 : (1 - k) * .1 };
+        } });
+      });
+      return function (t) {
+        pop(win, t, 0); pop(ask, t, .15);
+        steps.forEach(function (s, k) { pop(s, t, .5 + k * .19); });
+        win.style.filter = "brightness(" + (1 - .55 * P(t, 1.55, 1.75)) + ")";
+        pop(done, t, 1.6, " " + shake(t, t > 1.6 && t < 2.1 ? 12 : 0) + " rotate(-3deg)");
+      };
+    },
+
     // a deploy goes red, the bots run in circles
     crash: function (h) {
       var log = [["$ git push origin main", "#e3e8f0"], ["✓ all tests passed (on my laptop)", C.green], ["$ deploy --prod", "#e3e8f0"], ["building... done", C.green], ["✗ TypeError: undefined is not a function", C.red], ["✗ 502 Bad Gateway", C.red], ["✗ ECONNREFUSED 127.0.0.1:5432", C.red], ["✗ out of memory", C.red], ["✗ DNS lookup failed", C.red], ["✗ who deleted .env?", C.amber]];

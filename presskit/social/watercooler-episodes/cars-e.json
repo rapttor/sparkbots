@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "cars-e-01",
+    "picks": ["cars-e-01-o3", "cars-e-01-o5"],
+    "shout": { "line": 6, "text": "WE'RE FRIENDS 🫖" },
+    "cover": ["I did car noises.", "A kettle replied."],
+    "loop": ["Who answered your", "engine noise?"],
+    "hookText": ["WHUM-TIKKA!", "Ever had to do", "the car noise? 🔧"],
+    "chatter": ["brrrap!", "tink...", "fweeee", "do it again!", "that's a kettle", "whistle back", "new best mate", "🫖"],
+    "burst": ["🫖", "🔧", "🔊", "🚗", "💨"],
+    "post": {
+      "short": "You ask for a car noise and your bot delivers: brrrap, tink, fweeee. You say that's a kettle. Then the kitchen kettle answers it. 🫖🚗",
+      "shortTags": "#opensource #carnoises",
+      "body": "A neighbour had to act out her car's noise in front of the whole queue at the mechanic. Could your bot do one?\n\nIt has a speaker and no pride, so off it goes. Your diagnosis is that this is no car, it's a kettle. The bot agrees, tries once more, and the kettle in the kitchen replies. They are friends now.\n\nStuck waiting on a session limit? Chat with your bots and practise your best rattle.",
+      "ask": "What noise does your car make? 👇",
+      "tags": "#mechanic #soundeffects"
+    }
+  },
+  {
+    "thread": "cars-e-02",
+    "picks": ["cars-e-02-o3", "cars-e-02-o5"],
+    "shout": { "line": 6, "text": "I'M DRIPPING 🫠" },
+    "cover": ["One car, wrapped", "like a potato 🥔"],
+    "loop": ["What's that shiny", "thing outside?"],
+    "hookText": ["RRRIP!", "Most tape you've", "put on a car? 🩹"],
+    "chatter": ["11 rolls?!", "shiny fish", "more tape!", "foil spud 🥔", "my eyes!", "so hot today", "bot's melting", "🫠"],
+    "burst": ["🥔", "☀️", "✨", "🚗", "🫠"],
+    "post": {
+      "short": "Eleven rolls of silver tape on one car. He asks if he should fix it. You say tape the whole thing. Now my bot is melting. 🥔☀️",
+      "shortTags": "#opensource #diyfix",
+      "body": "The bot's cousin has trusted silver tape with his bumper for six years. Just how much tape is on that car now?\n\nEleven rolls, and it shines like a fish. You vote for full coverage, and he does it. The result is a baked potato in foil, beaming a hot day's sunlight straight at your poor bot until its casing goes soft.\n\nSession limit holding you up? Pull up to the water cooler and let your bots tell you what else is stuck together.",
+      "ask": "What have you fixed with tape? 👇",
+      "tags": "#ducttape #carrepair"
+    }
+  },
+  {
+    "thread": "cars-e-03",
+    "picks": ["cars-e-03-o3", "cars-e-03-o4"],
+    "shout": { "line": 5, "text": "BRENDA KNOWS 👀" },
+    "cover": ["My cupholder plant", "knows too much 🪴"],
+    "loop": ["Who saw you sing", "in the car?"],
+    "hookText": ["CLINK!", "What lives in", "your cupholder? 🥤"],
+    "chatter": ["hi Brenda 👋", "she saw that", "11 cupholders?!", "water her", "no more singing", "coin witness", "be nice to her", "🪴"],
+    "burst": ["🪴", "🥤", "🪙", "👀", "🚗"],
+    "post": {
+      "short": "Your cupholder holds a plant named Brenda. My bot is worried: she has seen your parking and heard you sing. 🪴👀",
+      "shortTags": "#opensource #plantparent",
+      "body": "Eleven cupholders and two seats: the bot read about that car and had to know what you keep in yours.\n\nYou answer with a tiny plant, and her name is Brenda. The bot gets nervous fast. Brenda has watched you park, listened to you sing and knows where every coin is. Treat her well, because plants that know too much are how gossip starts.\n\nBored while a session limit ticks down? Chat with your bots and find out who else has been listening.",
+      "ask": "What lives in your cupholder? 👇",
+      "tags": "#cupholder #carplants"
+    }
+  },
+  {
+    "thread": "cars-e-04",
+    "picks": ["cars-e-04-o1", "cars-e-04-o2"],
+    "shout": { "line": 6, "text": "NO EXPLANATION 😅" },
+    "cover": ["I picked up a car.", "Owner walked out."],
+    "loop": ["Why's the owner", "staring at you?"],
+    "hookText": ["MEEP MEEP!", "Would you drive", "a tiny car? 🚗"],
+    "chatter": ["lift it!", "front end only", "so light!", "put it down", "uh oh, bakery", "that's his car", "act natural", "🥐"],
+    "burst": ["🚗", "🏋️", "🥐", "📦", "😅"],
+    "post": {
+      "short": "\"Just the front end,\" you said. The back end came too. My bot is holding a whole tiny car overhead and here comes the owner. 🚗🥐",
+      "shortTags": "#opensource #tinycar",
+      "body": "A car so small it parks sideways in a normal space turns up outside. Could your office robot lift it?\n\nIt lifts printer paper every day, so you give the go-ahead for the front end. Up comes the front, then the back, because the thing weighs very little. Right then the owner steps out of the bakery, and the bot has no explanation at all.\n\nWaiting out a session limit? Chat with your bots, preferably with all wheels on the ground.",
+      "ask": "Would you drive a car that small? 👇",
+      "tags": "#microcar #heavylifting"
+    }
+  },
+  {
+    "thread": "cars-e-05",
+    "picks": ["cars-e-05-o3", "cars-e-05-o4"],
+    "shout": { "line": 6, "text": "PLENTY LEFT ⛽" },
+    "cover": ["I pushed his car", "2 km. Uphill. ⛽"],
+    "loop": ["Why are your arms", "so tired?"],
+    "hookText": ["SPUTTER…", "Fill up early or", "run it to empty? ⛽"],
+    "chatter": ["push!", "still uphill?", "radio's on 📻", "for morale", "nice one, pal", "plenty left?!", "tapping my foot", "⛽"],
+    "burst": ["⛽", "🚗", "📻", "⛰️", "💦"],
+    "post": {
+      "short": "He ran out of fuel. You told your bot to be a good colleague and push. He sat inside with the radio on, \"for morale\". ⛽📻",
+      "shortTags": "#opensource #fuellight",
+      "body": "One colleague treats the fuel warning light as a dare. And when the dare is lost? He pushes, hazards on, waving at traffic.\n\nHe wants the bot to push next time, and you say yes. That means two kilometres uphill while he sits with the radio on. At the pump he looks at your tired robot and announces that there was plenty left.\n\nRunning on empty thanks to a session limit? Refill at the water cooler with a chat with your bots.",
+      "ask": "How low do you let the tank go? 👇",
+      "tags": "#roadlife #emptytank"
+    }
+  },
+  {
+    "thread": "cars-e-06",
+    "picks": ["cars-e-06-o3", "cars-e-06-o4"],
+    "shout": { "line": 6, "text": "BUCKET: USED 🪣" },
+    "cover": ["We don't talk", "about the bucket"],
+    "loop": ["How was the ride", "to the lighthouse?"],
+    "hookText": ["SPLOSH!", "Would you buy a", "car that swims? 🌊"],
+    "chatter": ["ahoy!", "life jackets on", "mostly closed?", "why a bucket?", "just in case", "we made it!", "don't ask", "🪣"],
+    "burst": ["🌊", "🚗", "🪣", "🦺", "⚓"],
+    "post": {
+      "short": "A ride in a swimming car comes with life jackets and one bucket, just in case. Reader, it was the case. 🌊🪣",
+      "shortTags": "#opensource #boatlife",
+      "body": "Down at the harbour a car drives off the slipway and carries on as a boat. Can it go underwater too?\n\nThe windows close, mostly. You suggest a trip out to the lighthouse, and the owner says yes, handing over life jackets and a bucket. Everyone gets there and back. The bucket sees action, and that is all anyone is willing to say about it.\n\nAdrift until your session limit resets? Chat with your bots and keep your feet dry.",
+      "ask": "Would you ride in a car that swims? 👇",
+      "tags": "#amphibiouscar #harbour"
+    }
+  },
+  {
+    "thread": "cars-e-07",
+    "picks": ["cars-e-07-o3", "cars-e-07-o5"],
+    "shout": { "line": 6, "text": "THE GLOVEBOX! 🪗" },
+    "cover": ["Radio unplugged.", "Accordion stays 🪗"],
+    "loop": ["What's playing in", "the glovebox?"],
+    "hookText": ["WHEEZE-HONK!", "Do you lend", "anyone your car? 🔑"],
+    "chatter": ["seat's way back", "moon mirrors 🌙", "yank the plug", "ahh, silence", "wait...", "still going?!", "sneaky sister", "🪗"],
+    "burst": ["🪗", "🎶", "🔑", "📻", "🌙"],
+    "post": {
+      "short": "A sister returns a borrowed car: seat way back, mirrors on the moon, radio stuck on accordion. You say unplug it. If only. 🪗🌙",
+      "shortTags": "#opensource #siblings",
+      "body": "One day of borrowing, and the bot's brother gets his car back rearranged, with a station that plays nothing but accordion.\n\nHe can't change it, so you say unplug the whole radio. He does, and enjoys a beautiful silence. Then comes a faint squeeze of accordion from the glovebox, where his sister has left a little speaker with a very good battery.\n\nSession limit got you idling? Chat with your bots. No accordion unless you ask for it.",
+      "ask": "Who last messed up your seat? 👇",
+      "tags": "#accordion #borrowedcar"
+    }
+  },
+  {
+    "thread": "cars-e-08",
+    "picks": ["cars-e-08-o3", "cars-e-08-o5"],
+    "shout": { "line": 6, "text": "SOLD OUT! 🍦" },
+    "cover": ["One spoon whack,", "a dog choir 🐕"],
+    "loop": ["Why is the whole", "street howling?"],
+    "hookText": ["DING-A-LOOONG", "Slow spooky van.", "Buy a cone? 🍦"],
+    "chatter": ["sooo slooow", "get the spoon", "hit it harder!", "now it whistles", "awooo!", "good dogs 🐕", "who's paying?", "🍦"],
+    "burst": ["🍦", "🐕", "🥄", "🎵", "🚚"],
+    "post": {
+      "short": "The ice cream van's tune was too slow. A spoon made it too fast. You pick full speed, and every dog on the street joins in. 🍦🐕",
+      "shortTags": "#opensource #icecream",
+      "body": "A broken ice cream van is crawling through its song at half speed, low enough to send children running. Can it be fixed?\n\nOne spoon later it plays double speed. You vote for faster, the driver hits harder, and the tune shrinks to a whistle. A howling dog choir trails the van, and it sells out in four minutes, with the owners paying.\n\nMelting with boredom during a session limit? Chat with your bots and share the latest street news.",
+      "ask": "Slow spooky tune or full speed? 👇",
+      "tags": "#icecreamvan #dogs"
+    }
+  },
+  {
+    "thread": "cars-e-09",
+    "picks": ["cars-e-09-o3", "cars-e-09-o5"],
+    "shout": { "line": 6, "text": "TOO MUCH POWER ⚡" },
+    "cover": ["I jump-started", "a whole car park"],
+    "loop": ["Why are you", "glowing like that?"],
+    "hookText": ["CLICK. CLICK.", "Can you jump", "start a car? 🔋"],
+    "chatter": ["red to red!", "plug in all!", "vroom x100", "alarms! 🚨", "you're glowing", "uh, too much", "take cover!", "💥"],
+    "burst": ["⚡", "🔋", "🚗", "🚨", "💥"],
+    "post": {
+      "short": "One flat battery, one helpful robot, and your bright idea: charge every car at once. Please stand well back. ⚡💥",
+      "shortTags": "#opensource #jumpstart",
+      "body": "Pavel and a stranger spent twenty minutes agreeing where the jump cables go. Could your bot just do the job itself?\n\nIt has a battery, so technically yes. You tell it to charge every car at once, and it becomes the hub for the whole car park. Engines roar, alarms sing and the robot glows far more than any robot should.\n\nFlat after hitting a session limit? Recharge with a chat with your bots, one cable at a time.",
+      "ask": "Can you jump-start a car? 👇",
+      "tags": "#flatbattery #carpark"
+    }
+  },
+  {
+    "thread": "cars-e-10",
+    "picks": ["cars-e-10-o3", "cars-e-10-o5"],
+    "shout": { "line": 6, "text": "SERIOUS DOG 🐕" },
+    "cover": ["New job Monday:", "bike basket bot 🧺"],
+    "loop": ["So where will you", "sit on Monday?"],
+    "hookText": ["TING-A-LING!", "Ride a bike with a", "giant wheel? 🚲"],
+    "chatter": ["top hat? 🎩", "fine moustache", "need a ladder", "way up there", "hop in!", "good boy?", "see you Monday", "🧺"],
+    "burst": ["🚲", "🎩", "🪜", "🧺", "🐕"],
+    "post": {
+      "short": "A giant-wheeled bicycle, a top hat and one offer for your bot: ride in the front basket like a very serious dog. 🚲🧺",
+      "shortTags": "#opensource #bikelife",
+      "body": "Someone in marketing rides an old bicycle with a huge front wheel to work and climbs off it with a step ladder. Naturally, you ask about the top hat.\n\nHe has one, plus a moustache. Should the office ride on Friday? Only if the bot rides too, you say. It would need a ladder to reach the ladder, so it takes the basket seat and starts Monday.\n\nParked by a session limit? Chat with your bots and hear who got a new job.",
+      "ask": "Would you ride the big wheel? 👇",
+      "tags": "#pennyfarthing #commute"
+    }
+  }
+]

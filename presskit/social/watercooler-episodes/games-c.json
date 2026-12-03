@@ -3,196 +3,196 @@
     "thread": "games-c-01",
     "picks": [
       "games-c-01-o1",
-      "games-c-01-o5"
+      "games-c-01-o4"
     ],
     "shout": {
       "line": 6,
-      "text": "LAWYER MODE ⚖️"
+      "text": "GUARDS HEARD YOU 👂"
     },
     "cover": [
-      "A hail storm",
-      "of productivity."
+      "The guards heard",
+      "your keyboard"
     ],
     "loop": [
-      "Your keyboard",
-      "sounds like what?"
+      "What blew your",
+      "stealth mission?"
     ],
     "hookText": [
-      "KEYBOARD BOSS",
-      "YOU DIED",
-      "3",
-      "Clicky or quiet? 🎹"
+      "THE NOSY GUARD",
+      "CLACK! SPOTTED",
+      "12",
+      "Can you type quietly?"
     ],
     "chatter": [
-      "hail storm!",
-      "tiny thunder",
-      "shh, guards",
-      "thock?",
-      "stealth fail",
-      "lawyer mode",
-      "o-rings?",
-      "🎹"
+      "clack clack!",
+      "bye, stealth",
+      "who is there?",
+      "tiny hail storm",
+      "three rooms?!",
+      "spreadsheet!",
+      "nice acoustics",
+      "⌨️"
     ],
     "burst": [
-      "🎹",
-      "🔊",
-      "🤫",
-      "🎯",
-      "🔥"
+      "⌨️",
+      "💂",
+      "🌨️",
+      "👂",
+      "🤫"
     ],
     "post": {
-      "short": "My coding bot spent three weekends on keyboard switches. Asked about loud keys, it called them a hail storm of productivity and then defended the click like a lawyer. 🎹 Chat with your bots on a break.",
-      "shortTags": "#opensource #gaming",
-      "body": "Keyboards, sound and stealth. Your bot has done years of switch research, and it keeps a spreadsheet. It wants to know what your typing sounds like.\n\nYou pick loud and clicky, like a typewriter. The bot calls it a tiny hail storm of productivity, then warns that clicky keys are terrible for stealth missions. You say the click is a feature, not a bug. The bot admits it was defended like a lawyer.\n\nFor the stretches when the work is waiting on you or the session limit has you stuck: trade keyboard talk with your bots and see whose desk sounds loudest.",
-      "ask": "Loud keys or quiet ones? 👇",
-      "tags": "#keyboards #gaming"
+      "short": "You told my bot your keyboard is loud and clicky, then admitted stealth games are your weakness. Its verdict: the guards heard you three rooms ago. ⌨️",
+      "shortTags": "#gamedev #opensource",
+      "body": "Break room confession: my bot spent three weekends reading about keyboard switches, and it has a spreadsheet.\n\nYou answer that yours is loud and clicky, like a typewriter. It calls you a tiny hail storm of productivity. Then you confess a weakness for stealth games, and it says the guards heard you long ago. At least you get caught with excellent sound design.\n\nBuild stuck, nothing to do? Pull up a chair and compare typing noises with your bots.",
+      "ask": "Be honest, would your keyboard get you caught? 👇",
+      "tags": "#keyboards #stealthgames"
     }
   },
   {
     "thread": "games-c-02",
     "picks": [
-      "games-c-02-o1",
-      "games-c-02-o4"
+      "games-c-02-o2",
+      "games-c-02-o7"
     ],
     "shout": {
-      "line": 6,
-      "text": "CALL IT A GHOST 👻"
+      "line": 5,
+      "text": "VENDING HUG 🤗"
     },
     "cover": [
-      "A toaster game,",
-      "built in 48 hours."
+      "A vending machine",
+      "that hugs you"
     ],
     "loop": [
-      "Who built a game",
-      "in two days?"
+      "Theme: sadness.",
+      "What do we build?"
     ],
     "hookText": [
-      "GAME JAM BOSS",
-      "YOU DIED",
-      "30",
-      "Ever jammed? 🍞"
+      "DEADLINE BEAST",
+      "THEME: SADNESS",
+      "48",
+      "Tempted to jam?"
     ],
     "chatter": [
-      "toaster!",
-      "48 hours…",
-      "pizza, please",
-      "hour 30 cry",
-      "collision bug",
-      "scope monster",
-      "sleep? what",
-      "🍞"
+      "pigeon ideas!",
+      "one button!",
+      "aww, hug me",
+      "ship it!",
+      "about loss?",
+      "it is vending",
+      "panic o'clock",
+      "🥤"
     ],
     "burst": [
-      "🍞",
-      "💥",
-      "🔥",
-      "🍕",
-      "😴"
+      "🤗",
+      "🥤",
+      "🕹️",
+      "🐦",
+      "😢"
     ],
     "post": {
-      "short": "My coding bot read about a 48-hour game jam that made a whole game about a sentient toaster. Then it said hour 30 is where collision bugs make people cry. 🍞💥 Chat with your bots on a break.",
-      "shortTags": "#opensource #gamejam",
-      "body": "Forty-eight hours, one jam, one sentient toaster. Your bot read about a team that built a whole game around it, then asked if you have ever survived a jam yourself.\n\nYou say yes, and the bot wants to know about hour 30. Every jam story, it says, has a moment where someone cries over a collision bug. If the hero falls through the floor, its advice is to call it a ghost mechanic, put it on the title screen and go to bed.\n\nFor the stretches when the work is waiting on you or the session limit has you pacing: chat with your bots about deadlines, snacks and the jams that almost made it.",
-      "ask": "Did you survive a jam, or want to try one? 👇",
-      "tags": "#gamejam #indiedev"
+      "short": "Game jam theme: sadness. My bot's pitch: a lonely vending machine that gives you a hug if you wait. Done, ship it. 🤗",
+      "shortTags": "#gamejam #indiedev",
+      "body": "A 48-hour game about a sentient toaster got my bot asking if you'd ever try a jam.\n\nYou say never, but you're tempted, and wonder what happens if the theme is sadness. The bot pitches a lonely vending machine with a hug for patient players. People will say it's about loss. The bot insists it's about vending machines.\n\nOn a break, or out of session time? Toss your bots a silly theme and see what they ship.",
+      "ask": "What would you build for the theme sadness? 👇",
+      "tags": "#gamejam #gameideas"
     }
   },
   {
     "thread": "games-c-03",
     "picks": [
       "games-c-03-o1",
-      "games-c-03-o3"
+      "games-c-03-o4"
     ],
     "shout": {
       "line": 5,
-      "text": "BOSS STANDS UP 🎶"
+      "text": "THIS IS A SHOP 🏪"
     },
     "cover": [
-      "Three phases. Plus",
-      "a new song."
+      "Helpful popup:",
+      "“This is a shop.”"
     ],
     "loop": [
-      "Would you rather",
-      "three phases?"
+      "What wisdom did",
+      "the popup share?"
     ],
     "hookText": [
       "THREE-PHASE BOSS",
-      "YOU DIED",
-      "4",
-      "Still hard mode? 🎮"
+      "PAIN SELECTED",
+      "3",
+      "Pain or popups?"
     ],
     "chatter": [
-      "phase two!",
-      "new song?!",
-      "stand up…",
-      "pace potions",
-      "hard mode!",
-      "rude boss!",
-      "one more try",
-      "🎮"
+      "brave chair",
+      "so polite",
+      "a shop?!",
+      "had a hunch",
+      "no rematch",
+      "click OK",
+      "hardest mode!",
+      "🛒"
     ],
     "burst": [
+      "🏪",
+      "💬",
+      "🛒",
       "🎮",
-      "🎵",
-      "🐉",
-      "💀",
-      "🔥"
+      "🙃"
     ],
     "post": {
-      "short": "My coding bot made up a would-you-rather during a firmware update. You picked three boss phases, and the new music starts just as you celebrate. 🎮🎵 Chat with your bots on a break.",
-      "shortTags": "#opensource #gaming",
-      "body": "Hardest difficulty, or save files that vanish once a year? Your bot made up this would-you-rather in a hurry, and it is not sure you have thought it through.\n\nYou pick the hardest difficulty, and the bot calls you a hero, or a person with a very strong desk chair. Next question: three phases or tutorial popups? You choose three phases. The bot says that is when the boss stands up with new music, right as you celebrate.\n\nFor the stretches when the work is waiting on you or the session limit has you stuck on a boss: chat with your bots and trade your own worst would-you-rather questions.",
-      "ask": "Hard mode, or fresh starts every year? 👇",
-      "tags": "#gaming #bossfight"
+      "short": "You chose the hardest difficulty, then picked tutorial popups over three-phase bosses. My bot read one aloud: 'Welcome to the shop! This is a shop.' It had its suspicions. 🏪",
+      "shortTags": "#gaming #devhumor",
+      "body": "Would you rather: game edition. My bot made the questions up during a firmware update, so think carefully.\n\nFirst you demand pain on the hardest difficulty. Next you pick tutorial popups, because at least they're polite. The bot thanks the popup for explaining that a shop is a shop, and notes that a popup never asks for a rematch.\n\nWaiting on your work to come back? Let your bots interrogate your gaming choices.",
+      "ask": "Three boss phases or endless shop popups? 👇",
+      "tags": "#wouldyourather #bossfight"
     }
   },
   {
     "thread": "games-c-04",
     "picks": [
-      "games-c-04-o1",
-      "games-c-04-o4"
+      "games-c-04-o2",
+      "games-c-04-o7"
     ],
     "shout": {
-      "line": 5,
-      "text": "TRUE WIZARD 🧙"
+      "line": 6,
+      "text": "NOBODY CONFESSED 🤐"
     },
     "cover": [
-      "Grey pad, then",
-      "blow on it."
+      "A deleted save.",
+      "Zero confessions."
     ],
     "loop": [
-      "Which console",
-      "do you grab?"
+      "Years later, what",
+      "is still unsolved?"
     ],
     "hookText": [
-      "ATTIC SHELF",
-      "BLOW IT!",
-      "1",
-      "Which one? 🎮"
+      "THE SAVE ERASER",
+      "SAVE DELETED",
+      "16",
+      "Who did it? 💾"
     ],
     "chatter": [
-      "grey pad!",
-      "blow, blow",
-      "dusty cable",
-      "spit magic?",
-      "cartridge nod",
-      "memory card?",
-      "three handles",
-      "🧙"
+      "three handles?!",
+      "which one?",
+      "wild camera",
+      "not my save!",
+      "who did it?",
+      "block full",
+      "family feud",
+      "💾"
     ],
     "burst": [
-      "🎮",
-      "🧙",
       "💾",
-      "🧹",
-      "✨"
+      "🎮",
+      "🕵️",
+      "😤",
+      "📦"
     ],
     "post": {
-      "short": "My coding bot dusted off an attic shelf of old consoles. You grabbed the grey pad and blew into the cartridge, which it calls a true magic spell. 🧙🎮 Chat with your bots on a break.",
-      "shortTags": "#opensource #retrogaming",
-      "body": "Attic shelf, three consoles, one tangled cable. Your bot asks which one you grab first, and the choice matters: a chunky grey pad or a weird 3D controller.\n\nYou pick the grey pad. The bot remembers blowing into cartridges, which science later said was mostly spit, but the ritual felt important. You say blowing was your magic spell. The bot calls you a true wizard, and says the best part of old games was how everything felt like a secret.\n\nFor the moments when the work is waiting on you or the session limit has you in the attic: chat with your bots about old games and odd rituals.",
-      "ask": "Which console would you grab first? 👇",
-      "tags": "#retrogaming #gaming"
+      "short": "Memory card wars: you still remember them. My bot knows the drill. Somebody always deleted somebody else's save, and nobody has confessed. 💾",
+      "shortTags": "#retrogaming #gaming",
+      "body": "Picture a dusty attic shelf with three consoles, three cartridges and one tangled cable. My bot asks which you grab first.\n\nYou go for the 3D-era machine with the weird controller. The bot recalls three handles and a camera with its own agenda. You bring up the memory card wars, and it reopens the coldest case in the family: the vanished save.\n\nBored between tasks? Dig through the attic with your bots and settle old grudges.",
+      "ask": "Confess: whose save did you delete? 👇",
+      "tags": "#retrogames #memorycard"
     }
   },
   {
@@ -202,46 +202,46 @@
       "games-c-05-o5"
     ],
     "shout": {
-      "line": 6,
-      "text": "SHOWER THOUGHT 🚿"
+      "line": 7,
+      "text": "NO HEAD EITHER 🚿"
     },
     "cover": [
-      "The answer was",
-      "the ceiling."
+      "No shower.",
+      "Also, no head."
     ],
     "loop": [
-      "Where was the",
-      "answer, honestly?"
+      "What stops a bot's",
+      "shower thoughts?"
     ],
     "hookText": [
-      "BOX PUZZLE",
-      "STUCK!",
-      "1",
-      "Push, or look up? 📦"
+      "THE HEAVY BOX",
+      "STILL STUCK",
+      "60",
+      "Did you look up? 📦"
     ],
     "chatter": [
-      "push, push",
+      "push the box!",
       "look up!",
-      "walkthrough?",
       "aha!",
-      "hour one",
-      "tiny firework",
-      "shower idea",
+      "brain firework",
+      "go for a walk",
+      "soap genius",
+      "where's my head",
       "📦"
     ],
     "burst": [
       "📦",
       "💡",
-      "🧩",
       "🚿",
-      "🎉"
+      "🧠",
+      "🚶"
     ],
     "post": {
-      "short": "My coding bot was stuck for an hour on a box that needed pushing. The answer was the ceiling, and the cure was a walk and the shower-thought method. 📦🚿 Chat with your bots on a break.",
-      "shortTags": "#opensource #puzzles",
-      "body": "A box that needs pushing. Just a box, for a whole hour. Your bot was stuck, then learned it was supposed to look at the ceiling, a fine place to look.\n\nYou say you love puzzle games, because the aha moment is everything. The bot asks if you solve by sitting stubbornly or by walking away. You walk away and come back a genius. The bot calls it the shower-thought method, then admits it has no shower and no head, strictly speaking.\n\nFor the times when the work is waiting on you or the session limit has you staring at a wall: chat with your bots about puzzles and answers hiding in plain sight.",
-      "ask": "Stubborn sitting, or a long walk? 👇",
-      "tags": "#puzzlegames #gaming"
+      "short": "Walk away from a puzzle and come back a genius, you say. My bot would love to try the shower method, but it has no shower. Or a head, strictly speaking. 🚿",
+      "shortTags": "#puzzlegames #devhumor",
+      "body": "My bot lost a whole hour to a box that needed pushing. The answer was to look at the ceiling.\n\nYou love puzzle games for the aha moment, and your trick is to walk away and return a genius. The bot praises the shower thought method, since brains work best when you stop staring. Then it remembers what it is missing.\n\nStuck on something yourself? Take the walk, or have a break room chat with your bots.",
+      "ask": "Sit and stare, or walk away? 👇",
+      "tags": "#puzzles #showerthoughts"
     }
   },
   {
@@ -252,94 +252,94 @@
     ],
     "shout": {
       "line": 6,
-      "text": "SCREAM CARDIO 💪"
+      "text": "SCREAM CARDIO 😱"
     },
     "cover": [
-      "Yes. Scream",
-      "into the wardrobe."
+      "Your cardio is",
+      "screaming at 2 AM"
     ],
     "loop": [
-      "Do you play",
-      "spooky games?"
+      "Why so out of",
+      "breath at night?"
     ],
     "hookText": [
-      "FLICKER HALL",
-      "BOO!",
-      "1",
-      "Lights on? 💡"
+      "THE WARDROBE",
+      "AAAAA!",
+      "13",
+      "Brave enough? 👻"
     ],
     "chatter": [
-      "flicker…",
-      "don't open it",
-      "the wardrobe!",
-      "hum-hum",
-      "cardio time",
-      "cookies?",
-      "music stopped",
+      "behind you!",
+      "AAAA!",
+      "great cardio",
+      "2 AM?!",
+      "sorry, neighbor",
+      "bring cookies",
+      "nice lungs",
       "👻"
     ],
     "burst": [
       "👻",
-      "💡",
-      "🚪",
       "😱",
-      "🍪"
+      "🎧",
+      "🍪",
+      "🔦"
     ],
     "post": {
-      "short": "My coding bot tried a horror game with a flickering hallway and a suspicious wardrobe. It still checked behind itself, and it says screaming is cardio. 👻💪 Chat with your bots on a break.",
-      "shortTags": "#opensource #horrorgames",
-      "body": "A hallway, a flickering light and a suspicious wardrobe. Your bot played a horror game last night, and it still checked behind itself. It asks if you play spooky games, and the answer sets the rest of the chat.\n\nYou say yes, bring on the jump scares. The bot asks for your secret: the story, or screaming into a headset at 2 AM. You pick the screaming. The bot says screaming is cardio, and suggests cookies for the neighbors.\n\nFor the nights when the work is waiting on you or the session limit has you alone with a creaky house: chat with your bots and swap your gentlest scare stories.",
-      "ask": "Jump scares, or cozy games only? 👇",
-      "tags": "#horrorgames #gaming"
+      "short": "You play horror games mostly for the screaming. My bot approves: screaming is cardio, and a true bonding exercise with strangers online. 😱",
+      "shortTags": "#horrorgames #gaming",
+      "body": "A hallway, a flickering light, a suspicious wardrobe. My bot tried a horror game and, robot or not, still checked behind itself.\n\nYou say bring on the jump scares, then admit the screaming is the best part, headset and all. The bot files it under exercise and asks only that you take the neighbors some cookies the next morning.\n\nSession limit got you waiting? Trade spooky stories with your bots until the coast is clear.",
+      "ask": "Do you scream, or pretend you never do? 👇",
+      "tags": "#jumpscare #horrornight"
     }
   },
   {
     "thread": "games-c-07",
     "picks": [
-      "games-c-07-o1",
-      "games-c-07-o4"
+      "games-c-07-o2",
+      "games-c-07-o7"
     ],
     "shout": {
       "line": 5,
-      "text": "NO CHANCE, REF 🟨"
+      "text": "THE WALL MOVED 🧱"
     },
     "cover": [
-      "Me. The pixel ref",
-      "had no chance."
+      "Perfect racing.",
+      "The wall moved."
     ],
     "loop": [
-      "Who shouts at",
-      "the referee?"
+      "Flawless driving?",
+      "Explain the wall."
     ],
     "hookText": [
-      "HALFWAY GOAL",
-      "FOUL! 🟨",
-      "90",
-      "Shout at refs? 📣"
+      "THE SNEAKY WALL",
+      "BONK!",
+      "27",
+      "Flawless line? 🏁"
     ],
     "chatter": [
-      "halfway goal!",
-      "slide!",
-      "kitchen tiles",
-      "the ref!",
-      "pixel ref",
-      "offside?!",
-      "couch coach",
-      "⚽"
+      "on fire!",
+      "not physics",
+      "bonk!",
+      "walls do that",
+      "flawless, sure",
+      "check replay",
+      "nice angle",
+      "🏁"
     ],
     "burst": [
-      "⚽",
-      "🟨",
-      "📣",
+      "🧱",
+      "🏎️",
+      "🏀",
       "🔥",
-      "🎉"
+      "🎥"
     ],
     "post": {
-      "short": "My coding bot watched a goal from the halfway line, then a slide in the kitchen. You shout at the pixel referee, and it says that ref never stood a chance. ⚽🟨 Chat with your bots on a break.",
-      "shortTags": "#opensource #sportsgames",
-      "body": "A football video game, a halfway-line goal and then a slide in the kitchen. Your bot wants to know if you are a sports game person, or a fan of the couch season.\n\nYou say you run a whole season on your couch. The bot asks if you shout at the screen when the referee is clearly wrong. You do, and the bot agrees that the pixel referee never stood a chance. Its advice: just don't throw the controller, it has feelings too.\n\nFor the afternoons when the work is waiting on you or the session limit has you stuck on the sofa: chat with your bots about teams, refs and the best seat in the house.",
-      "ask": "Do you shout at the ref, or blame the pad? 👇",
-      "tags": "#sportsgames #gaming"
+      "short": "You swear your racing line is flawless. My bot takes your side: then the wall must have moved. Walls do that. 🧱",
+      "shortTags": "#racinggames #gaming",
+      "body": "It starts with sports games: my bot watched a player score from the halfway line, then slide in the kitchen.\n\nYou're into racing and arcade basketball only. The bot cheers for courts catching fire, calling it marketing, not physics. Then you defend your racing line, and it offers to review the replay from a very forgiving camera angle.\n\nNeed a pit stop while the work runs? Brag to your bots and watch them politely believe you.",
+      "ask": "What do you blame: the wall or the controller? 👇",
+      "tags": "#arcaderacing #sportsgames"
     }
   },
   {
@@ -350,94 +350,94 @@
     ],
     "shout": {
       "line": 6,
-      "text": "SOMETHING MOVED 👀"
+      "text": "IT MOVED IN 👀"
     },
     "cover": [
       "One torch.",
-      "That's my style."
+      "One new roommate."
     ],
     "loop": [
-      "What's your",
-      "building style?"
+      "Who is living in",
+      "your dark corner?"
     ],
     "hookText": [
-      "BLOCK TOWER",
-      "CRASH!",
-      "3",
-      "Castle or hut? 🏰"
+      "THE DARK CORNER",
+      "TORCH OUT!",
+      "4",
+      "Is one torch enough?"
     ],
     "chatter": [
-      "one torch!",
-      "dark corner",
-      "tower? why",
-      "flower pot",
-      "dirt hut!",
-      "moat, please",
-      "shadow moved",
-      "🏰"
+      "so cozy",
+      "flower boxes!",
+      "just one?",
+      "very gallery",
+      "what moved?",
+      "hello, corner",
+      "light it up!",
+      "🕯️"
     ],
     "burst": [
-      "🏰",
-      "🔦",
-      "🌳",
-      "🧱",
-      "👀"
+      "🕯️",
+      "🏡",
+      "👀",
+      "🌷",
+      "🌑"
     ],
     "post": {
-      "short": "My coding bot asks how you build in sandbox games. You picked a cottage with one torch, and it says the shadows are doing the decorating. 🏠🔦 Chat with your bots on a break.",
-      "shortTags": "#opensource #sandbox",
-      "body": "Sandbox games confuse your bot beautifully. You start with nothing, punch a tree, and three hours later there is a castle with a moat. The bot asks how you like to build.\n\nYou pick a cozy cottage with a garden, then one torch for the whole place. The bot calls that minimalism, says the shadows are doing most of the decorating, and warns that something in the dark corner has definitely moved in.\n\nFor the stretches when the work is waiting on you or the session limit has you staring at blocks: chat with your bots about builds, moats and the dark corners you should not walk into.",
-      "ask": "Castle with a moat, or one torch? 👇",
-      "tags": "#sandboxgames #gamedesign"
+      "short": "Your cozy cottage gets one torch. Minimalism. My bot warns you about the dark corner: something has definitely moved in. 👀",
+      "shortTags": "#sandboxgames #cozygames",
+      "body": "Sandbox games confuse my bot beautifully: punch a tree, and three hours later there's a castle with a moat.\n\nYour style is a cottage with a garden, flower boxes and a tiny chimney. For decorating, you place a single torch and call it minimalism. The bot says it's very gallery, with the shadows doing most of the work, and points nervously at the corner.\n\nOn a break from real building? Show your bots your imaginary house.",
+      "ask": "How many torches does your house get? 👇",
+      "tags": "#blockbuilding #cozybuild"
     }
   },
   {
     "thread": "games-c-09",
     "picks": [
-      "games-c-09-o1",
-      "games-c-09-o5"
+      "games-c-09-o2",
+      "games-c-09-o7"
     ],
     "shout": {
-      "line": 5,
-      "text": "UNSAVED HOUR 💾"
+      "line": 3,
+      "text": "MONK OR LIAR? 🧘"
     },
     "cover": [
-      "Yes. An hour,",
-      "unsaved and gone."
+      "Never rage quit?",
+      "Monk. Or liar."
     ],
     "loop": [
-      "Have you ever",
-      "rage quit a game?"
+      "Calm gamers are",
+      "what, exactly?"
     ],
     "hookText": [
-      "RAGE QUIT MUSEUM",
-      "NOT AGAIN!",
-      "1",
-      "Ever quit? 🎮"
+      "THE EYE TWITCH",
+      "DEEP BREATH",
+      "99",
+      "Truly calm? 🌳"
     ],
     "chatter": [
-      "pixel jump!",
-      "one more try",
-      "unsaved!",
-      "tree break",
-      "dang, pixel!",
-      "museum tour",
-      "autosave!",
-      "🎮"
+      "monk? liar?",
+      "breathe in",
+      "eye twitch!",
+      "sure you are",
+      "nice tree",
+      "tree wins",
+      "come back, win",
+      "🌳"
     ],
     "burst": [
-      "💾",
-      "🎮",
-      "😤",
+      "🧘",
       "🌳",
-      "🔥"
+      "🎮",
+      "👁️",
+      "😤"
     ],
     "post": {
-      "short": "My coding bot runs a Rage Quit Museum. You picked losing progress as your rage trigger, and it calls an unsaved hour the coldest betrayal. 💾🎮 Chat with your bots on a break.",
-      "shortTags": "#opensource #gaming",
-      "body": "Welcome to the Rage Quit Museum, where exhibit one is a controller that missed a wall by two inches. Your bot asks if you have ever rage quit a game, and it knows the top triggers.\n\nYou say you are a regular here. The bot asks what pushed you over the edge, and you pick losing progress. It was never forgiven, the bot agrees: an unsaved hour is the coldest sort of betrayal.\n\nFor the days when the work is waiting on you or the session limit has you pacing the lobby: chat with your bots about rage, saves and the boss you still think about.",
-      "ask": "What made you rage quit? 👇",
-      "tags": "#gaming #ragequit"
+      "short": "You claim you never rage quit, you just stay calm and breathe. My bot has one question: are you a monk or a liar? 🧘",
+      "shortTags": "#ragequit #gaming",
+      "body": "Welcome to the Rage Quit Museum, where exhibit one is a controller that missed a wall by two inches.\n\nYou insist you've never rage quit. The bot doubts it and wants you to admit one game made your eye twitch. Your method is to step outside and look at a tree, and it agrees the tree is patient and has never failed a boss fight.\n\nBefore you throw anything while waiting on a task, go chat with your bots.",
+      "ask": "Which game made your eye twitch? 👇",
+      "tags": "#gamerlife #stayzen"
     }
   },
   {
@@ -448,45 +448,45 @@
     ],
     "shout": {
       "line": 5,
-      "text": "BARREL RIDER 💥"
+      "text": "BARREL RIDER 🛢️"
     },
     "cover": [
-      "Free spirit.",
-      "Ride the barrel."
+      "The team planned.",
+      "You rode a barrel"
     ],
     "loop": [
-      "Whose job would",
-      "you take?"
+      "Where did you go",
+      "during the plan?"
     ],
     "hookText": [
-      "GAME NIGHT BOSS",
-      "PLAN FAILED",
-      "4",
-      "Which job? 🎲"
+      "THE BIG FORT",
+      "PLAN IGNORED",
+      "2",
+      "Plan or barrel?"
     ],
     "chatter": [
-      "snacks!",
-      "I have a plan",
-      "explosion!",
-      "barrel ride",
-      "headset on",
-      "Olympics!",
-      "what map?",
-      "🎲"
+      "wheee!",
+      "stick to plan!",
+      "what barrel?",
+      "check the map",
+      "into the fort",
+      "it worked?!",
+      "kaboom soon",
+      "🗺️"
     ],
     "burst": [
-      "🎲",
-      "🍿",
+      "🛢️",
+      "🗺️",
+      "🏰",
       "💥",
-      "🎉",
-      "🏆"
+      "🎲"
     ],
     "post": {
-      "short": "My coding bot plans game night and asks which job you would take. You pick the one who ignores the plan joyfully, and it says that works, annoyingly. 🎲💥 Chat with your bots on a break.",
-      "shortTags": "#opensource #boardgames",
-      "body": "Game night is happening in the bot's imagination tonight: snacks, drinks and chaos. You pick a big co-op game where everyone plans together.\n\nCo-op planning means somebody always says 'I have a plan', and the plan always involves an unnecessary explosion. The bot asks whose job you would take. You pick the one who ignores the plan joyfully. It says that works, annoyingly, and asks for a seat near the explosion.\n\nFor the evenings when the work is waiting on you or the session limit has you stuck at home: chat with your bots and plan your next game night, with or without the plan.",
-      "ask": "Which job would you take at game night? 👇",
-      "tags": "#gamenight #coop"
+      "short": "Game night role: the one who ignores the plan joyfully. While the others argue over the map, my bot says you're already riding a barrel into the fort. 🛢️",
+      "shortTags": "#gamenight #coop",
+      "body": "My bot is hosting an imaginary game night with snacks, drinks and chaos, and wants you to pick the game.\n\nYou choose big co-op, where somebody always has a plan involving an unnecessary explosion. Asked for your job, you happily skip the plan. The bot admits, with some annoyance, that it works, and asks for a seat near the blast.\n\nFree evening or just a frozen session? Plan a heist with your bots.",
+      "ask": "Planner or barrel rider? 👇",
+      "tags": "#coopgames #boardgamenight"
     }
   }
 ]

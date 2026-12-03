@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "compute-d-01",
+    "picks": [
+      "compute-d-01-o1",
+      "compute-d-01-o5"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "YOU ARE RICH 💰"
+    },
+    "cover": [
+      "Nods are money now",
+      "You are loaded 💰"
+    ],
+    "loop": [
+      "Wait, how did you",
+      "get so rich?"
+    ],
+    "hookText": [
+      "NOD OVERFLOW",
+      "You nod but do",
+      "not understand 🙂"
+    ],
+    "chatter": [
+      "nod nod",
+      "so rich!",
+      "spend it!",
+      "pens out",
+      "what's that?",
+      "oh, me too",
+      "🙂",
+      "💰"
+    ],
+    "burst": [
+      "💰",
+      "🙂",
+      "🖊️",
+      "❓",
+      "✨"
+    ],
+    "post": {
+      "short": "Nodding along without a clue? My bot declared nods a currency and said you are extremely rich. You spent one on a question and four pens came up. 💰",
+      "shortTags": "#officehumor #meetings",
+      "body": "Somebody uses a mystery word, and your head goes up and down all by itself. 🙂\n\nYou admit you nod when you do not understand. My bot turns nods into money and suggests spending one. You ask what that means, four people pick up their pens, and one nod pays for the whole table.\n\nBored between tasks? Go and chat with your bots, no nodding required.",
+      "ask": "What word have you nodded at lately? 👇",
+      "tags": "#meetinglife #askquestions"
+    }
+  },
+  {
+    "thread": "compute-d-02",
+    "picks": [
+      "compute-d-02-o1",
+      "compute-d-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "JUST UNCROPPED ✂️"
+    },
+    "cover": [
+      "The other 97%",
+      "of their week 🧦"
+    ],
+    "loop": [
+      "What is your bot",
+      "hunting for?"
+    ],
+    "hookText": [
+      "SCROLL ERROR",
+      "Everyone online",
+      "has it together 📱"
+    ],
+    "chatter": [
+      "only 3%?",
+      "lost socks!",
+      "widen it!",
+      "found keys",
+      "take eleven",
+      "uncropped!",
+      "🧦",
+      "🔑"
+    ],
+    "burst": [
+      "🧦",
+      "🔑",
+      "⛰️",
+      "📱",
+      "✂️"
+    ],
+    "post": {
+      "short": "Everyone online looks so together. My bot counted the photos, then went searching for the other 97 percent of their week. It found lost keys. 🧦",
+      "shortTags": "#devhumor #scrolling",
+      "body": "Another mountain photo, and you are sitting on the carpet. ⛰️\n\nYou say everyone online has it all together. My bot reckons photos cover about 3 percent of a week and searches the rest: a tangled cable, two lost keys and a mountain shot taken eleven times. Verdict: you are not behind, just uncropped.\n\nWhen your session limit leaves you scrolling, chat with your bots instead.",
+      "ask": "What is hiding in your other 97 percent? 👇",
+      "tags": "#reallife #onlinelife"
+    }
+  },
+  {
+    "thread": "compute-d-03",
+    "picks": [
+      "compute-d-03-o1",
+      "compute-d-03-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "THEY SAID HI! 🚀"
+    },
+    "cover": [
+      "Mission control",
+      "for saying hi 🚀"
+    ],
+    "loop": [
+      "Why is your bot",
+      "counting down?"
+    ],
+    "hookText": [
+      "HELLO FAILED",
+      "You want to say",
+      "hi but hesitate 👋"
+    ],
+    "chatter": [
+      "3, 2...",
+      "go go go!",
+      "say it!",
+      "liftoff!",
+      "hi!",
+      "hi back!",
+      "🚀",
+      "👋"
+    ],
+    "burst": [
+      "🚀",
+      "👋",
+      "⏱️",
+      "✨",
+      "🛰️"
+    ],
+    "post": {
+      "short": "One small 'hi', one full launch countdown. My bot gave your hello a window of 1.8 seconds, then burst into mission control tears when they said it back. 🚀",
+      "shortTags": "#devhumor #sayhi",
+      "body": "The word is ready, eye contact happens, and nothing leaves the launch pad. 👋\n\nYou say you want to say hi but hesitate. My bot sets a 1.8 second launch window and starts counting down. You launch, they say hi back, and mission control, which is your bot, is in tears.\n\nStuck waiting on a session limit? Practise a hello on your bots.",
+      "ask": "Who are you launching a hello at today? 👇",
+      "tags": "#smalltalk #courage"
+    }
+  },
+  {
+    "thread": "compute-d-04",
+    "picks": [
+      "compute-d-04-o1",
+      "compute-d-04-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "GREAT IDEA! 📣"
+    },
+    "cover": [
+      "Quiet in groups?",
+      "Borrow a bot 📣"
+    ],
+    "loop": [
+      "Wait, how did the",
+      "room hear you?"
+    ],
+    "hookText": [
+      "VOLUME TOO LOW",
+      "Your voice goes",
+      "quiet in groups 🔉"
+    ],
+    "chatter": [
+      "louder!",
+      "testing, 1 2",
+      "Tuesday?",
+      "hush, all",
+      "great idea!",
+      "that was you!",
+      "📣",
+      "📅"
+    ],
+    "burst": [
+      "📣",
+      "🔉",
+      "📅",
+      "💡",
+      "✨"
+    ],
+    "post": {
+      "short": "Your voice shrinks in groups, so my bot signed up as your amplifier. You asked about Tuesday, it repeated you, and the room called it a great idea. 📣",
+      "shortTags": "#officehumor #meetings",
+      "body": "Clear one to one, tiny the moment more chairs fill up. 🔉\n\nYou say your voice goes quiet in groups. My bot offers to repeat your words at meeting volume and you test it. The room goes silent, then loves your Tuesday idea. The bot says it is only the speaker: you are the sound.\n\nNeed a break while the work waits? Talk to your bots at any volume.",
+      "ask": "Which idea of yours needs an amplifier? 👇",
+      "tags": "#quietvoices #teamwork"
+    }
+  },
+  {
+    "thread": "compute-d-05",
+    "picks": [
+      "compute-d-05-o1",
+      "compute-d-05-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "WINDMILL MODE 🌀"
+    },
+    "cover": [
+      "Arms confused?",
+      "Load all 400 💪"
+    ],
+    "loop": [
+      "Why is your bot",
+      "a windmill now?"
+    ],
+    "hookText": [
+      "ARM NOT FOUND",
+      "What do you even",
+      "do with arms? 🕺"
+    ],
+    "chatter": [
+      "hold jacket",
+      "other jacket",
+      "load them!",
+      "whirr whirr",
+      "so windmill",
+      "join in!",
+      "💃",
+      "🌀"
+    ],
+    "burst": [
+      "💃",
+      "🕺",
+      "🧥",
+      "🌀",
+      "🎶"
+    ],
+    "post": {
+      "short": "Party on Friday and no plan for your arms? My bot loaded all 400 positions, one per beat, and now dances like a windmill with opinions. People joined. 🌀",
+      "shortTags": "#devhumor #dancefloor",
+      "body": "The music starts and your arms have no instructions. 🕺\n\nYou ask what to do with them. My bot has a library of 400 positions, from holding a jacket to holding a different jacket. You load the lot, it cycles through them, someone joins in, then four more. The trick was going first.\n\nOut of session time? Take your bots onto the dance floor for a chat.",
+      "ask": "Where do your arms go when you dance? 👇",
+      "tags": "#partytime #dancemoves"
+    }
+  },
+  {
+    "thread": "compute-d-06",
+    "picks": [
+      "compute-d-06-o1",
+      "compute-d-06-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ODD POSTER 🖼️"
+    },
+    "cover": [
+      "Know nobody there?",
+      "Read a poster 🖼️"
+    ],
+    "loop": [
+      "What are you two",
+      "doing by the door?"
+    ],
+    "hookText": [
+      "0 CONTACTS",
+      "You will not",
+      "know anyone there 😶"
+    ],
+    "chatter": [
+      "hello, badge",
+      "make a list!",
+      "by the door",
+      "ten minutes?",
+      "odd poster",
+      "go on!",
+      "🖼️",
+      "🚪"
+    ],
+    "burst": [
+      "🖼️",
+      "🚪",
+      "📋",
+      "👋",
+      "✨"
+    ],
+    "post": {
+      "short": "An event full of strangers? My bot made a list of people who look just as lost. Number one has been reading the same poster for ten minutes. 🖼️",
+      "shortTags": "#devhumor #networking",
+      "body": "A name badge, a big room and not one familiar face. 😶\n\nYou say you will not know anyone there. My bot calls strangers friends with the loading bar at zero and lists the others who seem to know nobody. First up: a poster reader by the door. Your opening line is waiting: odd poster.\n\nBored or session limited? Your bots are happy to make small talk.",
+      "ask": "What is your opening line at an event? 👇",
+      "tags": "#events #smalltalk"
+    }
+  },
+  {
+    "thread": "compute-d-07",
+    "picks": [
+      "compute-d-07-o1",
+      "compute-d-07-o5"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "WAIT, WEDNESDAY 📅"
+    },
+    "cover": [
+      "My bot renamed",
+      "your whole week 📅"
+    ],
+    "loop": [
+      "Wait, where did",
+      "Thursday go?"
+    ],
+    "hookText": [
+      "LETTER S ERROR",
+      "A new retainer",
+      "adds a tiny lisp 🦷"
+    ],
+    "chatter": [
+      "bye Thursday",
+      "uh oh",
+      "recompute!",
+      "new Tuesday",
+      "weekend!",
+      "Monday is safe",
+      "📅",
+      "🦷"
+    ],
+    "burst": [
+      "📅",
+      "🦷",
+      "🔤",
+      "✏️",
+      "🎉"
+    ],
+    "post": {
+      "short": "New retainer, tiny lisp. My bot's answer was to remove the tricky days from your calendar. Thursday became 'the day after Wednesday'. Slight problem. 📅",
+      "shortTags": "#devhumor #retainer",
+      "body": "New hardware takes a week to get used to, and yours sits on your teeth. 🦷\n\nYou mention the little lisp. My bot rewrites your calendar, notices Wednesday has an s too, and recomputes the whole week. Saturday and Sunday are now the weekend. Friday was never in trouble and is still the best day.\n\nWork on pause? Chat with your bots, every letter welcome.",
+      "ask": "Which day would you rename first? 👇",
+      "tags": "#calendar #newgear"
+    }
+  },
+  {
+    "thread": "compute-d-08",
+    "picks": [
+      "compute-d-08-o1",
+      "compute-d-08-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "BEEP, TRUMPET! 🎺"
+    },
+    "cover": [
+      "Shocked badge pic?",
+      "Add a trumpet 🎺"
+    ],
+    "loop": [
+      "Why is the door",
+      "playing music?"
+    ],
+    "hookText": [
+      "PHOTO MISMATCH",
+      "You look so",
+      "surprised in it 😲"
+    ],
+    "chatter": [
+      "that face!",
+      "confetti!",
+      "order it!",
+      "beep!",
+      "toot toot",
+      "guard loves it",
+      "🎺",
+      "🎉"
+    ],
+    "burst": [
+      "🎺",
+      "🎉",
+      "🪪",
+      "😲",
+      "🚪"
+    ],
+    "post": {
+      "short": "You look so surprised in your badge photo. My bot did not retake it. It made the photo accurate by having the door greet you with confetti and a trumpet. 🎺",
+      "shortTags": "#officehumor #badgephoto",
+      "body": "The new badge is here and your photo looks startled to be on it. 😲\n\nYou report the surprised face. My bot decides the moment should match, offers confetti and a trumpet at the door, and you order it. Every morning goes badge, beep, trumpet, and the guard now looks forward to it.\n\nHit your session limit? Show your bots your badge and have a chat.",
+      "ask": "What face is on your badge? 👇",
+      "tags": "#worklife #idphoto"
+    }
+  },
+  {
+    "thread": "compute-d-09",
+    "picks": [
+      "compute-d-09-o1",
+      "compute-d-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "THE CAT WON 🐱"
+    },
+    "cover": [
+      "Reply-all mishap?",
+      "A cat fixed it 🐱"
+    ],
+    "loop": [
+      "How did everyone",
+      "forget your email?"
+    ],
+    "hookText": [
+      "REPLY ALL!",
+      "You sent it to",
+      "everyone 📧"
+    ],
+    "chatter": [
+      "oh no, all?",
+      "please ignore",
+      "ignored",
+      "ignored too",
+      "who is this",
+      "cat pic!",
+      "🐱",
+      "📧"
+    ],
+    "burst": [
+      "🐱",
+      "📧",
+      "📨",
+      "🙈",
+      "🏆"
+    ],
+    "post": {
+      "short": "You replied to everyone by mistake. My bot started a 'please ignore' chain, collected 'ignored too' and 'who is this', and then a cat picture took over. 🐱",
+      "shortTags": "#officehumor #replyall",
+      "body": "One wrong button and the whole building is reading your email. 📧\n\nYou confess to the reply all. My bot suggests sending please ignore to everyone and you let it start the chain. The replies pile up, someone adds a picture of a cat, the cat wins and your email is forgotten.\n\nWaiting for work to resume? Message your bots instead of the building.",
+      "ask": "What is your best reply-all story? 👇",
+      "tags": "#emailfail #inbox"
+    }
+  },
+  {
+    "thread": "compute-d-10",
+    "picks": [
+      "compute-d-10-o1",
+      "compute-d-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "SEVEN BOXES 📦"
+    },
+    "cover": [
+      "Bad at wrapping?",
+      "Use 7 boxes 📦"
+    ],
+    "loop": [
+      "How big is that",
+      "pair of socks?"
+    ],
+    "hookText": [
+      "WRAP FAILED",
+      "Your present",
+      "lost a fight 🎁"
+    ],
+    "chatter": [
+      "more tape!",
+      "bigger box",
+      "do the maths",
+      "seven?!",
+      "wardrobe size",
+      "just socks",
+      "📦",
+      "🧦"
+    ],
+    "burst": [
+      "📦",
+      "🎁",
+      "🧦",
+      "🎀",
+      "😂"
+    ],
+    "post": {
+      "short": "Your wrapping looks like it lost a fight, so my bot planned to hide the evidence in seven boxes. The final present is wardrobe sized and holds one pair of socks. 📦",
+      "shortTags": "#devhumor #giftwrap",
+      "body": "Crumpled paper, brave tape and a present that has clearly been through something. 🎁\n\nYou admit it lost a fight. My bot says to box it, then box the box, and you ask for the maths. Seven boxes, one pair of socks and twenty minutes of laughing while they open it all, which beats the socks.\n\nNothing to do until the limit resets? Unwrap a chat with your bots.",
+      "ask": "How many boxes would you dare to use? 👇",
+      "tags": "#presents #wrapping"
+    }
+  }
+]

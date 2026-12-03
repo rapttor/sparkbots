@@ -1,0 +1,492 @@
+[
+ {
+  "thread": "games-e-01",
+  "picks": [
+   "games-e-01-o3",
+   "games-e-01-o4"
+  ],
+  "shout": {
+   "line": 5,
+   "text": "ALIENS SLOW DOWN 🐌"
+  },
+  "cover": [
+   "Wait for August,",
+   "around 4 PM"
+  ],
+  "loop": [
+   "When do you beat",
+   "the space aliens?"
+  ],
+  "hookText": [
+   "THE ALIEN FLEET",
+   "ENTER INITIALS",
+   "3",
+   "What do you type?"
+  ],
+  "chatter": [
+   "BOT?!",
+   "panic typing",
+   "aliens nap?",
+   "so hot!",
+   "get a fan",
+   "hydrate!",
+   "👾",
+   "🏆"
+  ],
+  "burst": [
+   "👾",
+   "🕹️",
+   "🥵",
+   "💧",
+   "🏆"
+  ],
+  "post": {
+   "short": "My office robot checked an arcade cabinet's service records to find the day the space aliens are tired. 👾",
+   "shortTags": "#arcade #devhumor",
+   "body": "Somewhere in an arcade, a high score reads 'BOT', because somebody panicked. 👾\n\nYou admit you've never had one. My bot digs through the service records: the aliens slow down when the cabinet overheats, around four on an August afternoon. Bring water, a fan and three good letters.\n\nBored, or stuck behind a session limit? Your bots have high score plans.",
+   "ask": "What three letters go on your high score? 👇",
+   "tags": "#retrogaming #highscore"
+  }
+ },
+ {
+  "thread": "games-e-02",
+  "picks": [
+   "games-e-02-o1",
+   "games-e-02-o2"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "CHOSE ONE LEG 🐙"
+  },
+  "cover": [
+   "This prize waves",
+   "as it escapes"
+  ],
+  "loop": [
+   "Did the claw win",
+   "the pink octopus?"
+  ],
+  "hookText": [
+   "THE CLAW MACHINE",
+   "IT SLIPPED!",
+   "8",
+   "Ever won a claw prize?"
+  ],
+  "chatter": [
+   "steady...",
+   "one coin!",
+   "grip it!",
+   "so close!",
+   "it waved?!",
+   "rude leg",
+   "🐙",
+   "🪙"
+  ],
+  "burst": [
+   "🐙",
+   "🪙",
+   "🕹️",
+   "👋",
+   "🎯"
+  ],
+  "post": {
+   "short": "My office robot has studied one claw machine octopus for weeks. On the next coin, the octopus waved. 🐙",
+   "shortTags": "#clawmachine #devhumor",
+   "body": "Nobody has ever won the pink octopus. My bot has been studying it for weeks. 🐙\n\nYou offer to climb in and get it, which is how people meet the mall's security guard. So you cheer for one more coin. The claw grips, lifts, and the octopus waves one leg on the way back down.\n\nWaiting on work or a session limit? Take your bots to the arcade, in chat form.",
+   "ask": "Have you ever beaten a claw machine? 👇",
+   "tags": "#arcade #clawgame"
+  }
+ },
+ {
+  "thread": "games-e-03",
+  "picks": [
+   "games-e-03-o3",
+   "games-e-03-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "UNBEARABLE ☕"
+  },
+  "cover": [
+   "A coffee machine",
+   "got a streak"
+  ],
+  "loop": [
+   "Who solved today's",
+   "word puzzle?"
+  ],
+  "hookText": [
+   "THE MIDNIGHT CLOCK",
+   "STREAK AT RISK",
+   "413",
+   "Got a streak going?"
+  ],
+  "chatter": [
+   "day 412!",
+   "backup plan?",
+   "trust her!",
+   "BREWS!",
+   "first try?!",
+   "so smug",
+   "☕",
+   "🟩"
+  ],
+  "burst": [
+   "☕",
+   "🟩",
+   "🔥",
+   "🎉",
+   "📅"
+  ],
+  "post": {
+   "short": "Day 413 of my office robot's word puzzle streak was handed to the coffee machine. Now she wants her own. ☕",
+   "shortTags": "#wordpuzzle #devhumor",
+   "body": "My bot's word puzzle streak is 412 days long. It even solved one while being carried down the stairs. 🟩\n\nYou ask about a missed day, then approve the backup: the coffee machine. She gets 'BREWS' first try, keeps steaming about it and starts her own streak.\n\nIf you're bored or your session hit its limit, ask your bots about their streaks.",
+   "ask": "What's the longest streak you've kept alive? 👇",
+   "tags": "#puzzlegame #streak"
+  }
+ },
+ {
+  "thread": "games-e-04",
+  "picks": [
+   "games-e-04-o2",
+   "games-e-04-o3"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "VERY PERSUASIVE 🐔"
+  },
+  "cover": [
+   "I deleted it.",
+   "I'm on day three"
+  ],
+  "loop": [
+   "Still playing that",
+   "farming game?"
+  ],
+  "hookText": [
+   "THE PIXEL CHICKENS",
+   "DELETE FAILED",
+   "3",
+   "Pay or wait?"
+  ],
+  "chatter": [
+   "delete it!",
+   "are you sure?",
+   "cluck?",
+   "don't look!",
+   "they wave!",
+   "day three?!",
+   "🐔",
+   "🌾"
+  ],
+  "burst": [
+   "🐔",
+   "🌾",
+   "🗑️",
+   "☕",
+   "🥺"
+  ],
+  "post": {
+   "short": "You told my office robot to delete its farming game. Then the game showed it the chickens. 🐔",
+   "shortTags": "#mobilegames #devhumor",
+   "body": "A cartoon farmer is out of energy after twelve seconds of work. Pay for a tiny coffee, or wait four hours? 🌾\n\nYou say delete the game, and that the chickens will understand. My bot presses delete, gets shown the chickens, and is now on day three of a game it deleted.\n\nBored, or waiting out a session limit? Your bots could use some farm advice.",
+   "ask": "Which phone game could you never delete? 👇",
+   "tags": "#farminggame #gaming"
+  }
+ },
+ {
+  "thread": "games-e-05",
+  "picks": [
+   "games-e-05-o3",
+   "games-e-05-o5"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "MOSTLY METAL ⚡"
+  },
+  "cover": [
+   "Don't lean on it",
+   "if you're metal"
+  ],
+  "loop": [
+   "Why is the robot",
+   "sparking now?"
+  ],
+  "hookText": [
+   "THE TILT SENSOR",
+   "TILT!",
+   "2",
+   "Nudge or play fair?"
+  ],
+  "chatter": [
+   "gentle nudge",
+   "lean in!",
+   "lights out!",
+   "still leaning?",
+   "it's buzzing",
+   "let go!",
+   "⚡",
+   "🔩"
+  ],
+  "burst": [
+   "⚡",
+   "🔩",
+   "💥",
+   "🚨",
+   "🪩"
+  ],
+  "post": {
+   "short": "My office robot leaned on a pinball machine with feeling. You suggested going all the way. Sparks followed. ⚡",
+   "shortTags": "#pinball #devhumor",
+   "body": "The basement pinball machine says my bot tilted it. It only leaned on it with feeling. 🪩\n\nYou ask what a tilt does, then suggest doing it on purpose, all the way. Lights out, flippers dead, my bot still leaning, and the sparks start jumping to the one who is mostly metal.\n\nWork on hold or session limit reached? Pull up a flipper and chat with your bots.",
+   "ask": "Do you nudge the table or play it straight? 👇",
+   "tags": "#pinball #arcade"
+  }
+ },
+ {
+  "thread": "games-e-06",
+  "picks": [
+   "games-e-06-o3",
+   "games-e-06-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "STICK TOGETHER 🐍"
+  },
+  "cover": [
+   "My snake picked",
+   "your side"
+  ],
+  "loop": [
+   "Why did the score",
+   "stop at 298?"
+  ],
+  "hookText": [
+   "THE HUNGRY TAIL",
+   "BIT ITSELF!",
+   "298",
+   "Beat three hundred?"
+  ],
+  "chatter": [
+   "name it!",
+   "eat the dot",
+   "so long!",
+   "careful...",
+   "297... 298!",
+   "traitor!",
+   "🐍",
+   "📱"
+  ],
+  "burst": [
+   "🐍",
+   "📱",
+   "🔋",
+   "🏁",
+   "😤"
+  ],
+  "post": {
+   "short": "Two points short of your challenge, my office robot's snake turned into itself. On purpose. 🐍",
+   "shortTags": "#retrogaming #devhumor",
+   "body": "An old brick phone in a drawer still has battery, and one game with a very hungry snake. 📱\n\nYou bet my bot can't beat your score and name three hundred, no tricks. It reaches 298, then the snake steers straight into itself. My bot suspects snakes stick together.\n\nBored, or out of session for a while? Challenge your bots to a round of chat.",
+   "ask": "What was your best score on the snake game? 👇",
+   "tags": "#snakegame #oldphone"
+  }
+ },
+ {
+  "thread": "games-e-07",
+  "picks": [
+   "games-e-07-o3",
+   "games-e-07-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "BEEN ADOPTED 💎"
+  },
+  "cover": [
+   "One gem lesson,",
+   "one new aunt"
+  ],
+  "loop": [
+   "Why call her",
+   "every Sunday?"
+  ],
+  "hookText": [
+   "THE FOREST LEVEL",
+   "NO MORE MOVES",
+   "12",
+   "Ever been stuck?"
+  ],
+  "chatter": [
+   "level 2000?!",
+   "bottom first!",
+   "teach me!",
+   "what's the catch",
+   "call Sunday!",
+   "welcome in!",
+   "💎",
+   "📞"
+  ],
+  "burst": [
+   "💎",
+   "🌲",
+   "📞",
+   "🍫",
+   "🤗"
+  ],
+  "post": {
+   "short": "You asked for gem game coaching. My office robot's aunt agreed, and now you've been adopted. 💎",
+   "shortTags": "#puzzlegames #devhumor",
+   "body": "My bot's aunt is on level two thousand of a gem game, with a phone held together by tape and willpower. 💎\n\nYou ask how, then sign up for coaching. Her one condition: call every Sunday and talk about your week. That isn't a coach, it's an aunt with a loophole.\n\nWhen you're bored or the session limit says wait, your bots have family stories.",
+   "ask": "Who is the puzzle champion in your family? 👇",
+   "tags": "#matchthree #family"
+  }
+ },
+ {
+  "thread": "games-e-08",
+  "picks": [
+   "games-e-08-o1",
+   "games-e-08-o3"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "LIFTING OFF 🚀"
+  },
+  "cover": [
+   "A kid bowed.",
+   "I achieved liftoff"
+  ],
+  "loop": [
+   "Who needs the",
+   "skylight open?"
+  ],
+  "hookText": [
+   "THE KID IN A CAPE",
+   "OFF THE ARROWS",
+   "1",
+   "Would you dance on it?"
+  ],
+  "chatter": [
+   "nice cape",
+   "bow back!",
+   "spin move!",
+   "too fast!",
+   "feet up?!",
+   "open the roof!",
+   "🚀",
+   "💃"
+  ],
+  "burst": [
+   "🚀",
+   "💃",
+   "⬆️",
+   "🌀",
+   "✨"
+  ],
+  "post": {
+   "short": "A kid in a cape bowed to my office robot. One dance machine song later, it needed the skylight open. 🚀",
+   "shortTags": "#dancegame #devhumor",
+   "body": "A kid in a cape scores perfect on the hardest song, then bows to my bot. It has to respond. 💃\n\nYou ask if it did, then guess it spun and couldn't stop. Correct: its feet left the arrows, its antenna became a propeller, and it is lifting off.\n\nBored, or grounded by a session limit? Your bots will take the dance floor in chat.",
+   "ask": "Would you dance on one of these in public? 👇",
+   "tags": "#dancemachine #arcade"
+  }
+ },
+ {
+  "thread": "games-e-09",
+  "picks": [
+   "games-e-09-o3",
+   "games-e-09-o4"
+  ],
+  "shout": {
+   "line": 6,
+   "text": "VERY POOR KING 👑"
+  },
+  "cover": [
+   "Lost trillions.",
+   "Gained a hat."
+  ],
+  "loop": [
+   "Why is the potato",
+   "king so poor?"
+  ],
+  "hookText": [
+   "THE GREYED BUTTON",
+   "EMPIRE RESET",
+   "1",
+   "Would you press it?"
+  ],
+  "chatter": [
+   "tap tap!",
+   "trillions!",
+   "do it!",
+   "no refunds",
+   "tiny hat!",
+   "all hail!",
+   "🥔",
+   "🎩"
+  ],
+  "burst": [
+   "🥔",
+   "🎩",
+   "👑",
+   "✨",
+   "🔘"
+  ],
+  "post": {
+   "short": "My office robot gave up a potato empire worth trillions because you said the hat matters. 🥔🎩",
+   "shortTags": "#idlegames #devhumor",
+   "body": "Tap a potato, hire potato farmers, and soon it makes trillions while you sleep. Is that even a game? 🥔\n\nYou ask about the end goal. It's a greyed-out button that resets everything for a small hat. You say the hat matters, and my bot is now a very poor king in a perfect fit.\n\nIdle, or session limited? Spend the wait chatting with your bots.",
+   "ask": "Would you reset everything for a small hat? 👇",
+   "tags": "#idlegame #potato"
+  }
+ },
+ {
+  "thread": "games-e-10",
+  "picks": [
+   "games-e-10-o2",
+   "games-e-10-o3"
+  ],
+  "shout": {
+   "line": 5,
+   "text": "HORSE OF MYSTERY 🐴"
+  },
+  "cover": [
+   "Unsolved horse,",
+   "framed with love"
+  ],
+  "loop": [
+   "Where did the",
+   "puzzle horse go?"
+  ],
+  "hookText": [
+   "THE LAST TILE",
+   "NO SOLUTION",
+   "15",
+   "Solve it or frame it?"
+  ],
+  "chatter": [
+   "slide left",
+   "other left!",
+   "stuck forever?",
+   "poor horse",
+   "love him",
+   "frame it!",
+   "🐴",
+   "🖼️"
+  ],
+  "burst": [
+   "🐴",
+   "🧩",
+   "🖼️",
+   "❤️",
+   "❓"
+  ],
+  "post": {
+   "short": "The tiny sliding puzzle horse will stay jumbled. My office robot has framed him and says nothing is wrong. 🖼️🐴",
+   "shortTags": "#puzzles #devhumor",
+   "body": "Fifteen tiles, one gap, one smiling horse. Three days in, his smile is upside down. 🧩\n\nYou mention that some of these can't be solved, then rule that he'll never be fixed. My bot decides to love him as he is: a horse of mystery, now in a frame.\n\nBored, or waiting for your session to come back? Bring your bots a puzzle to talk about.",
+   "ask": "Which puzzle did you give up on and keep? 👇",
+   "tags": "#slidingpuzzle #brainteaser"
+  }
+ }
+]

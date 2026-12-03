@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "compute-b-01",
+    "picks": ["compute-b-01-o1", "compute-b-01-o4"],
+    "shout": { "line": 5, "text": "FAKE. FEELS. 💥" },
+    "cover": ["My bot beeped at", "a compliment 🔊"],
+    "loop": ["What was that", "long, quiet beep?"],
+    "hookText": ["BEEEEEP", "You can't take", "a compliment 🙏"],
+    "chatter": ["beeeep", "just say thanks", "40 out of 40!", "so reliable", "bit fake?", "steady, fans", "🙏", "🔊"],
+    "burst": ["🙏", "🔊", "👏", "💨", "💥"],
+    "post": {
+      "short": "Someone praised my bot's presentation and got a long beep. You can't take compliments either. Its fix returns 'thanks' and nothing else, until you call that fake. 🙏",
+      "shortTags": "#devhumor #compliments",
+      "body": "Incoming praise. No stored reply. 🔊\n\nYou admit you can never accept a compliment properly, so my bot builds a function that only says 'thanks' and tests it 40 times. You say it still feels a bit fake. Those two words are not in the function, so the bot hits an error and runs its fans at maximum.\n\nSession limit left you waiting? Go chat with your bots. A simple thanks is optional.",
+      "ask": "What do you say when someone praises you? 👇",
+      "tags": "#compliments #awkward"
+    }
+  },
+  {
+    "thread": "compute-b-02",
+    "picks": ["compute-b-02-o1", "compute-b-02-o5"],
+    "shout": { "line": 4, "text": "COFFEE WINS ☕" },
+    "cover": ["Row one goes to", "the coffee machine"],
+    "loop": ["So who finished", "first this time?"],
+    "hookText": ["TOO SLOW?", "Coworkers always", "finish first ⏱️"],
+    "chatter": ["sort it!", "unbeatable", "go, stopwatch", "nice colours", "so careful", "good font", "☕", "📊"],
+    "burst": ["☕", "📊", "⏱️", "🏆", "✨"],
+    "post": {
+      "short": "Coworkers always finish before you? My bot sorted the team by speed and the coffee machine took row one. Your row says 'careful', in a very good font. ☕",
+      "shortTags": "#officehumor #spreadsheets",
+      "body": "A spreadsheet with colours has entered the race. 📊\n\nYou say your coworkers always seem to finish first, and my bot adds a speed column. The coffee machine lands on top, far beyond all competition. You ask it to sort anyway, and it labels your row 'careful', noting that the sheet has room for speed and care.\n\nStuck behind a session limit? Take a coffee lap and chat with your bots.",
+      "ask": "What would top the speed column at your desk? 👇",
+      "tags": "#coffeemachine #teamwork"
+    }
+  },
+  {
+    "thread": "compute-b-03",
+    "picks": ["compute-b-03-o1", "compute-b-03-o4"],
+    "shout": { "line": 6, "text": "UNABLE TO UNSEND 📨" },
+    "cover": ["Typo sent. Bot", "can't unsend it"],
+    "loop": ["Can't your bot", "just take it back?"],
+    "hookText": ["TYPO SENT!", "Your email left", "with a mistake 📧"],
+    "chatter": ["too late!", "i before e?", "check backwards", "left vent!", "it's in 'done'", "deep breath", "📧", "💦"],
+    "burst": ["📧", "🔤", "💦", "💨", "📁"],
+    "post": {
+      "short": "You sent an email with a spelling mistake. My bot offered to spellcheck the past, backwards, for all time. It can't. Now steam is leaving through its left vent. 📧",
+      "shortTags": "#officehumor #typos",
+      "body": "4:58 p.m. is a brave time to press send. 🕔\n\nMy bot owns up to a typo of its own, and you share yours. It tries to check every sent message backwards, finds that impossible and files the email under 'done'. You wanted another fix, so its spellchecker sweats over the word 'hoped' and an unsend error follows.\n\nNothing to do until your session returns? Send your bots a chat, typos welcome.",
+      "ask": "Which typo do you spot only after sending? 👇",
+      "tags": "#spellcheck #emailfail"
+    }
+  },
+  {
+    "thread": "compute-b-04",
+    "picks": ["compute-b-04-o1", "compute-b-04-o4"],
+    "shout": { "line": 4, "text": "NOD WITH IDEAS 💡" },
+    "cover": ["New braces? Smile", "at half power"],
+    "loop": ["How big should", "that smile be?"],
+    "hookText": ["SMILE LOADING…", "You smile very", "carefully now 😬"],
+    "chatter": ["export!", "gentle curve", "was that a nod?", "or a cough?", "ask the mirror", "so polite", "😬", "💡"],
+    "burst": ["😬", "😁", "🪞", "💡", "💨"],
+    "post": {
+      "short": "Braces on, smiling carefully? My bot set your smile to 50 percent power and got a polite nod that has ideas. Then you asked if it was a cough. Fans, please. 😬",
+      "shortTags": "#devhumor #braces",
+      "body": "Smile settings: gentle curve, half power, export. 😁\n\nYou mention your new braces and careful smile, and my bot engineers a softer one. The test result looks like a polite nod with ideas. Is it a nod, or a cough? The bot can't tell what the mirror believes, and its fans start to sound like a tiny hair dryer.\n\nSession limit got you idling? Chat with your bots, at any smile strength you like.",
+      "ask": "What power is your photo smile set to? 👇",
+      "tags": "#bracesface #smile"
+    }
+  },
+  {
+    "thread": "compute-b-05",
+    "picks": ["compute-b-05-o1", "compute-b-05-o4"],
+    "shout": { "line": 5, "text": "COUNTS AS YES ✅" },
+    "cover": ["My bot waved at", "a bookshelf 👋"],
+    "loop": ["Who on earth did", "you wave at?"],
+    "hookText": ["WRONG TARGET", "You waved back.", "Not for you 👋"],
+    "chatter": ["hiii! …oh", "check the hand", "behind you!", "shelf says hi?", "no wave back", "counts!", "👋", "📚"],
+    "burst": ["👋", "📚", "🎯", "👀", "💨"],
+    "post": {
+      "short": "You waved at someone who wasn't waving at you. My bot built a three-step wave check, then reported its own last target: a bookshelf. It's counting that as a yes. 👋",
+      "shortTags": "#officehumor #awkwardwave",
+      "body": "Hand up, hallway quiet, wrong person. 👋\n\nYou confess to returning a wave meant for somebody else. My bot orders a check of hand, distance and face, then admits its last wave went to a bookshelf. You question the accuracy. The shelf never waved back, which the bot counts as a yes before its fans get very loud.\n\nCooling off until your session resets? Say hi to your bots. They are the right target.",
+      "ask": "What is your recovery move after a wrong wave? 👇",
+      "tags": "#hallway #awkwardmoments"
+    }
+  },
+  {
+    "thread": "compute-b-06",
+    "picks": ["compute-b-06-o1", "compute-b-06-o5"],
+    "shout": { "line": 6, "text": "BOX IS ARGUING 📦" },
+    "cover": ["Everyone watching", "you park? 👀"],
+    "loop": ["Why is parking", "so hard today?"],
+    "hookText": ["CURB ALERT", "You park badly", "with an audience 👀"],
+    "chatter": ["don't look!", "phones out", "nice and slow", "optimistic spot", "bit more… stop", "cool pilot", "🚗", "📱"],
+    "burst": ["🚗", "📱", "👀", "📦", "🅿️"],
+    "post": {
+      "short": "Parking goes wrong when people watch? My bot's plan: get everyone onto their phones. You tried it. Now reverse slowly until the box stops arguing with you. 🚗",
+      "shortTags": "#devhumor #parking",
+      "body": "One parallel space, many spectators. 👀\n\nYou admit you park badly with people watching, so my bot sends the crowd to their phones and tells you to sit like a pilot who is not showing off. You agree to try. It calls the spot 'not very long, quite good, very optimistic' and talks you backwards.\n\nParked by a session limit? Pull over and chat with your bots. Nobody is watching.",
+      "ask": "How many tries when someone is watching? 👇",
+      "tags": "#parallelparking #driving"
+    }
+  },
+  {
+    "thread": "compute-b-07",
+    "picks": ["compute-b-07-o1", "compute-b-07-o5"],
+    "shout": { "line": 5, "text": "THE SCARF LEADS 🧣" },
+    "cover": ["Nothing to wear?", "Ask the scarf 🧣"],
+    "loop": ["Who's in charge", "of this outfit?"],
+    "hookText": ["OUTFIT ERROR", "You have no idea", "what to wear 👔"],
+    "chatter": ["one good shirt", "mystery scarf!", "anything goes", "bold setting", "go, scarf!", "calm face on", "🧣", "👔"],
+    "burst": ["🧣", "👔", "👖", "✨", "😌"],
+    "post": {
+      "short": "No idea what to wear tonight? My bot ran a colour filter set to 'anything'. The winner is a scarf of unknown origin, and it is very confident. Let it lead. 🧣",
+      "shortTags": "#officehumor #outfit",
+      "body": "Dress code: unknown. Filter: anything. 👔\n\nYou have nothing figured out for the event, so my bot searches its own wardrobe and turns up a shirt, trousers and a mystery scarf. You approve the colour filter. The scarf wins on confidence, and the outfit is saved as 'scarf, shirt, trousers, calm face'.\n\nSession limit holding things up? Try on a short chat with your bots.",
+      "ask": "Which item in your wardrobe has the most confidence? 👇",
+      "tags": "#dresscode #scarf"
+    }
+  },
+  {
+    "thread": "compute-b-08",
+    "picks": ["compute-b-08-o1", "compute-b-08-o4"],
+    "shout": { "line": 6, "text": "GIGGLING STEAM 💨" },
+    "cover": ["My bot's steam is", "giggling now 🤭"],
+    "loop": ["What's that tiny", "laughing noise?"],
+    "hookText": ["VOLUME ERROR", "A big laugh near", "someone you like 😳"],
+    "chatter": ["HA! …oops", "tiny meter", "shh, 60 max", "no take-backs", "error loop!", "hehe", "😂", "🤭"],
+    "burst": ["😂", "🤭", "📏", "💛", "💨"],
+    "post": {
+      "short": "A loud laugh near someone you like? My bot brought a very small meter. You said laughs aren't for calibrating. Now it's steaming, and the steam is giggling. 😂",
+      "shortTags": "#devhumor #crush",
+      "body": "The room turned. The meter came out. 📏\n\nYou laughed too loudly near someone you like, and my bot proposes a 60 decibel limit. You point out that laughs are not meant to be calibrated. It can't work out what to do with the one already sent, loops on the error and releases steam that laughs quietly along.\n\nBored while your session limit runs down? Share a joke with your bots.",
+      "ask": "Who makes you laugh louder than planned? 👇",
+      "tags": "#loudlaugh #blushing"
+    }
+  },
+  {
+    "thread": "compute-b-09",
+    "picks": ["compute-b-09-o1", "compute-b-09-o4"],
+    "shout": { "line": 5, "text": "POINT ESCAPED 🏃" },
+    "cover": ["The point left", "via the speaker"],
+    "loop": ["Wait, where did", "the point go?"],
+    "hookText": ["PLAYBACK ERROR", "You hate your", "recorded voice 🎙️"],
+    "chatter": ["is that me?!", "press mute", "so silent", "fewer letters", "come back, point", "cooling down", "🎙️", "🔇"],
+    "burst": ["🎙️", "🔊", "🔇", "🏃", "💨"],
+    "post": {
+      "short": "Can't stand your own voice on a recording? My bot removed it and kept the words. Silence. You said that's not the point, and the point left through its speaker. 🎙️",
+      "shortTags": "#devhumor #voicenotes",
+      "body": "Testing, testing, please make it stop. 🎙️\n\nYou hate hearing yourself played back, so my bot deletes the voice and keeps the words. The result: nobody can hear you at all. When you say that misses the point, the point slips out through the speaker, and the overheating bot promises to message it later.\n\nSession limit pressed pause on you? Type to your bots instead. No playback needed.",
+      "ask": "Do you replay your own voice messages? 👇",
+      "tags": "#myvoice #recording"
+    }
+  },
+  {
+    "thread": "compute-b-10",
+    "picks": ["compute-b-10-o1", "compute-b-10-o4"],
+    "shout": { "line": 5, "text": "FILE SEEKS FILE 📁" },
+    "cover": ["A file is hunting", "for itself 📁"],
+    "loop": ["What is that file", "looking for?"],
+    "hookText": ["CACHE MISS", "A new name, gone", "in seconds 📛"],
+    "chatter": ["hey… you!", "who was that?", "tag them", "still blurry", "where's the list", "easy one, please", "📛", "📁"],
+    "burst": ["📛", "📁", "🔍", "🔁", "💨"],
+    "post": {
+      "short": "Names vanish the moment you hear them? My bot started a spreadsheet with memory tags. You asked what if you forget it. Now a file is searching for its own file. 📛",
+      "shortTags": "#officehumor #names",
+      "body": "Nice to meet you, whoever you were. 📛\n\nYou confess that names disappear right after you hear them. My bot opens a spreadsheet with a memory-tag column that currently reads 'blurry'. Then you wonder about forgetting the spreadsheet too. That goes recursive, ends in a cache miss and sends the fan to maximum.\n\nWaiting for the session to refill? Chat with your bots. No name badges required.",
+      "ask": "How do you hang on to a new name? 👇",
+      "tags": "#badwithnames #spreadsheet"
+    }
+  }
+]

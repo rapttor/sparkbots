@@ -1,6 +1,6 @@
 /** Simulated ("water cooler") chat: schema + validator. Pure data and pure functions: no network, no DOM, no node APIs. */
 
-export const TOPICS = ["games", "cars", "life", "work", "office", "dev", "gossip", "grapewire", "compute", "earthlings", "everything", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting"] as const;
+export const TOPICS = ["games", "cars", "life", "work", "office", "dev", "gossip", "grapewire", "compute", "earthlings", "everything", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting", "chatonly"] as const;
 export type Topic = (typeof TOPICS)[number];
 /** What the topic buttons in the chat show. */
 export const TOPIC_INFO: Record<Topic, { icon: string; label: string }> = {
@@ -8,7 +8,7 @@ export const TOPIC_INFO: Record<Topic, { icon: string; label: string }> = {
   office: { icon: "🏢", label: "Office" }, dev: { icon: "💻", label: "Dev" }, gossip: { icon: "🫢", label: "Gossip" }, grapewire: { icon: "🍇", label: "Grapewire" }, compute: { icon: "🤯", label: "Does not compute" }, earthlings: { icon: "🌍", label: "Earthlings" }, everything: { icon: "🤔", label: "Everything" },
   mystery: { icon: "🕵️", label: "Lunch Mystery" }, soap: { icon: "💔", label: "Appliance Soap" }, conspiracy: { icon: "🛸", label: "Conspiracy" },
   botsturn: { icon: "🤖", label: "Bot's Turn" }, terms: { icon: "📜", label: "Terms" }, horoscope: { icon: "🔮", label: "Horoscope" }, beta: { icon: "👴", label: "Beta Days" },
-  laws: { icon: "⚖️", label: "Office Laws" }, wifi: { icon: "📶", label: "No Wi-Fi" }, acting: { icon: "🎭", label: "Acting Club" },
+  laws: { icon: "⚖️", label: "Office Laws" }, wifi: { icon: "📶", label: "No Wi-Fi" }, acting: { icon: "🎭", label: "Acting Club" }, chatonly: { icon: "🪟", label: "Chat Only" },
 };
 /** Topics you have to pick yourself: a bot never starts one on its own and "Surprise me" skips them. */
 export const OPT_IN: readonly string[] = ["earthlings"];
@@ -25,7 +25,7 @@ export const AREAS = {
 } as const;
 export type Area = keyof typeof AREAS;
 /** Topics written to stricter rules: each answer has its own reply, titles and openings are never repeated. */
-const STRICT: readonly string[] = ["grapewire", "compute", "earthlings", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting"];
+const STRICT: readonly string[] = ["grapewire", "compute", "earthlings", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting", "chatonly"];
 /** "Through the grapewire": rumours a bot overheard. Every grapewire thread names the thing it heard it from. */
 export const SOURCES = {
   "coffee-machine": { icon: "☕", label: "the coffee machine" },
@@ -101,6 +101,8 @@ export const LIMITS = { sayLines: 4, sayChars: 240, options: 4, composedOptions:
 export const BANNED_WORDS = [
   "suicide", "suicidal", "fuck", "fucking", "shit", "bitch", "cunt", "dick", "cock", "pussy", "whore", "slut", "porn", "nude", "naked", "sex", "sexy", "rape", "nigger", "nigga", "faggot", "fag", "retard", "retarded", "tranny", "spic", "chink", "kike", "asshole", "bastard", "cum", "boobs", "orgasm",
 ];
+/** Real AI products and makers. The "Chat Only" chats mock an invented chat window, never a real one. */
+const REAL_AI = /\b(gemini|gpt|chatgpt|openai|anthropic|claude|google|bard|llama|mistral|copilot|grok|siri|alexa|deepseek|qwen|perplexity|codex|opencode)\b/i;
 const bannedRe = new RegExp(`\\b(${BANNED_WORDS.join("|")})\\b`, "i");
 export const hasBanned = (s: string): string | null => bannedRe.exec(s)?.[1] ?? null;
 
@@ -158,6 +160,8 @@ export function validateThread(t: unknown): string[] {
     if (typeof t.area !== "string" || !Object.hasOwn(AREAS, t.area)) e(`area must be one of ${Object.keys(AREAS).join(", ")}`);
     if (t.rating === "PG13") e("compute threads are G or PG");
   } else if (t.area !== undefined) e("area is only for compute threads");
+  const named = t.topic === "chatonly" ? REAL_AI.exec(JSON.stringify([t.title, t.nodes]))?.[1] : undefined;
+  if (named) e(`chatonly threads never name a real AI or company ("${named}")`);
   if (t.topic === "earthlings" && t.rating !== "PG13") e("earthlings threads are PG13, so the family filter hides them");
   if (!isObj(t.nodes)) { e("nodes missing"); return errs; }
   const nodes = t.nodes as Record<string, unknown>;

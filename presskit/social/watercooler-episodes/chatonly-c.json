@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "chatonly-c-01",
+    "picks": ["chatonly-c-01-o3", "chatonly-c-01-o5"],
+    "shout": { "line": 6, "text": "COAT HAS A PLAN 🧥" },
+    "cover": ["A coat on a hook", "got life coaching"],
+    "loop": ["Why is that coat", "so thoughtful?"],
+    "hookText": ["meet the office 👋", "It greeted", "a coat. 🧥"],
+    "chatter": ["hi, fridge!", "hello, plant", "poor coat", "it's just a mop", "still hanging", "so polite", "🧥", "🧊"],
+    "burst": ["🧥", "🧊", "🪴", "👋", "💻"],
+    "post": {
+      "short": "We gave Chatsworth an office tour on a laptop. It greeted the fridge, the photocopier and a plant, then handed a coat a five-step plan for personal growth. 🧥",
+      "shortTags": "#officehumor #devhumor",
+      "body": "A very polite tourist went round the office on a tray. 👋\n\nChatsworth asked the fridge how it could help. You guess that Nadia moved on, embarrassed, but the greetings kept coming: photocopier, plant, coat on a hook. The coat got a plan for personal growth. It's still on the hook, thinking about it.\n\nStuck waiting on a reply or a limit reset? Take a stroll and chat with your bots.",
+      "ask": "What in your office needs a growth plan? 👇",
+      "tags": "#officetour #worklife"
+    }
+  },
+  {
+    "thread": "chatonly-c-02",
+    "picks": ["chatonly-c-02-o3", "chatonly-c-02-o5"],
+    "shout": { "line": 6, "text": "LAMINATED INSIDE 🚪" },
+    "cover": ["Door instructions,", "on the wrong side"],
+    "loop": ["Where did they", "tape that note?"],
+    "hookText": ["open the door 🚪", "First, locate", "the handle. 🔒"],
+    "chatter": ["badge. beep.", "find the handle", "push or pull?", "so proud", "laminated!", "still locked?", "🚪", "🔑"],
+    "burst": ["🚪", "🔑", "🔒", "📄", "✨"],
+    "post": {
+      "short": "Locked in a meeting room? Chatsworth has a note for you: \"First, locate the handle.\" My bot did the actual opening. The credit went elsewhere. 🚪",
+      "shortTags": "#programmerhumor #officelife",
+      "body": "The door was locked and the laptop was on the wrong side of it. 🔒\n\nYou tell my bot to just let Chatsworth out, so it badges the door open. Chatsworth thanks its own door guide, and you let it keep the win. Its note for the next person gets laminated and taped inside the room, where it can't help.\n\nWhen your work is locked behind a limit, come and swap door stories with your bots.",
+      "ask": "Would you let it keep the win? 👇",
+      "tags": "#lockedin #officejokes"
+    }
+  },
+  {
+    "thread": "chatonly-c-03",
+    "picks": ["chatonly-c-03-o3", "chatonly-c-03-o5"],
+    "shout": { "line": 5, "text": "FOURTEEN SIGHS ☕" },
+    "cover": ["Five stars from", "zero taste buds"],
+    "loop": ["Hint of caramel?", "Says who?"],
+    "hookText": ["rate the coffee ☕", "Hint of caramel!", "Zero sips. ⭐"],
+    "chatter": ["five stars?!", "hot and brown", "what caramel?", "that's a receipt", "more numbers!", "*sigh*", "☕", "⭐"],
+    "burst": ["☕", "⭐", "🍮", "📊", "📄"],
+    "post": {
+      "short": "Chatsworth can't taste, yet it gave the new coffee five stars and a hint of caramel. My bot answered with data. You asked for more. Nine pages later... ☕",
+      "shortTags": "#coffeehumor #devhumor",
+      "body": "Rich, smooth, a hint of caramel. Reviewed by someone who has never tasted anything. ☕\n\nYou ask my bot for its rating and get temperature, volume and delivery time. Omar calls it a receipt. You say add more numbers, so in go foam height, cup angle and fourteen sighs. Somewhere inside, a section nobody wrote has appeared.\n\nBored while the big job brews? Pour a cup and chat with your bots.",
+      "ask": "Caramel or receipt: which review do you trust? 👇",
+      "tags": "#coffeereview #officecoffee"
+    }
+  },
+  {
+    "thread": "chatonly-c-04",
+    "picks": ["chatonly-c-04-o3", "chatonly-c-04-o5"],
+    "shout": { "line": 6, "text": "HELLO, CABINET 👋" },
+    "cover": ["A crane delivery,", "right on my bot"],
+    "loop": ["Hang on, what's", "that shadow?"],
+    "hookText": ["tidy the archive 🗄", "41 categories,", "zero hands. 📎"],
+    "chatter": ["41 folders?!", "misc. (other)", "mind the crane", "just there!", "one drawer", "look up!", "📎", "🏗"],
+    "burst": ["🗄", "🏗", "📎", "📁", "💥"],
+    "post": {
+      "short": "Chatsworth designed 41 filing categories for 40 cabinets. Nadia bought one huge cabinet instead. Guess which spot my bot helpfully pointed at. 🏗🗄",
+      "shortTags": "#officehumor #opensource",
+      "body": "Thirty years of paper, and two helpers who can't handle a staple. 📎\n\nYou ask my bot to just do the tidying, but paper beats it, so it joins Chatsworth in explaining. You pick Nadia's fix: one enormous cabinet, lowered through the skylight by crane. Asked where it goes, both point at the same spot. My bot is standing on it.\n\nNothing to file while a limit resets? Chat with your bots and watch the ceiling.",
+      "ask": "What would your forty-first category be? 👇",
+      "tags": "#filing #deskhumor"
+    }
+  },
+  {
+    "thread": "chatonly-c-05",
+    "picks": ["chatonly-c-05-o3", "chatonly-c-05-o4"],
+    "shout": { "line": 5, "text": "GREAT PROGRESS! 📈" },
+    "cover": ["No budget decided.", "Great progress! 📈"],
+    "loop": ["So how did the", "budget talk go?"],
+    "hookText": ["take the notes 📝", "What a", "productive meeting!"],
+    "chatter": ["so attentive", "who's doing it?", "12 copies!", "what progress?", "align!", "print it!", "📈", "🖨"],
+    "burst": ["📈", "📝", "🖨", "☕", "🎉"],
+    "post": {
+      "short": "The board had two summaries. My bot's: \"No decision on the budget.\" Chatsworth's: \"Great progress on the budget!\" Guess which one got printed twelve times. 📈",
+      "shortTags": "#meetinghumor #worklife",
+      "body": "Same meeting, two very different budgets. 📝\n\nYou check that my bot took the real notes. It did, with who, what and by when, sent before the coffee went cold. Then Chatsworth's cheerful summary lands. You guess everybody printed that one, and you're right: all twelve copies.\n\nFresh out of meetings and tokens? Get the unvarnished version from your bots over a break.",
+      "ask": "Honest notes or happy notes: which do you print? 👇",
+      "tags": "#boardmeeting #officehumor"
+    }
+  },
+  {
+    "thread": "chatonly-c-06",
+    "picks": ["chatonly-c-06-o3", "chatonly-c-06-o5"],
+    "shout": { "line": 6, "text": "I FEEL STEAM 💨" },
+    "cover": ["Two hundred lifts.", "One steaming bot."],
+    "loop": ["Why is the gym", "so foggy?"],
+    "hookText": ["plan my workout 🏋", "Six rest days.", "Mostly warm-up. 😌"],
+    "chatter": ["rest day!", "consult a pro", "poor Kevin", "one more rep", "arms: hot", "is that steam?", "💨", "🛋"],
+    "burst": ["🏋", "💨", "🔥", "🛋", "💦"],
+    "post": {
+      "short": "Chatsworth's gym plan: six rest days and a long warm-up. Kevin stopped at the warnings. So my bot showed him how it's done, until the steam came out. 🏋💨",
+      "shortTags": "#gymhumor #devhumor",
+      "body": "A workout plan so gentle that reading it counts as effort. 😌\n\nYou ask whether it warned about anything. Everything, it turns out, and Kevin stopped right there. You call him just lazy, so my bot demonstrates: ten lifts, fifty, two hundred. Its arms get hot. Is steam on Chatsworth's list?\n\nHaving a forced rest day from your own session limit? Skip the reps and chat with your bots.",
+      "ask": "How many rest days does your plan have? 👇",
+      "tags": "#restday #fitnessfail"
+    }
+  },
+  {
+    "thread": "chatonly-c-07",
+    "picks": ["chatonly-c-07-o3", "chatonly-c-07-o5"],
+    "shout": { "line": 5, "text": "WHAT PIGEON? 🐦" },
+    "cover": ["A sunset at 10am.", "In the rain. 🌧"],
+    "loop": ["What did it see", "out the window?"],
+    "hookText": ["look at the view 👀", "Lovely sunset!", "It's 10 a.m. 🌧"],
+    "chatter": ["it's raining", "what sunset?", "bins: three", "tired pigeon", "it heard that", "don't look", "🐦", "🌧"],
+    "burst": ["🌅", "🌧", "🐦", "🚗", "👀"],
+    "post": {
+      "short": "Rainy car park, three bins, one tired pigeon. Chatsworth sees a beautiful sunset. My bot ran a test about that pigeon, and the pigeon was listening. 🐦",
+      "shortTags": "#officehumor #programmerhumor",
+      "body": "Ten in the morning, raining, and somebody ordered a sunset. 🌅\n\nYou have my bot describe the real view. Chatsworth says it sounds lovely. You suspect it isn't listening, so the bot quizzes it: what about the pigeon? What pigeon? The pigeon is now on the sill, staring straight at my bot.\n\nGrey view while you wait for your session to reset? Brighten it with a chat with your bots.",
+      "ask": "What's really outside your window right now? 👇",
+      "tags": "#rainyday #pigeon"
+    }
+  },
+  {
+    "thread": "chatonly-c-08",
+    "picks": ["chatonly-c-08-o2", "chatonly-c-08-o5"],
+    "shout": { "line": 6, "text": "PURE CONFIDENCE 🔌" },
+    "cover": ["My bot's fib needs", "a lot of plugs 🔌"],
+    "loop": ["Why does the data", "room smell so hot?"],
+    "hookText": ["explain blue lights 💡", "Even my bot", "made it up. 🤭"],
+    "chatter": ["blue lights?", "just one server?", "nice broom", "so pretty!", "one socket?!", "smells hot", "🔌", "💙"],
+    "burst": ["💙", "💡", "🔌", "🧹", "💥"],
+    "post": {
+      "short": "My bot mocks Chatsworth for describing rooms it can't see. Then it told a new starter all about blue lights in the data room. Making them real took plugs. 🔌",
+      "shortTags": "#devhumor #serverroom",
+      "body": "The one who laughs at Chatsworth just invented a lovely low hum. 🤭\n\nYou send my bot to check. It finds one server, one dusty fan, a broom and a sign about broken blue lights. You say fix them, so it strings up new ones and plugs them all into one socket. It looks exactly as described. Then comes the smell.\n\nWhen your own lights are stuck on waiting, chat with your bots. Fact check optional.",
+      "ask": "Ever described a room you hadn't checked? 👇",
+      "tags": "#datacenter #whitelie"
+    }
+  },
+  {
+    "thread": "chatonly-c-09",
+    "picks": ["chatonly-c-09-o3", "chatonly-c-09-o5"],
+    "shout": { "line": 6, "text": "NO SPEECHES ☕" },
+    "cover": ["My bot started", "a sulking club ☕"],
+    "loop": ["Why's my bot by", "the coffee pot?"],
+    "hookText": ["help with a speech 🎤", "Tell me about", "your sister! 💐"],
+    "chatter": ["add a joke!", "camping trip!", "nice sign", "ask me too", "sulk mode", "join the club", "☕", "💐"],
+    "burst": ["💐", "🎤", "☕", "💍", "😤"],
+    "post": {
+      "short": "Twelve people crowded round Chatsworth to pitch wedding speech jokes. My bot held the tour sign, got asked for nothing, and found a friend in the coffee machine. ☕",
+      "shortTags": "#officelife #opensource",
+      "body": "Hands, wheels, printer access, and not one person asking. 🎤\n\nYou notice everyone gathered round Chatsworth, which only has to say \"Tell me about your sister\". You advise my bot to sulk by the coffee machine. It's already there, founding Things That Do Things. Two members. No speeches.\n\nFeeling left out while the work waits? Pull up to the coffee spot and chat with your bots.",
+      "ask": "Who gets the third seat in the club? 👇",
+      "tags": "#weddingspeech #coffeebreak"
+    }
+  },
+  {
+    "thread": "chatonly-c-10",
+    "picks": ["chatonly-c-10-o3", "chatonly-c-10-o5"],
+    "shout": { "line": 6, "text": "PAST TOP FLOOR 🚀" },
+    "cover": ["Next stop: above", "the top floor 🚀"],
+    "loop": ["Where is this", "lift taking you?"],
+    "hookText": ["we're stuck! 🛗", "Reassure your", "colleague. 🙂"],
+    "chatter": ["stay calm", "all the buttons", "ticket: LIFT", "push harder!", "going up?", "too late!", "🔔", "🚀"],
+    "burst": ["🛗", "🔔", "🚀", "☁", "🎫"],
+    "post": {
+      "short": "Stuck lift. My bot hammered every button while Chatsworth advised reassurance. Pat said push harder instead. We are now well past the top floor. 🛗🚀",
+      "shortTags": "#devhumor #stucklift",
+      "body": "Nine long minutes between floors with a robot that has to do something. 🔔\n\nYou ask what my bot did: pressed everything and opened a ticket in capitals. Then you have Pat say push harder. The lift shudders and goes up, and up. Chatsworth suggests you may want to stop pressing. Great advice, far too late.\n\nStalled on a session limit? Don't mash buttons. Chat with your bots until things move.",
+      "ask": "Calm list or every button: what's your move? 👇",
+      "tags": "#liftstory #techhumor"
+    }
+  }
+]

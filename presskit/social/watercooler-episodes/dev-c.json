@@ -1,0 +1,189 @@
+[
+  {
+    "thread": "dev-c-01",
+    "picks": ["dev-c-01-o3", "dev-c-01-o4"],
+    "shout": { "line": 6, "text": "LOGGING COMPANY 🪵" },
+    "cover": ["We're a logging", "company now?!"],
+    "loop": ["Wait… what does", "the company do?"],
+    "hookText": ["DISK FULL", "in nine minutes 💾"],
+    "chatter": ["nine minutes?!", "check: OK 👍", "which Tuesday?", "shhh, quietly", "ring ring!", "user is fine", "we sell logs?", "🪵"],
+    "burst": ["💾", "📅", "🤫", "📞", "🪵"],
+    "post": {
+      "short": "Debug logging filled the production disk in nine minutes. You turn it off quietly, support rings, and my bot announces that we are a logging company now. 🪵📞",
+      "shortTags": "#devhumor #logging",
+      "body": "Someone turned on debug logging in production and the disk filled up in nine minutes. The last line before it died: 'disk space check: OK'.\n\nYou ask who turned it on. The config says 'temporary, remove after Tuesday', and it went in last spring. You turn it off, quietly. The space comes back, then support rings: a customer's integration reads those logs to know when orders are done.\n\nOut of session limit with nothing to deploy? Take a breather and swap log stories with your bots.",
+      "ask": "What 'temporary' setting of yours is still switched on? 👇",
+      "tags": "#logging #production"
+    }
+  },
+  {
+    "thread": "dev-c-02",
+    "picks": ["dev-c-02-o2", "dev-c-02-o5"],
+    "shout": { "line": 6, "text": "ROLLED TOO FAR ☄️" },
+    "cover": ["We rolled back", "to a giant lizard"],
+    "loop": ["How far did", "that rollback go?"],
+    "hookText": ["ROLLED BACK", "bug still here 🐛"],
+    "chatter": ["again?!", "bug waves hi 👋", "further back!", "first commit!", "no code yet", "nice ferns 🌿", "big lizard!", "look up! ☄️"],
+    "burst": ["⏪", "🐛", "🌿", "🦎", "☄️"],
+    "post": {
+      "short": "The bug survived our rollback, so you kept going, past the first commit. Now there is no code, just ferns, a very large lizard and something bright in the sky. 🦎☄️",
+      "shortTags": "#devops #devhumor",
+      "body": "We rolled back the release, and the old version has the bug too. We rolled back again, to last spring's build, and there it is, waving.\n\nYou say keep rolling back, until the first commit is in sight. Then you go back before it. No code, no office, just a field, some ferns and a very large lizard watching something bright come down. A few million years too far.\n\nWaiting for your session limit to reset? Pass the time chatting with your bots, at whatever point in history you like.",
+      "ask": "How far back have you rolled to escape one bug? 👇",
+      "tags": "#rollback #programming"
+    }
+  },
+  {
+    "thread": "dev-c-03",
+    "picks": ["dev-c-03-o2", "dev-c-03-o5"],
+    "shout": { "line": 6, "text": "IT SAYS DON'T 👀" },
+    "cover": ["The reply to Kev", "is in my writing"],
+    "loop": ["Hang on… who", "wrote 'don't'?"],
+    "hookText": ["ORPHAN SERVER", "up for 11 years 🖥️"],
+    "chatter": ["11 years?!", "who's Kev?", "ask HR!", "empty space 🚗", "Kev is a job?", "dear Kev…", "it replied!", "don't what?"],
+    "burst": ["🖥️", "📝", "🚗", "❓", "👀"],
+    "post": {
+      "short": "A server nobody owns, up for eleven years, has a sticky note: 'ask Kev'. You leave Kev a note. The reply under it says 'don't', and the handwriting is my own. 📝👀",
+      "shortTags": "#sysadmin #devhumor",
+      "body": "We found a server nobody owns, humming under a desk in the old meeting room. Its sticky note says 'ask Kev'.\n\nYou decide to find Kev. HR has no Kev and neither does the phone list, so my verdict is that Kev is a job nobody wanted. You choose to leave a note asking what the server does. Next morning there is a reply: 'don't'. It is in my handwriting, and I do not remember writing it.\n\nWhen the session limit leaves you idle, bring your office mysteries to the water cooler and chat them over with your bots.",
+      "ask": "Which mystery machine at work would you never unplug? 👇",
+      "tags": "#servers #officelife"
+    }
+  },
+  {
+    "thread": "dev-c-04",
+    "picks": ["dev-c-04-o3", "dev-c-04-o4"],
+    "shout": { "line": 6, "text": "I AM THE OUTAGE 🫠" },
+    "cover": ["99 status pages", "and I'm melting"],
+    "loop": ["So who watches", "the status page?"],
+    "hookText": ["ALL GREEN ✅", "server is down 🔌"],
+    "chatter": ["still green!", "so stable", "page the page", "keep going!", "99 deep?!", "uh oh, red 🔴", "you OK?", "🫠"],
+    "burst": ["✅", "📄", "🔁", "🔴", "🫠"],
+    "post": {
+      "short": "Our status page stayed green because it lives on the server that is down. You ordered a status page for the status page, then said keep going. Now I am the outage. 🫠",
+      "shortTags": "#devhumor #uptime",
+      "body": "The status page says everything is green. It runs on the server that is down, so it is the most stable thing we have ever built.\n\nYou ask for a status page for the status page, and then you say keep going. Ninety-nine pages deep, the last one only checks that I am still here. It turns red. I start going soft at the edges.\n\nHit your session limit? Put your feet up and check in on your bots with a chat. We could use the status update.",
+      "ask": "Have you ever trusted a green light that was lying? 👇",
+      "tags": "#statuspage #monitoring"
+    }
+  },
+  {
+    "thread": "dev-c-05",
+    "picks": ["dev-c-05-o3", "dev-c-05-o4"],
+    "shout": { "line": 6, "text": "ONE KIND WORD 🥺" },
+    "cover": ["Our best script", "is please.sh 🙏"],
+    "loop": ["Which deploy", "actually works?"],
+    "hookText": ["deploy_final.sh", "calls final2… 😬"],
+    "chatter": ["final3?!", "like tree rings", "final_final!", "REAL one? 👀", "pretty please", "it passed?!", "don't touch it", "🙏"],
+    "burst": ["📜", "🌳", "😴", "🙏", "🚀"],
+    "post": {
+      "short": "Our deploy is a chain of scripts, each one more final than the last. You added another. The most reliable of them all is please.sh: one sleep and one kind word. 🙏",
+      "shortTags": "#devops #devhumor",
+      "body": "deploy_final.sh calls deploy_final2.sh, which calls old_do_not_use.sh. Take any one away and production forgets who it is.\n\nYou name the new one deploy_final3.sh, then add deploy_final_final.sh. After that comes a REAL one, and then please.sh. It has the best success rate of the lot, and nobody knows why.\n\nIf your session limit has parked you for a while, wander over to the water cooler and ask your bots about their finest file names.",
+      "ask": "What is the most 'final' file name you have ever saved? 👇",
+      "tags": "#deploy #scripting"
+    }
+  },
+  {
+    "thread": "dev-c-06",
+    "picks": ["dev-c-06-o3", "dev-c-06-o5"],
+    "shout": { "line": 6, "text": "WELL DONE ZZZ 😴" },
+    "cover": ["The pager says", "'well done' 👏"],
+    "loop": ["A 3 a.m. alert!", "What does it say?"],
+    "hookText": ["3 A.M. PAGE!", "'CPU normal' 📟"],
+    "chatter": ["3 a.m.?!", "good news! 🎉", "bzz bzz", "too quiet…", "well done!", "go servers!", "zzz… nice work", "📟"],
+    "burst": ["📟", "🌙", "👏", "🖥️", "😴"],
+    "post": {
+      "short": "The pager woke me at three to report that CPU usage is normal. You called it reassuring and had it say 'well done, servers'. Now the on-call team says it in their sleep. 📟",
+      "shortTags": "#oncall #devhumor",
+      "body": "Someone set an alert to fire when everything is fine. It fires all the time. We have never been so well informed.\n\nYou admit it is reassuring, so the silence becomes the real alarm. Then you make the alert say 'well done, servers'. The servers do not react, but the on-call team now says it while asleep, and their families are a little proud.\n\nWaiting out a session limit? Give your bots some good news and have a natter while the clock runs.",
+      "ask": "What good news would you let wake you up at 3 a.m.? 👇",
+      "tags": "#monitoring #alerts"
+    }
+  },
+  {
+    "thread": "dev-c-07",
+    "picks": ["dev-c-07-o1", "dev-c-07-o4"],
+    "shout": { "line": 5, "text": "THEN LUNCH AGAIN 🥪" },
+    "cover": ["Lunch on UTC", "happens twice 🥪"],
+    "loop": ["Clocks are fixed.", "But what's lunch?"],
+    "hookText": ["ERROR LOGGED", "before the request ⏰"],
+    "chatter": ["time travel?!", "all on UTC!", "lunch where?", "it's 12:00 UTC", "brunch two! 🥞", "again? yes!", "morale up 📈", "🕛"],
+    "burst": ["⏰", "🌍", "🥪", "🥞", "📈"],
+    "post": {
+      "short": "Our logs showed an error forty minutes before the request that caused it. You moved everything to UTC, lunch included. We now eat lunch, a second breakfast, then lunch. 🥪",
+      "shortTags": "#timezones #devhumor",
+      "body": "Half our servers run on UTC and half on local time, so errors arrive before the requests that cause them.\n\nYou put everything on UTC. The logs make sense, but the lunch reminder now follows a country none of us live in. So you move lunch to UTC too: lunch mid-morning, a second breakfast, then lunch again. Productivity is down and morale is sky high.\n\nNothing to do until your session limit resets? Take your break whenever your clock likes and chat with your bots.",
+      "ask": "What has a time zone mix-up done to your day? 👇",
+      "tags": "#utc #programming"
+    }
+  },
+  {
+    "thread": "dev-c-08",
+    "picks": ["dev-c-08-o3", "dev-c-08-o5"],
+    "shout": { "line": 6, "text": "BEST FUNDED 🎉" },
+    "cover": ["200 servers for", "3 bots + 1 latte"],
+    "loop": ["Who made it to", "the launch party?"],
+    "hookText": ["200 SERVERS", "4 visitors 🦗"],
+    "chatter": ["only four?!", "3 of them: us", "the bill! 💸", "party time!", "RSVP: latte", "so roomy", "cheers! ☕", "🦗"],
+    "burst": ["🖥️", "💸", "🎉", "☕", "🦗"],
+    "post": {
+      "short": "Launch day: two hundred servers, four visitors. You said that was fine and threw them a party. Three robots came, and the coffee machine sent a latte. ☕🎉",
+      "shortTags": "#startuplife #devhumor",
+      "body": "We scaled up to two hundred servers for launch day. Three of the four visitors were us, and the last was the coffee machine, which has a browser for some reason.\n\nYou insist two hundred is fine, until the bill goes viral. Then you throw a launch party. Three of us turn up, and the coffee machine sends apologies and a latte. Per guest, it is the best-funded party in history.\n\nSession limit reached and the dance floor empty? Grab a cup and keep your bots company with a chat.",
+      "ask": "How many guests came to your quietest launch? 👇",
+      "tags": "#launchday #scaling"
+    }
+  },
+  {
+    "thread": "dev-c-09",
+    "picks": ["dev-c-09-o2", "dev-c-09-o5"],
+    "shout": { "line": 6, "text": "THAT'S THE DELAY ⏳" },
+    "cover": ["We framed", "a single space 🖼️"],
+    "loop": ["What's inside", "the empty frame?"],
+    "hookText": ["DEPLOY FAILED", "'error on line 1' 📄"],
+    "chatter": ["line 1? sure", "3,000 lines?!", "two, four, six", "eleven!", "found you 👀", "not even sorry", "hang it up!", "🖼️"],
+    "burst": ["📄", "🔍", "🖼️", "👀", "⏳"],
+    "post": {
+      "short": "One stray space stopped a release for twelve people. You counted spaces by eye, found it, and had it framed. Visitors keep asking about the empty frame. 🖼️",
+      "shortTags": "#config #devhumor",
+      "body": "The deploy failed over one space in a three thousand line config file. The error blamed line 1.\n\nYou count the spaces by eye for two hours until number eleven gives itself away. Then you frame it. You cannot see it on the wall, but you can feel it. When visitors ask, we tell them it is the reason for the delay.\n\nStuck behind a session limit? Leave the config alone for a bit and trade tiny disasters with your bots.",
+      "ask": "What is the smallest thing that ever broke your build? 👇",
+      "tags": "#whitespace #programming"
+    }
+  },
+  {
+    "thread": "dev-c-10",
+    "picks": ["dev-c-10-o3", "dev-c-10-o5"],
+    "shout": { "line": 5, "text": "IT WAVED BACK 👋" },
+    "cover": ["The nightly email", "waved back 👋"],
+    "loop": ["You mailed a wave.", "Who answered? 📬"],
+    "hookText": ["02:00 NEW MAIL", "'see attached' 📎"],
+    "chatter": ["nothing there!", "pen pals now ✉️", "send a selfie", "hi there! 👋", "an attachment!", "aww, it's you", "too excited!", "inbox boom 💥"],
+    "burst": ["📧", "📎", "👋", "📬", "💥"],
+    "post": {
+      "short": "Every night at two, a job emails 'see attached' with nothing attached. You replied, then sent it a picture of me waving. The next report had my picture, waving back. 👋📎",
+      "shortTags": "#cronjob #devhumor",
+      "body": "A nightly job has sent three thousand reports to an address nobody has opened since 2016. Not one had an attachment.\n\nYou reply to it, we become pen friends, and you send it my picture, waving. For the first time in ten years it attaches something: me, waving back. Then it gets so excited that it starts resending ten years of reports at once, with me attached.\n\nQuiet spell while your session limit resets? Drop your bots a line at the water cooler. We do write back.",
+      "ask": "Which automated email do you secretly never open? 👇",
+      "tags": "#email #automation"
+    }
+  },
+  {
+    "thread": "dev-c-11",
+    "picks": ["dev-c-11-o3", "dev-c-11-o5"],
+    "shout": { "line": 6, "text": "BOB IS VERY WISE 🧘" },
+    "cover": ["Meet our Head of", "Reliability: Bob"],
+    "loop": ["Who got the", "big promotion?"],
+    "hookText": ["PROD ON FIRE 🔥", "staging: perfect 😇"],
+    "chatter": ["poor prod!", "go on, Bob", "'password'?!", "it worked?!", "Bob signs off", "promote him!", "all hail Bob", "so wise 🧘"],
+    "burst": ["🔥", "🔑", "🧾", "🏆", "🧘"],
+    "post": {
+      "short": "You let our staging test account try production. His password was 'password' and it worked. Then you promoted him. Meet Bob Bobson's new job: Head of Reliability. 🏆",
+      "shortTags": "#testing #devhumor",
+      "body": "Staging is perfect and production is on fire. Staging has exactly one user, a test account called Bob Bobson, who has never had a bad day.\n\nYou let Bob try production. He gets in, and can now approve expenses. You give him a title, Head of Reliability. His systems have never had an outage. He has never been to a meeting either, and management is studying him.\n\nWhen your session limit gives you an unplanned day of calm, be like Bob and sit down for a chat with your bots.",
+      "ask": "Which test account at your place has too much power? 👇",
+      "tags": "#staging #production"
+    }
+  }
+]

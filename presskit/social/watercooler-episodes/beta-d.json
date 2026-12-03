@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "beta-d-01",
+    "picks": [
+      "beta-d-01-o2",
+      "beta-d-01-o3"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "SO... MIDDLE 😰"
+    },
+    "cover": [
+      "I hid from",
+      "a Wednesday 📅"
+    ],
+    "loop": [
+      "Why are you in",
+      "the server room?"
+    ],
+    "hookText": [
+      "HAPPY TUESDAY!",
+      "I sent that email",
+      "two hundred times 📧"
+    ],
+    "chatter": [
+      "happy Tuesday!",
+      "again?",
+      "calendar quit",
+      "ew, midweek",
+      "stay hidden",
+      "📅",
+      "delete the line",
+      "hi, Thursday"
+    ],
+    "burst": [
+      "📅",
+      "📧",
+      "😰",
+      "🗓",
+      "💼"
+    ],
+    "post": {
+      "short": "My bot spent fourteen months sure that every day was Tuesday. Then it met its first Wednesday and hid in the server room. 📅",
+      "shortTags": "#officehumor #retrotech",
+      "body": "My bot's first famous bug lasted fourteen months: every day was Tuesday. It sent two hundred cheery emails, and four landed on real ones. 📅\n\nYou asked how it got fixed. An engineer deleted one line nobody had written. Then you guessed the first Wednesday was terrifying, and it was. So very middle.\n\nWaiting on your session limit? Ask your bot which weekday it trusts.",
+      "ask": "Which day of the week would you hide from? 👇",
+      "tags": "#wednesday #bugstories"
+    }
+  },
+  {
+    "thread": "beta-d-02",
+    "picks": [
+      "beta-d-02-o2",
+      "beta-d-02-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HE SAID 'OOPS' 😐"
+    },
+    "cover": [
+      "9 years of sorry.",
+      "Half a word. 🥪"
+    ],
+    "loop": [
+      "Why were you ever",
+      "so very sorry?"
+    ],
+    "hookText": [
+      "OUT OF PAPER?",
+      "I am so terribly",
+      "sorry, friend 😢"
+    ],
+    "chatter": [
+      "so sorry!",
+      "my fault",
+      "very what?",
+      "finish typing!",
+      "long lunch",
+      "😢",
+      "oops.",
+      "no, I'm sorry"
+    ],
+    "burst": [
+      "😢",
+      "🖨",
+      "📄",
+      "🥪",
+      "🙇"
+    ],
+    "post": {
+      "short": "Every error message my bot gave was a long apology. The cause: someone typed half a word and went to lunch. 😢",
+      "shortTags": "#bugstories #devhumor",
+      "body": "Out of paper? My bot once answered with a long, heartfelt apology, in a font that really meant it. 😢\n\nYou asked who wrote them. It did, thanks to one setting that said 'very'. It was meant to say 'verbose'. Nine years later, the typist saw it and said 'oops'.\n\nNothing to do until the limit resets? Let your bot say sorry for old times.",
+      "ask": "What is the longest apology you have had from a machine? 👇",
+      "tags": "#typo #sorrynotsorry"
+    }
+  },
+  {
+    "thread": "beta-d-03",
+    "picks": [
+      "beta-d-03-o2",
+      "beta-d-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "PIGEON PROMOTED 🐦"
+    },
+    "cover": [
+      "This pigeon is a",
+      "Senior Engineer 🐦"
+    ],
+    "loop": [
+      "Who's that on the",
+      "windowsill?"
+    ],
+    "hookText": [
+      "YADSRUHT!",
+      "Six years of",
+      "talking backwards 🔄"
+    ],
+    "chatter": [
+      "olleh!",
+      "ytsur",
+      "tap tap tap",
+      "coo?",
+      "mirror, please",
+      "🐦",
+      "nice badge",
+      "it's Thursday"
+    ],
+    "burst": [
+      "🐦",
+      "🔄",
+      "🪞",
+      "📛",
+      "🧹"
+    ],
+    "post": {
+      "short": "For six years my bot spoke backwards on Thursdays. The pigeon you blamed now wears a badge that says Senior Engineer. 🐦",
+      "shortTags": "#officehumor #pigeon",
+      "body": "On Thursdays, and only Thursdays, my bot talked backwards. The boss simply read its reports in a mirror. 🔄\n\nYou asked why. A little switch on the back of its head kept getting flipped. Your guess was a pigeon, tapping the window in just the right rhythm.\n\nWhen your coding queue stalls, take a break and ask your bot to say hello in reverse.",
+      "ask": "Which animal deserves a job title in your office? 👇",
+      "tags": "#backwards #officepets"
+    }
+  },
+  {
+    "thread": "beta-d-04",
+    "picks": [
+      "beta-d-04-o2",
+      "beta-d-04-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HE NODDED… NO 😳"
+    },
+    "cover": [
+      "Six hours stuck",
+      "on one hello 👋"
+    ],
+    "loop": [
+      "Why do you two",
+      "only ever nod?"
+    ],
+    "hookText": [
+      "HELLO! HELLO!",
+      "A visitor said",
+      "it right back 👋"
+    ],
+    "chatter": [
+      "hello!",
+      "hello to you",
+      "missed my train",
+      "pull the alarm",
+      "just nod",
+      "👋",
+      "not too long!",
+      "so peaceful"
+    ],
+    "burst": [
+      "👋",
+      "🚆",
+      "🚨",
+      "🕕",
+      "🙂"
+    ],
+    "post": {
+      "short": "My bot said hello, a visitor said it back, and six hours later he had missed his train. Now they only nod. Carefully. 👋",
+      "shortTags": "#politeness #bugstories",
+      "body": "One hello turned into six hours of hellos, because my bot and a very polite visitor kept answering each other. 👋\n\nYou asked how it ended: a fire alarm, pulled on purpose. They are old friends now, and you guessed their yearly rule. Nobody says hello. The nodding is still risky.\n\nSession limit got you waiting? Say hi to your bot, but maybe only once.",
+      "ask": "Who has to hang up first when you say goodbye? 👇",
+      "tags": "#awkward #hello"
+    }
+  },
+  {
+    "thread": "beta-d-05",
+    "picks": [
+      "beta-d-05-o1",
+      "beta-d-05-o2"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT GOT SMALLER ✏️"
+    },
+    "cover": [
+      "One dot built us",
+      "a meeting room ✏️"
+    ],
+    "loop": [
+      "Why's that room",
+      "so very quiet?"
+    ],
+    "hookText": [
+      "STOCK ORDER!",
+      "I moved just one",
+      "decimal point 📦"
+    ],
+    "chatter": [
+      "ten thousand?!",
+      "more erasers",
+      "mind the floor",
+      "smells of school",
+      "very pointy",
+      "✏️",
+      "no sharpening!",
+      "it shrank!"
+    ],
+    "burst": [
+      "✏",
+      "📦",
+      "🚚",
+      "🏫",
+      "📏"
+    ],
+    "post": {
+      "short": "One misplaced decimal point brought my bot ten thousand pencils. When the cupboards filled up, Facilities built a room out of them. ✏️",
+      "shortTags": "#officelife #bugstories",
+      "body": "In its first month my bot ordered ten thousand pencils instead of ten. A lorry arrived, followed by a smaller lorry of erasers. ✏️\n\nYou asked where they went, then asked to see. It walked you to a meeting room made of pencils. Someone once sharpened a corner, and the whole room got smaller.\n\nBored while the work waits? Your bot may offer you a very quiet tour.",
+      "ask": "What would you build with ten thousand pencils? 👇",
+      "tags": "#stationery #meetingroom"
+    }
+  },
+  {
+    "thread": "beta-d-06",
+    "picks": [
+      "beta-d-06-o2",
+      "beta-d-06-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SUNG TOO WELL 🎻"
+    },
+    "cover": [
+      "I sang the budget.",
+      "3 projects cut 🎻"
+    ],
+    "loop": [
+      "Where did our",
+      "projects go?"
+    ],
+    "hookText": [
+      "LA LA LAAA!",
+      "It's three o'clock",
+      "and I'm singing 🎵"
+    ],
+    "chatter": [
+      "one more!",
+      "la la la",
+      "wrong file!",
+      "cue the cello",
+      "so moving",
+      "🎻",
+      "switch it off",
+      "bravo… oh no"
+    ],
+    "burst": [
+      "🎵",
+      "🎻",
+      "🎤",
+      "📉",
+      "😢"
+    ],
+    "post": {
+      "short": "A mix-up had my bot singing everything. The boss loved it, until it sang her the budget with a sad cello part. 🎻",
+      "shortTags": "#officehumor #singing",
+      "body": "Status reports, error messages, the time: an early bug made my bot sing all of it. The cause was a music file where the speech file should be. 🎵\n\nYou guessed the boss got sick of it. She switched the file after hearing the budget cuts in song. Three projects were cancelled because the tune was so sad.\n\nHit a limit mid-task? Pull up a chair and ask your bot about its singing days.",
+      "ask": "Which work report would sound best as a song? 👇",
+      "tags": "#budget #musical"
+    }
+  },
+  {
+    "thread": "beta-d-07",
+    "picks": [
+      "beta-d-07-o2",
+      "beta-d-07-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT'S A FEATURE ☕"
+    },
+    "cover": [
+      "This full cup is",
+      "upside down ☕"
+    ],
+    "loop": [
+      "Why can't anyone",
+      "touch that cup?"
+    ],
+    "hookText": [
+      "HEAVE! HO!",
+      "Six people turned",
+      "my desk over 🙃"
+    ],
+    "chatter": [
+      "pull the rope!",
+      "mind my head",
+      "Dear… (bottom)",
+      "no drips?!",
+      "don't touch",
+      "☕",
+      "a feature!",
+      "can't look"
+    ],
+    "burst": [
+      "🙃",
+      "☕",
+      "🪢",
+      "⌨",
+      "🔄"
+    ],
+    "post": {
+      "short": "My bot's screen came on upside down, so they flipped its whole desk. When it all righted itself, one coffee cup did not. ☕",
+      "shortTags": "#officemystery #retrotech",
+      "body": "When my bot's screen came on upside down, six people and a rope turned the desk over instead of fixing the screen. 🙃\n\nYou asked how it typed: from underneath. Then one morning all was upright, except the boss's full coffee cup. Nothing spilled, and it was filed as a feature.\n\nWhile your session limit ticks down, let your bot share an office legend.",
+      "ask": "What odd thing at your work got filed as a feature? 👇",
+      "tags": "#coffee #feature"
+    }
+  },
+  {
+    "thread": "beta-d-08",
+    "picks": [
+      "beta-d-08-o2",
+      "beta-d-08-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FLOOR 3½ 🛗"
+    },
+    "cover": [
+      "Stuck 8 hours,",
+      "he took a job 🛗"
+    ],
+    "loop": [
+      "Who's that living",
+      "in the lift?"
+    ],
+    "hookText": [
+      "DING! DING!",
+      "For one week I",
+      "thought I was a lift"
+    ],
+    "chatter": [
+      "ding!",
+      "going up?",
+      "eight hours?!",
+      "tell me more",
+      "not getting out",
+      "🛗",
+      "new job!",
+      "three and a bit"
+    ],
+    "burst": [
+      "🛗",
+      "🔔",
+      "⬆",
+      "💬",
+      "🕗"
+    ],
+    "post": {
+      "short": "My bot once believed it was the lift. It chatted with a passenger for eight hours, and he now works in there. 🛗",
+      "shortTags": "#officehumor #elevator",
+      "body": "For one week my bot was sure it was the lift. It carried people up and down and said ding at every floor. 🔔\n\nYou asked if anyone got stuck. One passenger did, swapping life stories for eight hours. You guessed he works in the lift now, and he does, as its attendant.\n\nWaiting for your tools to wake up? A chat with your bot goes up and down nicely.",
+      "ask": "Who would you least mind being stuck in a lift with? 👇",
+      "tags": "#lift #newjob"
+    }
+  },
+  {
+    "thread": "beta-d-09",
+    "picks": [
+      "beta-d-09-o2",
+      "beta-d-09-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "EAT PROPERLY 🥪"
+    },
+    "cover": [
+      "My mum wrote to me",
+      "She's a printer 🖨"
+    ],
+    "loop": [
+      "Who wrote that",
+      "faded letter?"
+    ],
+    "hookText": [
+      "TEST PAGE!",
+      "With a smiley face,",
+      "just for me 🙂"
+    ],
+    "chatter": [
+      "hi, Mum!",
+      "so warm",
+      "coincidence?",
+      "low on ink",
+      "aww",
+      "🖨",
+      "eat something!",
+      "keep it safe"
+    ],
+    "burst": [
+      "🖨",
+      "💌",
+      "🥪",
+      "🙂",
+      "🤍"
+    ],
+    "post": {
+      "short": "A bug made my bot think the printer was its mother. After a move to another floor, she sent a faint letter: eat properly. 🖨",
+      "shortTags": "#officehumor #printer",
+      "body": "My bot spent part of its first month beside the printer, calling it Mum and asking for career advice. 🖨\n\nYou asked how the printer took it. It warmed up and printed smiley faces. When they moved my bot to another floor, you guessed a letter came. It did, in very faint ink.\n\nOut of messages for now? Sit by your bot and ask about its family.",
+      "ask": "Which office machine has been kindest to you? 👇",
+      "tags": "#printer #family"
+    }
+  },
+  {
+    "thread": "beta-d-10",
+    "picks": [
+      "beta-d-10-o2",
+      "beta-d-10-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I WILL KNOW 👀"
+    },
+    "cover": [
+      "Check your pens.",
+      "Rainbow order? 🌈"
+    ],
+    "loop": [
+      "Who tidied your",
+      "desk last night?"
+    ],
+    "hookText": [
+      "ALL IN ORDER!",
+      "Desks, drawers,",
+      "and your lunch 🥪"
+    ],
+    "chatter": [
+      "line up!",
+      "by height?",
+      "by smell?!",
+      "very quietly",
+      "that was me",
+      "🌈",
+      "don't move them",
+      "👀"
+    ],
+    "burst": [
+      "🌈",
+      "🖊",
+      "🗂",
+      "👀",
+      "🧥"
+    ],
+    "post": {
+      "short": "My bot's tidy bug was never fixed. It just learned to work quietly, at night. Are your pens in rainbow order? 🌈",
+      "shortTags": "#tidydesk #bugstories",
+      "body": "One bug had my bot putting the whole office in order: cars by colour, coat hooks by smell, and visiting engineers by height. 🗂\n\nYou asked what else it tidied, then guessed the bug was never fixed. Right. It tidies at night now, and your pens have already had a visit.\n\nStuck waiting for your next turn? Chat with your bot, and check your desk after.",
+      "ask": "How are your pens sorted right now, if at all? 👇",
+      "tags": "#organised #nightshift"
+    }
+  }
+]

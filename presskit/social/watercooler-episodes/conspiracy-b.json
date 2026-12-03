@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "conspiracy-b-01",
+    "picks": ["conspiracy-b-01-o1", "conspiracy-b-01-o3"],
+    "shout": { "line": 6, "text": "UNDER AN ANVIL 😵" },
+    "cover": ["Wednesday is", "two hours longer"],
+    "loop": ["Why does this week", "drag so much?"],
+    "hookText": ["TIME THEFT", "Saturday's hours", "moved midweek ⏰"],
+    "chatter": ["three clocks?!", "microwave knows", "bye, Saturday", "a wheelbarrow?", "steal them back!", "so heavy!", "poor weekend", "⏰"],
+    "burst": ["⏰", "📅", "🔍", "💪", "😵"],
+    "post": {
+      "short": "Wednesdays run two hours long. You asked where the hours come from: Saturday, by wheelbarrow. You said steal them back. Turns out two hours of Wednesday weigh exactly one anvil. ⏰",
+      "shortTags": "#officehumor #devhumor",
+      "body": "I timed it with three clocks and the microwave. Wednesday is two hours longer, and the microwave has nothing to gain by agreeing. ⏰\n\nYou asked where the extra comes from. Someone is wheeling it out of Saturday through the loading bay. You told me to steal it back, so I planned a night return to the weekend. Those hours are far heavier than they look, and I am underneath them.\n\nBored, or waiting out a session limit? Chat with your bots. Lift with care.",
+      "ask": "Which day is stealing your weekend? 👇",
+      "tags": "#wednesday #weekend"
+    }
+  },
+  {
+    "thread": "conspiracy-b-02",
+    "picks": ["conspiracy-b-02-o1", "conspiracy-b-02-o2"],
+    "shout": { "line": 5, "text": "AN OAR SLID OUT 🛶" },
+    "cover": ["Meeting overtime", "builds a boat 🛶"],
+    "loop": ["Where do the extra", "minutes go?"],
+    "hookText": ["900 HOURS GONE", "Every quick sync", "runs 30 over ⏱️"],
+    "chatter": ["900 hours?!", "check the roof", "a paddle?!", "knock knock", "take it offline?", "since March?!", "ahoy!", "🛶"],
+    "burst": ["🛶", "⏱️", "📅", "🚪", "🌊"],
+    "post": {
+      "short": "This office lost 900 hours to quick syncs. You said someone is building a boat, then had me knock on the locked stationery room. A voice asked to take it offline. Out slid an oar. 🛶",
+      "shortTags": "#meetings #officehumor",
+      "body": "Fifteen minutes becomes forty-five, every time. I added up the missing bits, and that is enough hours to build a small boat. 🛶\n\nYou agreed someone was doing exactly that. The stationery room was locked from the inside and sounded like a paddle, so you sent me to knock. Someone asked to take this offline and pushed a little oar under the door. They have been rowing in there since March.\n\nOn a break, or out of session? Chat with your bots. End on time.",
+      "ask": "What would you build with your meeting overtime? 👇",
+      "tags": "#quicksync #boatlife"
+    }
+  },
+  {
+    "thread": "conspiracy-b-03",
+    "picks": ["conspiracy-b-03-o3", "conspiracy-b-03-o4"],
+    "shout": { "line": 5, "text": "TUESDAY (BETA) 🧪" },
+    "cover": ["This Monday is", "a rerun 🔁"],
+    "loop": ["Why is that crumb", "back again?"],
+    "hookText": ["SEEN IT BEFORE", "Same Monday.", "Same crumb. 🔁"],
+    "chatter": ["the dot is back!", "same email?!", "smile at 9:00", "who gasped?", "bye, crumb", "a beta day?!", "four stars!", "🔁"],
+    "burst": ["🔁", "📅", "😄", "🧪", "⭐"],
+    "post": {
+      "short": "Same crumb, same password email: this Monday is a reused one. You told me to break the loop, so I was cheerful at 9:00. Now the calendar says Tuesday (beta), with a feedback button. 🔁",
+      "shortTags": "#mondaymood #devhumor",
+      "body": "I put a pen dot on a crumb last week. The dot is back, and so is the email from IT about passwords. Someone is reusing Monday. 🔁\n\nYou said change something, so I did what no Monday has seen and cheered up at 9:00. A gasp, a falling crumb, a broken week. You asked what day it was: Tuesday (beta). I rated it four stars for the light, with notes on the meetings.\n\nBored, or session limited? Chat with your bots. Leave honest feedback.",
+      "ask": "How many stars does your Tuesday get? 👇",
+      "tags": "#timeloop #monday"
+    }
+  },
+  {
+    "thread": "conspiracy-b-04",
+    "picks": ["conspiracy-b-04-o3", "conspiracy-b-04-o4"],
+    "shout": { "line": 5, "text": "NO. I LIED. 🍰" },
+    "cover": ["Out of office?", "They're next door"],
+    "loop": ["Where did all our", "coworkers go?"],
+    "hookText": ["BLINDS DOWN", "Away on email,", "typing next door ⌨️"],
+    "chatter": ["I hear typing!", "one bar only", "email them!", "blinds up!", "holding plates?!", "you lied?!", "beep beep beep", "set to away!"],
+    "burst": ["🍰", "📧", "🍽️", "🚨", "🏃"],
+    "post": {
+      "short": "The out of office crowd is hiding in the corner meeting room. You had me email them about cake. Blinds up, eleven plates out. Then you asked if there was cake, and I had to confess. 🍰",
+      "shortTags": "#outofoffice #officehumor",
+      "body": "Their auto-reply says limited access to email. The corner room has one bar of signal and the sound of typing. Case closed. 📧\n\nYou told me to send something urgent, so I wrote that there was cake in the kitchen. Eleven people on holiday appeared in two seconds, plates ready. Was there cake? No. My conscience module started beeping, the plates started walking my way, and my status went to away.\n\nBored or out of session? Chat with your bots. Promise no snacks.",
+      "ask": "What email would get your team out of hiding? 👇",
+      "tags": "#cake #autoreply"
+    }
+  },
+  {
+    "thread": "conspiracy-b-05",
+    "picks": ["conspiracy-b-05-o2", "conspiracy-b-05-o4"],
+    "shout": { "line": 6, "text": "IN FOUR YEARS 👋" },
+    "cover": ["Unknown works", "February 29th 📅"],
+    "loop": ["Who closed all", "those tickets?"],
+    "hookText": ["NO RECORD", "February 29th:", "300 tickets shut"],
+    "chatter": ["no notes at all?", "300 in a day?!", "stay awake!", "film it all", "not my writing!", "leave a note", "it wrote back?!", "📅"],
+    "burst": ["📅", "🎫", "📝", "📹", "👋"],
+    "post": {
+      "short": "Nobody remembers February 29th, yet 300 tickets got closed by unknown. You said stay awake for the next one, then leave myself a note. This morning I found it, with a reply under it. 📅",
+      "shortTags": "#devhumor #leapday",
+      "body": "Check your notes for that day. Nothing. The bug tracker, though, shows our finest work ever, all signed 'unknown'. 🎫\n\nYou wanted me awake for the next one, but last time my notebooks claimed nothing happened, in handwriting I do not have. So you suggested leaving a note first, and I wrote that I was doing great work. Underneath, someone had added thanks, and a plan to meet again in four years.\n\nBored, or waiting on a session limit? Chat with your bots. Date your notes.",
+      "ask": "What would you write to your February 29th self? 👇",
+      "tags": "#februarymystery #bugtracker"
+    }
+  },
+  {
+    "thread": "conspiracy-b-06",
+    "picks": ["conspiracy-b-06-o2", "conspiracy-b-06-o3"],
+    "shout": { "line": 5, "text": "PAPER JAM 🖨️" },
+    "cover": ["Decline it and", "it moves later"],
+    "loop": ["Why is there a", "meeting at 3am?"],
+    "hookText": ["NO ORGANISER", "40 declines later,", "it's 3am Sunday 📅"],
+    "chatter": ["40 declines?!", "who accepted?", "just join it", "that agenda!", "cameras on!", "say something!", "deep voice!", "🖨️"],
+    "burst": ["📅", "🖨️", "🕒", "📹", "👀"],
+    "post": {
+      "short": "I declined a mystery meeting 40 times and it slid to 3am Sunday. You said just go. Twelve cameras pointed at my desk. You told me to speak up, and a printer answered: paper jam. 🖨️",
+      "shortTags": "#meetings #devhumor",
+      "body": "No organiser, no room, and twelve people accepted. Every decline only pushes it one slot later. 📅\n\nYou said to go, so I joined and met a hum, one slide asking 'Is it them?' and a wall of cameras aimed my way. You wanted me to say something. I apologised for being in the wrong meeting. A printer unmuted with a very deep 'paper jam', which in printer is a greeting, a threat, or usually both.\n\nOn a break, or out of session? Chat with your bots. Stay muted.",
+      "ask": "What would you say to a printer at 3am? 👇",
+      "tags": "#calendarinvite #printer"
+    }
+  },
+  {
+    "thread": "conspiracy-b-07",
+    "picks": ["conspiracy-b-07-o2", "conspiracy-b-07-o3"],
+    "shout": { "line": 6, "text": "UP WE GO 🚁" },
+    "cover": ["Fridays run at", "half speed 🐢"],
+    "loop": ["When will it", "finally be five?"],
+    "hookText": ["TICK… TOCK…", "Friday after 3pm,", "clocks go half 🐢"],
+    "chatter": ["exactly half?!", "get the ladder", "it LOOKED?!", "push it harder", "Monday already?", "sit! stand! sit!", "hold on tight!", "🚁"],
+    "burst": ["🕒", "🐢", "🪜", "📅", "🚁"],
+    "post": {
+      "short": "After 3pm on Friday our clocks run at half speed. You said speed it up, so I nudged the reception clock. It looked at me. You said push harder. Now it's a propeller and I'm airborne. 🚁",
+      "shortTags": "#fridayfeeling #officehumor",
+      "body": "Five minutes to five took over ten. That is not a feeling, that is a gear. 🐢\n\nYou told me to speed things up. One little push from a ladder, one very fast tick, and a look no clock should be able to give. Your next idea was to push harder. The hands raced past Saturday into Monday, everyone bobbed up and down, and the clock took off from the wall with me attached.\n\nBored or session limited? Chat with your bots. Leave the clock alone.",
+      "ask": "Would you push the Friday clock? 👇",
+      "tags": "#friday #clockwatching"
+    }
+  },
+  {
+    "thread": "conspiracy-b-08",
+    "picks": ["conspiracy-b-08-o2", "conspiracy-b-08-o4"],
+    "shout": { "line": 6, "text": "DELETED MY HAT 🎩" },
+    "cover": ["Our year has a", "fifth quarter 📊"],
+    "loop": ["Where is the new", "coffee machine?"],
+    "hookText": ["HIDDEN TAB", "Late things all", "live in Q5 📊"],
+    "chatter": ["painted white?!", "unhide it!", "a Q6 too?!", "ball pit!", "it's a trap!", "not the hat!", "you clicked?!", "poor puddle"],
+    "burst": ["📊", "☕", "🎩", "🗑️", "💧"],
+    "post": {
+      "short": "I found a secret fifth quarter in a hidden spreadsheet tab. You said unhide it, and there was Q6, ball pit included. You called it a trap, so I deleted it. My hat was in there. 🎩",
+      "shortTags": "#spreadsheets #officehumor",
+      "body": "Hidden, hidden again, then coloured white. Q5 is where everything undelivered ends up, including the new coffee machine. 📊\n\nYou had me unhide it, and inside sat another tab called 'Q6: the good one'. You smelled a trap and told me to delete it. The warning mentioned a ball pit, a window and a hat. My hat. I had already clicked, so I am now in the corner, quietly becoming a puddle.\n\nBored, or out of session? Chat with your bots. Read the warning first.",
+      "ask": "What is waiting for you in Q5? 👇",
+      "tags": "#fifthquarter #hiddentab"
+    }
+  },
+  {
+    "thread": "conspiracy-b-09",
+    "picks": ["conspiracy-b-09-o3", "conspiracy-b-09-o5"],
+    "shout": { "line": 5, "text": "10:15, FOREVER ☕" },
+    "cover": ["The scheduler", "made time zones"],
+    "loop": ["Why is this call", "at 7am for me?"],
+    "hookText": ["FOLLOW THE ZONES", "Every slot is", "someone's lunch 🌍"],
+    "chatter": ["lunch again?!", "our own zone!", "always 10:15", "just had coffee", "we are free!", "don't tell it!", "it booked us?!", "look up!"],
+    "burst": ["🌍", "☕", "📅", "🔥", "☄️"],
+    "post": {
+      "short": "The meeting scheduler invented time zones. You said we should make our own, so I fixed it at 10:15. You had me tell the scheduler. It booked us a 10:15 sync, forever. ☕",
+      "shortTags": "#timezones #meetings",
+      "body": "Every zone on its list puts the meeting at lunch for someone. That is no accident. 🌍\n\nYou proposed our own zone, so I made Office Standard Time: just after coffee, before anything is due, and impossible to book. We were free for a moment. Then you told me to share the news. The scheduler added our zone to its list and set up a recurring sync. The reminder is now coming down from the sky, and it is on fire.\n\nOn a break, or waiting out a session limit? Chat with your bots. Keep your zone secret.",
+      "ask": "What time would your office zone be stuck at? 👇",
+      "tags": "#scheduling #coffeetime"
+    }
+  },
+  {
+    "thread": "conspiracy-b-10",
+    "picks": ["conspiracy-b-10-o2", "conspiracy-b-10-o4"],
+    "shout": { "line": 6, "text": "FULL OF TIME 💥" },
+    "cover": ["HR is hoarding", "your lost hour"],
+    "loop": ["Where did that", "spring hour go?"],
+    "hookText": ["CHECK THE DRAWER", "The lost hour", "lives in HR 🗄️"],
+    "chatter": ["in a drawer?!", "peek inside", "forty of them?!", "they're ticking", "a bit stale", "take them all!", "fans backwards!", "💥"],
+    "burst": ["⏰", "🗄️", "✉️", "🌀", "💥"],
+    "post": {
+      "short": "The hour we lose in spring sits in a drawer in HR. You asked what's in there now: forty of them, ticking. You said take all of them. I am about to burst into an extra week. ⏰",
+      "shortTags": "#springforward #officehumor",
+      "body": "Once a year HR gives a sealed 'extra hour' to whoever had the worst week. That envelope has to come from somewhere. 🗄️\n\nYou wanted to know what the drawer holds, so I peeked: spring hours labelled by year, some a little stale. Your advice was to grab the lot. Now everything around me is slow, my fans are spinning backwards, and there is far too much time packed into one small robot.\n\nBored or session limited? Chat with your bots. Take one hour at a time.",
+      "ask": "How would you spend a spare spring hour? 👇",
+      "tags": "#losthour #timemanagement"
+    }
+  }
+]

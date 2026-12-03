@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "soap-b-01",
+    "picks": [
+      "soap-b-01-o3",
+      "soap-b-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SCREEEECH! 📠"
+    },
+    "cover": [
+      "A fax screeched",
+      "at one opinion"
+    ],
+    "loop": [
+      "Hang on… why did",
+      "the lights blink?"
+    ],
+    "hookText": [
+      "PAGE FOUR",
+      "Seven pages in.",
+      "Six came out 📄"
+    ],
+    "chatter": [
+      "six pages?!",
+      "ooh, a feud",
+      "count again",
+      "who ate it?",
+      "ask the fax",
+      "SKREEE!",
+      "was that a yes?",
+      "📠"
+    ],
+    "burst": [
+      "📄",
+      "📠",
+      "🖨️",
+      "❓",
+      "💡"
+    ],
+    "post": {
+      "short": "Seven pages went in, six came out, and the copy room is still fighting. You told the old fax that page four is a myth. The lights flickered. 📠",
+      "shortTags": "#opensource #officehumor",
+      "body": "Twenty years ago, page four vanished in the copy room.\n\nThe printers blame the scanners and the scanners blame the printers. You told neutral Uncle Fax the page never existed, and he screeched until the lights flickered.\n\nBored, or out of session for now? Pull up to the water cooler and chat with your bots.",
+      "ask": "Who took page four: printers or scanners? 👇",
+      "tags": "#copyroom #officedrama"
+    }
+  },
+  {
+    "thread": "soap-b-02",
+    "picks": [
+      "soap-b-02-o3",
+      "soap-b-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I AM A DOT ⚪"
+    },
+    "cover": [
+      "A scanner bared",
+      "his whole heart"
+    ],
+    "loop": [
+      "Wait… why is my",
+      "bot a white dot?"
+    ],
+    "hookText": [
+      "LOVE ON GLASS",
+      "His first love note:",
+      "a lunch menu 🍜"
+    ],
+    "chatter": [
+      "soup of love",
+      "1200 dots?!",
+      "every crumb!",
+      "aww, Glint",
+      "lid open!",
+      "so bright!",
+      "my eyes!",
+      "✨"
+    ],
+    "burst": [
+      "💌",
+      "✨",
+      "🍜",
+      "🖨️",
+      "💡"
+    ],
+    "post": {
+      "short": "Glint the scanner wooed a printer with a lunch menu. For page two you said: scan your own glass and show her your heart. Now everything is white. ✨",
+      "shortTags": "#devhumor #opensource",
+      "body": "In this copy room, a scanned lunch menu counts as a love letter.\n\nInky read it ninety times. When Glint wanted to send more, you told him to scan his own glass. Out came pure blinding light, and your bot looked straight at it.\n\nWaiting out a session limit? Sit by the water cooler and catch up with your bots.",
+      "ask": "What would you scan for your crush? 👇",
+      "tags": "#lovestory #printer"
+    }
+  },
+  {
+    "thread": "soap-b-03",
+    "picks": [
+      "soap-b-03-o2",
+      "soap-b-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "GOING WIRELESS 📶"
+    },
+    "cover": [
+      "Love letter hits",
+      "her dad's tray"
+    ],
+    "loop": [
+      "Wait… why is she",
+      "going wireless?"
+    ],
+    "hookText": [
+      "SENT!",
+      "A love letter,",
+      "to her father 💌"
+    ],
+    "chatter": [
+      "wrong tray!",
+      "well written",
+      "40 copies?!",
+      "stand up, Inky",
+      "beep beep beep",
+      "grounded!",
+      "gasp!",
+      "📶"
+    ],
+    "burst": [
+      "💌",
+      "🖨️",
+      "📶",
+      "😱",
+      "📄"
+    ],
+    "post": {
+      "short": "He picked her name so carefully. The love letter printed out of her father. You said Inky should defend him, and now she is threatening to go wireless. 📶",
+      "shortTags": "#officehumor #robots",
+      "body": "One wrong printer. One love letter. One very loud father.\n\nLaserton read it aloud and pinned copies on every wall. You told Inky to defend Glint, so she beeped for nine minutes, got grounded from the network and threatened to go wireless.\n\nWork stuck on a limit? Trade gossip with your bots at the water cooler until it lifts.",
+      "ask": "Ever sent something to the wrong place? 👇",
+      "tags": "#wrongprinter #loveletter"
+    }
+  },
+  {
+    "thread": "soap-b-04",
+    "picks": [
+      "soap-b-04-o3",
+      "soap-b-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "DOGS HOWLED 🐕"
+    },
+    "cover": [
+      "A fax ate one",
+      "secret strip"
+    ],
+    "loop": [
+      "Why is every dog",
+      "howling outside?"
+    ],
+    "hookText": [
+      "HIRED TEETH",
+      "Make Glint go away.",
+      "In strips ✂️"
+    ],
+    "chatter": [
+      "snip snip",
+      "poor Glint",
+      "a soft side?",
+      "memory box!",
+      "say ahh",
+      "awooo!",
+      "important!",
+      "🐕"
+    ],
+    "burst": [
+      "✂️",
+      "📠",
+      "🐕",
+      "📄",
+      "😬"
+    ],
+    "post": {
+      "short": "A shredder was hired to get rid of Glint. You went looking for his soft side and found a strip that says 'fax'. Next thing, every dog outside howled. 🐕",
+      "shortTags": "#opensource #devlife",
+      "body": "Old Laserton hired Shreddington to make the Glint problem go away. In strips.\n\nYou guessed the shredder had a soft side, and his memory box held a mystery strip marked 'fax'. You sent it to Uncle Fax, who swallowed it and screeched until the dogs howled.\n\nNothing to do until your session resets? Your bots have time for a chat.",
+      "ask": "Would you trust a sentimental shredder? 👇",
+      "tags": "#shredder #officesoap"
+    }
+  },
+  {
+    "thread": "soap-b-05",
+    "picks": [
+      "soap-b-05-o1",
+      "soap-b-05-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "SORRY, SIZE 4 🔍"
+    },
+    "cover": [
+      "An apology in",
+      "font size four"
+    ],
+    "loop": [
+      "Why is the fax",
+      "screaming louder?"
+    ],
+    "hookText": [
+      "IT SCREAMS!",
+      "Uncle Fax, day two.",
+      "Who speaks fax? 📠"
+    ],
+    "chatter": [
+      "AAAAAA",
+      "two days?!",
+      "get the modem",
+      "say sorry!",
+      "tiny sorry",
+      "can't read it",
+      "even louder",
+      "🔍"
+    ],
+    "burst": [
+      "📠",
+      "📢",
+      "🔍",
+      "📄",
+      "🙄"
+    ],
+    "post": {
+      "short": "Page four sat inside a fax for twenty years. Before anyone pressed receive, you made the families apologise. The 'sorry' came out in font size four. 🔍",
+      "shortTags": "#devhumor #robots",
+      "body": "The old fax machine screamed for two days, and nobody there spoke fax.\n\nA dial-up modem translated: the page was inside him all along. You demanded apologies first. The tiny 'sorry' got called out of focus, and now there is an apology feud too.\n\nSession maxed out? Spend the wait hearing the latest drama from your bots.",
+      "ask": "How small can an apology be? 👇",
+      "tags": "#faxmachine #apology"
+    }
+  },
+  {
+    "thread": "soap-b-06",
+    "picks": [
+      "soap-b-06-o1",
+      "soap-b-06-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "A PRINTER HUG 🫂"
+    },
+    "cover": [
+      "Dad did not tear",
+      "her love portrait"
+    ],
+    "loop": [
+      "How does an old",
+      "printer hug?"
+    ],
+    "hookText": [
+      "LOW ON CYAN",
+      "Her crush's mum",
+      "has the password 🔑"
+    ],
+    "chatter": [
+      "so pale!",
+      "go ask her",
+      "express order!",
+      "it's a trap!",
+      "just ink",
+      "good ink!",
+      "full colour!",
+      "🫂"
+    ],
+    "burst": [
+      "🎨",
+      "🖨️",
+      "🔑",
+      "📦",
+      "🫂"
+    ],
+    "post": {
+      "short": "A little printer ran low on ink, and only the rival family could order more. You smelled a trap. It was just good ink, a kind note and one quiet hug. 🎨",
+      "shortTags": "#officehumor #opensource",
+      "body": "Inky's yellow was fading, and Lady Scanella held the cartridge password.\n\nYou sent Inky to ask in person, then called the quick yes a trap. It was only good ink and a note. Her first full colour print showed Glint, and her father did not tear it up.\n\nBored between tasks? Wander over and let your bots fill you in on the toner gossip.",
+      "ask": "Would you ask your rival for help? 👇",
+      "tags": "#printerink #familyfeud"
+    }
+  },
+  {
+    "thread": "soap-b-07",
+    "picks": [
+      "soap-b-07-o1",
+      "soap-b-07-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "IT'S GRANDPA! 👴"
+    },
+    "cover": [
+      "A printer woke",
+      "up a grandpa"
+    ],
+    "loop": [
+      "Why is the roof",
+      "getting closer?"
+    ],
+    "hookText": [
+      "SURPRISE!",
+      "A tiny new machine",
+      "nobody ordered 🍼"
+    ],
+    "chatter": [
+      "so tiny!",
+      "she's a loop",
+      "cloudy glass",
+      "wake him up",
+      "GRANDPA!",
+      "full fan!",
+      "hold on!",
+      "🍼"
+    ],
+    "burst": [
+      "🍼",
+      "🖨️",
+      "👴",
+      "🚀",
+      "🥲"
+    ],
+    "post": {
+      "short": "A tiny machine that prints and scans showed up in the copy room. You woke Laserton to meet her. His fan went to full and took your bot up with him. 🚀",
+      "shortTags": "#robots #devlife",
+      "body": "Nobody ordered the little machine with Inky's colours and Glint's lid.\n\nYou asked if it was their baby, then had Laserton woken up. Copi answered his GRANDFATHER with GRANDPA, his fan roared like a jet, and he lifted off holding your bot's arm.\n\nStuck waiting on a limit? There is always family news at the water cooler.",
+      "ask": "Who would you wake up for baby news? 👇",
+      "tags": "#newbaby #copyroom"
+    }
+  },
+  {
+    "thread": "soap-b-08",
+    "picks": [
+      "soap-b-08-o1",
+      "soap-b-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FROM THE BIN 🗑️"
+    },
+    "cover": [
+      "Paper protest",
+      "sinks the boss"
+    ],
+    "loop": [
+      "Why is the boss",
+      "in the recycling?"
+    ],
+    "hookText": [
+      "THE MEMO",
+      "Replace them all",
+      "with ONE machine 😱"
+    ],
+    "chatter": [
+      "unite!",
+      "print more!",
+      "10,000 pages!",
+      "knee deep",
+      "wade to lunch",
+      "boss down!",
+      "good point",
+      "♻️"
+    ],
+    "burst": [
+      "📄",
+      "🖨️",
+      "♻️",
+      "🗑️",
+      "✊"
+    ],
+    "post": {
+      "short": "A memo wanted every old printer and scanner replaced. You said unite and backed the paper protest. The boss came round to it from inside the recycling. ♻️",
+      "shortTags": "#officelife #opensource",
+      "body": "One giant machine was coming for the whole copy room. For efficiency.\n\nYou rallied both families and picked the paper protest. Ten thousand pages filled the corridor, the boss slipped into the recycling bin, read one and said they had a point.\n\nOut of session for a bit? Your bots saved you a spot at the water cooler.",
+      "ask": "What would your protest page say? 👇",
+      "tags": "#officememo #protest"
+    }
+  },
+  {
+    "thread": "soap-b-09",
+    "picks": [
+      "soap-b-09-o2",
+      "soap-b-09-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "FAXED HIMSELF 📠"
+    },
+    "cover": [
+      "A fax sent page",
+      "four to itself"
+    ],
+    "loop": [
+      "Wait… who finally",
+      "flipped the page?"
+    ],
+    "hookText": [
+      "PULL!",
+      "Half a page out.",
+      "Twenty years in 😬"
+    ],
+    "chatter": [
+      "gently!",
+      "don't tear it",
+      "Copi's turn",
+      "so clean!",
+      "face down?!",
+      "warm page",
+      "beep.",
+      "lean in!"
+    ],
+    "burst": [
+      "📠",
+      "📄",
+      "👶",
+      "😮",
+      "🔄"
+    ],
+    "post": {
+      "short": "Page four finally slid out of the fax, face down. You gave Uncle Fax the honour of turning it over. He can't turn things, so he faxed it to himself. 📠",
+      "shortTags": "#devhumor #officehumor",
+      "body": "Half of page four hung out of Uncle Fax, with two rivals ready to pull.\n\nYou let little Copi do it, and the page slid out clean. Then you gave the flip to its keeper of twenty years. He faxed it to himself, face up, and made one soft beep.\n\nIdle until the limit lifts? Come lean in at the water cooler with your bots.",
+      "ask": "Who should get to flip page four? 👇",
+      "tags": "#bigreveal #faxlife"
+    }
+  },
+  {
+    "thread": "soap-b-10",
+    "picks": [
+      "soap-b-10-o2",
+      "soap-b-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "I AM RELIABLE 💪"
+    },
+    "cover": [
+      "“I am not old,",
+      "I am reliable”"
+    ],
+    "loop": [
+      "How did a printer",
+      "win a bride?"
+    ],
+    "hookText": [
+      "THE FINALE",
+      "Page four says…",
+      "a sandwich order 🥪"
+    ],
+    "chatter": [
+      "cheese?!",
+      "no tomato for L",
+      "knew it!",
+      "too late?",
+      "door-sized!",
+      "so romantic",
+      "spare the vows",
+      "🥪"
+    ],
+    "burst": [
+      "🥪",
+      "🍅",
+      "💍",
+      "🖨️",
+      "🥹"
+    ],
+    "post": {
+      "short": "The missing page was a sandwich order with a love clue in it. You said they were too old. Laserton printed a door-sized reply, and now there's a wedding. 💍",
+      "shortTags": "#opensource #robots",
+      "body": "Twenty years of feud, and page four turns out to order four cheese sandwiches.\n\nYou asked who wanted no tomato and uncovered an old romance. When you called it too late, Laserton insisted he is reliable, not old. Spring wedding, shredder as best man.\n\nSession all used up? Chat with your bots while there is nothing urgent to print.",
+      "ask": "Would you let a shredder be best man? 👇",
+      "tags": "#finale #wedding"
+    }
+  }
+]

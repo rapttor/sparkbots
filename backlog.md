@@ -257,3 +257,14 @@ lets see how we could improve games:
 # temporary storage
 
 when needed feel free to create utilize project/tmp/ (add it to .gitignore) 
+
+
+# promoting channels
+
+youtube
+instagram
+facebook
+tiktok
+x
+reddit
+balkan developers

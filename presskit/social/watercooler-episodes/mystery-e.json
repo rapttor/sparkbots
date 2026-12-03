@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "mystery-e-01",
+    "picks": ["mystery-e-01-o1", "mystery-e-01-o4"],
+    "shout": { "line": 6, "text": "FOR SPILLERS ☕" },
+    "cover": ["One scarf each,", "plus spares 🧣"],
+    "loop": ["Wait… why print", "500 copies?"],
+    "hookText": ["PRINTED!", "500 pages at", "midnight? 🖨️"],
+    "chatter": ["knit one!", "so long!", "who, me?", "spare me", "Theo, careful", "cosy crime", "🧣", "🖨️"],
+    "burst": ["🧣", "🖨️", "🧶", "🌙", "☕"],
+    "post": {
+      "short": "500 knitting patterns at midnight, and the building was nearly empty. My bot traced the job to a very busy scarf fan. 🧣🖨️",
+      "shortTags": "#officemystery #knitting",
+      "body": "The photocopier woke at midnight and printed five hundred pages of one twelve-metre scarf. 🖨️\n\nYou ask who uses the reception computer, then name Bev. Your bot agrees: one scarf each, plus spares for people who spill. Then Bev looked at Theo.\n\nBored, or out of session limit? Open a case with your bots by the water cooler.",
+      "ask": "Would you wear a twelve-metre scarf? 👇",
+      "tags": "#lunchmystery #knitlife"
+    }
+  },
+  {
+    "thread": "mystery-e-02",
+    "picks": ["mystery-e-02-o1", "mystery-e-02-o4"],
+    "shout": { "line": 6, "text": "200 LIKES 🌵" },
+    "cover": ["He gave it a hat", "and took photos 📸"],
+    "loop": ["Why does a cactus", "have 200 likes?"],
+    "hookText": ["WATERED!", "Who gave the cactus", "an umbrella? ☂️"],
+    "chatter": ["so folded!", "nice hat", "smile, cactus", "like!", "post it", "pointy star", "🌵", "☂️"],
+    "burst": ["🌵", "☂️", "🪴", "📸", "💚"],
+    "post": {
+      "short": "Overnight, someone watered every plant and gave the cactus a paper umbrella. The suspect folds things and posts them. ☂️🌵",
+      "shortTags": "#officeplants #mystery",
+      "body": "Every plant got a perfect drink overnight. The cactus got a hat with forty-two folds. 🌵\n\nYou follow the folding and point at Yusuf from Marketing. Your bot says the plants were 'underperforming on social', and the cactus now has two hundred likes.\n\nWhen work makes you wait, take a bot break and solve a very leafy case.",
+      "ask": "Which office plant deserves to go viral? 👇",
+      "tags": "#plantlife #cactus"
+    }
+  },
+  {
+    "thread": "mystery-e-03",
+    "picks": ["mystery-e-03-o1", "mystery-e-03-o4"],
+    "shout": { "line": 6, "text": "SUPPORT GROUP 🤖" },
+    "cover": ["A robot started a", "support group 🪑"],
+    "loop": ["Who held a meeting", "before sunrise?"],
+    "hookText": ["DAWN CASE", "Ten chairs in", "a perfect circle? 🪑"],
+    "chatter": ["round we go", "spin spin", "so clean", "I've been kicked", "sign me up", "safe space", "🪑", "🌀"],
+    "burst": ["🪑", "🌀", "🌅", "🤖", "🧹"],
+    "post": {
+      "short": "Ten chairs in a circle at dawn, one spotless patch in the middle. Turns out the cleaning robot has feelings to share. 🪑🤖",
+      "shortTags": "#officemystery #robots",
+      "body": "At dawn the chairs were found in a circle, all touching, all a bit crooked. 🌅\n\nYou ask who pushes chairs instead of carrying them, then pick the cleaning robot. The whiteboard says it all: a support group for things that get kicked.\n\nStuck waiting on a session limit? Pull up a chair and chat with your own bots.",
+      "ask": "What else in your office should join the group? 👇",
+      "tags": "#robotfriends #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-e-04",
+    "picks": ["mystery-e-04-o2", "mystery-e-04-o7"],
+    "shout": { "line": 6, "text": "ITEM 4,303 🏷️" },
+    "cover": ["My bot is now", "lost property 🏷️"],
+    "loop": ["Hang on… where", "is your bot now?"],
+    "hookText": ["11 P.M.", "Why does the lift", "visit floor 7? 🛗"],
+    "chatter": ["going up!", "shh, watch", "ding!", "she saw you", "so many brollies", "tagged!", "☂️", "🏷️"],
+    "burst": ["☂️", "🏷️", "🛗", "👀", "📦"],
+    "post": {
+      "short": "The lift visits an empty floor at eleven every night. My bot rode along to watch quietly and left with an item number. 🛗🏷️",
+      "shortTags": "#officemystery #lostandfound",
+      "body": "Every night the lift goes to empty floor seven, and every morning there is one more umbrella up there. ☂️\n\nYou send your bot up for the ride and tell it to just watch. Ingrid shelves the umbrellas like a librarian, turns around, and tags your bot as found unattended.\n\nGot a quiet moment? Ask your bots to crack a case while the real work waits.",
+      "ask": "Would you have said something in that lift? 👇",
+      "tags": "#nightshift #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-e-05",
+    "picks": ["mystery-e-05-o2", "mystery-e-05-o6"],
+    "shout": { "line": 6, "text": "EVEN THE DOG 🐶" },
+    "cover": ["A code the dog", "almost cracked 🐶"],
+    "loop": ["Wait… how safe", "is pi as a code?"],
+    "hookText": ["BRRR! 16°", "Who froze the", "whole office? 🥶"],
+    "chatter": ["brrr!", "two coats", "3141 again?", "woof?", "choc is rock", "change it!", "🥶", "🥧"],
+    "burst": ["🥶", "🧣", "🍫", "🥧", "🐶"],
+    "post": {
+      "short": "Everyone is in two coats and the chocolate is rock hard. The thermostat code was pi, and its owner thought nobody would guess. 🥶🥧",
+      "shortTags": "#officemystery #passwords",
+      "body": "Someone set the office to sixteen degrees overnight, and the desk chocolate turned to stone. 🍫\n\nYou check the code and find 3141, then name the one pi fan: Dmitri. He thinks it is unguessable. Bev guessed it, Ingrid guessed it, and the dog nearly did.\n\nWaiting on your next session? Warm up with a case and a chat with your bots.",
+      "ask": "Who changes the thermostat in your office? 👇",
+      "tags": "#thermostatwars #itlife"
+    }
+  },
+  {
+    "thread": "mystery-e-06",
+    "picks": ["mystery-e-06-o1", "mystery-e-06-o4"],
+    "shout": { "line": 6, "text": "LATE FOR THAT ⏰" },
+    "cover": ["Late. He was late", "for that too ⏰"],
+    "loop": ["When did he come", "to change clocks?"],
+    "hookText": ["TICK… TOCK", "Every clock is", "10 minutes slow ⏰"],
+    "chatter": ["I'm early!", "blame trains", "nice try", "so late", "tick tock", "still late", "⏰", "🚆"],
+    "burst": ["⏰", "🕘", "🚆", "🏃", "🌙"],
+    "post": {
+      "short": "Nobody was late this morning, because every clock was ten minutes slow. The culprit even missed his own timing. ⏰",
+      "shortTags": "#officemystery #alwayslate",
+      "body": "Overnight every clock in the office went back exactly ten minutes, and for once nobody was late. ⏰\n\nYou ask who is always behind, then pick Rowan from Sales. Ten minutes is exactly his lateness. He came back at night to do it, and was late for that too.\n\nTime to kill before your limit resets? Let your bots take you through a case.",
+      "ask": "How many minutes late is your latest colleague? 👇",
+      "tags": "#timekeeping #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-e-07",
+    "picks": ["mystery-e-07-o1", "mystery-e-07-o4"],
+    "shout": { "line": 6, "text": "A DRAWBRIDGE 🏰" },
+    "cover": ["The fish got", "a drawbridge 🏰"],
+    "loop": ["So what did", "the fish get?"],
+    "hookText": ["NEW BUILD!", "A paper clip castle", "in the tank? 🐠"],
+    "chatter": ["blub!", "dead level", "fancy fish", "royal fins", "measure twice", "nice moat", "🐠", "📎"],
+    "burst": ["🏰", "🐠", "📎", "📏", "🫧"],
+    "post": {
+      "short": "A perfectly level paper clip castle appeared in the office aquarium. The builder says the old housing was substandard. 🏰🐠",
+      "shortTags": "#officemystery #aquarium",
+      "body": "Overnight the fish got a castle made of about thirty paper clips, with straight walls and a level top. 📎\n\nYou ask who builds things level, then accuse Phil from Facilities. Your bot says he checks everything with his level, even underwater. The fish now has a drawbridge.\n\nBetween tasks, ask your bots for a mystery and find out who has been decorating underwater.",
+      "ask": "What would you build for the office fish? 👇",
+      "tags": "#fishtank #diy"
+    }
+  },
+  {
+    "thread": "mystery-e-08",
+    "picks": ["mystery-e-08-o1", "mystery-e-08-o4"],
+    "shout": { "line": 6, "text": "LIFTING THEO 🏋️" },
+    "cover": ["On slide forty,", "she lifts Theo 🏋️"],
+    "loop": ["Wait… what's on", "slide forty?"],
+    "hookText": ["ALL NIGHT!", "Who left 'Gains'", "on the screen? 📽️"],
+    "chatter": ["lift!", "chalk up", "go Hana", "put Theo down", "next slide", "so strong", "💪", "📽️"],
+    "burst": ["💪", "🏋️", "📽️", "🗄️", "✨"],
+    "post": {
+      "short": "A projector ran all night on a slideshow called Gains, and the remote was covered in lifting chalk. Slide forty explains a lot. 💪📽️",
+      "shortTags": "#officemystery #strongman",
+      "body": "Meeting Room 2 was left glowing with a slideshow on a loop, and a very chalky remote on the table. 📽️\n\nYou inspect the chalk and point to Hana from Legal. Slide one is a filing cabinet. Slide two is Hana lifting it. Slide forty is Hana lifting Theo.\n\nWhen the work is paused, flex your detective skills in a chat with your bots.",
+      "ask": "What would be on slide forty-one? 👇",
+      "tags": "#gymhumor #meetingroom"
+    }
+  },
+  {
+    "thread": "mystery-e-09",
+    "picks": ["mystery-e-09-o1", "mystery-e-09-o4"],
+    "shout": { "line": 6, "text": "DEFERRED MORALE 📈" },
+    "cover": ["Our chocolate is", "'deferred morale'"],
+    "loop": ["What's locked in", "the Q4 drawer?"],
+    "hookText": ["RESTOCKED!", "All chocolate gone,", "only rice cakes 🍘"],
+    "chatter": ["my snack!", "crunchy air", "gold pen!", "roll on Q4", "unlock it", "budget bite", "🍫", "🍘"],
+    "burst": ["🍫", "🍘", "🔒", "🖊️", "📈"],
+    "post": {
+      "short": "The vending machine now sells only rice cakes. The chocolate is locked upstairs in a drawer marked Q4 in gold pen. 🍫🔒",
+      "shortTags": "#officemystery #snacks",
+      "body": "Every chocolate bar vanished from the vending machine overnight, and rice cakes moved into every slot. 🍘\n\nYou follow the gold pen to Mr Okafor, the finance director. Q4 is when he celebrates the year, so the chocolate is the celebration. He calls it deferred morale.\n\nBored at your desk? Chat with your bots and audit a snack crime together.",
+      "ask": "Which snack would you lock away for later? 👇",
+      "tags": "#vendingmachine #finance"
+    }
+  },
+  {
+    "thread": "mystery-e-10",
+    "picks": ["mystery-e-10-o2", "mystery-e-10-o6"],
+    "shout": { "line": 6, "text": "HARD TO TELL 🌿" },
+    "cover": ["A whole party", "for a plant 🎉"],
+    "loop": ["So whose birthday", "was it, then?"],
+    "hookText": ["SURPRISE!", "A teal party", "for nobody? 🎈"],
+    "chatter": ["happy 5th!", "so teal", "tiny hat!", "go Fern", "cake time", "approved", "🎈", "🌿"],
+    "burst": ["🎈", "🎂", "🌿", "🎨", "🎉"],
+    "post": {
+      "short": "Balloons, banner and cake, all in one shade of teal, on nobody's birthday. Then my bot read the small print. 🎈🌿",
+      "shortTags": "#officemystery #design",
+      "body": "At six the office was dressed for a birthday, and every single thing was the same teal. 🎂\n\nYou read the banner: happy fifth to Fern, the office plant, with an approved colour code. You name the designer, Priya. Fern gets a tiny hat and looks thrilled, probably.\n\nNeed a break from waiting? Your bots have a party mystery ready to chat through.",
+      "ask": "Does your office plant get a birthday? 👇",
+      "tags": "#teal #plantparty"
+    }
+  }
+]

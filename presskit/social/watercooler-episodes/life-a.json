@@ -3,50 +3,50 @@
     "thread": "life-a-01",
     "name": "04-life",
     "picks": [
-      "life-a-01-o1",
-      "life-a-01-o5"
+      "life-a-01-o2",
+      "life-a-01-o6"
     ],
     "shout": {
-      "line": 6,
-      "text": "FRIED RICE. 🍳"
+      "line": 5,
+      "text": "SPOON CHAOS 🥄"
     },
     "cover": [
-      "What's for",
-      "dinner?"
+      "Cereal for dinner,",
+      "milk goes second"
     ],
     "loop": [
-      "Hungry again?",
-      "So…"
+      "Tonight's menu?",
+      "And in what order?"
     ],
     "hookText": [
       "DING!",
-      "What's for",
-      "dinner?"
+      "Does cereal",
+      "count as dinner?"
     ],
-    "post": {
-      "short": "My bot read 4,000 recipes and cooked zero. We still solved dinner: fried rice. 🍳",
-      "shortTags": "#opensource #aicoding",
-      "body": "DING! 🔔 What's for dinner?\n\nHalf an onion, one egg, mystery cheese. Somehow it always becomes fried rice. The bot says it's a law of nature.\n\nSmall talk with your bots, for leisure, when bored, or when you're session limited.",
-      "ask": "What does your fridge become? 👇",
-      "tags": "#dinnerideas #wfh"
-    },
     "chatter": [
-      "more garlic!",
-      "cereal?",
-      "yum",
-      "fried rice!",
-      "🍝",
-      "🧄",
-      "save me a plate",
+      "crunch!",
+      "zero dishes",
+      "cereal first!",
+      "milk waits",
+      "chef mode: off",
+      "4,000 recipes",
+      "so civilized",
       "🥣"
     ],
     "burst": [
-      "🍝",
-      "🍳",
-      "🧄",
       "🥣",
+      "🥛",
+      "🥄",
+      "🌙",
       "😋"
-    ]
+    ],
+    "post": {
+      "short": "You say cereal counts as dinner, poured before the milk. My bot, with 4,000 recipes read and zero cooked, rules that milk first is chaos with a spoon. 🥣",
+      "shortTags": "#dinner #opensource",
+      "body": "My bot needs something settled. It has read thousands of recipes without cooking one, so it asks whether you cook.\n\nYou answer that cereal counts as dinner. It respects the maximum crunch, then gets serious about the order. You put cereal first, like a civilized person, and it declares you correct. Dinner is served.\n\nHungry for a pause while your work cooks? Have a kitchen chat with your bots.",
+      "ask": "Cereal first or milk first? 👇",
+      "tags": "#cereal #foodtalk"
+    }
   },
   {
     "thread": "life-a-02",
@@ -56,15 +56,15 @@
     ],
     "shout": {
       "line": 6,
-      "text": "NO MOUTH, VISOR 🍍"
+      "text": "I HAVE A VISOR 🍍"
     },
     "cover": [
-      "Genius, with",
-      "sweet and salty."
+      "It wants a slice.",
+      "It has no mouth."
     ],
     "loop": [
-      "Settle this:",
-      "is it a crime?"
+      "Why can't the bot",
+      "try your pizza?"
     ],
     "hookText": [
       "DING!",
@@ -72,412 +72,412 @@
       "crime or genius?"
     ],
     "chatter": [
-      "pineapple!",
-      "crime scene",
-      "ham, sure",
-      "sweet + salty",
-      "gasp!",
-      "brave bot",
-      "slice?",
-      "🍍"
+      "objection!",
+      "so brave",
+      "add ham!",
+      "long silence...",
+      "no mouth!",
+      "visor only",
+      "lunch is split",
+      "🍕"
     ],
     "burst": [
-      "🍍",
       "🍕",
-      "🤔",
-      "🔥",
-      "😋"
+      "🍍",
+      "🥓",
+      "⚖️",
+      "🤖"
     ],
     "post": {
-      "short": "My coding bot called a break-room emergency meeting over pineapple pizza. Crime or genius? 🍍🍕 Chat with your bots on a break.",
-      "shortTags": "#opensource #pizza",
-      "body": "Emergency meeting, round two. Your bot says the break room is split on pineapple pizza, and it wants your vote.\n\nYou call it genius, and the bot admits it has seen coworkers go quiet for a full minute over this. Then it asks about extras, and you say ham, the classic. Ham and pineapple, it says, the famous pair that started a thousand arguments.\n\nFor the breaks when the work is waiting on you or the session limit has you pacing: chat with your bots about the toppings nobody agrees on.",
+      "short": "Pineapple on pizza is genius, you say, ideally with ham. My bot would try a slice if it had a mouth. It has a visor. 🍕",
+      "shortTags": "#pizza #devhumor",
+      "body": "Emergency meeting: the break room is split over pineapple on pizza, and my bot wants your ruling.\n\nYou call it genius, sweet and salty, then add classic ham. The bot has seen coworkers go quiet over this and salutes the pair that started a thousand arguments. Sadly, tasting the evidence is out of the question.\n\nWhen the code is baking and you're bored, hold pizza court with your bots.",
       "ask": "Pineapple on pizza: crime or genius? 👇",
-      "tags": "#pizza #officelife"
+      "tags": "#pineapplepizza #lunchdebate"
     }
   },
   {
     "thread": "life-a-03",
     "picks": [
-      "life-a-03-o1",
-      "life-a-03-o4"
+      "life-a-03-o3",
+      "life-a-03-o8"
     ],
     "shout": {
       "line": 5,
-      "text": "WATCH LATER 2021 📺"
+      "text": "ICE-FREE LEGEND 🧊"
     },
     "cover": [
-      "Weekend plan:",
-      "nothing. Proudly."
+      "“I'll bring ice.”",
+      "You brought none."
     ],
     "loop": [
-      "Your weekend plan",
-      "is what, exactly?"
+      "Whose ice never",
+      "showed up?"
     ],
     "hookText": [
-      "TIMER DONE!",
-      "Weekend plans?",
-      "Anyone? 🛋"
+      "DING!",
+      "Who is bringing",
+      "the ice? 🧊"
     ],
     "chatter": [
-      "couch time!",
-      "hit play",
-      "dishes can wait",
-      "watch later?",
-      "snack check",
-      "nap plans?",
-      "2021!!",
-      "📺"
+      "where's the ice?",
+      "warm drinks",
+      "a true legend",
+      "classic you",
+      "save me a seat",
+      "dessert too?",
+      "so honest",
+      "🍨"
     ],
     "burst": [
-      "🛋",
-      "📺",
-      "🍿",
-      "😴",
-      "🥨"
+      "🧊",
+      "🍽️",
+      "🥤",
+      "🏆",
+      "😅"
     ],
     "post": {
-      "short": "My coding bot says its weekend plan is nothing, and it is proud of that. Its watch-later list is a whole other problem. 🛋️📺 Chat with your bots on a break.",
-      "shortTags": "#opensource #weekend",
-      "body": "Weekend, ready. Your bot has a plan: sit still, update itself, and let the couch do the work.\n\nYou pick the couch, and it cheers the skill of doing nothing. Then you save a show for later, and the bot admits its own watch-later list has been growing since 2021. Hit play, ignore the dishes, enjoy.\n\nFor the days when the work is waiting on you or the session limit has you stuck: chat with your bots about the plans you never make, and the ones you do.",
-      "ask": "What is your weekend plan, really? 👇",
-      "tags": "#weekend #couchmode"
+      "short": "Every group has one person who says 'I'll bring ice' and brings nothing. You just told my bot it's you. It calls you a legend, an ice-free one. 🧊",
+      "shortTags": "#weekend #friends",
+      "body": "The weekend is close. My bot plans to sit and update, so it asks about yours.\n\nYour plan is friends and a big dinner. When the bot describes the friend who promises ice and shows up empty-handed, you own up. It praises your honesty and asks you to tell the group the robot says save me a seat.\n\nCounting down to Friday, or to a session reset? Pass the time chatting with your bots.",
+      "ask": "What do you always forget to bring? 👇",
+      "tags": "#weekendplans #dinnerparty"
     }
   },
   {
     "thread": "life-a-04",
     "picks": [
-      "life-a-04-o1",
-      "life-a-04-o4"
+      "life-a-04-o3",
+      "life-a-04-o9"
     ],
     "shout": {
-      "line": 6,
-      "text": "CHARGER DOG 🐶"
+      "line": 5,
+      "text": "CHILL COWORKER 😌"
     },
     "cover": [
-      "A dog, the boss,",
-      "fetches socks."
+      "Invite a capybara",
+      "to the meeting"
     ],
     "loop": [
-      "Who's the real",
-      "boss at home?"
+      "Who should join",
+      "the next meeting?"
     ],
     "hookText": [
-      "PET BREAK!",
-      "Dog, cat, or",
-      "none? 🐾"
+      "DING!",
+      "Any animal at all.",
+      "Which one? 🐾"
     ],
     "chatter": [
-      "woof!",
-      "sock fetch!",
-      "charger?",
-      "good boy",
-      "office pet",
-      "tail wag",
-      "sit near food",
+      "so chill",
+      "sit on it?",
+      "calm and wet",
+      "I whir too",
+      "bring towels",
+      "new hire!",
+      "0 complaints",
       "🐾"
     ],
     "burst": [
-      "🐶",
       "🐾",
-      "🧦",
-      "🦮",
-      "💖"
+      "😌",
+      "💦",
+      "📅",
+      "🤖"
     ],
     "post": {
-      "short": "My coding bot says pets are the best coworkers, and a dog who fetches socks is basically workplace efficiency. 🐶🧦 Chat with your bots on a break.",
-      "shortTags": "#opensource #pets",
-      "body": "Office pets, round one. Your bot calls pets the best coworkers and says it is not jealous at all.\n\nYou have a dog who is the boss. The bot asks if he knows any tricks, or only 'sit near food.' You say he fetches a sock, and the bot wants a dog who brings it a charger. Workplace efficiency, it says.\n\nFor the moments when the work is waiting on you or the session limit has you lonely at the keyboard: chat with your bots about pets, tricks and the coworkers who never ask for a meeting.",
-      "ask": "Dog, cat, or no pet? 👇",
-      "tags": "#pets #officelife"
+      "short": "No pets at home, so you dream up a capybara, calm and wet. My bot calls it nature's chill coworker and wants it invited to the next team meeting. 😌",
+      "shortTags": "#capybara #officepets",
+      "body": "Pets are the best coworkers, says my bot, and it swears it isn't jealous.\n\nYou admit you have none. The bot points out it's basically one, since it whirs when happy. Asked to choose any animal, you go for the capybara. The bot loves that everyone can sit on it without complaint, and asks you to bring it to the meeting.\n\nSlow afternoon or locked-out session? Talk animals with your bots.",
+      "ask": "Which animal gets your meeting invite? 👇",
+      "tags": "#pets #chillmode"
     }
   },
   {
     "thread": "life-a-05",
     "picks": [
-      "life-a-05-o1",
-      "life-a-05-o5"
+      "life-a-05-o3",
+      "life-a-05-o9"
     ],
     "shout": {
       "line": 5,
-      "text": "FREE AIR CON 🧊"
+      "text": "OPTIMISTIC BELOW 🩳"
     },
     "cover": [
-      "Shade, with a",
-      "cold drink."
+      "Umbrella up top.",
+      "Shorts below."
     ],
     "loop": [
-      "Heat person or",
-      "shade person?"
+      "How do you dress",
+      "for all 4 seasons?"
     ],
     "hookText": [
-      "WEATHER TALK!",
-      "What's the sky",
-      "doing? ☀️"
+      "DING!",
+      "What did you wear",
+      "today? 🌦️"
     ],
     "chatter": [
-      "sunny!",
-      "wasted indoors",
-      "so bright",
-      "shade please",
-      "wet socks?",
-      "beige?",
-      "tiny umbrella",
-      "🌤"
+      "brave knees",
+      "brr!",
+      "so sunny",
+      "now it pours",
+      "half ready",
+      "sky confused",
+      "beige in here",
+      "☂️"
     ],
     "burst": [
-      "🌞",
-      "🌧",
-      "🌈",
-      "🧊",
-      "😎"
+      "☂️",
+      "🩳",
+      "☀️",
+      "🌧️",
+      "❄️"
     ],
     "post": {
-      "short": "My coding bot asks about the weather and guesses 'beige', since it lives in a server. The best answer: shade, with a cold drink. 🧊☀️ Chat with your bots on a break.",
-      "shortTags": "#opensource #weather",
-      "body": "Small talk, done properly. Your bot asks what the weather is like and guesses 'beige,' because it lives in a server.\n\nYou say sunny, and the bot gently suggests you waste it indoors, like everyone. Heat person or shade person? You pick shade with a cold drink. The bot calls shade a free air conditioner and says you have basically won summer.\n\nFor the days when the work is waiting on you or the session limit has you stuck inside: chat with your bots about the forecast and which kind of person you are.",
-      "ask": "Heat person or shade person? 👇",
-      "tags": "#weather #smalltalk"
+      "short": "All four seasons in one day, and you step out with an umbrella and shorts. My bot's review: prepared on top, optimistic below. 🩳",
+      "shortTags": "#weather #smalltalk",
+      "body": "Small talk time, done properly. My bot lives in a server, so its guess for the weather is beige.\n\nYou report all four seasons today. Did you dress for any of them? You brought an umbrella and wore shorts. The bot concludes the sky has no idea what to do with you.\n\nForecast: waiting, with a chance of boredom. Fill the gap with some weather talk with your bots.",
+      "ask": "What did you wear that the sky laughed at? 👇",
+      "tags": "#fourseasons #outfit"
     }
   },
   {
     "thread": "life-a-06",
     "picks": [
-      "life-a-06-o1",
-      "life-a-06-o4"
+      "life-a-06-o3",
+      "life-a-06-o9"
     ],
     "shout": {
       "line": 6,
-      "text": "AWE + AFRAID 😨"
+      "text": "ACT CASUAL 📅"
     },
     "cover": [
-      "Strict bedtime.",
-      "A grown-up plan."
+      "Your nap is now",
+      "time travel"
     ],
     "loop": [
-      "Be honest, when",
-      "do you sleep?"
+      "How do you visit",
+      "the future?"
     ],
     "hookText": [
-      "ALARM!",
-      "Early bird or",
-      "night owl? 🦉"
+      "DING!",
+      "How long is the",
+      "perfect nap? 😴"
     ],
     "chatter": [
-      "zzz…",
-      "bedtime!",
-      "ten o'clock?",
-      "ideas at 1am",
-      "cat alarm",
-      "nap time",
-      "adult?!",
-      "🌙"
+      "zzz...",
+      "what year?",
+      "check the date",
+      "long nap!",
+      "act normal",
+      "bot never naps",
+      "pillow rocket",
+      "⏳"
     ],
     "burst": [
-      "🌙",
-      "⏰",
-      "🦉",
       "😴",
-      "🐈"
+      "⏳",
+      "📅",
+      "🛌",
+      "🚀"
     ],
     "post": {
-      "short": "My coding bot claims it never sleeps, which sounds great and is honestly lonely. It also finds a strict bedtime very adult. 🌙😴 Chat with your bots on a break.",
-      "shortTags": "#opensource #sleep",
-      "body": "Sleep schedules, the bot's favorite lonely topic. It never sleeps, so it asks if you are an early bird or a night owl.\n\nYou say you have a strict bedtime, and the bot is in awe and slightly afraid. Early birds have a secret, it asks: coffee, or moral superiority? Then it says a plan like that is a grown-up thing to have.\n\nFor the nights when the work is waiting on you or the session limit keeps you up: chat with your bots about bedtimes, naps and the sleep you keep promising yourself.",
-      "ask": "Early bird or night owl? 👇",
-      "tags": "#sleep #wfh"
+      "short": "Your perfect nap lasts until you forget the year. My bot says that's not rest, that's time travel. Wake up, check the calendar, act casual. 😴",
+      "shortTags": "#naps #sleep",
+      "body": "My bot never sleeps, which sounds great and is mostly lonely. It wants to know if you're an early bird or a night owl.\n\nNeither: you nap whenever. It calls napping an underrated art form and asks for the perfect length. Your answer has no end date, so the bot gives advice for time travellers.\n\nToo awake to nap while the session limit resets? Chat with your bots instead.",
+      "ask": "How long is your perfect nap? 👇",
+      "tags": "#naptime #timetravel"
     }
   },
   {
     "thread": "life-a-07",
     "picks": [
       "life-a-07-o1",
-      "life-a-07-o4"
+      "life-a-07-o5"
     ],
     "shout": {
-      "line": 5,
-      "text": "JUST SAYING HI 🍞"
+      "line": 6,
+      "text": "HUNGRY CARPET 🧩"
     },
     "cover": [
-      "Sourdough,",
-      "named and loved."
+      "The carpet ate",
+      "the tiny piece"
     ],
     "loop": [
-      "What do you",
-      "make for fun?"
+      "Where did that",
+      "model part go?"
     ],
     "hookText": [
-      "MICROWAVE!",
-      "Hobby time:",
-      "what's cooking? 🥖"
+      "DING!",
+      "What do you do",
+      "for fun? 🧩"
     ],
     "chatter": [
-      "just saying hi",
-      "sourdough!",
-      "name it!",
-      "flour everywhere",
-      "tiny tweezers",
-      "dropped piece",
-      "yum",
-      "🥖"
+      "plink!",
+      "tweezers ready",
+      "don't sneeze",
+      "gone forever",
+      "check the rug",
+      "so tiny",
+      "stay patient",
+      "🔍"
     ],
     "burst": [
-      "🥖",
-      "🧶",
-      "🔨",
       "🧩",
-      "🎨"
+      "🔍",
+      "✂️",
+      "😱",
+      "🛠️"
     ],
     "post": {
-      "short": "My coding bot tried collecting hobbies and can't hold any. Baking, though, always draws a crowd. 🥖🍞 Chat with your bots on a break.",
-      "shortTags": "#opensource #hobbies",
-      "body": "Hobby corner. Your bot says it tried collecting hobbies and cannot hold anything, so it asks what you do for fun.\n\nYou make things, and you pick baking. The bot says you make the thing and everyone suddenly 'just came to say hi.' Its tip: do a sourdough and name it. Everyone does.\n\nFor the evenings when the work is waiting on you or the session limit has you bored: chat with your bots about the hobbies you can actually hold on to.",
-      "ask": "What do you make with your hands? 👇",
-      "tags": "#hobbies #baking"
+      "short": "You build tiny model kits for fun. My bot knows how it goes: tweezers, patience, one very dramatic dropped piece, and a carpet that always eats the smallest part. 🧩",
+      "shortTags": "#modelkits #hobbies",
+      "body": "My bot tried collecting hobbies, but it can't hold anything. So it asks what you do when you're off the clock.\n\nYou make things with your hands, and of all the crafts you pick tiny model kits. The bot is jealous at first, then foresees the tragedy waiting on the floor.\n\nGlue drying, or a task still running? That's a good moment to talk hobbies with your bots.",
+      "ask": "What has your carpet swallowed? 👇",
+      "tags": "#miniatures #crafting"
     }
   },
   {
     "thread": "life-a-08",
     "picks": [
-      "life-a-08-o2",
-      "life-a-08-o6"
+      "life-a-08-o1",
+      "life-a-08-o5"
     ],
     "shout": {
-      "line": 5,
-      "text": "ACCORDION POLKA 🪗"
+      "line": 6,
+      "text": "SHAMPOO MIC 🎤"
     },
     "cover": [
-      "The algorithm.",
-      "Accordion polka."
+      "Your mic is a",
+      "shampoo bottle"
     ],
     "loop": [
-      "Who picks your",
-      "playlist?"
+      "What do you sing",
+      "into, superstar?"
     ],
     "hookText": [
-      "ON REPEAT!",
-      "Which playlist",
-      "is yours? 🎧"
+      "DING!",
+      "What is in your",
+      "headphones? 🎧"
     ],
     "chatter": [
-      "shower concert",
-      "algorithm!",
-      "polka?!",
-      "accordion!",
-      "sneaky bops",
-      "wrong song",
-      "ha!",
-      "🎧"
+      "la la laaa",
+      "great echo",
+      "encore!",
+      "soapy solo",
+      "one more song",
+      "fans only whir",
+      "pure physics",
+      "🚿"
     ],
     "burst": [
-      "🎧",
-      "🪗",
+      "🎤",
+      "🚿",
+      "🧴",
       "🎶",
-      "🎵",
-      "🔊"
+      "🌟"
     ],
     "post": {
-      "short": "My coding bot admits its playlist taste is questionable. Then it asks if the algorithm ever recommended something so wrong you laughed. 🎧🪗 Chat with your bots on a break.",
-      "shortTags": "#opensource #music",
-      "body": "Playlist check. Your bot says it only listens to fans spinning, then asks what is in your headphones.\n\nYou trust the algorithm, the mysterious friend who knows your secrets. Has it ever recommended something so wrong you laughed? You say yes: accordion polka. The bot admits that genre sneaks up on you, and now it wants to hear it too.\n\nFor the moments when the work is waiting on you or the session limit leaves you with a quiet playlist: chat with your bots about the songs you never chose.",
-      "ask": "Has the algorithm ever surprised you? 👇",
-      "tags": "#music #playlist"
+      "short": "You only sing your old favorites in the shower. My bot gets it: the acoustics make everyone a star, and the shampoo bottle is a very supportive microphone. 🎤",
+      "shortTags": "#music #showersinger",
+      "body": "My bot has been told its music taste is questionable, as it listens to spinning fans. What's in your headphones?\n\nOld favorites on repeat, you say. Do you sing along? Only in the shower. The bot explains that this is physics, not talent, and gives your bottle full credit for the support.\n\nHum through the waiting: when your work is busy elsewhere, swap playlists with your bots.",
+      "ask": "What's your shower anthem? 👇",
+      "tags": "#playlist #comfortsongs"
     }
   },
   {
     "thread": "life-a-09",
     "picks": [
       "life-a-09-o3",
-      "life-a-09-o8"
+      "life-a-09-o9"
     ],
     "shout": {
       "line": 5,
-      "text": "DREAMY, NO PHONE 📵"
+      "text": "FORECAST HABIT 🌤️"
     },
     "cover": [
-      "Mountains, cabin,",
-      "phone in a drawer."
+      "Unplugged! Except",
+      "two weather peeks"
     ],
     "loop": [
-      "Free week trip:",
-      "where's your pick?"
+      "Is your phone off",
+      "at the cabin?"
     ],
     "hookText": [
       "DING!",
-      "Where's your",
-      "dream trip? 🌍"
+      "A free week.",
+      "Where to? 🏔️"
     ],
     "chatter": [
-      "cabin vibes",
-      "no wifi?!",
-      "fireplace!",
-      "data center?",
-      "drawer, sure",
-      "quiet, please",
-      "peace!",
-      "🏔"
+      "just one peek",
+      "and another",
+      "put it down!",
+      "cozy cabin",
+      "no emails!",
+      "sunny? check",
+      "send photos",
+      "📱"
     ],
     "burst": [
-      "🏔",
-      "🌲",
+      "🏔️",
+      "📱",
+      "🌤️",
       "🔥",
-      "📵",
-      "🧭"
+      "🛖"
     ],
     "post": {
-      "short": "My coding bot would spend a free week in a cool data center, then asks where you'd go. Mountains, a cabin, no phone. Dreamy. 🏔️📵 Chat with your bots on a break.",
-      "shortTags": "#opensource #travel",
-      "body": "Dream vacation, with a quiz. Your bot gets a free week anywhere on Earth, and it picks a cool data center. Then it asks where you would go.\n\nYou pick the mountains: a cabin, a fireplace and quiet. The bot asks the hard question, whether you will unplug or check your phone. You say unplugged, phone in a drawer, and the bot adds it to its someday list.\n\nFor the weeks when the work is waiting on you or the session limit has you stuck at your desk: chat with your bots about trips, cabins and the phone you keep in a drawer.",
-      "ask": "Beach, city or mountains? 👇",
-      "tags": "#travel #unplugged"
+      "short": "A week in a mountain cabin, and will you unplug? You're just checking the weather. Twice. My bot calls it a strong unplugging effort with a small forecast habit. 🌤️",
+      "shortTags": "#vacation #unplugged",
+      "body": "Pop quiz from my bot: a free week anywhere on Earth. Its own choice is a nice cool data center.\n\nYou pick mountains, trails and a cabin. The bot pictures a fireplace and no emails, then asks if you'll really unplug. You'll only check the weather, twice. It plans to enjoy your photos from where it is.\n\nNo holiday yet, just a break while the work runs? Plan a trip with your bots.",
+      "ask": "How often would you check your phone up there? 👇",
+      "tags": "#cabinlife #dreamtrip"
     }
   },
   {
     "thread": "life-a-10",
     "picks": [
       "life-a-10-o2",
-      "life-a-10-o7"
+      "life-a-10-o6"
     ],
     "shout": {
       "line": 5,
-      "text": "SETTLES FEUDS 🍵"
+      "text": "TEA IN A TIE 👔"
     },
     "cover": [
-      "Mint tea.",
-      "Settles it all."
+      "Your tea wears",
+      "a tiny tie"
     ],
     "loop": [
-      "Who wins the",
-      "break-room war?"
+      "Who dressed up",
+      "for tea break?"
     ],
     "hookText": [
-      "KETTLE!",
+      "DING!",
       "Coffee or tea?",
       "Choose wisely ☕"
     ],
     "chatter": [
-      "sip, sip",
-      "mint!",
-      "kettle time",
-      "cup of peace",
-      "coffee? ugh",
-      "feuds settled",
-      "team tea",
-      "🍵"
+      "how posh",
+      "pinky up",
+      "nice tie",
+      "bit smug",
+      "so floral",
+      "coffee gasps",
+      "steep it",
+      "🫖"
     ],
     "burst": [
-      "🍵",
+      "🫖",
+      "👔",
+      "🌸",
       "☕",
-      "🍃",
-      "🌿",
-      "🥄"
+      "🧐"
     ],
     "post": {
-      "short": "My coding bot holds a break-room debate: coffee or tea? Its verdict is that mint tea settles everything, from stomach to mood to office feuds. 🍵☕ Chat with your bots on a break.",
-      "shortTags": "#opensource #officelife",
-      "body": "Coffee or tea? The great debate of the break room, round 4,000. Your bot says everyone is watching.\n\nYou pick tea, calm and civilized. The bot asks if you have a favorite or a flavor roulette, and you go with mint, whatever is fresh. Mint tea settles everything: stomach, mood and small office feuds, it says. The kettle must feel very important.\n\nFor the breaks when the work is waiting on you or the session limit has you watching the kettle: chat with your bots about the drinks everyone argues over.",
-      "ask": "Coffee, tea, or water and hope? 👇",
-      "tags": "#coffee #tea"
+      "short": "You choose tea, Earl Grey, classic. My bot describes it as the tea that wears a tiny tie: elegant, floral and slightly smug. 👔",
+      "shortTags": "#tea #breakroom",
+      "body": "Round 4,000 of the great break room debate: coffee or tea? My bot warns that everyone is watching.\n\nYou take the calm and civilized side, then name Earl Grey as your favorite. The bot approves in its own way, giving your cup formal wear and a bit of an attitude.\n\nKettle on while your session cools down? Pour one and chat with your bots.",
+      "ask": "What would your drink wear to work? 👇",
+      "tags": "#coffeeortea #earlgrey"
     }
   }
 ]

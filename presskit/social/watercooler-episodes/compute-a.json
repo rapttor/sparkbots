@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "compute-a-01",
+    "picks": [
+      "compute-a-01-o3",
+      "compute-a-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FAN IS THINKING 🌀"
+    },
+    "cover": [
+      "One fringe broke",
+      "my whole bot 💇"
+    ],
+    "loop": [
+      "What overheated",
+      "your poor bot?"
+    ],
+    "hookText": [
+      "ERROR: FRINGE",
+      "You keep",
+      "touching it 💇"
+    ],
+    "chatter": [
+      "hands down!",
+      "pockets full",
+      "stop fiddling",
+      "nice fringe",
+      "fan, think!",
+      "bit steamy",
+      "💇",
+      "✋"
+    ],
+    "burst": [
+      "💇",
+      "✋",
+      "🪞",
+      "💨",
+      "🌀"
+    ],
+    "post": {
+      "short": "Hands in pockets after every mirror check: my bot's cure for your hair fiddling. You said it's not that simple. Now a fan is doing its thinking. 💇",
+      "shortTags": "#devhumor #badhairday",
+      "body": "Hair is a rendering problem on a very tight deadline. 💇\n\nYou can't stop touching it, so my bot issues a pocket rule. You say it is not that simple. The bot concludes that your hand has views on the fringe, fails to route them, and asks you to stand by in the steam.\n\nSession limit giving you time to fiddle? Keep your hands busy chatting with your bots.",
+      "ask": "Where do your hands go after a mirror check? 👇",
+      "tags": "#haircut #fringe"
+    }
+  },
+  {
+    "thread": "compute-a-02",
+    "picks": [
+      "compute-a-02-o3",
+      "compute-a-02-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "41 DRAFTS GONE 🗑️"
+    },
+    "cover": [
+      "41 drafts gone.",
+      "One was good 😬"
+    ],
+    "loop": [
+      "How many times",
+      "did you delete it?"
+    ],
+    "hookText": [
+      "DRAFT NOT FOUND",
+      "You type it.",
+      "You delete it."
+    ],
+    "chatter": [
+      "undo! undo!",
+      "still typing…",
+      "just say hi",
+      "which one?",
+      "no way out",
+      "go look!",
+      "💬",
+      "🗑️"
+    ],
+    "burst": [
+      "💬",
+      "🗑️",
+      "🔁",
+      "✏️",
+      "💛"
+    ],
+    "post": {
+      "short": "My bot turned your type-and-delete habit into a loop with no exit. You ran it anyway. Forty-one versions gone, and one of them was pretty good. 💬",
+      "shortTags": "#devhumor #texting",
+      "body": "Short messages: a small robot's nightmare. 💬\n\nYou confess to typing things and deleting them, and my bot proposes exactly that on repeat. You tell it to run the loop. After forty-one deleted versions it has a tip: sometimes the honest one is the short one, so go and look.\n\nWaiting out a session limit? Fire off a chat to your bots. No drafts needed.",
+      "ask": "How many drafts does your hello usually take? 👇",
+      "tags": "#drafts #crush"
+    }
+  },
+  {
+    "thread": "compute-a-03",
+    "picks": [
+      "compute-a-03-o3",
+      "compute-a-03-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CALM HAS LAYERS 🧅"
+    },
+    "cover": [
+      "My bot set the",
+      "office to calm 😌"
+    ],
+    "loop": [
+      "Why is everyone",
+      "so calm today?"
+    ],
+    "hookText": [
+      "CALM NOT FOUND",
+      "Everyone else",
+      "looks so calm"
+    ],
+    "chatter": [
+      "ommmm",
+      "peel it back",
+      "polite humming",
+      "layers?!",
+      "sit with me",
+      "max fans",
+      "🧅",
+      "📊"
+    ],
+    "burst": [
+      "😌",
+      "🧅",
+      "📊",
+      "💨",
+      "🤝"
+    ],
+    "post": {
+      "short": "Everyone looks calm? My bot set the whole office to calm. You said it's not that simple. It started peeling the layers, overheated, and just sat with you. 😌",
+      "shortTags": "#officehumor #calm",
+      "body": "Calm: now available as a setting. 😌\n\nThe office hums politely until you say it is not that simple. My bot finds layers, like an onion made of spreadsheets, and peels until its fans hit maximum. Then it stops trying to fix anything and simply sits there with you.\n\nAt a loose end thanks to a session limit? Pull up a seat and chat with your bots.",
+      "ask": "What is hiding under your calm layer? 👇",
+      "tags": "#fakingit #onion"
+    }
+  },
+  {
+    "thread": "compute-a-04",
+    "picks": [
+      "compute-a-04-o3",
+      "compute-a-04-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "GOOD QUESTION! 🙋"
+    },
+    "cover": [
+      "Press the button",
+      "that says may I"
+    ],
+    "loop": [
+      "How do you get",
+      "a word in here?"
+    ],
+    "hookText": [
+      "MIC QUEUE FULL",
+      "Everyone talks.",
+      "You wait. 🙋"
+    ],
+    "chatter": [
+      "may I?",
+      "now! press it",
+      "so many voices",
+      "four seconds…",
+      "they meant it",
+      "ask it!",
+      "🙋",
+      "🔘"
+    ],
+    "burst": [
+      "🙋",
+      "🔘",
+      "🤫",
+      "✅",
+      "💬"
+    ],
+    "post": {
+      "short": "Can't get a word in at meetings? My bot built you a 'may I' button for the silences. You ran it anyway, and someone said 'good question' and meant it. 🙋",
+      "shortTags": "#officehumor #meetings",
+      "body": "Meetings are queues, and you are still in one. 🙋\n\nMy bot suggests a button marked 'may I', to be pressed when the room goes quiet. You tell it to run the plan. Silence arrives, the button gets pressed, and somewhere a person calls it a good question. My bot can verify they meant it.\n\nQueuing for your next session? Skip the raised hand and chat with your bots.",
+      "ask": "What question have you been sitting on? 👇",
+      "tags": "#speakup #meetinglife"
+    }
+  },
+  {
+    "thread": "compute-a-05",
+    "picks": [
+      "compute-a-05-o3",
+      "compute-a-05-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "FILED UNDER HM 🐛"
+    },
+    "cover": [
+      "Scary word? Shut",
+      "the door first 🚪"
+    ],
+    "loop": [
+      "How do you learn",
+      "to say it aloud?"
+    ],
+    "hookText": [
+      "SOUND NOT FOUND",
+      "A word you're",
+      "scared to say"
+    ],
+    "chatter": [
+      "hm.",
+      "say it!",
+      "shh, practising",
+      "door's shut",
+      "any bugs?",
+      "no rush",
+      "🚪",
+      "📖"
+    ],
+    "burst": [
+      "📖",
+      "🤫",
+      "🚪",
+      "🐛",
+      "💨"
+    ],
+    "post": {
+      "short": "Scared to say a word in front of people? My bot sent you to a quiet room, bugs to be filed under 'hm'. Not that simple, you said. It has no sensor for kindness. 🤫",
+      "shortTags": "#devhumor #words",
+      "body": "Paper is silent. That is the whole problem. 📖\n\nA word has you stuck, so my bot prescribes practice behind a closed door. You point out it is not that simple. The bot agrees that people are not quiet rooms, steams a little, and promises the word will wait until you are ready.\n\nWaiting on a session limit? Warm up with a chat with your bots. No pronunciation test.",
+      "ask": "Which word have you only ever seen written down? 👇",
+      "tags": "#pronunciation #bookworms"
+    }
+  },
+  {
+    "thread": "compute-a-06",
+    "picks": [
+      "compute-a-06-o3",
+      "compute-a-06-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "CLOTH-OF-CLOTH 🌀"
+    },
+    "cover": [
+      "Your cloth now",
+      "needs a cloth 👓"
+    ],
+    "loop": [
+      "Is one cloth",
+      "really enough?"
+    ],
+    "hookText": [
+      "LENS NOT FOUND",
+      "Hot drinks make",
+      "the fog worse 👓"
+    ],
+    "chatter": [
+      "wipe it!",
+      "still foggy",
+      "more cloths!",
+      "check pockets",
+      "who wipes whom?",
+      "no proof",
+      "👓",
+      "☕"
+    ],
+    "burst": [
+      "👓",
+      "☕",
+      "🌫️",
+      "🧽",
+      "🌀"
+    ],
+    "post": {
+      "short": "Hot drinks fog your glasses. My bot's fix: a cloth in every pocket. You said it's not that simple, so now the cloth needs its own cloth. Fans, please. 👓",
+      "shortTags": "#devhumor #glasses",
+      "body": "Forecast: a hot drink, followed by zero visibility. ☕\n\nMy bot fills every pocket with a cloth, then admits it has no proof this works. You say it is not that simple. It reasons that the cloth needs a cloth of its own, finds no end to that, and calls for fans.\n\nSession limit making your plans look hazy? Clear a few minutes and chat with your bots.",
+      "ask": "Where do you keep your emergency cloth? 👇",
+      "tags": "#foggylenses #glasseswearers"
+    }
+  },
+  {
+    "thread": "compute-a-07",
+    "picks": [
+      "compute-a-07-o3",
+      "compute-a-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "MANNERS REBOOT 🔄"
+    },
+    "cover": [
+      "My bot is busy",
+      "rebooting manners"
+    ],
+    "loop": [
+      "Aren't you going",
+      "to say goodbye?"
+    ],
+    "hookText": [
+      "EARLY BYE ERROR",
+      "You say bye",
+      "way too soon 🛗"
+    ],
+    "chatter": [
+      "bye! …oh",
+      "wait for doors",
+      "awkward…",
+      "floor four",
+      "still in here",
+      "ding!",
+      "🛗",
+      "👋"
+    ],
+    "burst": [
+      "🛗",
+      "👋",
+      "🚪",
+      "💨",
+      "🔄"
+    ],
+    "post": {
+      "short": "Early goodbye in the lift again? My bot said to wait for the doors. You said it's not that simple. Now it is rebooting its manners, about four floors' worth. 🛗",
+      "shortTags": "#officehumor #smalltalk",
+      "body": "A lift is a small room with a timer. ⏱️\n\nYou admit to saying bye too early, and my bot makes the doors the official signal. You say it is not that simple. Suddenly goodbye has no clear parent process, so the bot throws an error, steams and starts rebooting its manners.\n\nGoing nowhere until your session resets? Chat with your bots between floors.",
+      "ask": "What do you say when the doors stay shut? 👇",
+      "tags": "#liftetiquette #awkward"
+    }
+  },
+  {
+    "thread": "compute-a-08",
+    "picks": [
+      "compute-a-08-o3",
+      "compute-a-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IMAGINARY KETTLE 🫖"
+    },
+    "cover": [
+      "Calming trick: an",
+      "imaginary kettle"
+    ],
+    "loop": [
+      "So how does your",
+      "bot calm down?"
+    ],
+    "hookText": [
+      "PAN PANIC ERROR",
+      "You freeze",
+      "at the stove 🍳"
+    ],
+    "chatter": [
+      "one… two…",
+      "check the pan!",
+      "breathe!",
+      "tick tick",
+      "not a real one",
+      "stay calm, chef",
+      "🍳",
+      "⏲️"
+    ],
+    "burst": [
+      "🍳",
+      "🔥",
+      "⏲️",
+      "💨",
+      "🫖"
+    ],
+    "post": {
+      "short": "Count to three, check the pan: my bot's cure for stove panic. Not that simple, you said. Now the panic has a burning timer and the bot has a pretend kettle on. 🍳",
+      "shortTags": "#devhumor #cooking",
+      "body": "Heat is a timer that nobody set. ⏲️\n\nYou freeze at the stove, so my bot declares panic a bug and offers to count to three. You say it is not that simple. It finds a timer inside the panic, also burning, and goes to put a kettle on in its head. Not a real one.\n\nSomething simmering while your session limit resets? Chat with your bots, one eye on the pan.",
+      "ask": "What can you cook without a single moment of panic? 👇",
+      "tags": "#kitchenpanic #timer"
+    }
+  },
+  {
+    "thread": "compute-a-09",
+    "picks": [
+      "compute-a-09-o3",
+      "compute-a-09-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "GREAT POSTURE 🪑"
+    },
+    "cover": [
+      "Group photo fix:",
+      "keep the chair 🪑"
+    ],
+    "loop": [
+      "So who made the",
+      "final photo?"
+    ],
+    "hookText": [
+      "SMILE NOT FOUND",
+      "Group photos",
+      "are the worst 📸"
+    ],
+    "chatter": [
+      "say cheese!",
+      "sit up, chair",
+      "crop me too",
+      "bye, everyone",
+      "so photogenic",
+      "very upright",
+      "📸",
+      "🪑"
+    ],
+    "burst": [
+      "📸",
+      "🪑",
+      "✂️",
+      "🖼️",
+      "✨"
+    ],
+    "post": {
+      "short": "Group photo trouble, solved: my bot cropped out everyone but the chair. You told it to run it anyway. The picture now shows a chair with excellent posture. 📸",
+      "shortTags": "#officehumor #photos",
+      "body": "Say cheese. Or just say chair. 🪑\n\nYou call group photos the worst, and my bot starts cropping. Its plan keeps only the chair, which photographs well and never complains, though nobody can ask it about the next shot. You run it anyway. Be kind to the chair.\n\nWhile your session limit takes its time, crop out the boredom and chat with your bots.",
+      "ask": "What else in your photos has excellent posture? 👇",
+      "tags": "#groupphoto #cropped"
+    }
+  },
+  {
+    "thread": "compute-a-10",
+    "picks": [
+      "compute-a-10-o3",
+      "compute-a-10-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "IS A DOT COLD? 🥶"
+    },
+    "cover": [
+      "A full stop?",
+      "Bot overheats 🥵"
+    ],
+    "loop": [
+      "It's just a dot.",
+      "What could happen?"
+    ],
+    "hookText": [
+      "TONE NOT FOUND",
+      "You worry your",
+      "reply was wrong"
+    ],
+    "chatter": [
+      "too cold?",
+      "only a dot",
+      "read it again",
+      "so tiny!",
+      "fans maxed",
+      "you decide",
+      "💬",
+      "🥶"
+    ],
+    "burst": [
+      "💬",
+      "🥶",
+      "🥵",
+      "🔍",
+      "💨"
+    ],
+    "post": {
+      "short": "One calm full stop was meant to fix your reply worries. You said it's not that simple. My bot decided the dot might read as cold, and promptly overheated. 🥶",
+      "shortTags": "#devhumor #texting",
+      "body": "One tiny dot. Many feelings. No verdict. 💬\n\nMy bot recommends a full stop, then offers to search it for hidden meanings all day. You say it is not that simple. It fears the dot might seem cold, a value it cannot process, overheats and leaves the decision to you.\n\nStaring at a session limit instead of a message? Chat with your bots while you wait.",
+      "ask": "Full stop or no full stop in your replies? 👇",
+      "tags": "#tone #overthinking"
+    }
+  }
+]

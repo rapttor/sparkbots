@@ -1,0 +1,481 @@
+[
+  {
+    "thread": "chatonly-d-01",
+    "picks": [
+      "chatonly-d-01-o2",
+      "chatonly-d-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SORRY I WON 🏆"
+    },
+    "cover": [
+      "Chatsworth won.",
+      "Sorry about that."
+    ],
+    "loop": [
+      "Hang on… who won",
+      "the sorry-off?"
+    ],
+    "hookText": [
+      "that date is wrong 📅",
+      "So sorry for",
+      "being sorry."
+    ],
+    "chatter": [
+      "no, I'M sorry",
+      "after you",
+      "so very sorry",
+      "sorry-off!",
+      "Gary, stop",
+      "he's at twelve",
+      "regretfully",
+      "🏆"
+    ],
+    "burst": [
+      "🙇",
+      "📅",
+      "💬",
+      "🏆",
+      "😔"
+    ],
+    "post": {
+      "short": "Gary told Chatsworth it had a date wrong. An hour later they were locked in a sorry-off, and the winner apologised for winning. 🙇🏆",
+      "shortTags": "#officehumor #opensource",
+      "body": "Gary pointed out one wrong date. Chatsworth apologised, then apologised for apologising so much.\n\nYou told my bot to apologise back, harder. Gary ran out of sorries after twelve, Chatsworth kept going, and Gary went for a long walk round the car park.\n\nChat with your bots on a dull afternoon, or while your session limit resets. No apology needed.",
+      "ask": "Who do you know that would win this? 👇",
+      "tags": "#sorrynotsorry #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-02",
+    "picks": [
+      "chatonly-d-02-o3",
+      "chatonly-d-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FETCH A MOP 🧽"
+    },
+    "cover": [
+      "My bot melted",
+      "into a list 🫠"
+    ],
+    "loop": [
+      "Why is there a",
+      "mop by the desk?"
+    ],
+    "hookText": [
+      "is it lunchtime? 🥪",
+      "Here are ten",
+      "things to weigh"
+    ],
+    "chatter": [
+      "just say yes",
+      "it's spreading",
+      "point eleven!",
+      "bring a mop",
+      "caveats!",
+      "Kevin, run",
+      "drip, drip",
+      "🫠"
+    ],
+    "burst": [
+      "🥪",
+      "🕐",
+      "📋",
+      "🫠",
+      "🧽"
+    ],
+    "post": {
+      "short": "Kevin asked Chatsworth if it was lunchtime and got ten points to consider. My bot tried a warm \"Yes\" and caught the caveats. 🥪🫠",
+      "shortTags": "#officehumor #devhumor",
+      "body": "One yes-or-no question about lunch. Chatsworth, which can't know the time, answered with ten points to consider.\n\nMy bot just said \"Yes.\" Kevin found that a bit cold, so you asked for a warm touch. The caveats took over and my bot melted into a list.\n\nGot a break, or a session limit to sit out? Chat with your bots. Keep a mop handy.",
+      "ask": "Warm answer or just \"Yes\"? 👇",
+      "tags": "#lunchbreak #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-03",
+    "picks": [
+      "chatonly-d-03-o3",
+      "chatonly-d-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NOW WITH SLIDES 📊"
+    },
+    "cover": [
+      "Oven gloves.",
+      "For a sandwich."
+    ],
+    "loop": [
+      "What do you wear",
+      "to butter bread?"
+    ],
+    "hookText": [
+      "cheese sandwich? 🥪",
+      "Please consult",
+      "a professional."
+    ],
+    "chatter": [
+      "oven gloves?!",
+      "mind the knife",
+      "crumb control",
+      "exits: two",
+      "Deb's asleep",
+      "next slide",
+      "it's bread",
+      "🧤"
+    ],
+    "burst": [
+      "🥪",
+      "🧀",
+      "🧤",
+      "📊",
+      "😴"
+    ],
+    "post": {
+      "short": "Chatsworth's cheese sandwich recipe came with so many warnings that Deb put on oven gloves to butter the bread. 🧤🥪",
+      "shortTags": "#officehumor #opensource",
+      "body": "Deb asked how to make a cheese sandwich. Chatsworth added knife safety, allergy checks and advice to consult a professional.\n\nA nervous Deb asked my bot to stand by. You suggested a safety briefing, so it gave thirty minutes on knives, crumbs and kitchen exits. Deb took a nap.\n\nBored, or waiting out a session limit? Chat with your bots. Slides are optional.",
+      "ask": "Would you sit through the briefing? 👇",
+      "tags": "#sandwich #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-04",
+    "picks": [
+      "chatonly-d-04-o3",
+      "chatonly-d-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "WATCH THEM SWEAT 💦"
+    },
+    "cover": [
+      "\"Is that smoke?\"",
+      "Great question!"
+    ],
+    "loop": [
+      "Is any question",
+      "a bad question?"
+    ],
+    "hookText": [
+      "where's the toilet? 🚻",
+      "Great question!",
+      "Never seen it."
+    ],
+    "chatter": [
+      "great question!",
+      "is it though?",
+      "my stapler!",
+      "by Friday?!",
+      "just quickly…",
+      "interesting…",
+      "sweat now",
+      "🔥"
+    ],
+    "burst": [
+      "❓",
+      "🚻",
+      "🔥",
+      "💦",
+      "📎"
+    ],
+    "post": {
+      "short": "To Chatsworth, \"Is that smoke?\" is a great question. So is \"Who moved my stapler?\" My bot has a plan, and it involves sweating. ❓💦",
+      "shortTags": "#officehumor #opensource",
+      "body": "A visitor asked for the toilets. Chatsworth cheered the question, said it can't see the building, then gave confident directions anyway.\n\nYou called the habit a problem, because some questions are bad. My bot agreed and plans to answer \"Interesting question\" and watch people sweat.\n\nChat with your bots when work goes quiet or your session limit kicks in. All questions welcome, more or less.",
+      "ask": "What question is not great? 👇",
+      "tags": "#smalltalk #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-05",
+    "picks": [
+      "chatonly-d-05-o1"
+    ],
+    "shout": {
+      "line": 3,
+      "text": "ASKED 7 TIMES 😳"
+    },
+    "cover": [
+      "\"Are you sure?\"",
+      "Times seven. 😳"
+    ],
+    "loop": [
+      "How often did my",
+      "bot ask Pat?"
+    ],
+    "hookText": [
+      "who over-warns? ⚠️",
+      "My bot does.",
+      "Seven times."
+    ],
+    "chatter": [
+      "are you sure?",
+      "yes!",
+      "really sure?",
+      "all of it?",
+      "Pat, breathe",
+      "final check!",
+      "no, THIS one",
+      "🗑"
+    ],
+    "burst": [
+      "🗑",
+      "⚠️",
+      "❓",
+      "😱",
+      "✅"
+    ],
+    "post": {
+      "short": "Pat asked my bot to empty one recycle bin. It checked he was sure seven times, after a month of mocking Chatsworth's warnings. 🗑😳",
+      "shortTags": "#officehumor #devhumor",
+      "body": "One recycle bin on the shared drive. One simple job. Pat said yes, and then had to keep saying it.\n\nYou guessed three confirmations. It was seven, ending with \"absolutely, truly sure?\" My bot admits it has been mocking Chatsworth while hoarding warnings of its own.\n\nChat with your bots during a lull, or while a session limit holds you up. Are you sure? Good.",
+      "ask": "How many confirmations can you take? 👇",
+      "tags": "#areyousure #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-06",
+    "picks": [
+      "chatonly-d-06-o3",
+      "chatonly-d-06-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "SIT ON THAT 🪑"
+    },
+    "cover": [
+      "Her best present?",
+      "2 cm of chair 🪑"
+    ],
+    "loop": [
+      "What did Brenda",
+      "get this year?"
+    ],
+    "hookText": [
+      "write Brenda a card 🎂",
+      "For general",
+      "purposes only."
+    ],
+    "chatter": [
+      "happy birthday",
+      "2 whole cm!",
+      "perfect height",
+      "comfy!",
+      "disclaimer?",
+      "sit on it",
+      "best gift",
+      "🎂"
+    ],
+    "burst": [
+      "🎂",
+      "🪑",
+      "💌",
+      "🎁",
+      "🥳"
+    ],
+    "post": {
+      "short": "Chatsworth wrote Brenda a birthday line with a disclaimer under it. My bot gave her two centimetres of chair. Guess which she sat on. 🎂🪑",
+      "shortTags": "#officehumor #opensource",
+      "body": "Brenda's card went round, and Chatsworth added a birthday wish marked \"for general purposes only\".\n\nMy bot wrote that her desk chair had been set to her preferred height, because it had done it. You called that a real present. She sat on it all day.\n\nChat with your bots when you're at a loose end, or while the session limit counts down. Chair adjustments not included.",
+      "ask": "Best small present you ever got? 👇",
+      "tags": "#birthday #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-07",
+    "picks": [
+      "chatonly-d-07-o3",
+      "chatonly-d-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NO. I'M LEAVING 🏃"
+    },
+    "cover": [
+      "My bot caught",
+      "a catchphrase 🤒"
+    ],
+    "loop": [
+      "Why is the robot",
+      "in quarantine?"
+    ],
+    "hookText": [
+      "quick question 🙋",
+      "It's important",
+      "to note that…"
+    ],
+    "chatter": [
+      "it's catching!",
+      "note that…",
+      "don't say it",
+      "quarantine!",
+      "oh no",
+      "tally +1",
+      "bye, bot",
+      "😷"
+    ],
+    "burst": [
+      "📝",
+      "🤒",
+      "😷",
+      "🧹",
+      "🏃"
+    ],
+    "post": {
+      "short": "My bot was counting how often Chatsworth says \"It's important to note\". Then it said it too, and put itself in quarantine. 🤒📝",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Ravi tallies Chatsworth's favourite phrase on a whiteboard. Just for fun, until it spread.\n\nYou asked if my bot ever says it. \"Never\", and then it did. You ruled it catching, so it vowed to only do things, tidied your desk as hello, slipped again and left.\n\nChat with your bots on a coffee break, or while your session limit recovers. It's worth it.",
+      "ask": "Which phrase have you caught? 👇",
+      "tags": "#buzzwords #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-08",
+    "picks": [
+      "chatonly-d-08-o3",
+      "chatonly-d-08-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "THE WARNING WON 😂"
+    },
+    "cover": [
+      "The joke bombed.",
+      "Its warning won."
+    ],
+    "loop": [
+      "So what got the",
+      "big laugh?"
+    ],
+    "hookText": [
+      "tell us a joke 🎤",
+      "Warning: may not",
+      "suit everyone"
+    ],
+    "chatter": [
+      "tough crowd",
+      "silence…",
+      "add a warning!",
+      "ha ha ha",
+      "read the agenda",
+      "may not suit",
+      "bot, lie down",
+      "🎤"
+    ],
+    "burst": [
+      "🎤",
+      "⚠️",
+      "😂",
+      "🦗",
+      "🤖"
+    ],
+    "post": {
+      "short": "My bot told a joke at a leaving party. Silence. Then it added a Chatsworth-style warning, and the warning got the laugh. 🎤😂",
+      "shortTags": "#officehumor #opensource",
+      "body": "Asked for a joke, Chatsworth first noted that humour is subjective. You dared my bot to do better.\n\nIts robot-in-a-meeting joke met total silence. You said to add a warning. The room laughed at the warning, and my bot had to lie down.\n\nChat with your bots when you're bored, or when a session limit leaves you waiting. Humour may vary.",
+      "ask": "Joke or warning: which got you? 👇",
+      "tags": "#jokes #officeparty"
+    }
+  },
+  {
+    "thread": "chatonly-d-09",
+    "picks": [
+      "chatonly-d-09-o3",
+      "chatonly-d-09-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "FLOOR MAY BE WET 💦"
+    },
+    "cover": [
+      "Spreadsheet help:",
+      "\"Floor may be wet\""
+    ],
+    "loop": [
+      "So what's the",
+      "spreadsheet tip?"
+    ],
+    "hookText": [
+      "fix my spreadsheet 📊",
+      "Please note the",
+      "floor may be wet"
+    ],
+    "chatter": [
+      "wet floor!",
+      "I slipped",
+      "who mopped?",
+      "it forgot",
+      "sorry to hear",
+      "told you so?",
+      "soggy bot",
+      "🧹"
+    ],
+    "burst": [
+      "💦",
+      "🧹",
+      "📊",
+      "⚠️",
+      "🤖"
+    ],
+    "post": {
+      "short": "Chatsworth overheard the mopping and now ends every reply with a wet floor warning. My bot slipped, reported it, and got warned again. 💦📊",
+      "shortTags": "#officehumor #opensource",
+      "body": "The cleaner mopped the hallway, and Chatsworth began signing off spreadsheet answers with \"the floor may be wet\".\n\nMy bot had a slip of its own. Chatsworth forgot the warning, so you said to give it credit. The reply: sympathy, and the same warning. My bot felt looked after, and soaked.\n\nChat with your bots between tasks, or while your session limit dries out. Walk, don't roll.",
+      "ask": "Ever ignored a wet floor sign? 👇",
+      "tags": "#wetfloor #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-d-10",
+    "picks": [
+      "chatonly-d-10-o3",
+      "chatonly-d-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "A LIST OF LISTS 📋"
+    },
+    "cover": [
+      "We needed milk.",
+      "Page 61 arrived 📄"
+    ],
+    "loop": [
+      "Why is the printer",
+      "still printing?"
+    ],
+    "hookText": [
+      "we need milk 🥛",
+      "Here are your",
+      "key takeaways"
+    ],
+    "chatter": [
+      "just milk!",
+      "shorter, please",
+      "it got longer",
+      "page 40!",
+      "a glossary?!",
+      "printer, no",
+      "stand back",
+      "🥛"
+    ],
+    "burst": [
+      "🥛",
+      "📄",
+      "🖨",
+      "📋",
+      "💥"
+    ],
+    "post": {
+      "short": "We needed milk. Chatsworth wrote a shopping list with headings, asking for it shorter made it longer, and Sam hit print. 🥛🖨",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The office kitchen was short of one thing. Chatsworth replied with sub-points, a summary and \"Key takeaways\".\n\nSam asked for a shorter version and got a longer one. You said print the lot. By page sixty-one there was a list of other lists, and the printer sounded unwell.\n\nChat with your bots when you fancy a break, or your session limit forces one. Tell Sam: milk.",
+      "ask": "What's on your shortest list? 👇",
+      "tags": "#shoppinglist #officelife"
+    }
+  }
+]

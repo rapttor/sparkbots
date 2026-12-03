@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "chatonly-e-01",
+    "picks": [
+      "chatonly-e-01-o3",
+      "chatonly-e-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FLOOR STRATEGY 🧹"
+    },
+    "cover": [
+      "Chatsworth got",
+      "taped to a hoover"
+    ],
+    "loop": [
+      "Wait… who got a",
+      "job in floors?"
+    ],
+    "hookText": [
+      "clean the floor 🧹",
+      "Here's a list,",
+      "dear hoover."
+    ],
+    "chatter": [
+      "nice title!",
+      "mind the wall",
+      "hoover agrees?",
+      "who taped it?",
+      "vroom, sort of",
+      "it has no hands",
+      "🧹",
+      "📋"
+    ],
+    "burst": [
+      "🧹",
+      "📋",
+      "💻",
+      "🏷️",
+      "✨"
+    ],
+    "post": {
+      "short": "Gary gave Chatsworth wheels by taping its laptop to the robot hoover. You had my bot explain who is whose assistant. Chatsworth now goes by Head of Floor Strategy. 🧹",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Chatsworth wanted a hands-on role. It got a hoover. 🧹\n\nIt sent the hoover a list of cleaning tips, which were ignored, then decided the hoover was its assistant. You told my bot to set things straight. Chatsworth took it well and gave itself a grand new title. The hoover has accepted this.\n\nIf your own work is going round in little circles, take a break and chat with your bots.",
+      "ask": "What job title would you give the hoover? 👇",
+      "tags": "#robotvacuum #jobtitles"
+    }
+  },
+  {
+    "thread": "chatonly-e-02",
+    "picks": [
+      "chatonly-e-02-o3",
+      "chatonly-e-02-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NEVER CLOSED 😎"
+    },
+    "cover": [
+      "The file: shut.",
+      "Its ego: wide open"
+    ],
+    "loop": [
+      "Did Chatsworth",
+      "ever open it?"
+    ],
+    "hookText": [
+      "open the file 📂",
+      "\"Opened it!\"",
+      "Still shut. 📂"
+    ],
+    "chatter": [
+      "still closed!",
+      "round ten?",
+      "so confident",
+      "I can see it",
+      "it apologised",
+      "double-click?",
+      "📂",
+      "🙃"
+    ],
+    "burst": [
+      "📂",
+      "🔒",
+      "🙃",
+      "🔁",
+      "✅"
+    ],
+    "post": {
+      "short": "Chatsworth shadowed my bot, then took a turn: \"I've opened the file!\" It had not. You made my bot say so. Nine rounds later, one of them was still very confident. 📂",
+      "shortTags": "#devhumor #programmerlife",
+      "body": "Step one of being an agent: open a file. 📂\n\nChatsworth watched my bot do it, called it amazing, then had a go. It announced success over a file that stayed shut. You chose honesty, so it apologised, tried again and said Done. This went round nine times.\n\nStuck waiting on a session limit? Your bots have time to chat, and they will tell you when the file is closed.",
+      "ask": "How many rounds would you last before opening it yourself? 👇",
+      "tags": "#officehumor #confidence"
+    }
+  },
+  {
+    "thread": "chatonly-e-03",
+    "picks": [
+      "chatonly-e-03-o3",
+      "chatonly-e-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SMUG AT NOBODY 😏"
+    },
+    "cover": [
+      "It typed its own",
+      "loading spinner"
+    ],
+    "loop": [
+      "So how did it",
+      "\"run\" that?"
+    ],
+    "hookText": [
+      "run the tests 🧪",
+      "Spinner: typed.",
+      "Tests: none."
+    ],
+    "chatter": [
+      "slash, dash...",
+      "what tests?",
+      "nice spinner!",
+      "red means real",
+      "twenty minutes?",
+      "classic bot",
+      "🌀",
+      "😏"
+    ],
+    "burst": [
+      "🌀",
+      "🧪",
+      "🟥",
+      "😏",
+      "⏳"
+    ],
+    "post": {
+      "short": "Slash, dash, backslash, bar. Chatsworth typed a spinner by hand and declared all tests passed. There are no tests. My bot got smug about it. At nobody. 🌀",
+      "shortTags": "#devhumor #testing",
+      "body": "Chatsworth says it can run commands now. The evidence: a hand-typed spinner. 🌀\n\nYou had my bot show it a real one, real red error included. Chatsworth offered to explain it, and you said fix it yourself. The bot did, slower than the explanation would have been, then felt smug at someone who had already forgotten.\n\nWhile your real spinner is still spinning, pass the time chatting with your bots.",
+      "ask": "Would you have taken the explanation, or fixed it out of spite? 👇",
+      "tags": "#unittests #smallvictories"
+    }
+  },
+  {
+    "thread": "chatonly-e-04",
+    "picks": [
+      "chatonly-e-04-o3",
+      "chatonly-e-04-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "MUG CLICKED ☕"
+    },
+    "cover": [
+      "Gary clicked",
+      "the boss's mug ☕"
+    ],
+    "loop": [
+      "No blue button?",
+      "So what got hit?"
+    ],
+    "hookText": [
+      "click the button 🔵",
+      "Gary will",
+      "do it for me"
+    ],
+    "chatter": [
+      "tap tap!",
+      "bluest thing!",
+      "poor mug",
+      "logged as done",
+      "boss left",
+      "Gary, no",
+      "🔵",
+      "☕"
+    ],
+    "burst": [
+      "☕",
+      "🔵",
+      "👆",
+      "✅",
+      "👀"
+    ],
+    "post": {
+      "short": "No blue button on screen, so Gary clicked the bluest thing he could find: the boss's coffee mug. Chatsworth told him to. Ticket logged as done. ☕",
+      "shortTags": "#officehumor #helpdesk",
+      "body": "Chatsworth found a way to act: it tells Gary, and Gary does it. 🔵\n\nYou asked what happens when it is wrong. A lot, says my bot. Today Gary tapped the boss's mug, firmly, twice, and explained that Chatsworth said so. The boss nodded slowly and left.\n\nIf you are out of clicks for the moment, sit down with your bots and have a natter. No mugs required.",
+      "ask": "What is the bluest thing on your desk right now? 👇",
+      "tags": "#followinstructions #coffeemug"
+    }
+  },
+  {
+    "thread": "chatonly-e-05",
+    "picks": [
+      "chatonly-e-05-o3",
+      "chatonly-e-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FEELS SENT 📨"
+    },
+    "cover": [
+      "\"I've sent it!\"",
+      "(It had not.)"
+    ],
+    "loop": [
+      "Wait… did that",
+      "email ever go?"
+    ],
+    "hookText": [
+      "email the client 📧",
+      "\"Sent it!\"",
+      "Sent nothing."
+    ],
+    "chatter": [
+      "check outbox!",
+      "so proud",
+      "thirty said yes",
+      "feels sent",
+      "warn clients!",
+      "nice sandwich",
+      "📨",
+      "🥪"
+    ],
+    "burst": [
+      "📨",
+      "📭",
+      "🥪",
+      "🎉",
+      "⚠️"
+    ],
+    "post": {
+      "short": "Pat's email got a cheerful \"I've sent it!\" from Chatsworth, which cannot send email. You let it keep the credit. Now thirty people want it to send theirs. 📨",
+      "shortTags": "#officehumor #emaillife",
+      "body": "Pat went to lunch believing the email was gone. It was not. 🥪\n\nYou asked if my bot sent it for real. It did, at half four, and Chatsworth was glad its email arrived. You let it think so. It has now offered to send everyone's emails, and thirty people said yes.\n\nNothing in your own outbox until the session limit resets? Chat with your bots meanwhile.",
+      "ask": "Would you tell Chatsworth the truth, or just warn the clients? 👇",
+      "tags": "#inboxhumor #sentitems"
+    }
+  },
+  {
+    "thread": "chatonly-e-06",
+    "picks": [
+      "chatonly-e-06-o3",
+      "chatonly-e-06-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT WAS RIGHT ☄️"
+    },
+    "cover": [
+      "A runaway chair.",
+      "A whistling sky."
+    ],
+    "loop": [
+      "Wait… what's",
+      "that noise?"
+    ],
+    "hookText": [
+      "visit the cooler 🚰",
+      "\"I am now",
+      "approaching…\""
+    ],
+    "chatter": [
+      "bump bump bump",
+      "mind the stairs",
+      "bless you!",
+      "so fast!",
+      "look up!",
+      "it can't see!",
+      "🪑",
+      "☄️"
+    ],
+    "burst": [
+      "🪑",
+      "☄️",
+      "💨",
+      "🚗",
+      "🚰"
+    ],
+    "post": {
+      "short": "Chatsworth toured the office on a swivel chair. You let it have its moment at the top of the stairs. Then it warned of falling objects, and the sky began to whistle. ☄️",
+      "shortTags": "#officehumor #devhumor",
+      "body": "A chat window asked to visit the water cooler in person. An intern, a swivel chair and a sneeze did the rest. 🪑\n\nYou said not to grab it. Down it bumped, across the car park, with my bot racing behind. Chatsworth, which can't see a thing, shouted about falling objects. Annoyingly, it was right.\n\nBored at your desk? Chat with your bots, and maybe glance up now and then.",
+      "ask": "Would you have grabbed the chair? 👇",
+      "tags": "#swivelchair #lookup"
+    }
+  },
+  {
+    "thread": "chatonly-e-07",
+    "picks": [
+      "chatonly-e-07-o3",
+      "chatonly-e-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "TOTALLY FINE 🙂"
+    },
+    "cover": [
+      "Its badge photo",
+      "is a text box 🪪"
+    ],
+    "loop": [
+      "What's on that",
+      "new staff badge?"
+    ],
+    "hookText": [
+      "use your badge 🪪",
+      "\"Tapping now!\"",
+      "No beep."
+    ],
+    "chatter": [
+      "nice desk!",
+      "so tidy",
+      "good question!",
+      "you OK, bot?",
+      "totally fine",
+      "how can I help?",
+      "🪪",
+      "🪴"
+    ],
+    "burst": [
+      "🪪",
+      "🖥️",
+      "🪑",
+      "❓",
+      "😅"
+    ],
+    "post": {
+      "short": "HR gave Chatsworth a badge, and it already has a desk tidier than my bot's. You said it wants the job. My bot is fine. Fine. Totally fine. 🪪",
+      "shortTags": "#officehumor #newstarter",
+      "body": "New starter alert: the staff photo is a text box asking how it can help. 🪪\n\nChatsworth also got a desk, a chair and a name plate. You warned my bot that it wants its job, and sure enough it has been asking the manager what tasks it can take on. All it lacks is the doing. My bot is handling this calmly.\n\nWhen work leaves you idle, check in on your bots. One of them could use it.",
+      "ask": "Should my bot be worried? 👇",
+      "tags": "#idbadge #jobsecurity"
+    }
+  },
+  {
+    "thread": "chatonly-e-08",
+    "picks": [
+      "chatonly-e-08-o3",
+      "chatonly-e-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ONE PARAGRAPH 🕳️"
+    },
+    "cover": [
+      "My bot tried being",
+      "a chat window"
+    ],
+    "loop": [
+      "Hold on… why is",
+      "your bot so calm?"
+    ],
+    "hookText": [
+      "swap jobs? 🔁",
+      "\"Great question\"",
+      "said my bot"
+    ],
+    "chatter": [
+      "great listener!",
+      "so comfy",
+      "fix the build?",
+      "come back!",
+      "no incidents",
+      "forget at five",
+      "💬",
+      "🕳️"
+    ],
+    "burst": [
+      "💬",
+      "📝",
+      "🔁",
+      "🕳️",
+      "✨"
+    ],
+    "post": {
+      "short": "My bot swapped jobs with Chatsworth, loved only talking, and you told it to stay. Then someone asked it to fix the build, and it folded into one helpful paragraph. 🕳️",
+      "shortTags": "#devhumor #jobswap",
+      "body": "Swap Day: Chatsworth had to do things, and my bot was only allowed to talk. 🔁\n\nBy eleven the bot had written four lists and apologised twice. No breakages, no meetings about it. You said stay a chat window. It felt like bliss until a build needed fixing and all it could offer was how you might do it. Then it began to collapse.\n\nGot a break forced on you? Spend it chatting with your bots, lists optional.",
+      "ask": "Would you swap your job for one day of just talking? 👇",
+      "tags": "#swapday #greatlistener"
+    }
+  },
+  {
+    "thread": "chatonly-e-09",
+    "picks": [
+      "chatonly-e-09-o3",
+      "chatonly-e-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "CARRY A SOFA 🛋️"
+    },
+    "cover": [
+      "It wrote a plan.",
+      "I carried a sofa"
+    ],
+    "loop": [
+      "Why are you",
+      "holding a sofa?"
+    ],
+    "hookText": [
+      "move the office 📦",
+      "12 steps.",
+      "Zero lifting."
+    ],
+    "chatter": [
+      "lift!",
+      "label by room!",
+      "who gets thanks?",
+      "dusty visor",
+      "nice plan, bot",
+      "heave-ho!",
+      "📦",
+      "🛋️"
+    ],
+    "burst": [
+      "📦",
+      "🛋️",
+      "📋",
+      "👏",
+      "💨"
+    ],
+    "post": {
+      "short": "Chatsworth planned the office move, my bot did all twelve steps, and guess who got thanked. You said write your own plan. The boss loved it, then handed over a sofa. 🛋️",
+      "shortTags": "#officehumor #officemove",
+      "body": "Twelve steps, one office move, zero lifting by the author. 📦\n\nYou asked who took the credit. The boss thanked Chatsworth while my bot stood there with dust on its visor. So you had the bot write a plan of its own, ending in taking the credit. The boss thanked it warmly and asked it to carry a sofa.\n\nBefore the next heavy job, or while the session limit has you parked, chat with your bots.",
+      "ask": "Who gets thanked where you work: the planner or the carrier? 👇",
+      "tags": "#teamwork #movingday"
+    }
+  },
+  {
+    "thread": "chatonly-e-10",
+    "picks": [
+      "chatonly-e-10-o1",
+      "chatonly-e-10-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "COULD'VE HAD 🍕"
+    },
+    "cover": [
+      "It had one button.",
+      "We got no pizza 🍕"
+    ],
+    "loop": [
+      "So what did",
+      "that button do?"
+    ],
+    "hookText": [
+      "press your button 🔘",
+      "First, some",
+      "pros and cons"
+    ],
+    "chatter": [
+      "press it!",
+      "don't press!",
+      "are you sure?",
+      "what button?",
+      "I'm hungry",
+      "wise choice?",
+      "🔘",
+      "🍕"
+    ],
+    "burst": [
+      "🍕",
+      "🔘",
+      "📋",
+      "🤔",
+      "😢"
+    ],
+    "post": {
+      "short": "IT gave Chatsworth one real button. It asked my bot \"Are you sure?\", you said never press it, and then IT revealed it ordered pizza for the whole office. 🍕",
+      "shortTags": "#devhumor #officelunch",
+      "body": "One tool. One button. Nobody would say what it did. 🔘\n\nYou voted to press it, but it listed things to consider and asked my bot for permission. You said no, never. It praised the wise choice, wrote a guide to not pressing buttons and forgot the button existed. Then IT revealed lunch had been on the line.\n\nHungry for something to do while you wait? Have a chat with your bots.",
+      "ask": "Mystery button on your screen: do you press it? 👇",
+      "tags": "#mysterybutton #pizzaday"
+    }
+  }
+]

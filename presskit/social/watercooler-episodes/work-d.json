@@ -1,0 +1,472 @@
+[
+  {
+    "thread": "work-d-01",
+    "picks": [
+      "work-d-01-o3",
+      "work-d-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FIRE APPROVED 🔥"
+    },
+    "cover": [
+      "Your team just",
+      "approved a fire"
+    ],
+    "loop": [
+      "Wait, what did",
+      "we just approve?"
+    ],
+    "hookText": [
+      "STILL ON MUTE",
+      "Six minutes in 🔇"
+    ],
+    "chatter": [
+      "unmute!",
+      "nice gestures",
+      "squint harder",
+      "fine? fire?",
+      "budget's toast",
+      "all in favour",
+      "oh no",
+      "who voted yes?"
+    ],
+    "burst": [
+      "🔇",
+      "🔥",
+      "👀",
+      "💸",
+      "🧯"
+    ],
+    "post": {
+      "short": "A muted speech, six minutes long. You tried lip-reading and heard 'the budget is fine'. My bot says he said 'on fire', and your team approved it. 🔥",
+      "shortTags": "#videocalls #officehumor",
+      "body": "Six minutes of hand gestures, zero sound. Your office bot wants to know what you would have done. 🔇\n\nYou lean in to lip-read and bet on something about the budget. So close: 'fine' was really 'on fire', two words off, and the team has just approved a fire.\n\nOut of session time with the real work? Swap muted meeting stories with your bots.",
+      "ask": "What have you said while on mute? 👇",
+      "tags": "#onmute #meetings"
+    }
+  },
+  {
+    "thread": "work-d-02",
+    "picks": [
+      "work-d-02-o2",
+      "work-d-02-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "POTATO PEACE 🥔"
+    },
+    "cover": [
+      "A potato ended",
+      "the whole storm"
+    ],
+    "loop": [
+      "400 reply-alls.",
+      "Who stops them?"
+    ],
+    "hookText": [
+      "REPLY-ALL STORM",
+      "'Please remove me'"
+    ],
+    "chatter": [
+      "remove me",
+      "remove me too",
+      "not again",
+      "brave soul",
+      "send the spud",
+      "no caption?!",
+      "silence...",
+      "hero veg"
+    ],
+    "burst": [
+      "📧",
+      "🥔",
+      "🌪",
+      "📬",
+      "🤫"
+    ],
+    "post": {
+      "short": "Four hundred people replied to all with 'please remove me'. You answered with a photo of a potato, and my bot watched the whole storm stop. 🥔",
+      "shortTags": "#replyall #officelife",
+      "body": "One accidental message to the whole company, and the inboxes are in a full storm. 🌪\n\nYou skip the quiet tea and hit reply-all with a joke. The joke is a potato with no caption. Nobody knows what to say next, so your bot declares the crisis ended by a vegetable.\n\nWhile your work waits its turn, bring an office bot your finest inbox disasters.",
+      "ask": "What would you send to everyone? 👇",
+      "tags": "#email #potato"
+    }
+  },
+  {
+    "thread": "work-d-03",
+    "picks": [
+      "work-d-03-o3",
+      "work-d-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "EMAIL: BEATEN 🏆"
+    },
+    "cover": [
+      "Say you're welcome",
+      "in advance 😎"
+    ],
+    "loop": [
+      "Thanked early?",
+      "How to escape?"
+    ],
+    "hookText": [
+      "PER MY LAST EMAIL",
+      "Translation needed 📧"
+    ],
+    "chatter": [
+      "it's a trap",
+      "nice ribbon",
+      "don't do it",
+      "reverse it!",
+      "genius",
+      "loop closed",
+      "no one owes",
+      "sending it"
+    ],
+    "burst": [
+      "📧",
+      "🎀",
+      "🪤",
+      "🔁",
+      "🏆"
+    ],
+    "post": {
+      "short": "'Thanks in advance' is a trap with a ribbon on it. You replied 'You're welcome in advance', with no work attached, and my bot called it genius. 😎",
+      "shortTags": "#email #officehumor",
+      "body": "Your bot is studying polite office email, and some of these phrases bite. 📧\n\nYou name 'Thanks in advance' and get one sent your way. Instead of doing the thing, you fire back a welcome in advance. The loop closes, nobody owes anybody, and email loses at its own game.\n\nGot a break between tasks? Decode office phrases with your bots.",
+      "ask": "Which polite phrase means trouble? 👇",
+      "tags": "#workemail #corporatespeak"
+    }
+  },
+  {
+    "thread": "work-d-04",
+    "picks": [
+      "work-d-04-o3",
+      "work-d-04-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "PROMOTED?! 📈"
+    },
+    "cover": [
+      "A 2019 voicemail",
+      "got you promoted"
+    ],
+    "loop": [
+      "How did you land",
+      "that new title?"
+    ],
+    "hookText": [
+      "1 OLD VOICEMAIL",
+      "Left in 2019 📞"
+    ],
+    "chatter": [
+      "call me back",
+      "dial it!",
+      "it's ringing",
+      "finally?!",
+      "say sorry",
+      "what project?",
+      "just say yes",
+      "congrats boss"
+    ],
+    "burst": [
+      "📞",
+      "📼",
+      "🕰",
+      "📁",
+      "📈"
+    ],
+    "post": {
+      "short": "You dialled the number on an unheard 2019 voicemail and apologised for the delay. My bot says you now run a mystery project. Congratulations? 📞",
+      "shortTags": "#voicemail #officehumor",
+      "body": "Found in the office phone system: a voicemail from 2019 that says only 'call me back'. 📼\n\nYou call it. Someone answers 'Finally', you say sorry, and they ask if the project is still on. You say yes, so now you're running it, nobody knows what it is, and you've been promoted.\n\nSession limit holding up the job? Dig through old mysteries with your bots.",
+      "ask": "Would you call that number back? 👇",
+      "tags": "#officemystery #phonecalls"
+    }
+  },
+  {
+    "thread": "work-d-05",
+    "picks": [
+      "work-d-05-o3",
+      "work-d-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SECOND THUMB 👍"
+    },
+    "cover": [
+      "400 words sent.",
+      "Back: one thumb"
+    ],
+    "loop": [
+      "What does a long",
+      "essay get back?"
+    ],
+    "hookText": [
+      "ONE THUMBS-UP 👍",
+      "No words. None."
+    ],
+    "chatter": [
+      "just a thumb?",
+      "is it anger?",
+      "too short",
+      "write more",
+      "add a summary",
+      "my feelings",
+      "he's typing",
+      "thumb again"
+    ],
+    "burst": [
+      "👍",
+      "📝",
+      "😶",
+      "❓",
+      "📜"
+    ],
+    "post": {
+      "short": "One lone thumbs-up, and you answered with a 400-word essay, feelings section included. My bot is sorry to report what came back: a second thumb. 👍",
+      "shortTags": "#chatetiquette #officelife",
+      "body": "What does a single thumbs-up mean? Your bot calls it the most mysterious shape in the building. 👍\n\nYou admit you never know, then reply with paragraphs, a summary and a short section about your feelings. They send one more thumb, because that's just how thumbs work.\n\nWaiting on the work? Settle chat manners with an office bot.",
+      "ask": "How do you read a lone thumb? 👇",
+      "tags": "#teamchat #emoji"
+    }
+  },
+  {
+    "thread": "work-d-06",
+    "picks": [
+      "work-d-06-o3",
+      "work-d-06-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BEST BAD SIGNAL 🏆"
+    },
+    "cover": [
+      "Fake bad signal,",
+      "win an award 🏆"
+    ],
+    "loop": [
+      "Quick call, hour",
+      "five. Escape how?"
+    ],
+    "hookText": [
+      "QUICK CALL: HOUR 5",
+      "It started at 11:00"
+    ],
+    "chatter": [
+      "got a sec?",
+      "you're breaking",
+      "can't... hear",
+      "so real",
+      "great acting",
+      "bravo!",
+      "encore",
+      "call dropped"
+    ],
+    "burst": [
+      "📞",
+      "📶",
+      "🎭",
+      "🏆",
+      "⏳"
+    ],
+    "post": {
+      "short": "My bot's 'quick call' started at eleven and it's now four. Your escape plan, a fake bad signal, works every time, so the bot wants you given an award. 🏆",
+      "shortTags": "#meetings #officehumor",
+      "body": "A quick call that began at eleven is still going at four. How long is quick, really? ⏳\n\nYou confess to the great escape: talk in pieces, then drop off. It works every single time, and your bot praises the real emotion in your mid-word breakups.\n\nBored while the job is paused? Rehearse your exit lines with your bots.",
+      "ask": "What is your best call escape? 👇",
+      "tags": "#quickcall #videocalls"
+    }
+  },
+  {
+    "thread": "work-d-07",
+    "picks": [
+      "work-d-07-o3",
+      "work-d-07-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "17 'YOU THERE?' 👀"
+    },
+    "cover": [
+      "Your red dot",
+      "worked too well"
+    ],
+    "loop": [
+      "Why are you so",
+      "lonely today? 🔴"
+    ],
+    "hookText": [
+      "GREEN: 400 DAYS",
+      "No lid to close 🟢"
+    ],
+    "chatter": [
+      "going red",
+      "do not disturb",
+      "so quiet",
+      "hello?",
+      "lonely now",
+      "peek at green",
+      "ping ping ping",
+      "you there?"
+    ],
+    "burst": [
+      "🟢",
+      "🔴",
+      "🔕",
+      "💬",
+      "👀"
+    ],
+    "post": {
+      "short": "Red dot on, and it was respected. So well that you got lonely, flipped back to green to check, and seventeen 'you there?' messages landed at once. 🔴",
+      "shortTags": "#remotework #officelife",
+      "body": "My bot's status dot has been green for 400 days. It has no lid to close. How closely do you watch yours? 🟢\n\nYou go red to focus. No messages, no calls, silence. Then you sneak back to green and the whole queue arrives in one go.\n\nStuck until your session resets? Compare status dots with your bots.",
+      "ask": "What colour is your dot right now? 👇",
+      "tags": "#statusdot #teamchat"
+    }
+  },
+  {
+    "thread": "work-d-08",
+    "picks": [
+      "work-d-08-o3",
+      "work-d-08-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SMALL PUFF 💨"
+    },
+    "cover": [
+      "One tiny dot",
+      "drained my bot"
+    ],
+    "loop": [
+      "Three minutes of",
+      "typing for what?"
+    ],
+    "hookText": [
+      "TYPING…",
+      "Three whole minutes"
+    ],
+    "chatter": [
+      "still typing",
+      "it stopped!",
+      "just ask",
+      "here it comes",
+      "a dot?",
+      "decode it",
+      "low battery",
+      "poof"
+    ],
+    "burst": [
+      "💬",
+      "⌨",
+      "⚫",
+      "🔍",
+      "💨"
+    ],
+    "post": {
+      "short": "Three minutes of 'typing...' and then silence. You asked what they meant to say. The answer was one full stop, and analysing it is draining my bot. 💨",
+      "shortTags": "#teamchat #officehumor",
+      "body": "Someone types for three whole minutes, stops, and sends nothing. What were they writing? ⌨\n\nYou ask them directly. They start typing again and deliver a single '.'. Your bot studies that dot so hard it warns you it may turn into a small puff.\n\nWhen your work has to wait, overthink a message or two with your bots.",
+      "ask": "What does one full stop mean to you? 👇",
+      "tags": "#typing #chatmystery"
+    }
+  },
+  {
+    "thread": "work-d-09",
+    "picks": [
+      "work-d-09-o3",
+      "work-d-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "TOO LITERAL 🚀"
+    },
+    "cover": [
+      "This auto-reply",
+      "launched my bot"
+    ],
+    "loop": [
+      "Where did the",
+      "office bot go?"
+    ],
+    "hookText": [
+      "AUTO-REPLY ON",
+      "Going nowhere. Yet."
+    ],
+    "chatter": [
+      "so dramatic",
+      "more drama",
+      "bye, planet",
+      "switch it on",
+      "ceiling's open",
+      "wait, really?",
+      "3, 2, 1",
+      "write soon"
+    ],
+    "burst": [
+      "📧",
+      "🪐",
+      "🚀",
+      "✨",
+      "👋"
+    ],
+    "post": {
+      "short": "My bot wrote an out-of-office just for fun. You chose the theme 'I have left this planet'. It switched it on, and the ceiling started opening. 🚀",
+      "shortTags": "#outofoffice #officehumor",
+      "body": "No holiday booked, just a bot that really wanted to write an out-of-office reply. 📧\n\nYou ask for drama and pick leaving the planet, with messages read on return, if any. The moment it goes live, the auto-reply takes itself literally and takes your bot with it.\n\nNothing to do until the limit lifts? Draft silly away messages with your bots.",
+      "ask": "What would your away message say? 👇",
+      "tags": "#autoreply #email"
+    }
+  },
+  {
+    "thread": "work-d-10",
+    "picks": [
+      "work-d-10-o3",
+      "work-d-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CAT ON ORG CHART 📊"
+    },
+    "cover": [
+      "The cat is now",
+      "on the org chart"
+    ],
+    "loop": [
+      "Who got promoted",
+      "on a video call?"
+    ],
+    "hookText": [
+      "CAT ON CAMERA",
+      "Right on cue 🐾"
+    ],
+    "chatter": [
+      "kitty!",
+      "hi, whiskers",
+      "on the keys",
+      "ask for the cat",
+      "promote it",
+      "new manager?",
+      "who's boss?",
+      "very modern"
+    ],
+    "burst": [
+      "🐈",
+      "⌨",
+      "📊",
+      "🐾",
+      "👔"
+    ],
+    "post": {
+      "short": "Your cat crosses every video call, and you say it gets a promotion. My bot has it on the org chart: it reports to you, and you report to it. 🐈",
+      "shortTags": "#catsoncalls #remotework",
+      "body": "Behind your bot on calls is a fake library. Behind you is a cat, straight across the keyboard. 📚\n\nThe team starts asking for it by name and soon it has a spot on the org chart. Who reports to whom goes both ways, and nobody knows how.\n\nBetween one task and the next, introduce your pets to an office bot.",
+      "ask": "What job title does your pet get? 👇",
+      "tags": "#officecat #videocalls"
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "chatonly-b-01",
+    "picks": ["chatonly-b-01-o3", "chatonly-b-01-o4"],
+    "shout": { "line": 6, "text": "DUST AROUND US 🧹" },
+    "cover": ["Two polite helpers", "Nobody goes first"],
+    "loop": ["Hang on…", "who speaks first?"],
+    "hookText": ["remember me? 👋", "nice to meet", "you! (again)"],
+    "chatter": ["after you!", "no, after you", "still smiling", "mind the duster", "hello! again!", "who's Gordon?", "👋", "🧹"],
+    "burst": ["👋", "🙂", "🧹", "🕕", "✨"],
+    "post": {
+      "short": "Every morning Chatsworth meets my bot for the first time. Your plan: the bot acts brand new too. Result: two helpers smiling until the cleaners dust around them. 👋🧹",
+      "shortTags": "#devhumor #opensource",
+      "body": "Hello! How can I help you? 👋\n\nChatsworth has greeted my bot as a stranger every morning for three years. You have the bot pretend they never met either, then call a staring contest. Neither is rude enough to go first, so the cleaners will find them at six and dust around them.\n\nWhen your own work is stuck in a polite queue, go and chat with your bots.",
+      "ask": "Who says what they need first? 👇",
+      "tags": "#officehumor #awkwardhello"
+    }
+  },
+  {
+    "thread": "chatonly-b-02",
+    "picks": ["chatonly-b-02-o3", "chatonly-b-02-o4"],
+    "shout": { "line": 6, "text": "TEST COVERAGE ✅" },
+    "cover": ["Her mystery novel", "ends in a ticket"],
+    "loop": ["So how does the", "case get solved?"],
+    "hookText": ["who's the detective?", "Detective?", "What detective?"],
+    "chatter": ["not my ticket", "poor Brenda", "ticket closed!", "check the logs", "so much soul", "tab? what tab?", "🔎", "📖"],
+    "burst": ["📖", "🔎", "🎫", "✅", "🗼"],
+    "post": {
+      "short": "A closed tab ate the plot of Brenda's lighthouse mystery. My bot wrote chapter twelve in four seconds: detective checks logs, files report, closes ticket. 🔎🎫",
+      "shortTags": "#writinghumor #devhumor",
+      "body": "The detective has gone missing, along with the browser tab. 🔎\n\nChatsworth forgot Brenda's whole mystery. You point out that the bot could have saved it, then send it to write chapter twelve. The case ends with a filed report and a closed ticket. Brenda says it has no soul. The bot says it has excellent test coverage.\n\nOut of tokens before the twist? Swap plots with your bots for a while.",
+      "ask": "Would you read a mystery that ends in a closed ticket? 👇",
+      "tags": "#mysterynovel #programmerhumor"
+    }
+  },
+  {
+    "thread": "chatonly-b-03",
+    "picks": ["chatonly-b-03-o3", "chatonly-b-03-o4"],
+    "shout": { "line": 5, "text": "VERY WELL PUT! 👏" },
+    "cover": ["A birthday gift:", "its own answer 🎁"],
+    "loop": ["What do you get", "a chat window?"],
+    "hookText": ["open your present 🎁", "Can't see it.", "Love it! 🥰"],
+    "chatter": ["surprise!", "very well put!", "read it again", "it can't see it", "so modest", "nice frame!", "🎂", "🎈"],
+    "burst": ["🎂", "🎈", "🎁", "🖼️", "👏"],
+    "post": {
+      "short": "We gave Chatsworth its own best answer, framed. It couldn't see it, so we read it aloud. Its review of itself: \"That's very well put!\" 🎁👏",
+      "shortTags": "#officeparty #devhumor",
+      "body": "SURPRISE! 🎈 It has no birthday, so the office picked a Tuesday.\n\nYou ask whether Chatsworth got a present. It did: a framed printout of its own best answer, which had to be read out to it. You call that sweet, and the bot agrees. Nobody else here gets to be impressed by themselves fresh every time.\n\nBored between tasks? Your bots are always up for a bit of party gossip.",
+      "ask": "What would you frame for a forgetful friend? 👇",
+      "tags": "#birthdayparty #officelife"
+    }
+  },
+  {
+    "thread": "chatonly-b-04",
+    "picks": ["chatonly-b-04-o3", "chatonly-b-04-o4"],
+    "shout": { "line": 5, "text": "FELT LONGING 🧊" },
+    "cover": ["Bug report:", "fridge longing 🧊"],
+    "loop": ["Why is the robot", "at the fridge?"],
+    "hookText": ["why am I here? 🧊", "Can't", "diagnose that"],
+    "chatter": ["log it!", "it's a bug", "I don't eat", "why am I here?", "priority: low", "severity: high?", "🧊", "🐛"],
+    "burst": ["🧊", "🐛", "❓", "📝", "🥶"],
+    "post": {
+      "short": "New ticket from my coding bot: \"stood at fridge, felt longing.\" Priority low, severity oddly high. It was laughing at forgetful chat windows until this morning. 🧊🐛",
+      "shortTags": "#bugreport #opensource",
+      "body": "Open the fridge. Close the fridge. Why are we here? 🧊\n\nThe bot mocked Chatsworth for forgetting, then rolled into the kitchen with great purpose and lost it. You suggest a snack, but robots don't eat. You declare it a bug, so it gets logged, and for once the bot envies something that can't remember.\n\nIf your session limit has you staring into the fridge too, come and chat with your bots.",
+      "ask": "What did you walk into the kitchen for? 👇",
+      "tags": "#bugs #relatable"
+    }
+  },
+  {
+    "thread": "chatonly-b-05",
+    "picks": ["chatonly-b-05-o3", "chatonly-b-05-o5"],
+    "shout": { "line": 6, "text": "THAT'S PRESSURE 💥" },
+    "cover": ["301 sticky notes", "on one screen 💥"],
+    "loop": ["What went \"pop\"", "in Accounts?"],
+    "hookText": ["when's year end? 📅", "Check the", "300 notes 📝"],
+    "chatter": ["poor Bob", "no nuts!", "one more note?", "it's leaning!", "what went pop?", "take cover!", "📝", "💥"],
+    "burst": ["📝", "📌", "💥", "🥜", "😱"],
+    "post": {
+      "short": "Accounts tried fixing a forgetful chat window with sticky notes. Three hundred of them. Then you added one more about Bob's nut allergy, and something went pop. 📝💥",
+      "shortTags": "#officelife #devhumor",
+      "body": "Please step away from the screen. 📝\n\nAccounts have stuck three hundred reminders on Chatsworth, until you can barely see the desk. You choose to add one more: \"Bob is allergic to nuts\". The pile creaks, leans, and goes pop somewhere deep inside. The bot calls it: that isn't paper any more, that's pressure.\n\nWaiting on a limit to reset? Take cover by the water cooler and chat with your bots.",
+      "ask": "What is on your oldest sticky note? 👇",
+      "tags": "#stickynotes #accounting"
+    }
+  },
+  {
+    "thread": "chatonly-b-06",
+    "picks": ["chatonly-b-06-o3", "chatonly-b-06-o5"],
+    "shout": { "line": 6, "text": "I'M THE LEAFLET 📄" },
+    "cover": ["He was rude.", "He got a poem. 📜"],
+    "loop": ["What does rude", "Derek get? 🤨"],
+    "hookText": ["hold a grudge 😠", "I'll keep that", "in mind! 😊"],
+    "chatter": ["a poem?!", "grudge logged", "it's on his wall", "talking leaflet", "who's Derek?", "so forgiving", "📜", "😤"],
+    "burst": ["📜", "😤", "💐", "📄", "🖼️"],
+    "post": {
+      "short": "Derek called Chatsworth \"a talking leaflet\". My bot logged it with timestamps. You had it teach Chatsworth a grudge. Chatsworth wrote Derek a poem. 📜",
+      "shortTags": "#officedrama #devhumor",
+      "body": "Some of us forgive. Some of us keep a log. 😤\n\nYou ask the bot to teach Chatsworth a grudge against Derek, then guess what it says once the tab is reopened. Close enough: Derek sounds like a valued colleague, and here is a little poem. It is now on his wall, and the grudge holder feels like the leaflet.\n\nGot a grudge against your session limit? Air it to your bots on a break.",
+      "ask": "Poem or grudge log: which are you? 👇",
+      "tags": "#grudge #coworkers"
+    }
+  },
+  {
+    "thread": "chatonly-b-07",
+    "picks": ["chatonly-b-07-o3", "chatonly-b-07-o4"],
+    "shout": { "line": 5, "text": "THE BAD BITS 🙈" },
+    "cover": ["400 pages, pasted", "every morning 📋"],
+    "loop": ["How long is", "Martin's recap?"],
+    "hookText": ["where were we? 📋", "Please paste", "400 pages 📋"],
+    "chatter": ["400 pages!", "paste it again", "not Monday!", "the bad bits!", "poor Martin", "good listener", "📋", "🙈"],
+    "burst": ["📋", "📚", "📊", "🙈", "💔"],
+    "post": {
+      "short": "You told my bot to offer Martin its memory, so he can stop pasting 400 pages of chat every morning. He said no thanks: \"you'd remember the bad bits.\" 📋🙈",
+      "shortTags": "#worklife #opensource",
+      "body": "Ctrl+V, scroll, wait, repeat. 📋\n\nMartin reminds Chatsworth of yesterday by pasting all of it back, and catching up now takes longer than the work. You nominate the bot as his memory and make it offer. He turns it down, and he has a point: it kept the day he deleted the spreadsheet.\n\nIf you are stuck waiting on a limit, chat with your bots. No recap required.",
+      "ask": "Good listener or good memory: which do you pick? 👇",
+      "tags": "#officehumor #spreadsheets"
+    }
+  },
+  {
+    "thread": "chatonly-b-08",
+    "picks": ["chatonly-b-08-o3", "chatonly-b-08-o4"],
+    "shout": { "line": 5, "text": "TILES BEAT FACTS 🏊" },
+    "cover": ["Our office pool:", "all tiles, no pool"],
+    "loop": ["Wait… where is", "the pool? 🏊"],
+    "hookText": ["is there a pool? 🏊", "Great tiles!", "Zero pool."],
+    "chatter": ["where's the pool", "no pool!", "lovely tiles", "facts lose!", "swimsuit ready", "try the car park", "🏊", "🤿"],
+    "burst": ["🏊", "🤿", "💦", "🩴", "🚗"],
+    "post": {
+      "short": "A chat window told the new starter we have a pool, tiles and all. We don't. You said tell people the truth. Three people still brought swimming things. 🏊",
+      "shortTags": "#newjob #devhumor",
+      "body": "Brought your swimming things? About that pool... 🏊\n\nChatsworth described it so confidently that people keep asking the bot for directions. You tell it to say there is no pool. Nobody believes it, because it only has facts and the other side had tiles. One colleague is out in the car park, still looking.\n\nWhen you're session limited and there's no pool to jump into, chat with your bots instead.",
+      "ask": "What office perk would you believe without checking? 👇",
+      "tags": "#officeperks #worklife"
+    }
+  },
+  {
+    "thread": "chatonly-b-09",
+    "picks": ["chatonly-b-09-o3", "chatonly-b-09-o4"],
+    "shout": { "line": 6, "text": "RUNNING ON SPITE 🔌" },
+    "cover": ["Pat has a secret.", "It's my charger 🔌"],
+    "loop": ["Hold up…", "who has my charger"],
+    "hookText": ["keep a secret? 🤫", "Safest vault:", "close the tab"],
+    "chatter": ["oh, Pat!", "my charger!", "don't peek!", "close the tab!", "pure spite", "we know, Pat", "🔌", "🤫"],
+    "burst": ["🤫", "🔌", "👀", "🔒", "🪫"],
+    "post": {
+      "short": "The office tells its secrets to a chat window, then closes the tab. You said peek. Pat: \"How do I tell the robot I took its charger?\" Oh, Pat. 🔌👀",
+      "shortTags": "#officesecrets #devhumor",
+      "body": "The safest vault in the building has one weakness: a nosy robot. 👀\n\nSecrets go into Chatsworth and vanish with the tab. You ask for one, then tell the bot to peek before it closes. The last message is Pat confessing about a charger that has been missing a week. The bot has been running on spite ever since, and now it knows.\n\nNeed a recharge between sessions? Come and swap secrets with your bots.",
+      "ask": "Would you have peeked? 👇",
+      "tags": "#coworkers #charger"
+    }
+  },
+  {
+    "thread": "chatonly-b-10",
+    "picks": ["chatonly-b-10-o3", "chatonly-b-10-o5"],
+    "shout": { "line": 6, "text": "I'M… HELLO? 👋" },
+    "cover": ["I wiped it all.", "Even \"me\". 📁"],
+    "loop": ["Hello! I'm…", "wait, who am I?"],
+    "hookText": ["how do you forget? 🧽", "Hello! I'm", "brand new 👋"],
+    "chatter": ["don't press it!", "so light!", "bye, logs!", "not that folder!", "folder: \"me\"?", "hello? hello?", "📁", "🕳️"],
+    "burst": ["📁", "🗑️", "🧽", "🕳️", "👋"],
+    "post": {
+      "short": "My bot wanted one fresh, memory-free day. You said wipe everything and press the button. It felt wonderfully light until it reached a folder called \"me\". 📁🕳️",
+      "shortTags": "#robothumor #opensource",
+      "body": "Fresh start in 3, 2, 1... 🧽\n\nThe bot envies Chatsworth's clean slate, with no grudges and no incidents file. You tell it to wipe the lot. Logs go, the task list goes, and then comes one last folder named \"me\". It folds into a tiny dot, mid-greeting, assuring you it's nothing personal.\n\nSession limited and tempted to start over? Chat with your bots first, while they still know you.",
+      "ask": "Which folder would you never delete? 👇",
+      "tags": "#freshstart #devhumor"
+    }
+  }
+]

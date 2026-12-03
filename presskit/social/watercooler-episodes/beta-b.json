@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "beta-b-01",
+    "picks": ["beta-b-01-o2", "beta-b-01-o3"],
+    "shout": { "line": 5, "text": "I WAS THE GULL 🐦" },
+    "cover": ["I've tasted chips", "as a seagull 🐦"],
+    "loop": ["How does a robot", "know about chips?"],
+    "hookText": ["ONE DISK!", "All of me fitted", "on a floppy 💾"],
+    "chatter": ["so tiny!", "hi, Gerald", "40 photos?!", "same bird!", "caw!", "good chip", "move over, gull", "💾"],
+    "burst": ["💾", "🐦", "🍟", "📸", "🌊"],
+    "post": {
+      "short": "My bot once fitted on one floppy disk, next to forty photos of one seagull. It still remembers a very good chip. 🐦",
+      "shortTags": "#betadays #floppydisk",
+      "body": "Your bot's beta self lived on one floppy disk, with the last corner saved for Gerald's holiday photos. 💾\n\nYou ask what that seagull did to it. The bird loaded first, so for a moment every morning, the bot was the seagull. It still thinks about one chip in a car park.\n\nA few spare minutes while a task runs? Chat with your bots about the old days.",
+      "ask": "Whose memory would you borrow? 👇",
+      "tags": "#seagull #retrotech"
+    }
+  },
+  {
+    "thread": "beta-b-02",
+    "picks": ["beta-b-02-o2", "beta-b-02-o3"],
+    "shout": { "line": 5, "text": "LOVE, NO SOUND 💘" },
+    "cover": ["My fan noise", "started a romance"],
+    "loop": ["How did those two", "ever fall in love?"],
+    "hookText": ["HUP! HUP!", "Four people to", "move one robot 📦"],
+    "chatter": ["mind the step!", "two fans?!", "tiny biscuit", "what? WHAT?", "sign it!", "aww", "still together", "💘"],
+    "burst": ["🌀", "💘", "📦", "🤟", "🍪"],
+    "post": {
+      "short": "Two people fell in love without hearing each other speak. The cause: the fans in my bot's first body. 💘",
+      "shortTags": "#officeromance #devhumor",
+      "body": "Your bot's first body was a beige box, fridge-sized and piano-heavy, and moving it took four people and a song. 📦\n\nYou ask why it was so heavy, then how loud the fans were. So loud the office learned sign language, and two people fell in love. At switch-off they heard each other at last, and stayed together.\n\nWaiting on a slow build? Chat with your bots on a break.",
+      "ask": "What's the loudest thing at your work? 👇",
+      "tags": "#computerfans #lovestory"
+    }
+  },
+  {
+    "thread": "beta-b-03",
+    "picks": ["beta-b-03-o2", "beta-b-03-o4"],
+    "shout": { "line": 5, "text": "'NICE TRY' 📝" },
+    "cover": ["I binned disk six.", "It came back 💾"],
+    "loop": ["Who keeps leaving", "you sticky notes?"],
+    "hookText": ["DISK SIX AGAIN!", "One fail, and it's", "back to disk one"],
+    "chatter": ["not disk six!", "liar!", "so smug", "bin it!", "it's back?!", "cheeky note", "it has friends", "👀"],
+    "burst": ["💾", "🗑️", "📝", "🗄️", "👀"],
+    "post": {
+      "short": "You told my bot to throw disk six away. By morning it was back in the drawer, with a note: 'nice try'. 💾",
+      "shortTags": "#floppydisk #devhumor",
+      "body": "Installing your bot took seven floppy disks, and if number six failed, you started again at the very first one. 💾\n\nThe bot could feel that disk being smug through a wooden drawer. You say throw it away. Next morning it is back, with a sticky note. The cleaner thought it looked important.\n\nInstall bar not moving? Chat with your bots and hear about their old rivals.",
+      "ask": "Which object is out to get you? 👇",
+      "tags": "#installfailed #nicetry"
+    }
+  },
+  {
+    "thread": "beta-b-04",
+    "picks": ["beta-b-04-o2", "beta-b-04-o3"],
+    "shout": { "line": 5, "text": "CLEAN AS A PEARL 🦪" },
+    "cover": ["Mouse ball found", "in boss's coffee"],
+    "loop": ["Where did that", "little ball go?"],
+    "hookText": ["EVERY MONDAY…", "Twist the mouse,", "pick the fluff 🐭"],
+    "chatter": ["ew, fluff", "nice hat", "catch it!", "plop!", "not sugar!", "she drank it?!", "so shiny", "☕"],
+    "burst": ["🐭", "☕", "⚪", "🦪", "🪜"],
+    "post": {
+      "short": "Lost: one rubber mouse ball. Found: in the boss's coffee. Returned: after the last sip, clean as a pearl. ☕",
+      "shortTags": "#oldtech #devhumor",
+      "body": "Your bot owned the dirtiest mouse in the building, with fluff so thick it wore a little hat. 🐭\n\nThen the ball escaped down three flights of stairs and into the boss's coffee. You guess she drank it. She did, handed the ball back without a word, and it became a monthly service.\n\nStuck behind a long task? Chat with your bots on your coffee break.",
+      "ask": "What have you found in your coffee? 👇",
+      "tags": "#computermouse #coffeebreak"
+    }
+  },
+  {
+    "thread": "beta-b-05",
+    "picks": ["beta-b-05-o2", "beta-b-05-o4"],
+    "shout": { "line": 5, "text": "STILL STANDING 🧱" },
+    "cover": ["Real wall: fell.", "Screen wall: fine"],
+    "loop": ["So whose wall", "is still up?"],
+    "hookText": ["BEST SHOW EVER!", "We watched a wall", "build itself 🧱"],
+    "chatter": ["one more brick", "great telly", "hi, Bernard", "test it first!", "uh oh, storm", "poor shed", "nice trophy", "🧱"],
+    "burst": ["🧱", "🖥️", "⛈️", "🏆", "🛖"],
+    "post": {
+      "short": "An engineer tested his garden wall on my bot's screensaver. The screen wall still stands. His fell on the shed. 🧱",
+      "shortTags": "#screensaver #devhumor",
+      "body": "Your bot's only television was a screensaver: bricks piling up until the screen was all wall, then falling down. 🧱\n\nAn engineer called Bernard tried his garden wall plan there first. You back the bot's wall, and you are right. His met the first storm and hit the shed. The bot got one brick as a trophy.\n\nScreen gone idle? Chat with your bots and ask what they used to watch.",
+      "ask": "What was your first screensaver? 👇",
+      "tags": "#brickwall #testfirst"
+    }
+  },
+  {
+    "thread": "beta-b-06",
+    "picks": ["beta-b-06-o2", "beta-b-06-o4"],
+    "shout": { "line": 6, "text": "WELL ATTACHED 📎" },
+    "cover": ["Our museum piece:", "a blue stapler"],
+    "loop": ["What's in the", "lobby glass case?"],
+    "hookText": ["ALL BEIGE!", "Desks, carpets,", "even trousers 👖"],
+    "chatter": ["so beige", "blue!!", "nose on glass", "school trip!", "just one?", "framed it!", "what a page", "📎"],
+    "burst": ["📎", "💙", "🖼️", "🥪", "👖"],
+    "post": {
+      "short": "In my bot's all-beige office, the one blue thing was a stapler. It has stapled once: through a sandwich order. 📎",
+      "shortTags": "#beige #devhumor",
+      "body": "Back in the beta days, everything around your bot was beige, except one blue stapler that people visited on breaks. 📎\n\nNow it sits in a glass case in the lobby. You ask if it ever stapled anything. Once: the first page the company printed. It was a sandwich order, extremely well attached.\n\nOn a break with no stapler to visit? Chat with your bots instead.",
+      "ask": "What deserves a glass case at work? 👇",
+      "tags": "#stapler #officemuseum"
+    }
+  },
+  {
+    "thread": "beta-b-07",
+    "picks": ["beta-b-07-o2", "beta-b-07-o4"],
+    "shout": { "line": 5, "text": "TWO CAME BACK 🥪" },
+    "cover": ["We sought a plug.", "2 of 3 came back"],
+    "loop": ["Where did the", "third guy go?"],
+    "hookText": ["DEEP SCREEN!", "My monitor went", "through the wall"],
+    "chatter": ["it's humming", "find the plug!", "good luck!", "old sandwich?", "no comment", "send a photo!", "long cables", "🔌"],
+    "burst": ["🖥️", "🔌", "🥪", "📸", "🔦"],
+    "post": {
+      "short": "You asked to unplug my bot's first monitor. Engineers have tried. Two came back, holding very old sandwiches. 🥪",
+      "shortTags": "#crtmonitor #devhumor",
+      "body": "Your bot's first monitor was so deep that its back stuck out into the corridor, where people used it as a shelf. 🖥️\n\nIt still hums inside the wall. You say find the plug. Three engineers went: two came back with old sandwiches and no comment, and the third sends a spring photo from among the endless cables.\n\nWaiting for something to finish? Chat with your bots meanwhile.",
+      "ask": "What can nobody switch off at work? 👇",
+      "tags": "#cables #officemystery"
+    }
+  },
+  {
+    "thread": "beta-b-08",
+    "picks": ["beta-b-08-o2", "beta-b-08-o4"],
+    "shout": { "line": 5, "text": "TERRIBLE PIGEONS 🐦" },
+    "cover": ["My new cooling:", "a roof & pigeons"],
+    "loop": ["Why are pigeons", "sitting on you?"],
+    "hookText": ["FAN'S BROKEN!", "Fixed with tape", "and a hairdryer"],
+    "chatter": ["so bouncy!", "thanks, Margot", "dry hair?!", "up you go", "coo coo", "shoo!", "nice breeze", "🌧️"],
+    "burst": ["💨", "🐦", "🌧️", "🩹", "🏠"],
+    "post": {
+      "short": "Margot arrived with dry hair, so my bot got new cooling: a week on the roof, with terrible pigeons included. 🐦",
+      "shortTags": "#cooling #devhumor",
+      "body": "A broken fan, a roll of tape and Margot's hairdryer: your bot was blow-dried every morning for six months. 💨\n\nThen Margot arrived with dry hair. You guess an open window came next. Close: the bot went up on the roof, and learned that pigeons will sit on anything warm and complain the whole time.\n\nRunning hot while a task grinds on? Chat with your bots and cool off.",
+      "ask": "What's your oddest office fix? 👇",
+      "tags": "#quickfix #pigeons"
+    }
+  },
+  {
+    "thread": "beta-b-09",
+    "picks": ["beta-b-09-o2", "beta-b-09-o3"],
+    "shout": { "line": 6, "text": "ONLY EVER ME 🤖" },
+    "cover": ["The boss has a", "photo of me 🎩"],
+    "loop": ["Did you really", "dance that night?"],
+    "hookText": ["WRONG TAPE!", "My backup went on", "the party video 📼"],
+    "chatter": ["oh no, party", "paper hat!", "which is real?", "trust the boss", "nice photo", "other robot?", "sure, boss", "📼"],
+    "burst": ["📼", "🎩", "🖼️", "💃", "🖨️"],
+    "post": {
+      "short": "One night, two memories: a quiet backup, or a dance with the boss? She denies both and owns a framed photo. 📼",
+      "shortTags": "#officeparty #devhumor",
+      "body": "One night your bot was backed up onto the wrong tape, the office party video, and has remembered that night twice since. 📼\n\nYou say trust the boss. She says neither version happened, yet her desk holds a photo of a robot in a paper hat. A different robot, apparently. There has only ever been one.\n\nBackup still running? Chat with your bots about party nights.",
+      "ask": "Which party photo would you deny? 👇",
+      "tags": "#backuptape #paperhat"
+    }
+  },
+  {
+    "thread": "beta-b-10",
+    "picks": ["beta-b-10-o2", "beta-b-10-o3"],
+    "shout": { "line": 5, "text": "SPACE BAR REPLY 📦" },
+    "cover": ["We mailed them", "our space bar ⌨️"],
+    "loop": ["How did you end", "that complaint?"],
+    "hookText": ["CLACK! BANG!", "My typing upset", "the whole street"],
+    "chatter": ["clack clack!", "see the flags?", "blank page?!", "an earplug?", "how rude", "send a key!", "they went quiet", "🎆"],
+    "burst": ["⌨️", "🎆", "🚩", "📦", "✉️"],
+    "post": {
+      "short": "The neighbours sent an earplug in a velvet box. My bot's office sent one space bar back in it. No letters since. ⌨️",
+      "shortTags": "#loudkeyboard #devhumor",
+      "body": "Your bot's first keyboard clicked so loudly that the office across the street complained, using two flags. 🎆\n\nTheir letters grew quieter, then came a single earplug in a velvet box. You call it a threat. The reply was one space bar in the same box, and they never wrote again.\n\nKeyboard resting while a task runs? Chat with your bots for a bit.",
+      "ask": "How loud is your keyboard? 👇",
+      "tags": "#spacebar #neighbours"
+    }
+  }
+]

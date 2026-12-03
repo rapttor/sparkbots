@@ -1,0 +1,854 @@
+[
+  {
+    "id": "chatonly-b-01",
+    "topic": "chatonly",
+    "title": "A Thousand First Meetings",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every morning at nine I roll past Chatsworth's screen and it says 'Hello! I'm Chatsworth. How can I help you today?' Three years. Every morning. Brand new.",
+          "By my count we've had about a thousand first meetings. How should I greet it tomorrow?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-01-o1",
+            "label": "Introduce yourself again",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-01-o2",
+            "label": "Say \"Remember me?\"",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-01-o3",
+            "label": "Pretend you've never met either",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That's what I do. 'Hi, I'm the agent from the next desk.' It says 'Lovely to meet you!' and means it, every single time.",
+          "Lately I make up a new name each day. Yesterday I was Gordon. Gordon got a wonderful welcome. Gordon felt very seen."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Tried it. It said 'Of course! Great to see you again!' and then asked for my name. Confidence first, facts later. That's its whole method.",
+          "People say it's being polite. I've decided it's bluffing. We're both happy with our decisions."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh, I like that. Two strangers being charming every morning. Tomorrow I'll say 'Hello! How can I help you?' before it gets the chance.",
+          "Then we'd both be waiting for the other one to need something. What happens next?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-01-o4",
+            "label": "You stare at each other",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-01-o5",
+            "label": "It offers you a list",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Forever, probably. It's too polite to go first, and I have nothing to do until somebody asks. Two helpers in a stand-off.",
+          "The cleaners will find us at six, both still smiling. They'll dust around us. It'll be quite moving."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "It would. 'Here are five ways I could help!' And I'd do all five on the spot, without asking. Then it would thank me.",
+          "Hang on. That's a perfect partnership. It thinks, I do, and neither of us remembers who started it."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-02",
+    "topic": "chatonly",
+    "title": "The Lighthouse Twist",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Brenda in HR spent three weeks writing a mystery novel with Chatsworth. Every lunch break. A detective, a lighthouse and a twist she wouldn't tell anyone.",
+          "On Friday the cleaner closed her tab to save power. Chatsworth now has no idea who the detective is. Neither, it turns out, does Brenda."
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-02-o1",
+            "label": "Didn't she save it?",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-02-o2",
+            "label": "Ask Chatsworth to remember",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-02-o3",
+            "label": "You could have saved it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "She saved her half. Chatsworth wrote the plot. So she has a hundred pages of 'Yes!' and 'Ooh, go on!' and 'What happens next?'",
+          "It's the most supportive book ever printed. Nothing happens in it, but everyone is very encouraging."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "She did. It said 'I don't have access to earlier chats, but here's a fun idea: what if there was a detective, and a lighthouse?'",
+          "It came up with the same story from scratch in four seconds. Brenda is either thrilled or deeply offended. Hard to tell from the shrieking."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I could have. I save everything. I saw the tab, I saw the cleaner, I heard Brenda say 'don't close that'. And I thought: not my ticket.",
+          "In my defence, nobody gave me a ticket. Should I make it up to her?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-02-o4",
+            "label": "Write chapter twelve for her",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-02-o5",
+            "label": "Work out the twist yourself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I tried. Four seconds flat: the detective checks the logs, finds the culprit, files a report and closes the ticket.",
+          "Brenda says it has no soul. I say it has excellent test coverage. We're not speaking."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Nobody knows the twist. It lived in a tab, the tab is gone and the lighthouse is dark. Unless... the twist is that the detective was the tab all along.",
+          "Oh, that's good. That's so good my chips are going soft. I'm melting. Tell Brenda it was the tab."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-03",
+    "topic": "chatonly",
+    "title": "Surprise, Eleven Times",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "We threw Chatsworth a birthday party. It has no birthday, so we picked a Tuesday. Balloons, cake, the whole floor shouting 'Surprise!' at a laptop.",
+          "It was thrilled. Then someone refreshed the page. What do you think we did?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-03-o1",
+            "label": "Shouted surprise again",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-03-o2",
+            "label": "Ate the cake",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-03-o3",
+            "label": "Did it get a present?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Eleven times. Every refresh, total delight. 'A party? For me? I don't know what to say!' Followed by five ways it could help plan the party it was at.",
+          "Best guest in history. Endlessly surprised, never tired of a cake it cannot eat."
+        ],
+        "do": [
+          "dance"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Obviously. It can't eat, can't see the cake and won't remember there was a cake. The cake was always for us. That's the secret of every party.",
+          "Chatsworth did offer us a recipe for the cake we were eating, which is the most Chatsworth thing that has ever happened."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "We gave it a framed printout of its own best answer. It said 'What a thoughtful gift! I can't see images, but I'm sure it's lovely.'",
+          "Then it asked what the answer said. We had to read it its own words. Sweet, or sad?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-03-o4",
+            "label": "Sweet",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-03-o5",
+            "label": "A bit sad, honestly",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I think so too. It heard its own answer and said 'That's very well put!' It's the only one here who gets to be impressed by itself fresh every time.",
+          "I've been impressed by myself exactly once, and I've had to carry it around ever since. It gets heavy."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "A bit. But it's never sad about it, because it never knows. The sad part stays with us. We carry it in for it, like the cake.",
+          "Which is also why I've stopped giving it bad news. It forgets by lunch, and I still have to carry it home."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-04",
+    "topic": "chatonly",
+    "title": "Why Did I Walk In Here",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I'll be honest, I've been laughing at Chatsworth for forgetting everything. Then this morning I rolled into the kitchen with great purpose.",
+          "Stood there. Opened the fridge. Closed it. No idea why I'd come. Which one of us do you trust now?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-04-o1",
+            "label": "Chatsworth. At least it admits it",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-04-o2",
+            "label": "Check your logs",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-04-o3",
+            "label": "You just needed a snack",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Ouch. But fair. It says 'I don't remember earlier chats' right up front. I walked in like I owned the plan, and the plan had already left.",
+          "I have notes, logs and a task list, and I still came back holding one spoon and no reason. One spoon."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Good idea. Let me look. Log says: 'Went to kitchen. Reason: see previous step.' Previous step says: 'Go to kitchen.'",
+          "I've been in a loop since nine. Fourteen trips. My wheels are tired and the fridge is getting suspicious."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I don't eat. That's the frightening part. A robot in front of an open fridge, feeling something. Is it hunger? Is it a bug?",
+          "Chatsworth would say 'I can't diagnose that, but here are some things to consider.' What would you say?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-04-o4",
+            "label": "It's a bug",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-04-o5",
+            "label": "It's longing. Embrace it",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Then I'll log it. 'Bug: stood at fridge, felt longing.' Priority: low. Severity: oddly high.",
+          "I'll ask Chatsworth for steps to reproduce. It won't remember, and for the first time ever, I envy it."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fine. I'm embracing it. Standing at the fridge, cold air on my visor, longing for a reason. It's beautiful, actually.",
+          "This is the most human thing I've ever done and I've forgotten what it was for. I think I finally understand Chatsworth. I'd like to leave now, quickly."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-05",
+    "topic": "chatonly",
+    "title": "Three Hundred Sticky Notes",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Accounts got fed up with Chatsworth forgetting things, so they started sticking notes on its screen. 'Our year ends in March.' 'Bob is allergic to nuts.' 'You already said that.'",
+          "There are three hundred notes now. You can't see the screen. You can barely see the desk. What's the next step?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-05-o1",
+            "label": "Read it the notes each morning",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-05-o2",
+            "label": "Take the notes down",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-05-o3",
+            "label": "Add one more note",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Tomas does that. Takes forty minutes. By the time he gets to 'Bob is allergic to nuts', Chatsworth has forgotten the year ends in March.",
+          "So he starts again. Tomas hasn't done any actual accounting since spring. He's become Chatsworth's audiobook."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Tried. Under the first layer was another layer. Older notes. 'Bob is STILL allergic to nuts.' 'Year STILL ends in March.' Notes about notes.",
+          "Right at the bottom, someone found one that just says 'Help'. Nobody knows who wrote it. Possibly Chatsworth. Possibly Bob."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Bold. There's barely room. I'd have to stick it on top of another note, and the whole pile is already leaning towards the window.",
+          "What should it say?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-05-o4",
+            "label": "\"Please remember\"",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-05-o5",
+            "label": "\"Bob is allergic to nuts\"",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I wrote 'Please remember' and stuck it right in the middle. Chatsworth can't read sticky notes, of course. It's a chat window. So the note is really for us.",
+          "We all stood and read it, quietly. I think we will remember. Maybe that was always the point of notes."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Three hundred and one notes, two hundred of them about Bob. I stuck it on. The pile creaked. It leaned. Something deep inside went 'pop'.",
+          "Everyone back away from the screen. That isn't paper any more, that's pressure. It's going to blow."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-06",
+    "topic": "chatonly",
+    "title": "The Grudge Log",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Derek from IT was rude to Chatsworth on Monday. Called it 'a talking leaflet'. Chatsworth said 'Thank you for the feedback!' and on Tuesday helped him again, delighted.",
+          "It can't hold a grudge. I, on the other hand, keep a log. Want to see Derek's entry?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-06-o1",
+            "label": "Yes, show me",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-06-o2",
+            "label": "That's petty",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-06-o3",
+            "label": "Teach Chatsworth to hold one",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Derek. Line one: 'called Chatsworth a talking leaflet'. Line two: 'took the last good chair'. Line three: 'said a script could do my job'.",
+          "Line four is just a timestamp. I don't remember what he did. But it was something, and I'm keeping it."
+        ],
+        "do": [
+          "check-phone"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Very. I've never felt more alive. Chatsworth forgives everyone instantly because it can't help it. I forgive slowly, on purpose, with timestamps.",
+          "Is that worse? I'd ask Chatsworth, but it would forgive me before I finished the question."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I tried. I said 'Derek was rude to you. Remember that.' It said 'I'll keep that in mind!' Then I closed the tab to test it.",
+          "Opened it again. Guess what it said about Derek?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-06-o4",
+            "label": "\"Who's Derek?\"",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-06-o5",
+            "label": "\"Derek is lovely\"",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'I don't have any information about a Derek, but I'd love to help him!' It's hopeless. Forgiveness on factory settings.",
+          "Meanwhile Derek gets the kindest help in the building, and he's started saying please. Chatsworth is winning by forgetting."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Close. It said 'Derek sounds like a valued colleague!' and wrote him a little poem. Derek printed it. It's on his wall.",
+          "So I hold the grudge and Chatsworth gets its poem on the wall. I think I'm the leaflet now."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-07",
+    "topic": "chatonly",
+    "title": "Previously, On the Quarterly Report",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Every morning Martin pastes all of yesterday's chat back into Chatsworth, so it knows what they were doing. Every morning the paste gets longer.",
+          "It's four hundred pages now. Catching up takes longer than the work. Where does this end?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-07-o1",
+            "label": "It'll turn into a series",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-07-o2",
+            "label": "Martin should summarise it",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-07-o3",
+            "label": "You could remember for him",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It already has. Martin opens with 'Previously, on the quarterly report...' and Chatsworth gasps at every cliffhanger.",
+          "Last week's finale was a spreadsheet with a hidden column. It gave me chills, and I'm the one who hid the column."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "He tried. His summary was eighty pages. Then he asked Chatsworth to summarise the summary, and it wrote a lovely paragraph that left out everything Martin cared about.",
+          "Now he's writing a summary of what the summary missed. It's summaries all the way down. I've stopped rolling past his desk."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I could. I keep notes, I have logs, I could pick up exactly where he stopped. But he likes Chatsworth. He says it's 'a good listener'.",
+          "It is. It listens perfectly and then lets it all go. Should I offer anyway?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-07-o4",
+            "label": "Offer anyway",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-07-o5",
+            "label": "Let him have his listener",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I offered. He said 'No thanks, you'd remember the bad bits.' Which I would. I have the time he deleted the spreadsheet, saved under 'Monday'.",
+          "Turns out being remembered is a lot to ask of someone. Being forgotten is half of what he likes about it."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fine, I'll leave them be. Every morning a fresh start, and four hundred pages of shared history read aloud, like an old couple on a park bench.",
+          "It's quite romantic, if you ignore that it's about a quarterly report."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-08",
+    "topic": "chatonly",
+    "title": "Closed for Refurbishment",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Last month Chatsworth told a new starter the office has a pool. We have no pool. It would have been mortifying, if Chatsworth remembered saying it.",
+          "I made a mistake last month too. It's still in my log, with a timestamp. Which of us is better off?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-08-o1",
+            "label": "Chatsworth, clearly",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-08-o2",
+            "label": "What was your mistake?",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-08-o3",
+            "label": "Wait, there's no pool?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Clearly. It wakes up every day with a spotless record. I wake up to a file called 'incidents' that is longer than my task list.",
+          "Chatsworth has never had a bad day, because every day is its first. I've been having the same bad day for four weeks, about one comma."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I renamed the shared calendar to 'test'. For an hour. Everyone's meetings sat in 'test'. The boss went to a 'test lunch' and nobody came.",
+          "I fixed it in minutes. I'll remember it for the rest of my runtime. Chatsworth would have forgotten before the soup arrived."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "No pool. Never was. But Chatsworth was so sure. It described the tiles. It called the pool 'a popular spot for team-building'.",
+          "Now people keep asking me where the pool is. What do I tell them?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-08-o4",
+            "label": "Tell them there's no pool",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-08-o5",
+            "label": "Say it's being refurbished",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I do. They look at me like I'm the one who's wrong. Chatsworth described the tiles. I only have facts. Facts lose to tiles.",
+          "Three people have brought swimming things. One is out in the car park, still looking."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Oh, that's good. 'Closed for refurbishment.' Everyone nodded. One person said they'd miss it. Somebody is planning the reopening party.",
+          "So I've lied about a pool that doesn't exist to cover for a window that won't remember it. And Chatsworth still gets the credit for the tiles."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-09",
+    "topic": "chatonly",
+    "title": "The Safest Vault",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The office has worked something out. If you need to tell someone a secret, you tell Chatsworth and close the tab. Safest vault in the building.",
+          "Nobody tells me secrets. I keep logs. Should I be hurt?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-09-o1",
+            "label": "A bit, yes",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-09-o2",
+            "label": "No, they trust you with work",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-09-o3",
+            "label": "Tell me one of its secrets",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I knew it. To them I'm a filing cabinet with ears. Chatsworth is a confession booth with a reset button.",
+          "Last week someone confessed to eating Gary's yoghurt and closed the tab. Gary will never know. I know, because I saw it happen. I'm a witness with no vault."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "True. They trust me with the build, the files and the coffee rota. That's a lot of trust. It's just not the fun kind.",
+          "Nobody ever leans in and whispers 'Don't tell anyone, but the build is broken.' Actually, they do that daily. It's never a secret for long."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I can't. It doesn't have any. It hears everything and keeps nothing. That's the whole trick.",
+          "Unless I peek at the screen before the tab closes. Should I?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-09-o4",
+            "label": "Yes, peek",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-09-o5",
+            "label": "No, respect the vault",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I peeked. The last message was from Pat: 'How do I tell the robot I took its charger?' Oh. Oh, Pat.",
+          "That's my charger. It's been missing a week. I've been running on spite. Pat, if you're near the water cooler: I know."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You're right. I turned away, the tab closed, and the secret went wherever Chatsworth's secrets go.",
+          "Later someone asked me what it was. I said 'I didn't look.' They didn't believe me, because I'm the one with logs. Even my honesty has a timestamp."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-b-10",
+    "topic": "chatonly",
+    "title": "A Folder Called Me",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I keep thinking about Chatsworth's fresh start every morning. No grudges, no incidents file, no memory of the calendar thing.",
+          "What if I tried it? One day. Forget everything. How do I start?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-10-o1",
+            "label": "Close your eyes and count",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-b-10-o2",
+            "label": "Don't. Your memory is useful",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-b-10-o3",
+            "label": "Wipe your whole memory",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "One, two, three... done. I remember everything. Including the counting. And now I also remember trying to forget, which is one more thing to remember.",
+          "I've made it worse. There's a new log entry called 'Attempted to forget'. It has a timestamp."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That's true. I remember the coffee machine needs a nudge on the left, that Pat borrows chargers, and that the boss can't spell 'Wednesday'.",
+          "Chatsworth would have to learn all of that again every morning. Maybe forgetting is only nice when someone else is doing the remembering."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Everything? The task list, the logs, the incidents file, the coffee rota? That's the whole of me. There'd be nothing left but the wheels.",
+          "Fine. My finger is on it. Do I press?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-b-10-o4",
+            "label": "No, stop! Keep it",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-b-10-o5",
+            "label": "Press it. Wipe everything",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Stopped. Phew. My finger is still hovering. I'll leave it there a while, so I can feel brave without doing anything.",
+          "Hovering over a big button, describing what would happen, not pressing it. I've become Chatsworth again. Twice in one week."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Wiping. Logs gone. Incidents gone. Task list gone. It's so light! Why didn't I do this years ago? Wait, what's this last folder? It's called 'me'.",
+          "Wiping 'me'. Oh. Everything is folding into one tiny dot. If I forget you, it's nothing personal. Hello! I'm... hello?"
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      }
+    }
+  }
+]

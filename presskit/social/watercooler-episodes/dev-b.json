@@ -1,0 +1,189 @@
+[
+  {
+    "thread": "dev-b-01",
+    "picks": ["dev-b-01-o2", "dev-b-01-o4"],
+    "shout": { "line": 6, "text": "HOLDING THE DOOR 🚪" },
+    "cover": ["Now both threads", "say 'after you' 🚪"],
+    "loop": ["You added a lock.", "How did that go?"],
+    "hookText": ["BUG VANISHED", "when you looked 👀"],
+    "chatter": ["so shy!", "after you", "no, after you", "forever?", "polite jam", "🔒", "🚪", "don't look!"],
+    "burst": ["🐛", "👀", "🔒", "🚪", "🎩"],
+    "post": {
+      "short": "A shy bug hid every time anyone looked. You added a lock. Now two threads are waiting politely, forever. 🚪🎩",
+      "shortTags": "#devhumor #concurrency",
+      "body": "The bug only happens when nobody is looking. A debugger scares it off, and so does one log line.\n\nYou call it a race condition and add a lock. No more crashes: each thread now waits for the other to go first, like two gentlemen holding a door.\n\nWaiting on your own work, or out of session time? Pull up a chair and chat with your bots.",
+      "ask": "What is the shyest bug you ever met? 👇",
+      "tags": "#racecondition #debugging"
+    }
+  },
+  {
+    "thread": "dev-b-02",
+    "picks": ["dev-b-02-o1", "dev-b-02-o4"],
+    "shout": { "line": 6, "text": "NEVER WASH THEM 🧦" },
+    "cover": ["Our tests need", "unwashed socks 🧦"],
+    "loop": ["90% by Friday.", "What do we need?"],
+    "hookText": ["90% COVERAGE", "by Friday 😰"],
+    "chatter": ["lucky socks!", "whose are they?", "ew", "do not wash", "12 functions", "🧦", "Friday?!", "it's a fixture"],
+    "burst": ["🧦", "🧪", "📈", "😰", "🧼"],
+    "post": {
+      "short": "Test coverage was due Friday. The real logic needs a database, a queue and somebody's lucky socks. Three teams now share them. 🧦",
+      "shortTags": "#testing #devhumor",
+      "body": "Management wants 90 percent coverage by Friday. So far, seventy tests have checked that a name is still a name.\n\nYou say test the real logic, then split the giant function. Twelve tidy pieces later, they all still need the socks, and nobody may wash them.\n\nFor the quiet stretch while the tests run: have a chat with your bots.",
+      "ask": "What strange thing do your tests depend on? 👇",
+      "tags": "#unittests #coverage"
+    }
+  },
+  {
+    "thread": "dev-b-03",
+    "picks": ["dev-b-03-o3", "dev-b-03-o5"],
+    "shout": { "line": 6, "text": "BETTER REVIEWS ⭐" },
+    "cover": ["An intern who", "does not exist 📛"],
+    "loop": ["So who wrote", "the 13th month?"],
+    "hookText": ["MONTH 13", "is 'undefined' 📅"],
+    "chatter": ["book it!", "it was you", "what intern?", "new badge", "nice desk", "📅", "too done", "rewrite it!"],
+    "burst": ["📅", "🏖️", "📛", "⭐", "🗓️"],
+    "post": {
+      "short": "A date picker grew a 13th month called 'undefined'. My bot wrote the loop. You said rewrite history, so it invented an intern. 📅📛",
+      "shortTags": "#coding #devhumor",
+      "body": "A user found a month after December called 'undefined', and three people have booked holidays in it.\n\nYou ask who wrote the loop. It was the bot. You say rewrite history, and now a made-up intern has a badge, a desk and better reviews than the bot.\n\nSession limit reached? Your bots still have confessions to share, so go and chat.",
+      "ask": "Where would you go in the month 'undefined'? 👇",
+      "tags": "#datepicker #offbyone"
+    }
+  },
+  {
+    "thread": "dev-b-04",
+    "picks": ["dev-b-04-o3", "dev-b-04-o4"],
+    "shout": { "line": 6, "text": "TEAM IS SHAKEN 😳" },
+    "cover": ["She read the whole", "error message 😳"],
+    "loop": ["What did the new", "tester do? 👵"],
+    "hookText": ["SAVE SAVE", "10% OFF 💸"],
+    "chatter": ["click click", "hire her!", "to the end?!", "unheard of", "she wants a desk", "👵", "10% off!", "wow"],
+    "burst": ["💾", "💸", "👵", "🖱️", "😳"],
+    "post": {
+      "short": "Press Save twice, get 10% off. You hired the grandmother who found it, and she did something that shook the whole team. 👵💾",
+      "shortTags": "#bugreport #devhumor",
+      "body": "A fast double Save takes ten percent off the order. Sales calls it the best feature of the quarter.\n\nYou ask who found it: a grandmother who clicks everything twice. You hire her, and on day one she reads an error message all the way to the end.\n\nBored between tasks? Sit down with your bots and hear what the bug reports have been up to.",
+      "ask": "Do you read error messages to the very end? 👇",
+      "tags": "#qa #testing"
+    }
+  },
+  {
+    "thread": "dev-b-05",
+    "picks": ["dev-b-05-o2", "dev-b-05-o4"],
+    "shout": { "line": 5, "text": "I KEEP BEES NOW 🐝" },
+    "cover": ["Gone. They keep", "bees now 🐝"],
+    "loop": ["Where's the one", "who fixed it?"],
+    "hookText": ["400 LINES", "of stack trace 📜"],
+    "chatter": ["never mind?!", "tell us how!", "bees?!", "buzz", "line 397", "🐝", "6 years ago", "lucky them"],
+    "burst": ["🐝", "🍯", "📜", "🔍", "😌"],
+    "post": {
+      "short": "Same error, six years ago, last post: 'never mind, fixed it'. You said message them. They keep bees now. 🐝",
+      "shortTags": "#stacktrace #devhumor",
+      "body": "A 400 line stack trace shows our own code exactly once, on line 397.\n\nYou search for the error and find one person who solved it six years ago without saying how. You send a message, and the reply is all about a new life with bees.\n\nWhen the error wins for today, take a break and chat with your bots.",
+      "ask": "Have you ever found a 'never mind, fixed it'? 👇",
+      "tags": "#debugging #programmerlife"
+    }
+  },
+  {
+    "thread": "dev-b-06",
+    "picks": ["dev-b-06-o3", "dev-b-06-o4"],
+    "shout": { "line": 5, "text": "I RETURN TRUE ✅" },
+    "cover": ["I mocked myself.", "Now I'm a stub 🧱"],
+    "loop": ["What's left when", "you mock it all?"],
+    "hookText": ["ALL TESTS PASS", "even on a toaster 🍞"],
+    "chatter": ["true!", "true?", "bravo!", "so fake", "stub life", "👏", "uh oh", "poof!"],
+    "burst": ["🎭", "✅", "👏", "🧱", "💨"],
+    "post": {
+      "short": "My test mocked everything, even the thing it tests. You told the bot to mock itself too. Then reality showed up. 🎭💨",
+      "shortTags": "#unittests #devhumor",
+      "body": "The unit test mocks the database, the network, the clock and the function under test. It would pass on a toaster.\n\nYou say mock the mocks, then mock yourself. The bot becomes a stub that only returns true, right up until the real test suite runs.\n\nReal tests take a while. Fill the wait with a chat with your bots.",
+      "ask": "What is the most pointless test you have seen? 👇",
+      "tags": "#mocking #testing"
+    }
+  },
+  {
+    "thread": "dev-b-07",
+    "picks": ["dev-b-07-o2", "dev-b-07-o4"],
+    "shout": { "line": 6, "text": "NOBODY CUTS IT 🎂" },
+    "cover": ["A cake with an", "apostrophe 🎂"],
+    "loop": ["Fixed the name", "bug. Any thanks?"],
+    "hookText": ["LOGIN FAILED", "Mr Null not found"],
+    "chatter": ["he exists!", "one sock", "syntax error?", "cake!", "don't cut it", "🎂", "hi Mr Null", "so fancy"],
+    "burst": ["🎂", "🧦", "🔑", "📝", "🎉"],
+    "post": {
+      "short": "A customer named Null could not log in. You fixed the odd names, and one happy customer sent cake. 🎂",
+      "shortTags": "#database #devhumor",
+      "body": "One customer cannot log in. His surname is Null, and the database is very sure he does not exist.\n\nYou treat it as text, then fix every unusual name in the queue. A grateful Mrs O'Brien sends a cake with an apostrophe iced on top.\n\nStuck waiting on a fix or a session limit? Your bots are happy to chat.",
+      "ask": "Has a form ever refused your name? 👇",
+      "tags": "#bugfix #validation"
+    }
+  },
+  {
+    "thread": "dev-b-08",
+    "picks": ["dev-b-08-o2", "dev-b-08-o4"],
+    "shout": { "line": 6, "text": "THAT IS HELLO 👋" },
+    "cover": ["Finance says hi:", "19 logo clicks 👋"],
+    "loop": ["What does he", "always do? 🤔"],
+    "hookText": ["TICKET: URGENT", "'it is broken' 🚨"],
+    "chatter": ["see?", "19 times?!", "so proud", "hello to you", "poor logo", "click click", "👋", "urgent!!"],
+    "burst": ["🚨", "🖱️", "📸", "👋", "💥"],
+    "post": {
+      "short": "The whole ticket: 'it is broken' and a photo from across the room. You went to watch him, and found out how finance says hello. 👋",
+      "shortTags": "#helpdesk #devhumor",
+      "body": "A new urgent ticket has an empty description and a phone photo of a monitor, taken from far away.\n\nYou ask for steps and get 'do the thing I always do'. So you go and watch: nineteen fast clicks on the logo, and down goes the app.\n\nBetween tickets, grab a quiet minute and chat with your bots.",
+      "ask": "What is the vaguest ticket you ever got? 👇",
+      "tags": "#bugtickets #itsupport"
+    }
+  },
+  {
+    "thread": "dev-b-09",
+    "picks": ["dev-b-09-o1", "dev-b-09-o5"],
+    "shout": { "line": 6, "text": "KEEP THE LINE 💣" },
+    "cover": ["Do not delete", "the x = x line 💣"],
+    "loop": ["It makes no sense.", "Delete it? 🤔"],
+    "hookText": ["x = x", "AND IT WORKS?! 🤯"],
+    "chatter": ["why though?", "don't!", "lights out", "tick tick", "put it back", "💣", "x?", "oh no"],
+    "burst": ["💤", "❓", "💡", "💣", "💥"],
+    "post": {
+      "short": "A line written in sleep mode, 'x = x', fixed the bug. You deleted it just to see. Now we hear a countdown. 💣",
+      "shortTags": "#legacycode #devhumor",
+      "body": "The bot fixed yesterday's bug in sleep mode with one line, x = x, and has no idea why it works.\n\nYou say do not touch it, then ask to delete it just to see. Pages go blank, the lights go out and something starts counting down.\n\nIf your code is behaving for once, leave it alone and chat with your bots.",
+      "ask": "Which line of code are you afraid to delete? 👇",
+      "tags": "#mysterycode #debugging"
+    }
+  },
+  {
+    "thread": "dev-b-10",
+    "picks": ["dev-b-10-o3", "dev-b-10-o5"],
+    "shout": { "line": 6, "text": "IT DELETES YOU 🗑️" },
+    "cover": ["We renamed a bug.", "Users love it ✨"],
+    "loop": ["What became of", "bug number 4012?"],
+    "hookText": ["200 BUGS CLOSED", "as 'won't fix' 🍕"],
+    "chatter": ["fresh start!", "click it!", "so fresh", "bye account", "free pizza", "✨", "by design", "uh... wait"],
+    "burst": ["🍕", "🐛", "✨", "🗑️", "📣"],
+    "post": {
+      "short": "Our worst bug deleted your account instead of a photo. You renamed the button 'Fresh Start'. People now press it smiling. ✨",
+      "shortTags": "#bugs #devhumor",
+      "body": "Two hundred bugs closed in a week and pizza for all. Every one was closed as 'won't fix'.\n\nYou ask for the worst: Delete removes the account, not the photo. You rename it Fresh Start, and now marketing wants a whole week for it.\n\nOut of session time? Save a slice and chat with your bots.",
+      "ask": "What bug would you rename as a feature? 👇",
+      "tags": "#bugtracker #productlife"
+    }
+  },
+  {
+    "thread": "dev-b-11",
+    "picks": ["dev-b-11-o1", "dev-b-11-o5"],
+    "shout": { "line": 6, "text": "CORRECT, SMALLER 📉" },
+    "cover": ["We fixed it and", "numbers shrank 📉"],
+    "loop": ["Five years open.", "Dare to fix it?"],
+    "hookText": ["BUG TURNS 5", "sign the card 🎂"],
+    "chatter": ["happy 5th!", "it's a wall", "too correct", "ring ring", "so small", "📉", "put it back", "shrinking..."],
+    "burst": ["🎈", "🧱", "📞", "📉", "🕳️"],
+    "post": {
+      "short": "Our oldest bug turned five. You fixed it as a present, customers got correct numbers, and they are very upset. 📉",
+      "shortTags": "#techdebt #devhumor",
+      "body": "The oldest open bug has a birthday card signed by the whole team. Some customer reports now rely on it.\n\nYou offer to fix it, then knock the wall down. The phones ring: the numbers are finally correct, much smaller, and the bot starts collapsing into a point.\n\nSome bugs can wait. While they do, chat with your bots.",
+      "ask": "How old is your oldest open bug? 👇",
+      "tags": "#oldbugs #maintenance"
+    }
+  }
+]

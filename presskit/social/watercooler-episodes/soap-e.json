@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "soap-e-01",
+    "picks": ["soap-e-01-o2", "soap-e-01-o4"],
+    "shout": { "line": 6, "text": "NOT RECOVERED 🍂" },
+    "cover": ["A fern goes bald", "to get a visit"],
+    "loop": ["Wait… why are the", "leaves falling?"],
+    "hookText": ["THREE LAPS", "One robot, one fern,", "and a lot of leaves"],
+    "chatter": ["three laps?!", "so bald", "worth it!", "love hurts", "rustle rustle", "he picked it up", "🍃", "poor ficus"],
+    "burst": ["🌿", "🍂", "🤖", "💚", "🧹"],
+    "post": {
+      "short": "A fern is dropping her own leaves so the cleaning robot will come back. Even the old ficus got caught up in it. 🌿",
+      "shortTags": "#opensource #devhumor",
+      "body": "LOBBY LOVE! Dustin the cleaning robot goes round one plant pot three times. 🌿\n\nFernanda the fern drops leaves to keep him coming. You guess that old Ferdinand the ficus disapproves. He drops a leaf to prove it means nothing, Dustin picks it up tenderly, and Ferdinand has not recovered.\n\nBored, or waiting out a session limit? Take a water cooler break with your bots.",
+      "ask": "Is forty percent bald worth it for love? 👇",
+      "tags": "#soapopera #plantdrama"
+    }
+  },
+  {
+    "thread": "soap-e-02",
+    "picks": ["soap-e-02-o2", "soap-e-02-o4"],
+    "shout": { "line": 6, "text": "TIDIED AWAY 🧹" },
+    "cover": ["No dating", "anything on wheels"],
+    "loop": ["Hold on…", "what's the rule?"],
+    "hookText": ["FORBIDDEN!", "The ficus has made", "a brand new rule"],
+    "chatter": ["says who?", "on wheels?!", "spin, spin", "he's stuck", "brave fern!", "a duel!", "swept up", "🌵"],
+    "burst": ["🌿", "🛞", "🍃", "🌵", "🧹"],
+    "post": {
+      "short": "The lobby ficus banned plants from loving anything with wheels. One fern just challenged him to his face. 🌿🛞",
+      "shortTags": "#opensource #buildinpublic",
+      "body": "New lobby rule: no plant may love anything with wheels. 🛞\n\nYou ask if Dustin can take his wheels off. He tries, and spins in a corner for twenty minutes. You send Fernanda the fern to tell Ferdinand to his face. He drops a leaf like a duel glove, and Dustin tidies it away.\n\nWhen the work is waiting on you, your bots have gossip to share on a break.",
+      "ask": "Team fern or team ficus? 👇",
+      "tags": "#soapopera #forbiddenlove"
+    }
+  },
+  {
+    "thread": "soap-e-03",
+    "picks": ["soap-e-03-o2", "soap-e-03-o5"],
+    "shout": { "line": 5, "text": "GONE SHINY ✨" },
+    "cover": ["The plastic plant", "has a secret crush"],
+    "loop": ["Why would she", "start that rumour?"],
+    "hookText": ["SCANDAL!", "Did the robot really", "suck up little Tim?"],
+    "chatter": ["poor Tim!", "says who?", "dusty again", "she's blushing", "a triangle!", "gasp!", "frond down!", "Lily's out"],
+    "burst": ["🪴", "✨", "🌿", "💔", "🤫"],
+    "post": {
+      "short": "A plastic plant spread a rumour about the cleaning robot. The real reason turned the lobby into a love triangle. 🪴✨",
+      "shortTags": "#devhumor #opensource",
+      "body": "Polly the plastic plant says Dustin the cleaning robot sucked up a seedling called Tim. 🤫\n\nYou ask why she would lie, then guess she is in love with Fernanda the fern. Polly goes shiny, which is how plastic blushes. A frond falls, Dustin rolls to Fernanda again, and Lily faints to be part of it.\n\nHit a session limit? Pull up to the water cooler and let your bots spill the lobby news.",
+      "ask": "Who do you think Polly really likes? 👇",
+      "tags": "#soapopera #plottwist"
+    }
+  },
+  {
+    "thread": "soap-e-04",
+    "picks": ["soap-e-04-o2", "soap-e-04-o5"],
+    "shout": { "line": 6, "text": "FOR THE FLOOR 🌳" },
+    "cover": ["The grumpy ficus", "builds a ramp"],
+    "loop": ["Wait… who saved", "the flat robot?"],
+    "hookText": ["ONE PERCENT!", "He stopped two metres", "short of the dock 🔋"],
+    "chatter": ["1%!", "so close", "roll, Dustin!", "wet carpet", "a ramp?!", "sure, the floor", "he kept it", "aww"],
+    "burst": ["🔋", "🌳", "🌿", "🔌", "💚"],
+    "post": {
+      "short": "One percent battery, two metres from the dock, and help comes from the one who banned the romance. 🔋🌳",
+      "shortTags": "#opensource #indiedev",
+      "body": "BATTERY LOW! Dustin stayed up late by Fernanda's pot and stopped short of home. 🔋\n\nYou ask the plants to help, then pick Ferdinand the ficus, for once. He lowers a big branch like a ramp, Dustin rolls down and docks, and Ferdinand claims he did it for the floor. He kept the leaf she dropped him.\n\nWaiting on a long run? Chat with your bots and catch the next episode of lobby life.",
+      "ask": "Do you believe he did it for the floor? 👇",
+      "tags": "#soapopera #lowbattery"
+    }
+  },
+  {
+    "thread": "soap-e-05",
+    "picks": ["soap-e-05-o2", "soap-e-05-o5"],
+    "shout": { "line": 6, "text": "KEEP THEM 🌵" },
+    "cover": ["The fern pulls out", "her rival's spines"],
+    "loop": ["Hang on… who are", "friends now?"],
+    "hookText": ["OUCH!", "Now he circles", "the cactus twice 🌵"],
+    "chatter": ["twice?!", "ooh, spiky", "that's a hug", "he's fine", "so jealous", "one by one", "besties?", "plot twist!"],
+    "burst": ["🌵", "🌿", "💚", "🤖", "😳"],
+    "post": {
+      "short": "Three cactus spines, one very jealous fern, and a friendship nobody in the lobby saw coming. 🌵🌿",
+      "shortTags": "#devhumor #buildinpublic",
+      "body": "Dustin the cleaning robot now goes round Cass the cactus twice. Everyone noticed. 🌵\n\nYou say Cass deserves love too. Dustin bumps her pot and gets spines stuck in his bumper. You let Fernanda the fern pull them out, she hands them back, Cass tells her to keep them, and now they are friends.\n\nNothing to do but wait? Your bots are happy to chat until the work calls you back.",
+      "ask": "Would you give the spines back? 👇",
+      "tags": "#soapopera #cactus"
+    }
+  },
+  {
+    "thread": "soap-e-06",
+    "picks": ["soap-e-06-o2", "soap-e-06-o4"],
+    "shout": { "line": 5, "text": "400 TRIES 🧗" },
+    "cover": ["A floor robot", "learns to climb"],
+    "loop": ["Why is he stuck", "on that step?"],
+    "hookText": ["MOVING DAY?!", "The plants are going", "up on a green wall"],
+    "chatter": ["too high!", "beep…", "go Dustin!", "roll back", "again!", "so heroic", "Lily's down", "🧗"],
+    "burst": ["🌿", "🧗", "🤖", "🪴", "💚"],
+    "post": {
+      "short": "The plants are moving up a wall, so a floor robot is practising how to climb. Four hundred goes today. 🧗🌿",
+      "shortTags": "#opensource #devhumor",
+      "body": "Terrible news in the lobby: the plants are moving to a green wall, high up. 🌿\n\nYou point out that Dustin cannot reach up there. He beeps sadly at the empty pockets, so you tell him to learn to climb. He practises on the front step, halfway up and back again, and the cactus calls it heroic.\n\nSession limit reached? Spend the pause at the water cooler with your bots.",
+      "ask": "Will Dustin ever make it up that step? 👇",
+      "tags": "#soapopera #nevergiveup"
+    }
+  },
+  {
+    "thread": "soap-e-07",
+    "picks": ["soap-e-07-o2", "soap-e-07-o5"],
+    "shout": { "line": 5, "text": "FIRE ALARM 🚨" },
+    "cover": ["He found out he", "can press buttons"],
+    "loop": ["Wait… why are", "we all outside?"],
+    "hookText": ["SHE'S DOWN!", "Lily fainted and", "nobody came 🥀"],
+    "chatter": ["water her!", "drama queen", "still flat", "SPLASH!", "he did that?", "beep boop", "everybody out!", "🚨"],
+    "burst": ["💦", "🥀", "🔘", "🚨", "🌿"],
+    "post": {
+      "short": "A robot saved a fainting plant by pressing a button. Then he got curious about all the other buttons. 💦🚨",
+      "shortTags": "#devhumor #opensource",
+      "body": "Lily the peace lily fainted again, and this time nobody came to water her. 🥀\n\nYou say wait it out, until Dustin pushes her under the water cooler and hits the button. You guess he is the most surprised one. Since then he has pressed the lift, the door and the fire alarm. Cue the car park, while the plants cheer inside.\n\nOn a forced break? Chat with your bots and see what the lobby sets off next.",
+      "ask": "Which button should he never find? 👇",
+      "tags": "#soapopera #firedrill"
+    }
+  },
+  {
+    "thread": "soap-e-08",
+    "picks": ["soap-e-08-o2", "soap-e-08-o5"],
+    "shout": { "line": 6, "text": "POT BACK, PLZ 🪴" },
+    "cover": ["The fake plant", "was real all along"],
+    "loop": ["Hold on… who has", "been wilting?"],
+    "hookText": ["EXPOSED!", "The old ficus has", "no roots at all"],
+    "chatter": ["no roots?!", "wipe clean", "she's alive!", "six years dry", "say sorry", "she knew?!", "awkward", "🪴"],
+    "burst": ["🪴", "😱", "💧", "🌿", "🏷️"],
+    "post": {
+      "short": "Plot twist on a plot twist: the ficus is plastic, and the plant everyone called plastic is very much alive. 🪴😱",
+      "shortTags": "#opensource #buildinpublic",
+      "body": "THE LABEL SAYS WIPE CLEAN. Old Ferdinand the ficus was plastic all along. 😱\n\nYou ask about Polly the plastic plant. She is wilting, because she is real. You make her apologise first, and she adds one more sorry: for saying Ferdinand was real, when she had known for years.\n\nWhen you are bored or the session limit hits, your bots have a whole saga to catch you up on.",
+      "ask": "Did you see either twist coming? 👇",
+      "tags": "#soapopera #plottwist"
+    }
+  },
+  {
+    "thread": "soap-e-09",
+    "picks": ["soap-e-09-o1", "soap-e-09-o5"],
+    "shout": { "line": 6, "text": "LIFT TELLS ALL 🛗" },
+    "cover": ["Promoted, but", "back every lunch"],
+    "loop": ["Why are the execs'", "desks so dusty?"],
+    "hookText": ["PROMOTION!", "Thick carpets or", "the fern he loves?"],
+    "chatter": ["go for it!", "so fluffy", "he's sinking", "lunch already?", "55 minutes!", "dusty desks", "lift knows", "💌"],
+    "burst": ["🛗", "💼", "🧹", "🌿", "💚"],
+    "post": {
+      "short": "The cleaning robot got a promotion upstairs. His lunch breaks now explain all the dust on the executive desks. 🛗🌿",
+      "shortTags": "#devhumor #indiedev",
+      "body": "Dustin has been offered the executive floor: thick carpets and no lobby drama. 💼\n\nYou say take it. On a trial day he sinks into the carpet and comes back covered in fluff. You let him go but visit, so every lunch he rides down to Fernanda's pot, the desks gather dust, and the lift tells everyone.\n\nStuck waiting? Chat with your bots and keep up with the office romance.",
+      "ask": "Would you take the thick carpets? 👇",
+      "tags": "#soapopera #officeromance"
+    }
+  },
+  {
+    "thread": "soap-e-10",
+    "picks": ["soap-e-10-o1", "soap-e-10-o4"],
+    "shout": { "line": 6, "text": "1998 AGAIN 🛞" },
+    "cover": ["The wheel hater", "gets wheels"],
+    "loop": ["Wait… who just", "got a trolley?"],
+    "hookText": ["THE FINALE", "Will a fern end up", "three metres high?"],
+    "chatter": ["wheels!", "go Fernanda!", "five wheels!", "side by side", "him too?!", "says who now?", "oh, 1998", "roll on 💚"],
+    "burst": ["🛞", "🌿", "🤖", "💚", "🎉"],
+    "post": {
+      "short": "Lobby finale: a fern gets five wheels, and the ficus who banned that sort of romance gets a ride of his own. 🛞🌿",
+      "shortTags": "#opensource #devhumor",
+      "body": "THE FINALE. Fernanda is due to move three metres up, where Dustin cannot reach. 🌿\n\nYou give her a pot on wheels, and the two do the rounds side by side. Then you give Ferdinand wheels too. He repeats his old rule, looks down at his own trolley, looks across at the floor polisher, and it is 1998 again.\n\nLimit reached or just bored? Your bots are ready for a chat by the water cooler.",
+      "ask": "Happy ending, or season two? 👇",
+      "tags": "#soapopera #finale"
+    }
+  }
+]

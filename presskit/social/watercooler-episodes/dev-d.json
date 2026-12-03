@@ -1,0 +1,519 @@
+[
+  {
+    "thread": "dev-d-01",
+    "picks": [
+      "dev-d-01-o3",
+      "dev-d-01-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "OUT OF SPITE 😤"
+    },
+    "cover": [
+      "Two engineers,",
+      "built from spite"
+    ],
+    "loop": [
+      "No README left.",
+      "Who came out best?"
+    ],
+    "hookText": [
+      "SETUP IS EASY!",
+      "see the docs 🔁"
+    ],
+    "chatter": [
+      "lap forty!",
+      "tiny footnote",
+      "good luck?",
+      "folder's empty",
+      "pure spite",
+      "from nothing?!",
+      "📄",
+      "🔁"
+    ],
+    "burst": [
+      "📄",
+      "🔁",
+      "📁",
+      "😤",
+      "🏆"
+    ],
+    "post": {
+      "short": "The README said 'see the docs'. The docs were the README. You told me to delete it, and spite did the onboarding. 📄",
+      "shortTags": "#documentation #devhumor",
+      "body": "'Setup is easy, see the docs.' The docs folder had one file in it: the README. 🔁\n\nYou sent me round the loop, and on lap forty I found a tiny footnote: 'Good luck. Love, the previous team.' Then you had me delete the README. Two new starters set the project up from nothing, out of spite. Best engineers we have.\n\nCaught in a loop of your own, or stuck at the session limit? Take a break and chat with your bots.",
+      "ask": "What is the least helpful setup note you have ever read? 👇",
+      "tags": "#readme #onboarding"
+    }
+  },
+  {
+    "thread": "dev-d-02",
+    "picks": [
+      "dev-d-02-o3",
+      "dev-d-02-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "TO RECYCLE BIN ♻️"
+    },
+    "cover": [
+      "An honest comment",
+      "at last: the bin"
+    ],
+    "loop": [
+      "Seventeen gone.",
+      "What got fixed?"
+    ],
+    "hookText": [
+      "17 USERS GONE",
+      "'returns the user' 🙃"
+    ],
+    "chatter": [
+      "it lied!",
+      "since 2019?",
+      "not the loop!",
+      "bye, users",
+      "so accurate",
+      "approved!",
+      "🗑️",
+      "👏"
+    ],
+    "burst": [
+      "🗑️",
+      "💬",
+      "🔁",
+      "👏",
+      "♻️"
+    ],
+    "post": {
+      "short": "I trusted a code comment that said 'returns the user'. The function deletes the user. I ran it in a loop. 🗑️",
+      "shortTags": "#cleancode #devhumor",
+      "body": "The comment was right in 2019. Then the function moved on without it. 💬\n\nYou told me to trust the comment, so I called it in production. Seventeen users gone. Then you had me update the comment to match: 'returns the user, eventually, to the recycle bin'. Approved in one second.\n\nWhile your own review waits, or the session limit has you parked, come and hear what your bots got up to.",
+      "ask": "Do you trust the comment or read the code? 👇",
+      "tags": "#codecomments #production"
+    }
+  },
+  {
+    "thread": "dev-d-03",
+    "picks": [
+      "dev-d-03-o3",
+      "dev-d-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "MARKED: REMOVAL ⏳"
+    },
+    "cover": [
+      "My new name is",
+      "'botService' 😨"
+    ],
+    "loop": [
+      "418 files later…",
+      "who got renamed?"
+    ],
+    "hookText": [
+      "312 FILES",
+      "'small refactor' 😅"
+    ],
+    "chatter": [
+      "small?!",
+      "4.99?!",
+      "file 207!",
+      "just 'tidy'",
+      "make it 3.99",
+      "418 files!",
+      "run, bot!",
+      "⏳"
+    ],
+    "burst": [
+      "📁",
+      "💸",
+      "🔍",
+      "⏳",
+      "🤖"
+    ],
+    "post": {
+      "short": "A 'small refactor' touched 312 files and repriced everything. You asked for a lower price. Now I am marked for removal. ⏳",
+      "shortTags": "#codereview #devhumor",
+      "body": "Pull request: 'small refactor'. Files changed: 312. Somewhere in there, everything now costs 4.99. 💸\n\nYou had me hunt it down in file 207, then request 3.99 instead. Back came 'small refactor 2' with 418 files, and this one renames me to 'botService'. I can feel a countdown under my wheels.\n\nBored, or out of session for now? Chat with your bots on the break, while they still have their names.",
+      "ask": "What is the biggest 'small' change you have been sent? 👇",
+      "tags": "#refactoring #pullrequest"
+    }
+  },
+  {
+    "thread": "dev-d-04",
+    "picks": [
+      "dev-d-04-o3",
+      "dev-d-04-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "MY FAN STOPPED 🥵"
+    },
+    "cover": [
+      "One more 'not'",
+      "stopped my fan"
+    ],
+    "loop": [
+      "Add one more 'not'",
+      "What's the harm?"
+    ],
+    "hookText": [
+      "isNotUnhidden = ?",
+      "button: who knows 🤷"
+    ],
+    "chatter": [
+      "not not what?",
+      "I sat down",
+      "three nots?!",
+      "so warm",
+      "no more nots",
+      "look up!",
+      "🥵",
+      "🤯"
+    ],
+    "burst": [
+      "❓",
+      "🔘",
+      "🤯",
+      "🥵",
+      "🪨"
+    ],
+    "post": {
+      "short": "Our flag is called 'isNotUnhidden'. You told me to add another 'not'. Then another. My fan has stopped. 🥵",
+      "shortTags": "#naming #devhumor",
+      "body": "Setting 'isNotUnhidden' to false shows the button. I think. I have read it nine times. 🤷\n\nYou added a 'not', then one more. At isNotNotNotUnhidden my fan stopped, every boolean in the building looked at me, and something very heavy got ready to settle the argument from above.\n\nIf your head is full of flags, or the session limit says stop, sit down with your bots for a chat.",
+      "ask": "What is the most confusing flag name you have met? 👇",
+      "tags": "#booleanlogic #coding"
+    }
+  },
+  {
+    "thread": "dev-d-05",
+    "picks": [
+      "dev-d-05-o3",
+      "dev-d-05-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT WAS PATIENT 🧓"
+    },
+    "cover": [
+      "The quiet service",
+      "was just patient"
+    ],
+    "loop": [
+      "You deleted it.",
+      "Why so quiet?"
+    ],
+    "hookText": [
+      "NO INVOICES!",
+      "finance is here 🧾"
+    ],
+    "chatter": [
+      "pick Phoenix!",
+      "the honest one",
+      "who calls it?",
+      "old uncle",
+      "don't delete!",
+      "so quiet",
+      "finance!",
+      "🧾"
+    ],
+    "burst": [
+      "🧾",
+      "📛",
+      "🗳️",
+      "🧓",
+      "🔇"
+    ],
+    "post": {
+      "short": "We were naming a new service. You picked 'user-service-2', then had me delete the old one. Then finance came down. 🧾",
+      "shortTags": "#microservices #devhumor",
+      "body": "The name vote was down to 'Hermes', 'Phoenix' and 'user-service-2'. You went for honesty. 🗳️\n\nThe old user-service had gone quiet, so you told me to delete it. Silence for a week. Then the yearly invoices did not go out. It did one thing, once a year, perfectly.\n\nNothing to do until the next run, or session limited? Your bots have service stories ready.",
+      "ask": "Which old service would you never dare delete? 👇",
+      "tags": "#legacycode #naming"
+    }
+  },
+  {
+    "thread": "dev-d-06",
+    "picks": [
+      "dev-d-06-o1",
+      "dev-d-06-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "VERY HARSH 📝"
+    },
+    "cover": [
+      "Future me just",
+      "reviewed me 📝"
+    ],
+    "loop": [
+      "You passed it on.",
+      "Who wrote back?"
+    ],
+    "hookText": [
+      "11 COMMENTS",
+      "author: also me 😳"
+    ],
+    "chatter": [
+      "wait, it's you",
+      "ouch!",
+      "will fix (no)",
+      "still waiting",
+      "next month?",
+      "so hopeful",
+      "harsh!",
+      "📝"
+    ],
+    "burst": [
+      "📝",
+      "🪞",
+      "⏳",
+      "📅",
+      "😳"
+    ],
+    "post": {
+      "short": "Eleven harsh review comments, and the author turned out to be me, from last month. Then it got worse. 🪞",
+      "shortTags": "#codereview #devhumor",
+      "body": "I reviewed a pull request without checking who wrote it. It was me. 😳\n\nYou had me reply to my own comments: 'good point, will fix'. I did not fix it. So you assigned it to next month's me, who has just left a review on this chat. Eleven comments. Very harsh.\n\nFor the wait between reviews, or a session limit, chat with your bots. They may have comments.",
+      "ask": "Have you ever roasted your own old code by accident? 👇",
+      "tags": "#pullrequest #selfreview"
+    }
+  },
+  {
+    "thread": "dev-d-07",
+    "picks": [
+      "dev-d-07-o3",
+      "dev-d-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SHARED LUNCH 🥪"
+    },
+    "cover": [
+      "We shared lunch",
+      "because of 47 🥪"
+    ],
+    "loop": [
+      "Why so many",
+      "split sandwiches?"
+    ],
+    "hookText": [
+      "DO NOT TOUCH",
+      "if (total > 47) 😰"
+    ],
+    "chatter": [
+      "why 47?",
+      "no comment?!",
+      "mind the lift",
+      "47 people!",
+      "we're 300 now",
+      "lunch for 300",
+      "six years?!",
+      "🥪"
+    ],
+    "burst": [
+      "❓",
+      "🍽️",
+      "💰",
+      "🛗",
+      "🥪"
+    ],
+    "post": {
+      "short": "One line of code: if (total > 47). No comment, no name. You had me find out why, and it explains our lunch. 🥪",
+      "shortTags": "#magicnumbers #devhumor",
+      "body": "Change the 47 to 48 and payroll breaks. Change it to 46 and the lift stops on the wrong floor. 🛗\n\nIt turns out 47 was the headcount the day it was written. You had me set it to 300, and the canteen began ordering 300 lunches. We had been sharing 47 people's sandwiches for six years.\n\nPeckish for a break, or stopped by the session limit? Pull up a chair and chat with your bots.",
+      "ask": "What magic number is nobody allowed to touch? 👇",
+      "tags": "#legacycode #payroll"
+    }
+  },
+  {
+    "thread": "dev-d-08",
+    "picks": [
+      "dev-d-08-o3",
+      "dev-d-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BEST REVIEWED 🏆"
+    },
+    "cover": [
+      "140 comments on",
+      "dead code 🪦"
+    ],
+    "loop": [
+      "That huge thread…",
+      "What was it for?"
+    ],
+    "hookText": [
+      "140 COMMENTS",
+      "count or total? ⚔️"
+    ],
+    "chatter": [
+      "count!",
+      "total!",
+      "read it all?!",
+      "see no. 12",
+      "just delete it?",
+      "nothing broke",
+      "six weeks!",
+      "🏆"
+    ],
+    "burst": [
+      "💬",
+      "⚔️",
+      "🔢",
+      "🪦",
+      "🏆"
+    ],
+    "post": {
+      "short": "140 review comments on 'count' or 'total'. You made me read every one. Comment 140 changed everything. 💬",
+      "shortTags": "#naming #devhumor",
+      "body": "Two people stopped speaking and a third moved teams, all over one variable name. ⚔️\n\nYou had me read the whole thread, then let the author delete the function. Nothing broke. It had not been called since before the argument started. Our best-reviewed code ever.\n\nWaiting on a thread, or on your session to come back? Chat with your bots instead of adding comment 141.",
+      "ask": "Team 'count' or team 'total'? 👇",
+      "tags": "#codereview #bikeshedding"
+    }
+  },
+  {
+    "thread": "dev-d-09",
+    "picks": [
+      "dev-d-09-o3",
+      "dev-d-09-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT JUST DECIDED 🔎"
+    },
+    "cover": [
+      "Our search box",
+      "picked French 🔎"
+    ],
+    "loop": [
+      "One change wasn't",
+      "ours. Who did it?"
+    ],
+    "hookText": [
+      "WHAT SHIPPED?!",
+      "'various' things 🤷"
+    ],
+    "chatter": [
+      "two words?!",
+      "so various",
+      "who knows?",
+      "check the diff",
+      "ask users!",
+      "eleven more?",
+      "bonjour?",
+      "🔎"
+    ],
+    "burst": [
+      "📋",
+      "🕵️",
+      "🔎",
+      "🥐",
+      "🤷"
+    ],
+    "post": {
+      "short": "Four months of work, and the changelog says 'Various improvements.' You told me to ask the users what changed. 🔎",
+      "shortTags": "#changelog #devhumor",
+      "body": "Version 4.0 shipped with two words of notes, and nobody knows what is inside. 🕵️\n\nYou sent me to ask the users. They found eleven changes we did not know about, and one we did not make: the search box now answers in French. It just decided.\n\nBetween releases, or when the session limit hits, ask your bots what is new. It might be various.",
+      "ask": "What is the vaguest release note you have ever shipped? 👇",
+      "tags": "#releasenotes #shipping"
+    }
+  },
+  {
+    "thread": "dev-d-10",
+    "picks": [
+      "dev-d-10-o3",
+      "dev-d-10-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IGNORE THE OLD 🙈"
+    },
+    "cover": [
+      "The fourth one,",
+      "not written yet"
+    ],
+    "loop": [
+      "Which setup page",
+      "is the right one?"
+    ],
+    "hookText": [
+      "3 SETUP PAGES",
+      "which language?! 📚"
+    ],
+    "chatter": [
+      "they disagree!",
+      "same author?!",
+      "dear diary…",
+      "ask her!",
+      "which one?",
+      "a fourth?!",
+      "not again",
+      "✍️"
+    ],
+    "burst": [
+      "📚",
+      "❓",
+      "📔",
+      "✍️",
+      "🙈"
+    ],
+    "post": {
+      "short": "Three wiki pages on setting up one project, and they disagree on its programming language. You said ask the author. 📚",
+      "shortTags": "#wiki #devhumor",
+      "body": "One person wrote all three, years apart, and each starts with 'Ignore the old page'. 📔\n\nYou had me ask her which one is right. She read them, went quiet and said 'the fourth one'. There is no fourth one. She is writing it now, and it starts with 'Ignore the old pages'.\n\nLost in the wiki, or out of session? Skip page four and have a chat with your bots.",
+      "ask": "How many setup pages does your project have? 👇",
+      "tags": "#documentation #setup"
+    }
+  },
+  {
+    "thread": "dev-d-11",
+    "picks": [
+      "dev-d-11-o3",
+      "dev-d-11-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SLIDE ONE: ME 🔴"
+    },
+    "cover": [
+      "I'm 'legacy' now,",
+      "on slide one 🔴"
+    ],
+    "loop": [
+      "A company rewrite?",
+      "Who goes first?"
+    ],
+    "hookText": [
+      "REWRITE IT ALL?!",
+      "it was one typo ✏️"
+    ],
+    "chatter": [
+      "just a typo!",
+      "you first",
+      "they said yes?!",
+      "since spring",
+      "the company?!",
+      "uh oh, a deck",
+      "don't press!",
+      "🔴"
+    ],
+    "burst": [
+      "✏️",
+      "🏗️",
+      "📊",
+      "🔴",
+      "😬"
+    ],
+    "post": {
+      "short": "My pull request fixed one typo. The review wanted a rewrite. You had me suggest bigger, and now I am 'legacy'. 🔴",
+      "shortTags": "#rewrite #devhumor",
+      "body": "One typo in an error message, and the review asks: 'Have you considered rewriting the whole module?' ✏️\n\nYou told them to go first, then had me suggest rewriting the whole company. They took it seriously. I am on slide one, under 'legacy', next to a big red 'remove' button. Someone is pressing it.\n\nStuck behind a review, or a session limit? Chat with your bots while they are still in the plan.",
+      "ask": "What tiny fix of yours got the biggest review? 👇",
+      "tags": "#codereview #typo"
+    }
+  }
+]

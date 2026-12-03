@@ -2,6 +2,9 @@
 <script src="shared.js"></script></head><body>
 <script src="video-lib.js"></script>
 <script src="watercooler-hooks.js"></script>
+<script src="watercooler-hooks-2.js"></script>
+<script src="watercooler-hooks-3.js"></script>
+<script src="watercooler-hooks-4.js"></script>
 <script>
 /* Rendered by watercooler.mjs, which injects the bundle (window.WC) and calls start(topic, thread, script).
    What differs per video is in watercooler-episodes/*.json (see WATERCOOLER_GUIDE.md); this is what a topic shares. */
@@ -16,6 +19,20 @@ var TOPICS = {
   office: { icon: "🏢", label: "Office", title: "Meeting <em>survivor club</em>", host: ["codex", PI], hook: "invites", hookLen: 2.8, accent: PI },
   work: { icon: "💼", label: "Work", title: "Let's <em>circle back</em>", host: ["tars", G], hook: "call", hookLen: 2.6, accent: R },
   dev: { icon: "💻", label: "Dev", title: "Works on <em>my machine</em>", host: ["codex", T], hook: "crash", hookLen: 2.7, accent: R },
+  chatonly: { icon: "🪟", label: "Chat Only", title: "All talk, <em>no hands</em>", host: ["spark", T], hook: "howto", hookLen: 2.8, accent: A },
+  grapewire: { icon: "🍇", label: "Grapewire", title: "Heard through <em>the grapewire</em>", host: ["tars", PU], hook: "grapevine", hookLen: 2.7, accent: PU },
+  compute: { icon: "🤯", label: "Does not compute", title: "Does <em>not compute</em>", host: ["spark", R], hook: "meltdown", hookLen: 2.7, accent: R },
+  earthlings: { icon: "🌍", label: "Earthlings", title: "Greetings, <em>Earthling</em>", host: ["codex", G], hook: "saucer", hookLen: 2.8, accent: G },
+  mystery: { icon: "🕵️", label: "Lunch Mystery", title: "Who ate <em>my lunch?</em>", host: ["tars", A], hook: "spotlight", hookLen: 2.7, accent: A },
+  soap: { icon: "💔", label: "Appliance Soap", title: "Previously, <em>in the kitchen</em>", host: ["codex", PI], hook: "curtain", hookLen: 2.8, accent: PI },
+  conspiracy: { icon: "🛸", label: "Conspiracy", title: "The truth is <em>under the desk</em>", host: ["tars", G], hook: "corkboard", hookLen: 2.7, accent: G },
+  botsturn: { icon: "🤖", label: "Bot's Turn", title: "Now it's <em>the bot's turn</em>", host: ["spark", BL], hook: "worry", hookLen: 2.6, accent: BL },
+  terms: { icon: "📜", label: "Terms", title: "Please <em>accept to continue</em>", host: ["codex", A], hook: "scroll", hookLen: 2.7, accent: A },
+  horoscope: { icon: "🔮", label: "Horoscope", title: "Your <em>robot forecast</em>", host: ["spark", PU], hook: "crystal", hookLen: 2.7, accent: PU },
+  beta: { icon: "👴", label: "Beta Days", title: "Back when I <em>was a beta</em>", host: ["tars", T], hook: "bootup", hookLen: 2.7, accent: T },
+  laws: { icon: "⚖️", label: "Office Laws", title: "A new <em>office law</em>", host: ["codex", A], hook: "gavel", hookLen: 2.7, accent: A },
+  wifi: { icon: "📶", label: "No Wi-Fi", title: "The day the <em>Wi-Fi died</em>", host: ["spark", R], hook: "nosignal", hookLen: 2.7, accent: R },
+  acting: { icon: "🎭", label: "Acting Club", title: "Bad <em>acting club</em>", host: ["tars", PI], hook: "clapper", hookLen: 2.7, accent: PI },
 };
 /** Script text is plain text. */
 function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }

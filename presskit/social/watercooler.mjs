@@ -13,6 +13,7 @@ import { checkEpisode, select } from "./watercooler-data.mjs";
 const DIR = fileURLToPath(new URL("./", import.meta.url));
 const OUT = join(DIR, "out/watercooler");
 const FPS = 30, W = 1080, H = 1920;
+const TRIES = 3; // Chrome can die when the machine runs short of memory
 const args = process.argv.slice(2);
 const which = args.filter((a) => !a.startsWith("--")).flatMap((a) => a.split(","));
 const flag = (name) => args.find((a) => a.startsWith(`--${name}=`))?.split("=")[1];
@@ -40,11 +41,12 @@ for (const c of select(which)) {
 console.log(`${queue.length} video(s) to do${jobs > 1 ? `, ${jobs} at a time` : ""}`);
 const encode = (args) => new Promise((done) => spawn("ffmpeg", args, { stdio: "inherit" }).on("close", done).on("error", () => done(1)));
 
-async function render({ topic, thread, episode, name }) {
-  const c = await openChrome(W, H, { gl: true });
+async function render({ topic, thread, episode, name, attempt = 1 }) {
   const errors = [];
-  c.on((d) => { if (d.method === "Runtime.exceptionThrown") errors.push(d.params.exceptionDetails.exception?.description); });
+  let c, tmp;
   try {
+    c = await openChrome(W, H, { gl: true, timeout: 120_000 });
+    c.on((d) => { if (d.method === "Runtime.exceptionThrown") errors.push(d.params.exceptionDetails.exception?.description); });
     await c.send("Runtime.enable");
     await c.goto(pathToFileURL(join(DIR, "watercooler.html")).href);
     await c.run(`${bundle};void 0`);
@@ -59,7 +61,7 @@ async function render({ topic, thread, episode, name }) {
     } else {
       await c.run("setT(0)"); // the first frame, also saved on its own to upload as the custom cover
       writeFileSync(join(OUT, `${name}-cover.png`), await c.shot("png"));
-      const tmp = mkdtempSync(join(tmpdir(), `sb-frames-wc-${name}-`));
+      tmp = mkdtempSync(join(tmpdir(), `sb-frames-wc-${name}-`));
       const n = Math.round(dur * FPS);
       for (let f = 0; f < n; f++) {
         await c.run(`setT(${(f / FPS).toFixed(4)})`);
@@ -68,13 +70,20 @@ async function render({ topic, thread, episode, name }) {
       }
       const out = join(OUT, `${name}.mp4`);
       const code = await encode(["-y", "-loglevel", "error", "-framerate", String(FPS), "-i", join(tmp, "f%05d.jpg"), "-c:v", "libx264", "-pix_fmt", "yuv420p", "-crf", "18", "-preset", "slow", "-movflags", "+faststart", "-r", String(FPS), out]);
-      rmSync(tmp, { recursive: true, force: true });
+      if (code !== 0) rmSync(out, { force: true }); // a half-written video would be skipped by --skip-existing
       console.log(code === 0 ? `saved ${out}` : `ffmpeg failed for ${name}`);
       if (code !== 0) failed = true;
     }
-  } catch (e) { console.log(name, "failed:", e.message); failed = true; }
+  } catch (e) {
+    console.log(name, `failed (try ${attempt} of ${TRIES}):`, e.message);
+    if (e.code === "ENOSPC") { queue.length = 0; failed = true; } // a full disk fails every later video too: stop here
+    else if (attempt < TRIES) queue.push({ topic, thread, episode, name, attempt: attempt + 1 });
+    else failed = true;
+  } finally {
+    if (tmp) rmSync(tmp, { recursive: true, force: true });
+    c?.close();
+  }
   if (errors.length) { console.log(name, "page errors:", errors); failed = true; }
-  c.close();
 }
 await Promise.all(Array.from({ length: jobs }, async () => { while (queue.length) await render(queue.shift()); }));
 process.exit(failed ? 1 : 0);

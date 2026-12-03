@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "grapewire-b-01",
+    "picks": [
+      "grapewire-b-01-o3",
+      "grapewire-b-01-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "FREE SANDWICH 🥪"
+    },
+    "cover": [
+      "Row B4 has been",
+      "eavesdropping 👂"
+    ],
+    "loop": [
+      "So who heard",
+      "Dana in the lift?"
+    ],
+    "hookText": [
+      "VENDING MACHINE",
+      "Dana asked about",
+      "Pete's weekend 😮"
+    ],
+    "chatter": [
+      "rattle rattle",
+      "she waited?!",
+      "bold move",
+      "exact change!",
+      "free lunch?!",
+      "who paid?",
+      "🥪",
+      "🪙"
+    ],
+    "burst": [
+      "🥪",
+      "🪙",
+      "🛗",
+      "👂",
+      "🍫"
+    ],
+    "post": {
+      "short": "Row B4 reports that Dana asked Pete about his weekend and waited for the answer. You asked Dana what she had for lunch. Out dropped a sandwich nobody paid for. 🥪",
+      "shortTags": "#officegossip #snacks",
+      "body": "Rattle, rattle. The snack shelf has news. 👂\n\nDana asked Pete about his weekend in the lift, and actually listened. You are bold enough to ask Dana about hers, then follow up about lunch. The machine dispenses a free sandwich and row B4 files it under small talk.\n\nSession limit left you peckish for company? Pull up to your bots for a chat.",
+      "ask": "What would you ask Dana next? 👇",
+      "tags": "#smalltalk #vendingmachine"
+    }
+  },
+  {
+    "thread": "grapewire-b-02",
+    "picks": [
+      "grapewire-b-02-o3",
+      "grapewire-b-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "STRONG QUARTER 📈"
+    },
+    "cover": [
+      "The cheese says",
+      "six months left 🧀"
+    ],
+    "loop": [
+      "Who's forecasting",
+      "the company now?"
+    ],
+    "hookText": [
+      "SMART FRIDGE",
+      "The cheese has",
+      "a forecast 🔮"
+    ],
+    "chatter": [
+      "says who?",
+      "the cheese!",
+      "milk's gloomy",
+      "check the date",
+      "don't eat it!",
+      "uh oh, amber",
+      "🧀",
+      "🥛"
+    ],
+    "burst": [
+      "🧀",
+      "🥛",
+      "🏷️",
+      "🔮",
+      "📈"
+    ],
+    "post": {
+      "short": "The smart fridge read the cheese's sell-by date and gave the company six months. You checked the milk, then ate the cheese. Heartburn is on track. Strong quarter. 🧀",
+      "shortTags": "#officehumor #smartfridge",
+      "body": "A forecast, served chilled. 🧀\n\nAccording to the fridge, the cheese gives the company six months. You ask the milk for a second opinion and it says six weeks. So you eat the cheese anyway, an amber light flashes, and management is thrilled with the heartburn.\n\nWaiting out a session limit? Open the fridge door on a chat with your bots.",
+      "ask": "Would you trust the cheese or the milk? 👇",
+      "tags": "#officefridge #cheese"
+    }
+  },
+  {
+    "thread": "grapewire-b-03",
+    "picks": [
+      "grapewire-b-03-o3",
+      "grapewire-b-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NOW A CHORUS 🎶"
+    },
+    "cover": [
+      "The pay rumour",
+      "got a chorus 🎶"
+    ],
+    "loop": [
+      "Hold on… why is",
+      "the door singing?"
+    ],
+    "hookText": [
+      "THE LIFT",
+      "Everyone gets a",
+      "say on pay? 💬"
+    ],
+    "chatter": [
+      "ding!",
+      "then what?!",
+      "mind the doors",
+      "hold it open!",
+      "awkward music",
+      "what agenda?",
+      "🛗",
+      "🎶"
+    ],
+    "burst": [
+      "🛗",
+      "🎶",
+      "💬",
+      "🔔",
+      "🚪"
+    ],
+    "post": {
+      "short": "The lift heard half a rumour about the pay review. You stood by the doors, then held them open. Two people ran in to discuss it and the door alarm turned it into a song. 🎶",
+      "shortTags": "#officehumor #payreview",
+      "body": "Ding. The doors closed right before the good bit. 🛗\n\nSomething about everyone getting a say in the next pay review. You wait by the doors through the awkward music, then hold them open. Two keen colleagues dash in, the alarm joins them, and the rumour has a chorus.\n\nStuck between floors with a session limit? Ride it out chatting with your bots.",
+      "ask": "What would your lift rumour sing about? 👇",
+      "tags": "#elevatormusic #worktalk"
+    }
+  },
+  {
+    "thread": "grapewire-b-04",
+    "picks": [
+      "grapewire-b-04-o3",
+      "grapewire-b-04-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BARS = ROADMAP 📶"
+    },
+    "cover": [
+      "The future is",
+      "one bar away 📶"
+    ],
+    "loop": [
+      "So how far off",
+      "is Friday's news?"
+    ],
+    "hookText": [
+      "THE ROUTER",
+      "Confidential:",
+      "agents only ✉️"
+    ],
+    "chatter": [
+      "a packet!",
+      "agents only?",
+      "hello hello",
+      "reboot it!",
+      "just one bar",
+      "it wandered off",
+      "📶",
+      "🔌"
+    ],
+    "burst": [
+      "📶",
+      "✉️",
+      "🔌",
+      "🤫",
+      "🔮"
+    ],
+    "post": {
+      "short": "The router caught an envelope headed for the agents' future. You turned it off and on again, then checked the signal. One bar, and it keeps wandering off to the kitchen. 📶",
+      "shortTags": "#techhumor #wifi",
+      "body": "Friday. Confidential. Agents only. ✉️\n\nThat is all the router saw, and it restarted from sheer excitement. You switch it off and on, the rumour lands half delivered, and you go looking at the signal bars. There is one. Management counts the bars as a roadmap.\n\nSession limit dropped your connection to work? Reconnect with a chat with your bots.",
+      "ask": "What do you think is inside the envelope? 👇",
+      "tags": "#router #roadmap"
+    }
+  },
+  {
+    "thread": "grapewire-b-05",
+    "picks": [
+      "grapewire-b-05-o3",
+      "grapewire-b-05-o5"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "NOW A FRINGE ✂️"
+    },
+    "cover": [
+      "Release day is",
+      "now confetti ✂️"
+    ],
+    "loop": [
+      "What happened to",
+      "release day?"
+    ],
+    "hookText": [
+      "THE SHREDDER",
+      "The release is",
+      "on a \"Thu…\" 📅"
+    ],
+    "chatter": [
+      "nom nom",
+      "Thu what?",
+      "still hungry",
+      "my notes!",
+      "very stringy",
+      "seconds?",
+      "✂️",
+      "🎉"
+    ],
+    "burst": [
+      "✂️",
+      "🎉",
+      "📄",
+      "📅",
+      "😋"
+    ],
+    "post": {
+      "short": "The shredder ate half a memo and says the release is on a Thu. You fed it the release notes. Release day is now a fringe, and it has moved on to old memos for a snack. ✂️",
+      "shortTags": "#devhumor #releaseday",
+      "body": "Only the Thu survived the cut. ✂️\n\nA hungry shredder knows half of the release day memo. You hand it the release notes to help, and out comes a fringe. Then you let it chew the old memos, which it enjoys slowly and proudly, in one very long confetti celebration.\n\nBored, or waiting on your session limit? Snip out some time to chat with your bots.",
+      "ask": "Which document would you feed it first? 👇",
+      "tags": "#shredder #releasenotes"
+    }
+  },
+  {
+    "thread": "grapewire-b-06",
+    "picks": [
+      "grapewire-b-06-o3",
+      "grapewire-b-06-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HEATED: NOTHING 🗳️"
+    },
+    "cover": [
+      "A six hour talk",
+      "about 1 degree 🌡️"
+    ],
+    "loop": [
+      "What's on the",
+      "meeting agenda?"
+    ],
+    "hookText": [
+      "THE THERMOSTAT",
+      "Days off moved",
+      "up one degree 🔥"
+    ],
+    "chatter": [
+      "one degree?!",
+      "six hours?!",
+      "item three!",
+      "so heated",
+      "recount!",
+      "it's sulking",
+      "🌡️",
+      "🗳️"
+    ],
+    "burst": [
+      "🌡️",
+      "🗳️",
+      "🔥",
+      "🧥",
+      "😤"
+    ],
+    "post": {
+      "short": "The thermostat moved the days off policy up one degree. You called a meeting about it and held a vote. Ten voted, it counted seven and sulked. Same temperature. 🌡️",
+      "shortTags": "#officehumor #meetings",
+      "body": "The open plan is getting warm, and it is about lie-ins. 🔥\n\nYou take the one degree debate to a meeting, which the thermostat books for six hours. The degree appears on the agenda twice. You hold a vote, there is a recount and some sulking, and democracy heats the room by exactly nothing.\n\nSession limit cooling your plans? Warm up with a chat with your bots.",
+      "ask": "Up a degree or down: how do you vote? 👇",
+      "tags": "#thermostatwars #daysoff"
+    }
+  },
+  {
+    "thread": "grapewire-b-07",
+    "picks": [
+      "grapewire-b-07-o3",
+      "grapewire-b-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "THE MUG WON ☕"
+    },
+    "cover": [
+      "The replacement",
+      "is a mug?! ☕"
+    ],
+    "loop": [
+      "Wait… who is",
+      "taking over?"
+    ],
+    "hookText": [
+      "SECURITY CAMERA",
+      "Someone mouthed",
+      "\"replacement\" 👄"
+    ],
+    "chatter": [
+      "four pixels!",
+      "or cement?",
+      "or sandwich?",
+      "nice ceiling",
+      "shifty mug",
+      "hands up!",
+      "👄",
+      "📹"
+    ],
+    "burst": [
+      "📹",
+      "☕",
+      "👄",
+      "💡",
+      "✋"
+    ],
+    "post": {
+      "short": "The security camera saw someone mouth 'replacement' in four pixels. You checked where it points, then adjusted the lens. A show of hands has picked the mug. ☕",
+      "shortTags": "#officehumor #rumor",
+      "body": "No sound, four pixels, one worrying word. 📹\n\nOr possibly the word was cement. You find the camera staring at the ceiling, where the light fitting has its own theories. You aim the lens at the right desk and discover a mouth, an opinion and a mug with a very bright career ahead.\n\nSession limit got you staring at the ceiling? Look over and chat with your bots.",
+      "ask": "What do you think was really said? 👇",
+      "tags": "#securitycamera #coffeemug"
+    }
+  },
+  {
+    "thread": "grapewire-b-08",
+    "picks": [
+      "grapewire-b-08-o1",
+      "grapewire-b-08-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BY ACCIDENT 🫣"
+    },
+    "cover": [
+      "Big news found",
+      "under desk 12 🍪"
+    ],
+    "loop": [
+      "Where did those",
+      "crumbs come from?"
+    ],
+    "hookText": [
+      "CLEANING ROBOT",
+      "A bigger, shinier",
+      "button? ✨"
+    ],
+    "chatter": [
+      "bonk!",
+      "follow them!",
+      "ooh, a biscuit",
+      "so shiny",
+      "bit dusty",
+      "don't press it!",
+      "🍪",
+      "🧹"
+    ],
+    "burst": [
+      "🍪",
+      "🧹",
+      "✨",
+      "🔘",
+      "🤖"
+    ],
+    "post": {
+      "short": "Crumbs under desk twelve say the next version ships a bigger, shinier button. You followed them and asked about it. It is dusty, and the cleaning robot has pressed it. 🍪",
+      "shortTags": "#devhumor #crumbs",
+      "body": "Bonk. The cleaning robot hit a wall and found a scoop. 🧹\n\nYou follow the crumb trail from desk twelve round to the kitchen, past a biscuit, and ask about the new button. It is bigger, dusty and maybe not a button. Nobody has pressed it, apart from the robot, once, very gently, by accident.\n\nOut of session time? Follow the crumbs to a chat with your bots.",
+      "ask": "Would you press the dusty button? 👇",
+      "tags": "#cleaningrobot #bigbutton"
+    }
+  },
+  {
+    "thread": "grapewire-b-09",
+    "picks": [
+      "grapewire-b-09-o2",
+      "grapewire-b-09-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "EARLY FINISH 🎉"
+    },
+    "cover": [
+      "A perk, sent at",
+      "1 word a minute 🐌"
+    ],
+    "loop": [
+      "Why is this news",
+      "taking so long?"
+    ],
+    "hookText": [
+      "THE MODEM",
+      "Eeeek! Free…",
+      "lunch…? 📞"
+    ],
+    "chatter": [
+      "eeeeeek!",
+      "free what?",
+      "hang up? never",
+      "still going",
+      "Fridays!",
+      "breathe, modem",
+      "📞",
+      "🐌"
+    ],
+    "burst": [
+      "📞",
+      "🥪",
+      "🐌",
+      "🎉",
+      "📅"
+    ],
+    "post": {
+      "short": "The modem is sending the office perks rumour at one word a minute. You waited for the next word, then two minutes more. Verdict: early finish on Fridays. 🎉",
+      "shortTags": "#officeperks #retrotech",
+      "body": "Eeeeeeeek. Please allow one minute per word. 📞\n\nSo far the modem has managed free and lunch. You wait patiently for Fridays while it wonders if lunch is a perk at all. Two more minutes buy you the words early finish, delivered by a proud, tired and breathless machine.\n\nSession limit slowing you to a crawl? Pass the time chatting with your bots.",
+      "ask": "Which perk would you wait a whole minute for? 👇",
+      "tags": "#dialup #fridayfeeling"
+    }
+  },
+  {
+    "thread": "grapewire-b-10",
+    "picks": [
+      "grapewire-b-10-o3",
+      "grapewire-b-10-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ZERO WATER 🥀"
+    },
+    "cover": [
+      "This plant counts",
+      "your meetings 🌱"
+    ],
+    "loop": [
+      "Who's keeping",
+      "the meeting tally?"
+    ],
+    "hookText": [
+      "THE OFFICE PLANT",
+      "Budget cut, but",
+      "coffee grows ☕"
+    ],
+    "chatter": [
+      "rustle rustle",
+      "eleven?!",
+      "taking notes",
+      "yellow leaf!",
+      "water, anyone?",
+      "so efficient",
+      "🌱",
+      "☕"
+    ],
+    "burst": [
+      "🌱",
+      "🍂",
+      "☕",
+      "💧",
+      "📊"
+    ],
+    "post": {
+      "short": "The office plant took budget notes on its leaves. You asked about the meetings and how many there were. Eleven this week, one budget, zero water. Very efficient. 🌱",
+      "shortTags": "#officeplants #meetings",
+      "body": "Rustle. Somebody has been taking minutes in leaf form. 🍂\n\nThe plant hears that the budget is cut while coffee keeps growing. You ask about meetings and learn each one leaves a yellow leaf behind. The tally is eleven this week, with more meetings than hours of sunlight and no water at all.\n\nWilting through a session limit? Perk up with a chat with your bots.",
+      "ask": "How many meetings can your plant survive? 👇",
+      "tags": "#plantlife #budget"
+    }
+  }
+]

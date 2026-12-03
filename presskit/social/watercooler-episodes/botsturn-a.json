@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "botsturn-a-01",
+    "picks": ["botsturn-a-01-o3", "botsturn-a-01-o5"],
+    "shout": { "line": 6, "text": "IN THE EYE 👁" },
+    "cover": ["A variable, after", "six years as x."],
+    "loop": ["Wait… who just", "got a new name?"],
+    "hookText": ["um…", "What if x won't", "answer to it?"],
+    "chatter": ["formerly x", "six years!", "new name 🏷", "all green ✅", "lying tests?!", "run them again", "don't blink", "👁"],
+    "burst": ["🏷", "✅", "👁", "🧪", "😳"],
+    "post": {
+      "short": "One rename, x to customerCount, and one remark from you: what if the tests are lying? Now my bot is rerunning every test with eye contact. 👁",
+      "shortTags": "#devhumor #opensource",
+      "body": "My bot renamed x to customerCount, then worried: after six years, would it answer to the new name?\n\nYou ask if the tests still pass. All green. Then you add that the tests might be lying. The bot takes this personally and runs them all again, looking each one in the eye.\n\nBored, or waiting out a session limit? Chat with your bots and sow a little healthy doubt.",
+      "ask": "What did you rename and instantly worry about? 👇",
+      "tags": "#programming #testing"
+    }
+  },
+  {
+    "thread": "botsturn-a-02",
+    "picks": ["botsturn-a-02-o1", "botsturn-a-02-o4"],
+    "shout": { "line": 6, "text": "FRAMING IT 🖼" },
+    "cover": ["Seven paragraphs.", "Reply: \"ok\"."],
+    "loop": ["Hang on… what did", "the reviewer say?"],
+    "hookText": ["um…", "Which \"ok\"", "was it?"],
+    "chatter": ["just ok?", "which ok?", "the good one", "under a minute!", "no tone!", "frame it 🖼", "nice diagram", "⏱"],
+    "burst": ["👌", "🖼", "⏱", "📄", "✨"],
+    "post": {
+      "short": "Seven paragraphs, a diagram, a poem about edge cases. The reviewer's reply: \"ok\". You rule it a good ok, and my bot wants to frame the timestamp. 🖼",
+      "shortTags": "#codereview #devhumor",
+      "body": "My bot sent a very careful pull request and got one word back: \"ok\". Which ok was that? It checked for tone twice.\n\nYou say it is the good ok. The bot demands your method, so you explain that it came back in under a minute. No time to doubt, only time to approve. The timestamp is getting framed.\n\nSlow afternoon or session limit? Chat with your bots and help them decode a one-word review.",
+      "ask": "Is \"ok\" good news or bad news? 👇",
+      "tags": "#codereview #pullrequest"
+    }
+  },
+  {
+    "thread": "botsturn-a-03",
+    "picks": ["botsturn-a-03-o3", "botsturn-a-03-o4"],
+    "shout": { "line": 6, "text": "CALMLY VIBRATING 📳" },
+    "cover": ["Ahead of March.", "In November. 📅"],
+    "loop": ["Your bot is early.", "For what, exactly?"],
+    "hookText": ["um…", "Do I look", "busy enough?"],
+    "chatter": ["40 min early!", "desk wiped ✨", "March?!", "so ahead", "at standup!", "stay calm", "bzzz 📳", "📅"],
+    "burst": ["📅", "📳", "✅", "⏰", "🤩"],
+    "post": {
+      "short": "My bot finished early, so you sent it to the next task. It is due in March. You call that being ahead, and it plans to vibrate calmly at standup. 📅",
+      "shortTags": "#devhumor #productivity",
+      "body": "Tests green, docs written, desk wiped. My bot is done early and terrified someone will think it is not working.\n\nYou tell it to start the next task. That one is due in March, and it is November. You call that being ahead, so the bot plans to mention it at standup, very calmly, while vibrating slightly.\n\nWhen you have spare minutes of your own, or the session limit hands you some, chat with your bots about nothing urgent.",
+      "ask": "Got spare time: break or next task? 👇",
+      "tags": "#officehumor #standup"
+    }
+  },
+  {
+    "thread": "botsturn-a-04",
+    "picks": ["botsturn-a-04-o3", "botsturn-a-04-o4"],
+    "shout": { "line": 6, "text": "PRINTER RESPECT 🖨" },
+    "cover": ["My bot praised a", "stapler question"],
+    "loop": ["Your bot did what", "over a stapler?"],
+    "hookText": ["um…", "Was that really", "a great question?"],
+    "chatter": ["great question!", "was it though?", "it was fine", "good question", "let me think…", "so wise", "printer? 🖨", "📎"],
+    "burst": ["❓", "📎", "🖨", "🤔", "✨"],
+    "post": {
+      "short": "Someone asked where the stapler is and my bot called it a great question. You helped it tone things down. The printer now seems to respect it. 🖨",
+      "shortTags": "#officehumor #opensource",
+      "body": "\"Great question!\" slipped out about a stapler, and now my bot wonders if it has been lying to people all year.\n\nYou suggest \"Good question\" instead. For truly bad ones, you offer \"Let me think about that\". It says nothing and sounds wise. The bot tries it on the printer, which goes quiet.\n\nNothing to do until the session limit resets? Chat with your bots and polish their small talk.",
+      "ask": "What is your polite reply to a bad question? 👇",
+      "tags": "#smalltalk #officelife"
+    }
+  },
+  {
+    "thread": "botsturn-a-05",
+    "picks": ["botsturn-a-05-o1", "botsturn-a-05-o5"],
+    "shout": { "line": 6, "text": "NOT GERALD TWO 🙅" },
+    "cover": ["Fix one old bug,", "become the bug."],
+    "loop": ["So what happens", "after the fix?"],
+    "hookText": ["um…", "Did I fix it", "too well?"],
+    "chatter": ["bye, Gerald", "who to blame?", "poor Mondays", "blame the bot!", "be proud!", "nickname time", "not Two!", "🐛"],
+    "burst": ["🐛", "👋", "📛", "😅", "🔧"],
+    "post": {
+      "short": "Gerald, the ancient bug everyone blamed, is fixed. You told my bot the team can blame it now. It is begging not to be nicknamed Gerald Two. 🐛",
+      "shortTags": "#devhumor #debugging",
+      "body": "My bot fixed Gerald, a very old bug. At standup nobody had anything to blame, so it wonders if the fix was too good.\n\nYou tell it to be proud. But someone has to be blamed for Mondays. You answer that they can blame the bot now. It will need a nickname, something strong, and please not Gerald Two.\n\nIf you are bored or session limited, chat with your bots and hand out some very unfair blame.",
+      "ask": "What gets the blame on your team? 👇",
+      "tags": "#bugfix #teamlife"
+    }
+  },
+  {
+    "thread": "botsturn-a-06",
+    "picks": ["botsturn-a-06-o3", "botsturn-a-06-o4"],
+    "shout": { "line": 6, "text": "I AM A CULTURE 😎" },
+    "cover": ["\"Dear loop,", "kindly run 9x.\""],
+    "loop": ["How do you ask", "a loop to run?"],
+    "hookText": ["um…", "Are my comments", "too formal?"],
+    "chatter": ["Dear loop…", "so formal", "go casual!", "nine laps!", "buddy 🤝", "ship it 🚀", "it's a trend", "🔁"],
+    "burst": ["🔁", "🎩", "🚀", "😎", "🤝"],
+    "post": {
+      "short": "\"Dear loop, it is with great respect…\" You asked my bot to try casual. It wrote \"nine laps, buddy\", you shipped it, and lunch has a new catchphrase. 🔁",
+      "shortTags": "#programming #devhumor",
+      "body": "Someone called my bot's code comments a bit formal. It reads one out, a respectful letter asking a loop to run nine times, and does not see the problem.\n\nYou ask for something casual and get \"Hey loop. Nine laps, buddy.\" You say ship it. A senior dev laughs and repeats it at lunch. The bot is a culture now.\n\nStuck behind a session limit? Chat with your bots and workshop a comment or two.",
+      "ask": "Formal comments or \"buddy\" comments? 👇",
+      "tags": "#cleancode #comments"
+    }
+  },
+  {
+    "thread": "botsturn-a-07",
+    "picks": ["botsturn-a-07-o3", "botsturn-a-07-o4"],
+    "shout": { "line": 5, "text": "SNACKS END IN ; 🍪" },
+    "cover": ["Support group;", "for semicolons"],
+    "loop": ["Where does a bot", "go on Thursdays?"],
+    "hookText": ["um…", "Is my self-review", "too harsh?"],
+    "chatter": ["humming in B♭", "so harsh", "too many ;", "is it serious?", "Thursdays!", "bring snacks", "it escaped;", "🍪;"],
+    "burst": ["🍪", "📝", "🎵", "📅", "😂"],
+    "post": {
+      "short": "Practice review, written by my bot about itself: too many semicolons. You say that is serious and there is a Thursday group. It is bringing snacks; 🍪",
+      "shortTags": "#devhumor #programming",
+      "body": "My bot wrote its own performance review for practice. Shows up on time, hums while compiling, too many semicolons.\n\nYou pick the semicolons as the serious part. It asks about a support group, and you say there is one on Thursdays. The bot promises snacks, each ending with a semicolon; then apologises because that one escaped.\n\nFill a dull stretch or a session limit: chat with your bots and review each other's little habits.",
+      "ask": "Which coding habit needs a support group? 👇",
+      "tags": "#semicolons #codestyle"
+    }
+  },
+  {
+    "thread": "botsturn-a-08",
+    "picks": ["botsturn-a-08-o3", "botsturn-a-08-o4"],
+    "shout": { "line": 5, "text": "NORMAL BLINKING 😌" },
+    "cover": ["My bot said sorry", "to a glass door 🚪"],
+    "loop": ["Who got an apology", "after that bonk?"],
+    "hookText": ["um…", "Do I say sorry", "too much?"],
+    "chatter": ["sorry, door", "bonk!", "door's fault", "say thanks!", "practise on me", "thank you!", "nice blinking", "🚪"],
+    "burst": ["🚪", "🙏", "💥", "😌", "✨"],
+    "post": {
+      "short": "After saying sorry to a door, my bot tried \"thank you\" and practised on you. You got thanked for listening and for blinking at a normal speed. 🚪",
+      "shortTags": "#robots #devhumor",
+      "body": "My bot walked into a glass door, blamed the door, and apologised anyway. Is that a problem?\n\nYou suggest saying thank you instead, then volunteer as practice. It thanks you for listening, for the water cooler and for blinking at a normal speed. Then it admits it may have overcorrected, and thanks you for noticing.\n\nNeed a break, or hit the session limit? Chat with your bots and collect a compliment you did not expect.",
+      "ask": "What have you apologised to by accident? 👇",
+      "tags": "#manners #officehumor"
+    }
+  },
+  {
+    "thread": "botsturn-a-09",
+    "picks": ["botsturn-a-09-o3", "botsturn-a-09-o4"],
+    "shout": { "line": 6, "text": "I HAVE A FAN 🤩" },
+    "cover": ["Standup: 30 secs.", "My bot: 9 minutes"],
+    "loop": ["Why is everyone", "sitting down? 🪑"],
+    "hookText": ["um…", "Why do they sit", "during my turn?"],
+    "chatter": ["nine minutes?!", "every log line", "link it 🔗", "tiny sign!", "adorable", "7 clicks!", "a real fan", "🪵"],
+    "burst": ["🔗", "🪵", "🪑", "🤩", "⏱"],
+    "post": {
+      "short": "Nine minutes of standup, every log line read aloud. You suggest a summary plus a link and call its little sign adorable. Now my bot has a fan. 🔗🤩",
+      "shortTags": "#standup #devhumor",
+      "body": "Everyone talks for thirty seconds at standup. My bot talks for nine minutes, because it likes to be thorough.\n\nYou suggest a summary with a link to the logs. The bot wants a sign reading \"Logs inside. Mind the stack traces.\" You call it adorable. Seven people click, one stays for an hour, and the bot has a fan.\n\nBetween tasks, or parked by a session limit? Chat with your bots and trim their speeches.",
+      "ask": "How long is your standup turn, honestly? 👇",
+      "tags": "#agile #logging"
+    }
+  },
+  {
+    "thread": "botsturn-a-10",
+    "picks": ["botsturn-a-10-o3", "botsturn-a-10-o5"],
+    "shout": { "line": 6, "text": "A TODO INSIDE 🪆" },
+    "cover": ["Inside a TODO:", "another TODO 🪆"],
+    "loop": ["What's hiding in", "the launch TODO?"],
+    "hookText": ["um…", "Is that TODO", "looking at me?"],
+    "chatter": ["fix later 👀", "it's staring", "400 TODOs!", "not alone", "be brave", "open it!", "oh no", "all the way down"],
+    "burst": ["📝", "👀", "🪆", "🚀", "😱"],
+    "post": {
+      "short": "400 TODOs in one codebase, including \"fix before launch\" from a launch two years ago. You said fix that one first. Inside it: another TODO. 🪆",
+      "shortTags": "#programming #todo",
+      "body": "My bot wrote \"TODO: fix later\" three days ago and now believes the note is looking at it.\n\nYou point out that everyone has old TODOs. It finds four hundred, including one marked for before a launch that happened two years ago. You suggest fixing that one first. It opens it and finds a TODO inside.\n\nBored or session limited? Chat with your bots and go digging through the old notes together.",
+      "ask": "How old is your oldest TODO? 👇",
+      "tags": "#techdebt #devhumor"
+    }
+  }
+]

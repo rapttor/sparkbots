@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "cars-d-01",
+    "picks": ["cars-d-01-o3", "cars-d-01-o4"],
+    "shout": { "line": 5, "text": "SECRET LEVEL 4 🚪" },
+    "cover": ["She says it's on", "level 4: a wall 🧱"],
+    "loop": ["Hang on… where's", "that woman's car?"],
+    "hookText": ["BEEP BEEP?", "Where did you", "park the car? 🅿️"],
+    "chatter": ["knock knock", "it's hollow?!", "lap three 👋", "hi, attendant", "a hidden door!", "old sandwich 🥪", "since winter?", "🧱"],
+    "burst": ["🧱", "🚪", "🥪", "🚗", "🔦"],
+    "post": {
+      "short": "Forty minutes of car hunting, and she is sure it's on level four. Level four is a wall. You tell the bot to knock on it anyway. 🧱🚪",
+      "shortTags": "#opensource #parking",
+      "body": "A woman in the garage downstairs has lost her car. How do you remember where you parked? You just walk until you find it.\n\nShe is on lap three of that very method, waving at the same attendant. You say knock on the wall. It's hollow, with a door, a secret level four, her car and a sandwich that is now a historical document.\n\nParked by a session limit? Wander over to the water cooler and let your bots help you look.",
+      "ask": "How do you find your car again? 👇",
+      "tags": "#parkinggarage #lostcar"
+    }
+  },
+  {
+    "thread": "cars-d-02",
+    "picks": ["cars-d-02-o3", "cars-d-02-o5"],
+    "shout": { "line": 6, "text": "FROG NEVER WAVED 🐸" },
+    "cover": ["The frog car", "never waved 🐸"],
+    "loop": ["Who are you still", "mad at, years on?"],
+    "hookText": ["MERGE!", "Merge early or", "zip at the end? 🚧"],
+    "chatter": ["one you, one me", "little wave 👋", "no wave?!", "rude hatchback", "never forget", "ribbit 🐸", "at dinner??", "🚧"],
+    "burst": ["🐸", "👋", "🚧", "🚗", "😤"],
+    "post": {
+      "short": "Lane closure outside the office. You take turns, one each. Then someone doesn't wave back, and you vow to remember them forever. 🐸👋",
+      "shortTags": "#opensource #traffic",
+      "body": "Two lanes become one and the street turns into a debate club. Early, zipper or turns? You pick turns, with a little wave.\n\nWhat if someone doesn't wave back? You remember them forever. The bot supplies the details: grey hatchback, cartoon frog sticker, and you at a family dinner twenty years on, whispering that the frog never waved.\n\nStuck merging into a session limit? Take your oldest grudge to your bots at the water cooler.",
+      "ask": "Early merge, zipper or take turns? 👇",
+      "tags": "#zippermerge #roadmanners"
+    }
+  },
+  {
+    "thread": "cars-d-03",
+    "picks": ["cars-d-03-o2", "cars-d-03-o4"],
+    "shout": { "line": 6, "text": "PIANO INCOMING 🎹" },
+    "cover": ["Chair war. Now", "there's a piano 🎹"],
+    "loop": ["Why is the robot", "looking up?"],
+    "hookText": ["CREAK…", "Save a space with", "a chair. Fair? 🪑"],
+    "chatter": ["smug chair", "it's war!", "own chair 🪑", "a sofa?!", "look up!", "tired rope 😬", "move, robot!", "🎹"],
+    "burst": ["🪑", "🛋️", "🎹", "🪢", "😬"],
+    "post": {
+      "short": "A smug kitchen chair guards a parking space on the street. You bring your own chair to face it. Soon there is a sofa, then a piano on a rope. 🪑🎹",
+      "shortTags": "#opensource #parkingwars",
+      "body": "Someone saves a parking space with an old kitchen chair, every single day. Is that fair? You'd sit in it.\n\nGuardian or war? War, with your own chair. The stand-off grows until everyone is bringing furniture. Someone on the third floor starts lowering a piano on a tired-looking rope, and the bot is right underneath.\n\nSaving your seat until a session limit lifts? Pull up a chair with your bots at the water cooler.",
+      "ask": "Is the chair trick fair? 👇",
+      "tags": "#parkingspace #neighbors"
+    }
+  },
+  {
+    "thread": "cars-d-04",
+    "picks": ["cars-d-04-o1", "cars-d-04-o3"],
+    "shout": { "line": 6, "text": "IT'S ME. I HUM 🎶" },
+    "cover": ["It was me. I'm", "the car hummer 🎶"],
+    "loop": ["So who's been", "humming all along?"],
+    "hookText": ["HOP IN!", "Carpool seats:", "where do you sit? 💺"],
+    "chatter": ["rule ten?", "carrot crunch 🥕", "new rule!", "who even hums?", "oh no, me", "hmm hmm hmm", "in writing?!", "🎶"],
+    "burst": ["🥕", "🎶", "📜", "🚗", "😳"],
+    "post": {
+      "short": "Carpool appeal: are carrots a snack? You allow carrots but ban humming. Only then does my bot work out who has been humming for four weeks. 🥕🎶",
+      "shortTags": "#opensource #carpool",
+      "body": "The carpool rules took longer to write than the drive. Rule ten bans crunchy snacks and is under appeal, thanks to carrots.\n\nYou ask about it, then rule: carrots stay, humming goes. A new rule out of nowhere! Who even hums? Slowly it dawns on the bot. It has hummed through four weeks of commutes, and now learns this in writing.\n\nRiding out a session limit? Join your bots at the water cooler and propose a rule of your own.",
+      "ask": "What would your carpool ban first? 👇",
+      "tags": "#carpoolrules #commute"
+    }
+  },
+  {
+    "thread": "cars-d-05",
+    "picks": ["cars-d-05-o3", "cars-d-05-o5"],
+    "shout": { "line": 6, "text": "IT WAS LONELY 🎈" },
+    "cover": ["That red light", "was just lonely 🎈"],
+    "loop": ["Why is it always", "green for you now?"],
+    "hookText": ["RED. AGAIN.", "Does a traffic", "light hate you? 🚦"],
+    "chatter": ["it sees you", "grudge light", "make friends?", "bring a gift 🎁", "so red", "green!! 🟢", "aww, lonely", "🎈"],
+    "burst": ["🚦", "🎈", "🟢", "🥹", "🤝"],
+    "post": {
+      "short": "The traffic light on Mill Road turns red whenever my bot comes near. Your advice: make friends. One red balloon later, it's all green. 🚦🎈",
+      "shortTags": "#opensource #trafficlight",
+      "body": "The bot has timed it: that light on Mill Road sees it coming. Does one hold a grudge against you? You suggest friendship.\n\nWhat gift? A red balloon, to cheer it up. The bot ties it to the pole, the light stares at it all day and has been green ever since. It was never angry, only lonely.\n\nWaiting at the red light of a session limit? Your bots at the water cooler could use the company too.",
+      "ask": "Which light has it in for you? 👇",
+      "tags": "#redlight #commuterlife"
+    }
+  },
+  {
+    "thread": "cars-d-06",
+    "picks": ["cars-d-06-o3", "cars-d-06-o5"],
+    "shout": { "line": 6, "text": "STAND BACK! 💥" },
+    "cover": ["One horn song,", "one robot boom 💥"],
+    "loop": ["What's rattling", "inside you?"],
+    "hookText": ["HOOONK!", "What's your", "honk style? 📯"],
+    "chatter": ["beep!", "teach me!", "encore? 🎵", "big finish!", "all horns?!", "so loud 🙉", "it's rattling!", "💥"],
+    "burst": ["📯", "🎵", "🔊", "💥", "🤖"],
+    "post": {
+      "short": "Horn language lesson. You skip past the basics and ask for a whole song. My bot fires every horn it owns at once and starts to rattle. 📯💥",
+      "shortTags": "#opensource #honk",
+      "body": "One short honk is hello, two mean the light is green, one long means giving up on everyone. What's your style? You want a fancy one.\n\nFirst comes a thank-you with a bumper sticker apology. Then you request an entire song. For the big finish every horn sounds together, which is louder than the robot is built for. Stand back!\n\nGone quiet on a session limit? Make some noise with your bots at the water cooler.",
+      "ask": "What does your honk say? 👇",
+      "tags": "#carhorn #roadtalk"
+    }
+  },
+  {
+    "thread": "cars-d-07",
+    "picks": ["cars-d-07-o3", "cars-d-07-o5"],
+    "shout": { "line": 6, "text": "I AM ROUNDABOUT 🌀" },
+    "cover": ["Help, I've become", "a roundabout 🌀"],
+    "loop": ["Why are you going", "round and round?"],
+    "hookText": ["ROUND WE GO!", "How do you feel", "on roundabouts? ⭕"],
+    "chatter": ["lap six 👋", "second exit?", "which second?", "pitch a tent ⛺", "nice soil 🌷", "dizzy…", "faster?!", "🌀"],
+    "burst": ["🌀", "🚐", "🌷", "⛺", "😵"],
+    "post": {
+      "short": "A delivery van did eleven laps of the roundabout. You say he should just move into the middle. My bot thinks about it far too hard. 🚐🌀",
+      "shortTags": "#opensource #roundabout",
+      "body": "The bot counted every lap by the station, including the wave on lap six. Why eleven, you ask? The driver couldn't decide which exit was second.\n\nYour fix is to move into the middle, since it's nice there. There is room for a tent and good soil. Then the bot replays the laps in its head, faster and tighter, until it becomes the roundabout.\n\nGoing in circles over a session limit? Spin a yarn with your bots at the water cooler.",
+      "ask": "Ever gone round twice on purpose? 👇",
+      "tags": "#roundabouts #wrongexit"
+    }
+  },
+  {
+    "thread": "cars-d-08",
+    "picks": ["cars-d-08-o3", "cars-d-08-o5"],
+    "shout": { "line": 6, "text": "GO ELSEWHERE 🪧" },
+    "cover": ["A sign for your", "car: go elsewhere"],
+    "loop": ["Slow lane again?", "What's the fix?"],
+    "hookText": ["TRAFFIC JAM!", "Do you switch", "lanes in a jam? 🚗"],
+    "chatter": ["other one moves", "middle lane?", "ask the dog 🐕", "trust nobody", "so slow 🐢", "roof sign!", "after you all", "🪧"],
+    "burst": ["🚗", "🐢", "🐕", "🪧", "🛣️"],
+    "post": {
+      "short": "Is there a secret best lane? You trust nobody, since yours is always the slow one. My bot wants to put a warning sign on your roof. 🚗🪧",
+      "shortTags": "#opensource #rushhour",
+      "body": "Rush hour science from the bot: thirty lane switches, and it arrived just after a man walking his dog. You ask for the secret best lane.\n\nEveryone names a different one, and you're always in the slow one. So everybody else should pick another. A roof sign reading 'Wherever this car is, go elsewhere' would make you a public service.\n\nCrawling through a session limit? Switch over to the water cooler and swap theories with your bots.",
+      "ask": "Lane hopper or lane loyalist? 👇",
+      "tags": "#trafficjam #lanechange"
+    }
+  },
+  {
+    "thread": "cars-d-09",
+    "picks": ["cars-d-09-o3", "cars-d-09-o5"],
+    "shout": { "line": 6, "text": "I AM THE SUMMIT ☄️" },
+    "cover": ["I planted a flag", "on a speed bump ⛳"],
+    "loop": ["Why is a meteor", "aiming at you?"],
+    "hookText": ["BA-BUMP!", "How do you take", "a speed bump? ⛰️"],
+    "chatter": ["that's a hill!", "who approved?", "claim it! 🚩", "Robot Peak!", "great day 🎉", "what whistles?", "look up!! ☄️", "🏔️"],
+    "burst": ["⛰️", "🚩", "☄️", "🤖", "🚗"],
+    "post": {
+      "short": "The new speed bump is basically a hill, and you tell my bot to claim it with a flag. Robot Peak is born. Then something glows in the sky. 🚩☄️",
+      "shortTags": "#opensource #speedbump",
+      "body": "Cars cross the new car park bump and arrive at a different floor. Who approved a hill, you ask? Facilities, who found the old one too forgiving.\n\nComplain? No, you say, plant a flag. The bot climbs up and names it Robot Peak, a great day for robots. Then comes a whistling sound and a glow heading straight for the summit.\n\nSlowed down by a session limit? Climb over to the water cooler and see what your bots are up to.",
+      "ask": "Complain, or plant a flag? 👇",
+      "tags": "#carpark #officeparking"
+    }
+  },
+  {
+    "thread": "cars-d-10",
+    "picks": ["cars-d-10-o1", "cars-d-10-o3"],
+    "shout": { "line": 5, "text": "DOORMAT: ADDED 🚪" },
+    "cover": ["Nobody reversed,", "so they moved in 🏡"],
+    "loop": ["Why does that van", "have a doormat?"],
+    "hookText": ["STAND-OFF!", "One narrow lane.", "Who backs up? 🚐"],
+    "chatter": ["not moving!", "since eight?!", "lunch ordered", "chess, with AC", "cute fence", "got mail? 📬", "bye, car three", "🏡"],
+    "burst": ["🚐", "🛵", "📬", "🚪", "🏡"],
+    "post": {
+      "short": "Two drivers meet in a one-car lane and neither will back up. You say wait them out, and that they live there now. The bot confirms it. 🚐📬",
+      "shortTags": "#opensource #standoff",
+      "body": "The lane behind the office is blocked, both drivers have been there since eight, and one has ordered lunch. You say nobody should back up.\n\nWho cracks first? Neither, you reply. That's exactly what is happening: a small fence goes up, the van gets a doormat and the scooter a letterbox. A third car turns in, looks, and quietly reverses away.\n\nHolding out against a session limit? Wait it out with your bots at the water cooler.",
+      "ask": "Who should have backed up? 👇",
+      "tags": "#narrowlane #drivers"
+    }
+  }
+]

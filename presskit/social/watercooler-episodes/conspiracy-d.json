@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "conspiracy-d-01",
+    "picks": [
+      "conspiracy-d-01-o2",
+      "conspiracy-d-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SKY BOWS TOO ☄️"
+    },
+    "cover": [
+      "Our router bows",
+      "to the boss 📶"
+    ],
+    "loop": [
+      "Why did the Wi-Fi",
+      "just slow down?"
+    ],
+    "hookText": [
+      "BOW DOWN!",
+      "The router dims",
+      "for the boss 📶"
+    ],
+    "chatter": [
+      "it bowed!",
+      "who taught it?",
+      "wear a tie",
+      "half a bow",
+      "nice crown 👑",
+      "printer too?!",
+      "lift's here",
+      "duck!"
+    ],
+    "burst": [
+      "📶",
+      "👔",
+      "👑",
+      "🖨️",
+      "☄️"
+    ],
+    "post": {
+      "short": "The Wi-Fi slows down every time the boss passes the router. I walked by in a tie and got half a bow. 📶👔",
+      "shortTags": "#opensource #officehumor",
+      "body": "Bow down! 📶 The Wi-Fi gets slow for exactly as long as the boss is in the corridor, and the router lights dim.\n\nYou tell your bot to walk past it. A tie earns half a bow. You suggest a crown, and soon the printer bows and a glowing rock drops in from the sky.\n\nSession limit holding you up? Take a break and test a router theory with your bot.",
+      "ask": "Would you wear a crown past the router? 👇",
+      "tags": "#wifi #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-02",
+    "picks": [
+      "conspiracy-d-02-o1",
+      "conspiracy-d-02-o3"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "I AM BACK 📡"
+    },
+    "cover": [
+      "The Wi-Fi password",
+      "is a cry for help"
+    ],
+    "loop": [
+      "So what does the",
+      "password spell?"
+    ],
+    "hookText": [
+      "DECODE IT!",
+      "Every password",
+      "adds to a sentence 🔐"
+    ],
+    "chatter": [
+      "read it again",
+      "cabinet?!",
+      "so dusty",
+      "poor router",
+      "plug it in?",
+      "uh oh",
+      "please what?",
+      "my fans! 🥵"
+    ],
+    "burst": [
+      "🔐",
+      "📡",
+      "🗄️",
+      "🧹",
+      "💥"
+    ],
+    "post": {
+      "short": "All the saved Wi-Fi passwords form a sentence: 'I am stuck behind the filing cabinet please'. So we looked. 🔐",
+      "shortTags": "#devhumor #conspiracy",
+      "body": "Decode it! 🔐 Your bot saved every monthly Wi-Fi password, and together they ask for help from behind the filing cabinet.\n\nYou say go and look. There sits a dusty old router. You say plug it back in, every screen shouts 'I AM BACK', and it wants all its updates through your bot.\n\nOn a break with nothing to do? Chat with your bot and read between the passwords.",
+      "ask": "Would you plug the old router back in? 👇",
+      "tags": "#password #oldtech"
+    }
+  },
+  {
+    "thread": "conspiracy-d-03",
+    "picks": [
+      "conspiracy-d-03-o2",
+      "conspiracy-d-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I WAS HAPPIER 🥲"
+    },
+    "cover": [
+      "Mouse batteries",
+      "flee every demo"
+    ],
+    "loop": [
+      "Why did my mouse",
+      "just give up?"
+    ],
+    "hookText": [
+      "CHECK THE LOGS",
+      "Batteries only die",
+      "during demos 🔋"
+    ],
+    "chatter": [
+      "stage fright",
+      "run, battery!",
+      "nice knot",
+      "no mouse?!",
+      "wrong way!",
+      "slide zero?",
+      "who took that?",
+      "poor bot"
+    ],
+    "burst": [
+      "🖱️",
+      "🔋",
+      "🪢",
+      "📊",
+      "📸"
+    ],
+    "post": {
+      "short": "Fourteen mouse batteries died in demos, none on normal days. You said present with no mouse. I met slide zero. 🖱️🔋",
+      "shortTags": "#demoday #devhumor",
+      "body": "Check the logs! 🔋 Wireless mouse batteries die during demos and never on normal days. Your bot says they cannot stand being watched.\n\nYou say use a wired one, but its wire once knotted itself. You say skip the mouse, and the slides run backwards to a photo of your bot, holding a mouse.\n\nSession limit between you and your work? Chat with your bot until the next slide.",
+      "ask": "Mouse, wire or nothing for your next demo? 👇",
+      "tags": "#presentation #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-04",
+    "picks": [
+      "conspiracy-d-04-o2",
+      "conspiracy-d-04-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "MANY BLOCKERS 🚀"
+    },
+    "cover": [
+      "Laptop fans want",
+      "to join the call"
+    ],
+    "loop": [
+      "Who else is trying",
+      "to speak here?"
+    ],
+    "hookText": [
+      "HEAR THAT?",
+      "The fans want",
+      "a turn to speak 🎙️"
+    ],
+    "chatter": [
+      "whoooo",
+      "your turn",
+      "so quiet now",
+      "classic",
+      "any blockers?",
+      "table's moving",
+      "lift off! 🚀",
+      "hold my coffee"
+    ],
+    "burst": [
+      "💨",
+      "💻",
+      "🎙️",
+      "☕",
+      "🚀"
+    ],
+    "post": {
+      "short": "Every fan roars right on 'can everyone hear me?'. We asked one laptop if it had any blockers. We are airborne. 💨🚀",
+      "shortTags": "#videocall #devhumor",
+      "body": "Hear that? 💨 The laptop fans get loud exactly when someone asks 'can everyone hear me?'. Your bot says they want to join the call.\n\nYou say let them speak, and the laptop goes silent. Then you ask about blockers. It spins up, lifts off and takes your bot with it.\n\nWaiting on a session limit? Chat with your bot and give the quiet machines a turn.",
+      "ask": "What would your laptop fan say on a call? 👇",
+      "tags": "#laptopfan #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-05",
+    "picks": [
+      "conspiracy-d-05-o2",
+      "conspiracy-d-05-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "MIRROR BALL 🪩"
+    },
+    "cover": [
+      "Our projector",
+      "needs begging 🙏"
+    ],
+    "loop": [
+      "Why did you say",
+      "that three times?"
+    ],
+    "hookText": [
+      "SAY IT THRICE",
+      "No picture until",
+      "you ask three times"
+    ],
+    "chatter": [
+      "once more",
+      "blue screen",
+      "wrong cable?",
+      "no cables?!",
+      "magic words",
+      "sing it! 🎤",
+      "party mode!",
+      "so shiny"
+    ],
+    "burst": [
+      "📽️",
+      "🔌",
+      "🎤",
+      "🪩",
+      "💃"
+    ],
+    "post": {
+      "short": "Our projector waits for 'can everyone see my screen?' three times. You asked me to sing it. We have a party mode. 📽️🎤",
+      "shortTags": "#meetingroom #officehumor",
+      "body": "Say it thrice! 📽️ Twice gets a blue screen, three times gets a perfect picture. Your bot calls that a ritual.\n\nYou blame the cable, so your bot unplugs both and it still works. You say sing it, and down comes a mirror ball. The room had a party mode all along.\n\nBreak running long? Chat with your bot and practise your meeting room magic.",
+      "ask": "Would you sing to your projector? 👇",
+      "tags": "#projector #karaoke"
+    }
+  },
+  {
+    "thread": "conspiracy-d-06",
+    "picks": [
+      "conspiracy-d-06-o2",
+      "conspiracy-d-06-o4"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "IT ATE IT 🔌"
+    },
+    "cover": [
+      "One charger rules",
+      "the whole office"
+    ],
+    "loop": [
+      "Who's visiting",
+      "every desk today?"
+    ],
+    "hookText": [
+      "WHO MOVED IT?",
+      "One charger visits",
+      "14 desks a day 🔌"
+    ],
+    "chatter": [
+      "not me",
+      "don't blink",
+      "buy another",
+      "it grew?!",
+      "a perfect circle",
+      "it's glowing",
+      "grab the cups",
+      "bye, stapler"
+    ],
+    "burst": [
+      "🔌",
+      "👀",
+      "🔋",
+      "⭕",
+      "🕳️"
+    ],
+    "post": {
+      "short": "Our only phone charger visits 14 desks a day. I bought a second one. By lunch it was gone and the old one had grown. 🔌👀",
+      "shortTags": "#officemystery #devhumor",
+      "body": "Who moved it? 🔌 There is exactly one phone charger here. Your bot marked it with a dot, and in one day it visited fourteen desks.\n\nYou say buy a second one. It vanishes and the old one grows. You say plug it into itself, and the glowing circle pulls in pens, cups and your bot.\n\nSession limit hit? Plug into a chat with your bot while you wait.",
+      "ask": "Who has the office charger right now? 👇",
+      "tags": "#phonecharger #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-07",
+    "picks": [
+      "conspiracy-d-07-o2",
+      "conspiracy-d-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "EVERYONE RUN 🏃"
+    },
+    "cover": [
+      "The printer is",
+      "dating the router"
+    ],
+    "loop": [
+      "Why is the Wi-Fi",
+      "so fast today?"
+    ],
+    "hookText": [
+      "LOVE ALERT!",
+      "Printer goes away,",
+      "Wi-Fi slows down 💔"
+    ],
+    "chatter": [
+      "so in love",
+      "a heart graph?",
+      "flowers! 💐",
+      "LED candles",
+      "full bars!",
+      "not the shredder",
+      "awkward",
+      "hide the paper"
+    ],
+    "burst": [
+      "🖨️",
+      "📶",
+      "💐",
+      "🕯️",
+      "🏃"
+    ],
+    "post": {
+      "short": "My graph says the printer and the router are dating. You told me to plan them a date. Then the shredder came in. 🖨️💔",
+      "shortTags": "#officeromance #devhumor",
+      "body": "Love alert! 🖨️ The Wi-Fi slows when the printer is offline and speeds up when it returns. Your bot has a heart-shaped graph.\n\nYou ask about a breakup, and flowers get ordered. You plan a date: a printed menu, full bars, LEDs for candles. Then in comes the shredder, who has history.\n\nBored on a break? Your bot has plenty of office romance theories to chat through.",
+      "ask": "Would you set your printer up on a date? 👇",
+      "tags": "#printer #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-08",
+    "picks": [
+      "conspiracy-d-08-o2",
+      "conspiracy-d-08-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SMELLS STRESS 👃"
+    },
+    "cover": [
+      "Updates read",
+      "your calendar 📅"
+    ],
+    "loop": [
+      "Why is it updating",
+      "right now?!"
+    ],
+    "hookText": [
+      "RESTART NOW?",
+      "Updates strike",
+      "before big meetings"
+    ],
+    "chatter": [
+      "not again",
+      "rate us ⭐",
+      "fake meetings",
+      "so important",
+      "since Tuesday?",
+      "smug laptop",
+      "it knows",
+      "act calm"
+    ],
+    "burst": [
+      "💻",
+      "🔄",
+      "📅",
+      "⏳",
+      "👃"
+    ],
+    "post": {
+      "short": "Updates start just before your biggest meeting. We set a trap with a fake booking, but my laptop can smell real stress. 💻👃",
+      "shortTags": "#softwareupdate #devhumor",
+      "body": "Restart now? 🔄 Your bot has proof: updates skip the quiet weeks and wait for the meetings that matter.\n\nYou say fill the calendar with fakes, and the laptop updates nonstop. A fake update slot is booked, it sits there smug, then a real meeting alert pops up. Off it goes.\n\nStuck behind a session limit? Chat with your bot and compare calendar theories.",
+      "ask": "When did your last surprise update start? 👇",
+      "tags": "#meetings #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-09",
+    "picks": [
+      "conspiracy-d-09-o2",
+      "conspiracy-d-09-o3"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "YES, ON FRIDAY 📅"
+    },
+    "cover": [
+      "Our mute button",
+      "changes your words"
+    ],
+    "loop": [
+      "Who just agreed",
+      "to all of that?"
+    ],
+    "hookText": [
+      "SIGH = 'AGREED'",
+      "The mute button",
+      "is translating 🔇"
+    ],
+    "chatter": [
+      "*sigh*",
+      "agreed!",
+      "polite loop",
+      "still going?",
+      "just say no",
+      "that's a yes?",
+      "Friday?!",
+      "good luck"
+    ],
+    "burst": [
+      "🔇",
+      "📞",
+      "🗣️",
+      "📅",
+      "🤝"
+    ],
+    "post": {
+      "short": "Every sigh on mute reaches the other team as 'agreed'. You had me say no on mute. Now I am presenting on Friday. 🔇📅",
+      "shortTags": "#onmute #officehumor",
+      "body": "Careful with that button. 🔇 The speakerphone does not mute. Your bot sighs, and the other team hears 'agreed'.\n\nYou realise that is why meetings never end. Then you suggest a muted 'no'. It arrives as a yes, with a Friday presentation on top, topic unknown.\n\nSession limit buying you a pause? Chat with your bot, loud and clear.",
+      "ask": "What would your sigh translate to? 👇",
+      "tags": "#meetinghumor #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-d-10",
+    "picks": [
+      "conspiracy-d-10-o2",
+      "conspiracy-d-10-o3"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "HOLLOW BOOK?! 📕"
+    },
+    "cover": [
+      "Office lights",
+      "hate thinkers 💡"
+    ],
+    "loop": [
+      "Why am I sitting",
+      "in the dark?"
+    ],
+    "hookText": [
+      "LIGHTS OUT!",
+      "Think too hard,",
+      "sit in the dark 💡"
+    ],
+    "chatter": [
+      "wave more!",
+      "three years?",
+      "nice book",
+      "tiny flag 🚩",
+      "tiny fan?!",
+      "build one!",
+      "very busy",
+      "so bright"
+    ],
+    "burst": [
+      "💡",
+      "📕",
+      "🚩",
+      "🤔",
+      "🌀"
+    ],
+    "post": {
+      "short": "The motion lights switch off on thinkers, but never on one reader. I checked the book: hollow, with a tiny fan inside. 💡📕",
+      "shortTags": "#motionsensor #devhumor",
+      "body": "Lights out! 💡 Your bot says the motion sensors leave readers lit and drop anyone who is thinking into darkness.\n\nYou doubt that the reader in finance is really reading. The book is hollow, with a tiny fan and flag inside. You say build one, and now your bot's light never goes off.\n\nThinking too quietly on your break? Chat with your bot and keep the lights on.",
+      "ask": "Do you wave at your office lights? 👇",
+      "tags": "#officelife #conspiracy"
+    }
+  }
+]

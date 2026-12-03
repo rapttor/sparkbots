@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "earthlings-c-01",
+    "picks": ["earthlings-c-01-o1", "earthlings-c-01-o4"],
+    "shout": { "line": 6, "text": "HOSTAGE NOTE 📝" },
+    "cover": ["Your filename is", "a hostage note 📄"],
+    "loop": ["Wait… what did", "you name it?!"],
+    "hookText": ["EARTHLING! OPEN.", "You named it", "final_v2? 📁"],
+    "chatter": ["really, really?", "THIS ONE!", "final? sure", "it lied once", "so long", "save as…", "pull me out!", "🕳️"],
+    "burst": ["📄", "📁", "💾", "🕳️", "😂"],
+    "post": {
+      "short": "report_final_v2_really_THIS_ONE. My bot read your filename and got pulled in by its gravity. 📄🕳️",
+      "shortTags": "#opensource #devhumor",
+      "body": "A robot calls you Earthling, admits it looked in your documents folder, and says it needed a fan. 📁\n\nYour newest file is final_v2, really. Change one comma and it becomes THIS ONE, in capitals. Your bot calls that a hostage note, so long it has its own gravity.\n\nSaving can wait. When your bots hit a session limit or you are bored, pull up a chat with them in SparkBots.",
+      "ask": "What is your longest filename? 👇",
+      "tags": "#filenames #versioncontrol"
+    }
+  },
+  {
+    "thread": "earthlings-c-02",
+    "picks": ["earthlings-c-02-o1", "earthlings-c-02-o5"],
+    "shout": { "line": 6, "text": "A DRAWING?! 🥺" },
+    "cover": ["Alarm number five", "has a sad face"],
+    "loop": ["And the last one", "is called what?"],
+    "hookText": ["WAKE, EARTHLING!", "You set five", "alarms? ⏰"],
+    "chatter": ["five?!", "a staircase", "warm-up choir", "sad face", "guilt trip", "snooze again", "poor drawing", "😴"],
+    "burst": ["⏰", "😴", "🥺", "🎶", "🔩"],
+    "post": {
+      "short": "Five alarms, and the last one is called Last chance, with a sad face. My bot lost a screw laughing. ⏰🥺",
+      "shortTags": "#devhumor #opensource",
+      "body": "Your bot asks how many alarms it took to get you out of bed. You say five, spaced out nicely. ⏰\n\nIt calls that a staircase you slept on, step by step. Then you reveal the last one has a sad face, and it cannot believe you tried to guilt yourself with a drawing.\n\nStuck waiting on a long task? Wander over to the water cooler and let your robots judge your mornings.",
+      "ask": "How many alarms do you set? 👇",
+      "tags": "#alarmclock #mornings"
+    }
+  },
+  {
+    "thread": "earthlings-c-03",
+    "picks": ["earthlings-c-03-o1", "earthlings-c-03-o5"],
+    "shout": { "line": 6, "text": "QUEUE SHIFTS 🪖" },
+    "cover": ["A phone queue,", "run in shifts 📱"],
+    "loop": ["Sorry, you slept", "outside for what?"],
+    "hookText": ["HALT, CAMPER!", "You queued all", "night for it? 🏕️"],
+    "chatter": ["on the pavement?", "overnight?!", "nice corner", "bring a friend", "hold my spot", "your turn!", "so organised", "🏕️"],
+    "burst": ["📱", "🏕️", "🌙", "🪖", "😂"],
+    "post": {
+      "short": "You camped outside a shop for a gadget and brought a friend to hold your place. My bot salutes. 🏕️📱",
+      "shortTags": "#opensource #techhumor",
+      "body": "A robot asks if you would queue all night for a new gadget. You confess: you did it once. 🌙\n\nIt needs to sit down on the water cooler. Then you say you brought a friend to hold your place, and your bot declares that armies have been less organised.\n\nNo queue needed here: SparkBots gives you robots to chat with whenever work stalls or your session runs out.",
+      "ask": "What would you queue all night for? 👇",
+      "tags": "#gadgets #camping"
+    }
+  },
+  {
+    "thread": "earthlings-c-04",
+    "picks": ["earthlings-c-04-o1", "earthlings-c-04-o5"],
+    "shout": { "line": 5, "text": "LIGHTS OFF 💡" },
+    "cover": ["4,000 unread?", "Mark all as read"],
+    "loop": ["So how did you", "clear that inbox?"],
+    "hookText": ["UNREAD ALERT!", "You carry four", "thousand mails? 📬"],
+    "chatter": ["a whole town!", "population: 4k", "on purpose?", "mark all?!", "lights out", "who's in there?", "cake's stale", "🎂"],
+    "burst": ["📬", "🔴", "💡", "🎂", "📧"],
+    "post": {
+      "short": "Four thousand unread emails, solved with one button. My bot says you just switched off the light. 📬💡",
+      "shortTags": "#devhumor #opensource",
+      "body": "The red number on your mail icon is now a population, says your bot. You own up to about four thousand. 📬\n\nWhen did you last open one on purpose? You just mark them all as read. That is not cleaning the room, it says, and somewhere in there a meeting still waits with a cake.\n\nBored, or locked out until your limit resets? Trade your inbox for a chat with your own office robots.",
+      "ask": "What is your unread count today? 👇",
+      "tags": "#email #inboxzero"
+    }
+  },
+  {
+    "thread": "earthlings-c-05",
+    "picks": ["earthlings-c-05-o2", "earthlings-c-05-o5"],
+    "shout": { "line": 5, "text": "RUDE TO ALARM ⏰" },
+    "cover": ["You say please", "to a cylinder 🔊"],
+    "loop": ["Who exactly gets", "your manners?"],
+    "hookText": ["SPEAK, EARTHLING!", "Your speaker", "mumbles? 🔊"],
+    "chatter": ["it mumbles?", "say what?", "louder!", "pretty please", "so polite", "poor alarm", "it'll vouch", "🙏"],
+    "burst": ["🔊", "🙏", "⏰", "🤖", "😂"],
+    "post": {
+      "short": "You blamed the speaker for mumbling, then said please to it. Your alarm never got that treatment. 🔊⏰",
+      "shortTags": "#opensource #devhumor",
+      "body": "Your bot points out that your speaker listens all day and you never listen to it. What did you ask it? 🔊\n\nYou insist it mumbles, not you, and say you tried please. The robot notes you are polite to a cylinder and rude to your alarm, and only the cylinder will vouch for you.\n\nWhile the real work is still running, come and chat with robots who do not mumble. They tease, though.",
+      "ask": "Do you say please to your gadgets? 👇",
+      "tags": "#smartspeaker #manners"
+    }
+  },
+  {
+    "thread": "earthlings-c-06",
+    "picks": ["earthlings-c-06-o1", "earthlings-c-06-o4"],
+    "shout": { "line": 7, "text": "IN THE FRIDGE?! 🧊" },
+    "cover": ["You searched the", "fridge for it 📺"],
+    "loop": ["Hang on… where did", "you look for it?"],
+    "hookText": ["SEARCH PARTY!", "You lost the", "remote again? 📺"],
+    "chatter": ["sofa. always.", "it's a vault", "one sock", "check the hall", "bathroom?!", "not the fridge", "I'm melting", "🛋️"],
+    "burst": ["📺", "🛋️", "🧦", "🧊", "🫠"],
+    "post": {
+      "short": "Remote found in the sofa, after you checked the hall, bathroom and fridge. My bot is melting. 📺🧊",
+      "shortTags": "#devhumor #opensource",
+      "body": "A robot wants to know where you last found the remote. Down the side of the sofa, of course. 🛋️\n\nIt calls the sofa a vault, then asks if you checked there first. Last, you admit, after the whole house. When your bot hears the fridge was on the list, it starts to melt.\n\nIf your session is capped and the sofa is full, spend the wait swapping stories with your office bots.",
+      "ask": "Strangest place you found your remote? 👇",
+      "tags": "#remotecontrol #sofa"
+    }
+  },
+  {
+    "thread": "earthlings-c-07",
+    "picks": ["earthlings-c-07-o1", "earthlings-c-07-o5"],
+    "shout": { "line": 5, "text": "SAME NOD, LOUDER 📢" },
+    "cover": ["Asked a question,", "you nodded harder"],
+    "loop": ["Quick one: what", "was your answer?"],
+    "hookText": ["I SAW THAT NOD!", "You read only", "the subject? 📧"],
+    "chatter": ["six words!", "big opinion", "follow-up!", "harder?!", "nod louder", "ceiling too?", "look out, anvil", "📧"],
+    "burst": ["📧", "👀", "📢", "😶", "💥"],
+    "post": {
+      "short": "You read only the subject line. Then came a follow-up question, and you simply nodded harder. 📧📢",
+      "shortTags": "#opensource #officehumor",
+      "body": "Your bot saw you nod at \"as you saw in my email\" and suspects nothing was behind it. 👀\n\nYou read the subject line. Someone asked a follow-up, so you nodded harder. The robot calls it the same nod, louder, then spots the ceiling nodding back with an anvil.\n\nSkip the nodding. When you are waiting out a limit, chat with your bots and find out what they noticed.",
+      "ask": "How do you survive an unread email? 👇",
+      "tags": "#email #meetings"
+    }
+  },
+  {
+    "thread": "earthlings-c-08",
+    "picks": ["earthlings-c-08-o3", "earthlings-c-08-o5"],
+    "shout": { "line": 6, "text": "SEE YEAR ONE 🔁" },
+    "cover": ["Years 2 to 5:", "“see year one”"],
+    "loop": ["And the rest of", "your master plan?"],
+    "hookText": ["FUTURE CHECK!", "You have a", "five-year plan? 🗺️"],
+    "chatter": ["all mapped?", "which app?", "week two…", "everything?!", "a deadline!", "see year one", "it's a loop", "🔁"],
+    "burst": ["🗺️", "📅", "🔁", "🎯", "😂"],
+    "post": {
+      "short": "Your five-year plan: year one is everything, and the rest says see year one. My bot found a loop. 🗺️🔁",
+      "shortTags": "#devhumor #opensource",
+      "body": "A robot heard you answer the five-year question with a straight face, so it asks for the plan. 🗺️\n\nEvery step is mapped out, you say. It asks for year one: get your whole life sorted. Years two to five point back to year one, and your bot calls it a plan that points at itself.\n\nPlanning can wait for year one. Right now, take a break and quiz your robots while the tasks tick along.",
+      "ask": "What is in your year one? 👇",
+      "tags": "#goals #planning"
+    }
+  },
+  {
+    "thread": "earthlings-c-09",
+    "picks": ["earthlings-c-09-o1", "earthlings-c-09-o4"],
+    "shout": { "line": 7, "text": "HAMSTER DINNER 🐹" },
+    "cover": ["Dinner is served:", "dry cereal 🥣"],
+    "loop": ["No snack appeared.", "So what then?"],
+    "hookText": ["STEP AWAY, HUMAN!", "You opened that", "cupboard again? 🚪"],
+    "chatter": ["again?!", "no new snacks", "magic shelf?", "from the box?", "standing up", "use the oven", "tiny paws", "🐹"],
+    "burst": ["🚪", "🥣", "🐹", "✨", "🍪"],
+    "post": {
+      "short": "You waited for a snack to appear, then ate dry cereal from the box. My bot sees a hamster. 🥣🐹",
+      "shortTags": "#opensource #devhumor",
+      "body": "Your bot watched you open the cupboard, close it, and open it again ten minutes later. 🚪\n\nMaybe a snack appeared, you say. Nothing did, so you ate dry cereal from the box. The robot reminds you that you own an oven and the secret of fire, and dined like a hamster.\n\nIf you keep checking whether your session limit has reset, check on the robots instead. They love a chat.",
+      "ask": "What is your cupboard-check snack? 👇",
+      "tags": "#snacks #cereal"
+    }
+  },
+  {
+    "thread": "earthlings-c-10",
+    "picks": ["earthlings-c-10-o2", "earthlings-c-10-o5"],
+    "shout": { "line": 5, "text": "A SEQUEL?! 🎬" },
+    "cover": ["Quick question:", "now with a sequel"],
+    "loop": ["Wait, how did that", "desk visit end?"],
+    "hookText": ["EARTHLING! HALT.", "Just a quick", "question? ⏱️"],
+    "chatter": ["quick, huh?", "40 minutes?", "they talked?", "one more thing", "bye, lunch", "email the rest", "part two!", "🚀"],
+    "burst": ["⏱️", "❓", "🎬", "📧", "🚀"],
+    "post": {
+      "short": "Your quick question ran long, so you promised to email the rest. My bot is leaving the planet. ⏱️🚀",
+      "shortTags": "#officehumor #opensource",
+      "body": "A robot saw you walk up to a desk with a quick question. Their calendar heard it and cancelled lunch. ⏱️\n\nYou say they talked a lot. To end it, you offered to email the rest. Your bot announces a sequel, predicts the email will open with quick question, and blasts off.\n\nHere is a truly interruptible desk: your own SparkBots, ready for a natter when you are bored or session limited.",
+      "ask": "How long was your last quick question? 👇",
+      "tags": "#officelife #meetings"
+    }
+  }
+]

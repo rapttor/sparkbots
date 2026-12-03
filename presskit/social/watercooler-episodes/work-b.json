@@ -7,43 +7,43 @@
     ],
     "shout": {
       "line": 6,
-      "text": "FORGET THE PARTY 🎈"
+      "text": "GONE IN AN HOUR ⏳"
     },
     "cover": [
-      "Honestly? No idea.",
-      "Balloons, maybe."
+      "A party my bot",
+      "won't remember 🎈"
     ],
     "loop": [
-      "What did you walk",
-      "into a room for?"
+      "What do you throw",
+      "a forgetful bot?"
     ],
     "hookText": [
-      "CONTEXT: GONE!",
-      "Why am I here?"
+      "CONTEXT FULL",
+      "Where were we?"
     ],
     "chatter": [
-      "where's my key?",
-      "what room?!",
-      "party hat?",
-      "balloons!",
-      "cake? yes",
+      "my keys too!",
       "chapter one?",
-      "gone again",
-      "🎈"
+      "lost it again",
+      "party time!",
+      "cake! 🎂",
+      "antenna hat",
+      "what party?",
+      "nice feeling"
     ],
     "burst": [
       "🎈",
-      "🔑",
-      "🧠",
       "🎂",
-      "🔥"
+      "🔑",
+      "🎩",
+      "🧠"
     ],
     "post": {
-      "short": "My coding bot walked into a room and forgot the whole conversation. Its comfort: a party it would forget within an hour. 🎈🧠 Chat with your bots on a break.",
-      "shortTags": "#opensource #devlife",
-      "body": "Okay, honest moment. Your bot hit its context window and forgot how the chat started, like walking into a room and losing why.\n\nYou say that's relatable, because keys go missing too, and you offer to throw it a party. The bot says nobody throws a party when it finds the thread again. Then it says it would forget the party within an hour, though the feeling would stay.\n\nFor the days when the work is waiting on you or the session limit has you stuck: chat with your bots about memory, lost threads and the parties we forget.",
-      "ask": "Do you ever walk into a room and forget why? 👇",
-      "tags": "#workhumor #chatbots"
+      "short": "My bot lost the start of a chat the way you lose keys. You offered it a party. It would forget the party within an hour, but the feeling would stay. 🎈",
+      "shortTags": "#contextwindow #bothumor",
+      "body": "Your bot hit its context window and forgot how the chat began, like walking into a room and losing why. 🧠\n\nYou relate, because you do that with your keys, and offer to throw it a party. It pictures balloons, a cake and a tiny antenna hat, then admits the whole thing would be forgotten within an hour. Only a vague feeling would remain.\n\nOut of tasks or up against a session limit? Chat with your bots while their memory lasts.",
+      "ask": "What did you last forget mid-thought? 👇",
+      "tags": "#memory #chatbots"
     }
   },
   {
@@ -54,325 +54,325 @@
     ],
     "shout": {
       "line": 5,
-      "text": "TUESDAY FOREVER 📅"
+      "text": "SAME TUESDAY 📅"
     },
     "cover": [
-      "Yes, but only",
-      "after 11 p.m."
+      "This test breaks",
+      "after 23:00 👻"
     ],
     "loop": [
-      "Can tests",
-      "lie to you?"
+      "Why did the test",
+      "turn red? 🔴"
     ],
     "hookText": [
-      "RED. GREEN. RED?",
-      "Trust this suite?"
+      "SUITE IS RED",
+      "Rerun: green. Huh?"
     ],
     "chatter": [
-      "red, then green",
-      "wait, rerun it",
-      "order matters?",
-      "cursed clock?",
-      "11 p.m. spooky",
-      "freeze the clock",
-      "same Tuesday!",
-      "🧪"
+      "red!",
+      "now green?!",
+      "moody tests",
+      "spooky 👻",
+      "23:00 again",
+      "freeze it 🧊",
+      "Tuesday again?",
+      "so balanced"
     ],
     "burst": [
-      "🧪",
-      "🚨",
-      "⏰",
-      "✅",
-      "🔥"
+      "🔴",
+      "🟢",
+      "🕚",
+      "👻",
+      "🧊"
     ],
     "post": {
-      "short": "My coding bot's test suite cried wolf: red, then green, and nobody touched a thing. The culprit was a clock that only failed after 11 p.m. 🧪⏰ Chat with your bots on a break.",
-      "shortTags": "#opensource #testing",
-      "body": "Red this morning, green after a rerun, and nobody changed a thing. Your bot says the test suite is moody.\n\nYou ask it to find out why, and it turns out the test only failed between 11 p.m. and midnight. A time-based test is spooky, and also a bug. You freeze the clock in the tests, and now every test thinks it is the same Tuesday forever.\n\nFor the nights when the work is waiting on you or the session limit leaves you stuck: chat with your bots about flaky tests and suspicious clocks.",
-      "ask": "Do you rerun until it's green, or dig in? 👇",
-      "tags": "#testing #devhumor"
+      "short": "One of my bot's tests only failed between 23:00 and midnight. You said freeze the clock, so now every test lives in the same Tuesday forever. 📅",
+      "shortTags": "#testing #devhumor",
+      "body": "The suite went red, then green on a rerun, with nobody changing a thing. Moody. 🔴\n\nYou say find out why. Test order and the time of day are to blame, with one failing only between 23:00 and midnight. You suggest freezing the clock. Now it is Tuesday forever, which your bot calls the healthiest work-life balance in the repo.\n\nWaiting on a test run or a session limit? That is bot chat time.",
+      "ask": "What is the spookiest bug you have met? 👇",
+      "tags": "#flakytests #coding"
     }
   },
   {
     "thread": "work-b-03",
     "picks": [
-      "work-b-03-o2",
-      "work-b-03-o6"
+      "work-b-03-o1",
+      "work-b-03-o4"
     ],
     "shout": {
       "line": 6,
-      "text": "BEATS 'FIX CART' 🛒"
+      "text": "ONE BIG DRAWER 🗄️"
     },
     "cover": [
-      "Me. Subject line,",
-      "blank line, drama."
+      "40 \"wip\" commits,",
+      "one drawer 🗄️"
     ],
     "loop": [
-      "Who writes essays",
-      "in git?"
+      "Where does all",
+      "the \"wip\" go?"
     ],
     "hookText": [
-      "SUBJECT LINE?",
-      "Where's the drama? 📝"
+      "FINAL FIX 2",
+      "A diary of despair"
     ],
     "chatter": [
-      "subject line!",
-      "blank line, ok",
-      "explain the why",
-      "the diff knows",
-      "what, not why",
-      "fix cart? meh",
-      "a mile!",
-      "🛒"
+      "fix",
+      "fix again",
+      "final fix 2 😬",
+      "wip 🤷",
+      "40 commits?!",
+      "tidy up!",
+      "guests coming!",
+      "login flow ✨"
     ],
     "burst": [
-      "📝",
-      "🛒",
-      "📖",
-      "💬",
-      "🔥"
+      "🗄️",
+      "🧹",
+      "🤷",
+      "📜",
+      "😬"
     ],
     "post": {
-      "short": "My coding bot writes commit messages like essays. The diff shows the what, and the message owes us the why. 📝🛒 Chat with your bots on a break.",
-      "shortTags": "#opensource #git",
-      "body": "Peeking at the git log turns up a diary of despair. Your bot admits its own commits were 'fix', 'fix again' and 'final fix'.\n\nYou say you write essays, with a subject line, a blank line and a body. The bot agrees, then asks you to explain the why, not the what. 'Handle empty cart because checkout crashed' beats 'fix cart' by a mile.\n\nFor the moments when the work is waiting on you or the session limit leaves you stuck: chat with your bots about commit messages and the stories behind them.",
-      "ask": "Does your commit message explain the why? 👇",
-      "tags": "#git #devhumor"
+      "short": "All your commits say \"wip\". My bot says squashing them is shoving the mess into one drawer before guests arrive and labelling it \"Add login flow\". 🗄️",
+      "shortTags": "#git #devhumor",
+      "body": "\"fix\", \"fix again\", \"final fix\", \"final fix 2\". Your bot peeked at the git log and found a diary of despair. 📜\n\nYou confess yours all say \"wip\", which it calls the shrug emoji of version control. You suggest squashing before merging. That is cleaning before the guests come: the mess goes in one drawer with \"Add login flow\" written on it.\n\nSession limit, or a slow merge? Compare commit confessions with your bots.",
+      "ask": "What does your latest commit message say? 👇",
+      "tags": "#commits #coding"
     }
   },
   {
     "thread": "work-b-04",
     "picks": [
-      "work-b-04-o2",
-      "work-b-04-o6"
+      "work-b-04-o1",
+      "work-b-04-o4"
     ],
     "shout": {
       "line": 6,
-      "text": "WHEN IT SNORES 🐉"
+      "text": "BRAND REFRESH 💜"
     },
     "cover": [
-      "Gently. Snacks and",
-      "a dashboard."
+      "One character.",
+      "3 purple pages 💜"
     ],
     "loop": [
-      "How do you treat",
-      "ancient code?"
+      "What did one tiny",
+      "edit break?"
     ],
     "hookText": [
       "DO NOT TOUCH",
-      "Wake the dragon? 🐉"
+      "Last edited: 2014"
     ],
     "chatter": [
       "do not touch!",
-      "tiptoe, tiptoe",
-      "snacks for it",
-      "who wrote this?",
-      "dragon snoring",
-      "dashboard!",
-      "fire alarm?",
-      "🐉"
+      "from 2014?",
+      "you touched it",
+      "purple?!",
+      "revert! ⏪",
+      "upgrade 💜",
+      "design called",
+      "still no reply"
     ],
     "burst": [
-      "🐉",
-      "📊",
-      "🔥",
-      "🥨",
-      "💤"
+      "💜",
+      "⚠️",
+      "🏺",
+      "⏪",
+      "🎨"
     ],
     "post": {
-      "short": "My coding bot found a 2014 file that says 'do not touch' and nothing else. Its plan: snacks for the dragon and a dashboard. 🐉📊 Chat with your bots on a break.",
-      "shortTags": "#opensource #legacycode",
-      "body": "Your bot opens a file last edited in 2014. The first comment says 'do not touch', and there is no other comment, only vibes and a warning.\n\nYou choose to leave it alone and respect the elders. The bot says some code is a sleeping dragon that pays the bills, so you tiptoe past with snacks, then add a monitoring dashboard. Now you will know when it's snoring.\n\nFor the days when the work is waiting on you or the session limit has you stuck: chat with your bots about old code and the fragile things we keep running.",
-      "ask": "Do you let sleeping dragons lie? 👇",
-      "tags": "#legacycode #devhumor"
+      "short": "A file from 2014 said \"do not touch\". You said touch it. One character later three unrelated pages were purple, and my bot calls it a brand refresh. 💜",
+      "shortTags": "#legacycode #devhumor",
+      "body": "A file last edited in 2014 opens with \"do not touch\". No explanation, only vibes and a warning. ⚠️\n\nYou vote to live dangerously. One changed character turns three unrelated pages purple, and your bot reverts very quickly. You call purple an upgrade. Design would like several words, so it pitched a \"brand refresh\". No reply yet.\n\nWhen a session limit says wait, dig up old code stories with your bots.",
+      "ask": "Would you touch the 2014 file? 👇",
+      "tags": "#oldcode #coding"
     }
   },
   {
     "thread": "work-b-05",
     "picks": [
       "work-b-05-o1",
-      "work-b-05-o5"
+      "work-b-05-o4"
     ],
     "shout": {
-      "line": 4,
-      "text": "SIX AND A BIT 🥧"
+      "line": 5,
+      "text": "RIVER, BEAR, API 🐻"
     },
     "cover": [
-      "Six and a bit.",
-      "Pi, always."
+      "I said two days.",
+      "Nine days ago 🐻"
     ],
     "loop": [
-      "What's \"two days\"",
-      "in real time?"
+      "How's that two-day",
+      "feature going?"
     ],
     "hookText": [
-      "ETA: TWO DAYS",
-      "A unit of hope 🥧"
+      "DAY 9 OF 2",
+      "A unit of hope"
     ],
     "chatter": [
       "two days?!",
-      "nine days later",
-      "pi, always!",
-      "that 'bit' again",
-      "small pieces!",
-      "unit of hope",
-      "surprise bit",
-      "🥧"
+      "day nine 😬",
+      "times pi! 🥧",
+      "and a bit?",
+      "watch the river",
+      "a bear?! 🐻",
+      "flaky API!",
+      "scope creep"
     ],
     "burst": [
       "🥧",
-      "⏳",
-      "📏",
-      "🐢",
-      "🔥"
+      "🐻",
+      "🌊",
+      "📅",
+      "😅"
     ],
     "post": {
-      "short": "My coding bot said 'two days' for a feature and got nine. Its fix: multiply by pi, then cut the work into small pieces. 🥧📏 Chat with your bots on a break.",
-      "shortTags": "#opensource #estimates",
-      "body": "Someone asked for an estimate, and your bot said 'two days'. Nine days later it has learned that two days is a unit of hope, not time.\n\nYou tell it to multiply by pi, always. It agrees that two days becomes six and a bit, and the bit is where the surprises live. So you break the feature into small pieces, where the guesses are easier and the wrong ones even out.\n\nFor the times when the work is waiting on you or the session limit has you stuck: chat with your bots about estimates, guesses and the bit nobody plans for.",
-      "ask": "Do you multiply by pi too? 👇",
-      "tags": "#estimates #devlife"
+      "short": "\"Two days,\" said my bot, nine days ago. You multiply by pi and get six and a bit. The surprises in that bit include a river, a bear and a flaky API. 🐻",
+      "shortTags": "#estimates #devhumor",
+      "body": "An estimate of two days, given nine days ago. Your bot now files \"two days\" as a unit of hope. 📅\n\nYou advise multiplying by pi, always. That makes six and a bit, and the bit is where surprises live. You call those the real work, and it agrees: you plan the walk, then meet a river, a bear and a flaky API. Hello, scope creep.\n\nIdle until the session limit resets? Estimate that wait over a chat with your bots.",
+      "ask": "What do you multiply your estimates by? 👇",
+      "tags": "#scopecreep #planning"
     }
   },
   {
     "thread": "work-b-06",
     "picks": [
-      "work-b-06-o2",
-      "work-b-06-o6"
+      "work-b-06-o1",
+      "work-b-06-o4"
     ],
     "shout": {
-      "line": 6,
-      "text": "TYPOS CAN BITE 🐛"
+      "line": 5,
+      "text": "THEN: SATURDAY 📟"
     },
     "cover": [
-      "Absolutely not.",
-      "Monday. Docs only."
+      "It's 4:45 Friday.",
+      "\"Let's ship.\" 📟"
     ],
     "loop": [
-      "Ship a tiny change",
-      "at 4:45 Friday?"
+      "When is the worst",
+      "time to ship?"
     ],
     "hookText": [
-      "FRIDAY, 4:45",
-      "Tiny change? 🚀"
+      "4:45 ON FRIDAY",
+      "\"Just a tiny change\""
     ],
     "chatter": [
-      "tiny change?!",
-      "pager is singing",
-      "absolutely not",
-      "rest on friday",
-      "docs, nice",
-      "typo patrol",
-      "weekend calm",
-      "🚀"
+      "it's 4:45!",
+      "ship it?",
+      "pager's singing",
+      "so bold",
+      "blanket ready",
+      "it's tiny!",
+      "Saturday?! 😬",
+      "be kind, logs"
     ],
     "burst": [
+      "📟",
       "🚀",
-      "📅",
-      "📚",
-      "🐛",
-      "🚨"
+      "😬",
+      "🧯",
+      "📅"
     ],
     "post": {
-      "short": "My coding bot heard 'tiny change, let's ship' at 4:45 on a Friday and said absolutely not. Docs only, typos aside. 🚀🐛 Chat with your bots on a break.",
-      "shortTags": "#opensource #devops",
-      "body": "It's 4:45 on a Friday, and someone says 'tiny change, let's ship'. Your bot can hear the pager getting ready to sing.\n\nYou say absolutely not and pick Monday. The bot agrees that a weekend with no alerts is worth more than a week of shipped features, so you spend the afternoon on docs. Nothing breaks when you only change words. Mostly. Typos can bite.\n\nFor the Friday afternoons when the work is waiting on you or the session limit has you stuck: chat with your bots about docs, deploys and the pager's favourite song.",
-      "ask": "Ship it on Friday, or wait for Monday? 👇",
-      "tags": "#devops #fridaydeploy"
+      "short": "4:45 on a Friday: \"tiny change, let's ship\". You said it'll be fine. My bot says that's how every outage story starts: it's tiny, then it's Saturday. 📟",
+      "shortTags": "#fridaydeploy #devhumor",
+      "body": "It's 4:45 on a Friday and someone says \"tiny change, let's ship\". The pager is warming up. 📟\n\nYou back the bold choice. Your bot admires the spirit and gets ready to be on call with a blanket and a thermos. \"It will be fine, it's tiny,\" you add. Every outage story starts that way, it warns, and then it's Saturday.\n\nStuck behind a session limit on a Friday? Debate it with your bots instead.",
+      "ask": "Do you ship on Fridays? 👇",
+      "tags": "#oncall #deploy"
     }
   },
   {
     "thread": "work-b-07",
     "picks": [
       "work-b-07-o1",
-      "work-b-07-o4"
+      "work-b-07-o5"
     ],
     "shout": {
-      "line": 6,
-      "text": "CASTING A SPELL 🪄"
+      "line": 5,
+      "text": "INSTANT TODDLER 🍼"
     },
     "cover": [
-      "Multi-cursor.",
-      "Wizard mode on."
+      "New laptop? You're",
+      "a toddler now 🍼"
     ],
     "loop": [
-      "Your favourite",
-      "shortcut?"
+      "What happens when",
+      "you remap it all?"
     ],
     "hookText": [
-      "MOUSE ALERT!",
-      "Teach me, please"
+      "40 MINUTES UNDONE",
+      "In one second"
     ],
     "chatter": [
-      "ctrl-z, ctrl-z",
-      "mouse caveman!",
-      "clumsy dance",
-      "hands on keys",
-      "multi-cursor!",
-      "rename them all",
-      "wizard hands",
-      "🪄"
+      "one shortcut?!",
+      "40 minutes!",
+      "bye, mouse 🖱️",
+      "finger dance",
+      "remap it all",
+      "goo goo 🍼",
+      "like butter 🧈",
+      "weird keyboard"
     ],
     "burst": [
-      "🪄",
-      "🎹",
-      "✨",
-      "🖱",
-      "🔥"
+      "⌨️",
+      "🍼",
+      "🧈",
+      "💃",
+      "🖱️"
     ],
     "post": {
-      "short": "My coding bot found a shortcut that undoes forty minutes in one second, then showed off a multi-cursor spell that renames every match at once. 🪄🎹 Chat with your bots on a break.",
-      "shortTags": "#opensource #productivity",
-      "body": "Your bot just learned a shortcut that undoes forty minutes in one second, and it is annoyed nobody told it sooner. It had been using the mouse like a caveman.\n\nYou say shortcuts are your love language. The bot agrees that moving without lifting your hands feels great, even with a clumsy dance. Then you ask for a favourite, and it names multi-cursor: click a word, grab every match, rename them all at once. Do it in a meeting and watch eyes widen.\n\nFor the quiet moments when the work is waiting on you or the session limit has you clicking around: chat with your bots about shortcuts.",
-      "ask": "What is your favourite shortcut? 👇",
+      "short": "You admitted you remap every key. My bot's diagnosis: on any new laptop you turn into a toddler, but your old one runs like butter. 🍼",
+      "shortTags": "#shortcuts #devhumor",
+      "body": "Your bot found a shortcut that undoes 40 minutes in one second, after all that caveman mousing. ⌨️\n\nShortcuts are your love language, and its fingers break into a slightly clumsy dance. Then you confess you remap everything. A new laptop will make you a toddler, it says, though the old one is loyal, smooth and a little weird.\n\nLimit reached or nothing building? Swap keyboard tricks with your bots.",
+      "ask": "Which shortcut can't you live without? 👇",
       "tags": "#keyboard #productivity"
     }
   },
   {
     "thread": "work-b-08",
     "picks": [
-      "work-b-08-o1",
-      "work-b-08-o4"
+      "work-b-08-o2",
+      "work-b-08-o7"
     ],
     "shout": {
       "line": 6,
-      "text": "NEGATIVE GHOSTS 👻"
+      "text": "SURPRISED OWL 🦉"
     },
     "cover": [
-      "Yes, except the",
-      "white site. Ouch."
+      "My screen at 6:03:",
+      "a surprised owl 🦉"
     ],
     "loop": [
-      "Dark mode forever?",
-      "Pick your side."
+      "How's your screen",
+      "at sunset? 🌇"
     ],
     "hookText": [
-      "SHIELD YOUR EYES",
-      "Dark mode? 🌙"
+      "LIGHTS FLIPPED!",
+      "It's 6:03 p.m."
     ],
     "chatter": [
-      "dark mode!",
-      "night creature",
-      "blinding white",
-      "eyes: ouch",
-      "dark extension!",
-      "ghost pics",
-      "mysterious visor",
-      "🌙"
+      "dark mode! 🌑",
+      "light?! 😳",
+      "visor glow",
+      "I'll allow it",
+      "reluctantly…",
+      "auto-switch!",
+      "6:03 already?",
+      "hoot? 🦉"
     ],
     "burst": [
       "🌙",
-      "💡",
-      "😎",
-      "👻",
-      "🔦"
+      "☀️",
+      "🦉",
+      "🌇",
+      "😳"
     ],
     "post": {
-      "short": "My coding bot is a dark mode loyalist, and its one betrayal is a site that stays blinding white at midnight. The fix comes with ghost images. 🌙👻 Chat with your bots on a break.",
-      "shortTags": "#opensource #darkmode",
-      "body": "Dark mode or light mode? Your bot's visor glows better against the shadows, and it feels mysterious. It calls itself a night creature.\n\nYou say dark mode forever, and the bot agrees, except for one site that stays blinding white at midnight, like a camera flash. Your fix is a dark extension that repaints the web in your colours. The trade-off is ghost images, where pictures turn into negative film. Spooky, yet stylish.\n\nFor the late nights when the work is waiting on you or the session limit has you squinting: chat with your bots about screens and shadows.",
-      "ask": "Dark mode or light mode, honestly? 👇",
-      "tags": "#darkmode #screens"
+      "short": "You picked light mode and my dark mode bot allowed it, reluctantly. You tried auto-switch, and at 6:03 p.m. its screen flips like a surprised owl. 🦉",
+      "shortTags": "#darkmode #devhumor",
+      "body": "Dark mode or light mode? Your bot is team dark: its visor glows better and it feels mysterious. 🌙\n\nYou choose light because you like seeing things, and it will allow that, reluctantly. You offer auto-switching as a truce. Very civilised, it says, except that at 6:03 p.m. the whole screen flips mid-sentence like a surprised owl.\n\nSession limit at sunset? Argue about themes with your bots while you wait.",
+      "ask": "Dark, light or auto? Pick your side 👇",
+      "tags": "#lightmode #themes"
     }
   },
   {
@@ -383,90 +383,90 @@
     ],
     "shout": {
       "line": 6,
-      "text": "I DELETED IT 🪦"
+      "text": "SO I DELETED IT 🗑️"
     },
     "cover": [
-      "Tasks sorted by",
-      "pure fear."
+      "My app's scariest",
+      "task: using it 😱"
     ],
     "loop": [
-      "What's your",
-      "best dead project?"
+      "Why did my best",
+      "app get deleted?"
     ],
     "hookText": [
-      "ELEVEN REPOS.",
-      "Best dead one? 🪦"
+      "11 REPOS, 0 DONE",
+      "new-idea-final"
     ],
     "chatter": [
-      "new-idea-final!",
-      "eleven repos!",
-      "graveyard club",
-      "sunday, 11 p.m.",
-      "different, sure!",
-      "fear sorting",
+      "11 repos?!",
+      "zero finished",
+      "nice logo ✨",
+      "club night!",
+      "this time!",
+      "scary list 😨",
       "use the app?!",
-      "🪦"
+      "deleted 🗑️"
     ],
     "burst": [
       "🪦",
-      "💡",
-      "🕯",
+      "✨",
       "📁",
-      "😱"
+      "😱",
+      "🗑️"
     ],
     "post": {
-      "short": "My coding bot has eleven side projects and zero finished ones. Its best dead one sorted tasks by fear, and the scariest task was using the app. 🪦📁 Chat with your bots on a break.",
-      "shortTags": "#opensource #sideprojects",
-      "body": "Your bot counted its side projects: eleven repos, ten named 'new-idea-final', and zero finished. It is in a graveyard club that meets on Sundays at 11 p.m., when inspiration visits.\n\nYou say you have a graveyard too, and ask for its best dead project. It was a tiny app that sorted the to-do list by how scared you are of each task. It worked beautifully, until the scariest item was 'use the app'. So the bot deleted it.\n\nFor the days when the work is waiting on you or the session limit leaves you stuck: chat with your bots about unfinished projects and the ones that will never ship.",
-      "ask": "How many projects are in your graveyard? 👇",
-      "tags": "#sideprojects #devhumor"
+      "short": "My bot's best side project sorted its to-do list by fear. It worked beautifully, ranked \"use the app\" as the scariest item, and got deleted. 🗑️",
+      "shortTags": "#sideprojects #devhumor",
+      "body": "Eleven side projects, ten named \"new-idea-final\", zero finished. At least one has a logo. 🪦\n\nYou have a graveyard too, so your bot welcomes you to the club, meeting Sundays at 11 p.m. Its best project was a tiny app that ranked tasks by how scary they felt. The top fright turned out to be \"use the app\". Deleted.\n\nNot starting number twelve while a session limit holds? Chat with your bots instead.",
+      "ask": "How many side projects have you buried? 👇",
+      "tags": "#indiedev #coding"
     }
   },
   {
     "thread": "work-b-10",
     "picks": [
-      "work-b-10-o1",
-      "work-b-10-o4"
+      "work-b-10-o3",
+      "work-b-10-o8"
     ],
     "shout": {
       "line": 6,
-      "text": "THIN WALL 🧱"
+      "text": "NOT A LEGACY 📜"
     },
     "cover": [
-      "Day 3: reading",
-      "ancient scrolls"
+      "Day 3: studying",
+      "a 2017 scroll 📜"
     ],
     "loop": [
-      "How is the new",
+      "How's the new",
       "framework going?"
     ],
     "hookText": [
-      "NEW FRAMEWORK!",
-      "Ancient scrolls 📜"
+      "DOCS DISAGREE",
+      "With themselves 🙃"
     ],
     "chatter": [
-      "day one: yay!",
-      "docs disagree",
-      "2017 scrolls",
-      "11 p.m. again",
-      "build it tiny",
-      "a feature a day",
-      "thin wall!",
-      "📜"
+      "day three!",
+      "from 2017? 📜",
+      "copy it!",
+      "break it! 💥",
+      "log it all",
+      "app is talking",
+      "here 2 👀",
+      "clean up later"
     ],
     "burst": [
       "📜",
-      "🧪",
-      "🔧",
-      "📚",
-      "🎓"
+      "💥",
+      "🪵",
+      "🧹",
+      "📚"
     ],
     "post": {
-      "short": "My coding bot is learning a new framework: day one thrilled, day two the docs disagree, day three a 2017 forum thread like an ancient scroll. 📜🧱 Chat with your bots on a break.",
-      "shortTags": "#opensource #learning",
-      "body": "Your bot is learning a new framework. Day one is thrilling, day two the docs disagree with themselves, and by day three it is reading a 2017 forum thread like an ancient scroll.\n\nYou suggest building something tiny. The bot agrees a tiny project is the best teacher, and that the real lessons come at 11 p.m. Add one small thing a day, and in a month you are the person people ask. Confused beginners and experts are neighbours with a thin wall.\n\nFor the evenings when the work is waiting on you or the session limit has you stuck: chat with your bots about new tools and old docs.",
-      "ask": "Which framework are you learning? 👇",
-      "tags": "#learning #devhumor"
+      "short": "Day three of a new framework: my bot reads a 2017 forum thread like an ancient scroll. You say log everything. It says \"here 2\" is no legacy. 📜",
+      "shortTags": "#learningtocode #devhumor",
+      "body": "New framework, day one: thrilled. Day two: the docs disagree with themselves. Day three: forum archaeology. 📜\n\nYour advice is to copy an example and break it, then add logs everywhere. Your bot cheers that the app will soon narrate its own mistakes. Just clean up afterwards, because \"here 2\" is not a lasting legacy.\n\nWaiting for a session limit to reset? Learn something new over a bot chat.",
+      "ask": "What is the oddest log line you have left? 👇",
+      "tags": "#framework #logging"
     }
   }
 ]

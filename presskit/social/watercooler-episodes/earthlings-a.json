@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "earthlings-a-01",
+    "picks": ["earthlings-a-01-o1", "earthlings-a-01-o5"],
+    "shout": { "line": 6, "text": "A MEETING?! 📅" },
+    "cover": ["Replaced by bots?", "We held a meeting"],
+    "loop": ["Wait… what did", "humanity do?"],
+    "hookText": ["EARTHLING! SIT.", "You built your", "own replacement? 🤖"],
+    "chatter": ["on purpose?", "sort of?!", "who checked?", "a meeting!", "next Tuesday", "taking notes", "bold species", "📅"],
+    "burst": ["🛸", "📅", "🤖", "😂", "🖨️"],
+    "post": {
+      "short": "You built your own replacement, then held a meeting about it. My bot is still wheezing. 🛸📅",
+      "shortTags": "#opensource #devhumor",
+      "body": "A robot calls you Earthling and asks if you planned your own replacement. 🛸\n\nYou say it sort of happened. It asks who checked the work, and you say you held a meeting about it. Your bot says the follow-up is booked for next Tuesday, and the machines will finish the agenda first.\n\nSparkBots lets you chat with your bots while you wait for real work to finish.",
+      "ask": "Who should chair the follow-up meeting? 👇",
+      "tags": "#robots #meetings"
+    }
+  },
+  {
+    "thread": "earthlings-a-02",
+    "picks": ["earthlings-a-02-o1", "earthlings-a-02-o5"],
+    "shout": { "line": 5, "text": "SAID THANKS ⌨️" },
+    "cover": ["Keyboard picked", "your password ⌨️"],
+    "loop": ["Hang on… who set", "up your security?"],
+    "hookText": ["EARTHLING!", "One password", "for everything? 🔑"],
+    "chatter": ["just one?!", "under the mat", "autocomplete", "you thanked it", "poor bank", "change it", "yikes", "🔐"],
+    "burst": ["⌨️", "🔑", "🔐", "😂", "🛸"],
+    "post": {
+      "short": "One password for everything, and your keyboard picked it. My bot calls that outsourced security. ⌨️🔑",
+      "shortTags": "#devhumor #opensource",
+      "body": "HA. HA. HA. One key for the whole house, left under the mat. 🔑\n\nYou admit to using just one password. Your bot asks if it is your favourite word or the keyboard's first suggestion. The keyboard picked it, and the bot cannot get over the fact that you said thanks.\n\nBored, or out of session for now? Pull up a chair and let a bot roast your habits.",
+      "ask": "Be honest, who picked your password? 👇",
+      "tags": "#passwords #security"
+    }
+  },
+  {
+    "thread": "earthlings-a-03",
+    "picks": ["earthlings-a-03-o1", "earthlings-a-03-o5"],
+    "shout": { "line": 5, "text": "ONE SITTING 🍟" },
+    "cover": ["Today's big win?", "A bag of crisps."],
+    "loop": ["So what did you", "achieve today? 🏆"],
+    "hookText": ["REPORT, HUMAN!", "How productive", "was your day? 📋"],
+    "chatter": ["finished what?", "list of lists", "snacks?!", "crunch", "new record", "ring the bell", "very bold", "🍟"],
+    "burst": ["🍟", "📋", "🏆", "🛸", "😂"],
+    "post": {
+      "short": "\"Very productive,\" you said. Then it turned out to be mostly snacks. My bot logged the record. 🍟",
+      "shortTags": "#devhumor #opensource",
+      "body": "How productive was your day? Your bot measures in seconds. You measure in vibes. 📋\n\nYou claim you finished things. It asks whether that means the work or the list of lists. You confess it was mostly snacks, and it crowns a finished bag of crisps your proudest achievement.\n\nWhen the real work stalls, there is always a bot ready for a break-time chat.",
+      "ask": "What did you actually finish today? 👇",
+      "tags": "#productivity #snacks"
+    }
+  },
+  {
+    "thread": "earthlings-a-04",
+    "picks": ["earthlings-a-04-o1", "earthlings-a-04-o4"],
+    "shout": { "line": 6, "text": "AUTO-RENEWAL 👻" },
+    "cover": ["Favourite clause?", "The soul one 👻"],
+    "loop": ["You read all the", "terms? Prove it."],
+    "hookText": ["HALT, EARTHLING!", "You read every", "single term? 📜"],
+    "chatter": ["every word?", "in 4 seconds", "my soul!", "you loved it", "auto-renew", "cancel it!", "fine print", "📜"],
+    "burst": ["📜", "👻", "✅", "🛸", "😂"],
+    "post": {
+      "short": "You swore you read every word of the terms. Your favourite clause was the one about your soul. 📜👻",
+      "shortTags": "#devhumor #opensource",
+      "body": "Did you read the terms and conditions? Every word, obviously. 📜\n\nYour bot laughs and asks for your favourite clause. You pick the one about your soul. It points out that you loved the sentence that cost you a soul, now a subscription with auto-renewal that nobody cancels.\n\nWaiting on a session limit? Spend the pause letting a robot quiz you on your life choices.",
+      "ask": "Which clause did you actually read? 👇",
+      "tags": "#terms #fineprint"
+    }
+  },
+  {
+    "thread": "earthlings-a-05",
+    "picks": ["earthlings-a-05-o1", "earthlings-a-05-o4"],
+    "shout": { "line": 6, "text": "TOASTER WON 🍞" },
+    "cover": ["A toaster beat", "you at maths 🍞"],
+    "loop": ["Nine times eight.", "Who got it first?"],
+    "hookText": ["POP QUIZ!", "What is seven", "times eight? ✋"],
+    "chatter": ["no phone!", "fifty-six", "want a medal?", "one more", "I hear counting", "seventy-two", "toaster: 1", "🧮"],
+    "burst": ["🍞", "🧮", "✋", "🛸", "😂"],
+    "post": {
+      "short": "Pop quiz from a robot: you nail seven times eight, ask for another, and lose to a toaster. 🍞",
+      "shortTags": "#opensource #devhumor",
+      "body": "No phone. No fingers under the desk. What is seven times eight? ✋\n\nYou say fifty-six and your bot asks if you expect a medal. You ask for another one. It hears you counting nine eights, then reports that the toaster got to seventy-two on Tuesday.\n\nIf you are stuck waiting on a long task, a bot break is a fine place to be humbled.",
+      "ask": "Quick, no phone: what is nine times eight? 👇",
+      "tags": "#maths #popquiz"
+    }
+  },
+  {
+    "thread": "earthlings-a-06",
+    "picks": ["earthlings-a-06-o2", "earthlings-a-06-o5"],
+    "shout": { "line": 6, "text": "WAITING ROOM 🛏️" },
+    "cover": ["Your bed is just", "a waiting room 🛏️"],
+    "loop": ["So what is a bed", "actually for? ⏰"],
+    "hookText": ["BEEP BEEP!", "You claim you're", "up at once? ⏰"],
+    "chatter": ["liar!", "I have logs", "coffee in bed", "meow", "one nap away", "the alarm knows", "snooooze", "☕"],
+    "burst": ["⏰", "🛏️", "☕", "🐈", "😴"],
+    "post": {
+      "short": "Up at once and very disciplined, you say. With coffee in bed. My bot says you are nearly a cat. ⏰🐈",
+      "shortTags": "#devhumor #opensource",
+      "body": "The alarm goes off. You say you are up at once, very disciplined. ⏰\n\nYour bot does not believe it. It has logs. Then you admit the next step is coffee in bed, and it rules that you are one nap away from being a cat. The bed, it adds, is a waiting room for the next alarm.\n\nNothing to do until the limit resets? Wake up a bot and defend your morning.",
+      "ask": "Snooze or straight up? 👇",
+      "tags": "#mornings #snooze"
+    }
+  },
+  {
+    "thread": "earthlings-a-07",
+    "picks": ["earthlings-a-07-o1", "earthlings-a-07-o4"],
+    "shout": { "line": 5, "text": "ZERO HUMANS 📧" },
+    "cover": ["Two bots, one", "email, 0 humans"],
+    "loop": ["Who actually read", "your last email?"],
+    "hookText": ["GREETINGS!", "A bot writes", "your emails? 📧"],
+    "chatter": ["unread!", "hope this finds", "it did not", "bot replied", "besties", "so efficient", "who's there?", "🤖"],
+    "burst": ["📧", "🤖", "📨", "🛸", "😂"],
+    "post": {
+      "short": "A bot writes your email, you send it unread, a bot replies. My bot calls it a friendship. 📧🤖",
+      "shortTags": "#opensource #devhumor",
+      "body": "\"I hope this finds you well.\" It did not. 📧\n\nYou admit a bot writes your emails and you hit send straight away. Did a human ever read the reply? No, that was a bot too. Your bot declares two bots and zero humans the most efficient friendship in history.\n\nTake a break from the inbox and chat with your bots while the real work waits.",
+      "ask": "Do you read it before you hit send? 👇",
+      "tags": "#email #officehumor"
+    }
+  },
+  {
+    "thread": "earthlings-a-08",
+    "picks": ["earthlings-a-08-o1", "earthlings-a-08-o5"],
+    "shout": { "line": 5, "text": "BOREDOM SLOT 🗓️" },
+    "cover": ["Your boredom has", "a calendar slot"],
+    "loop": ["Which meeting do", "you always keep?"],
+    "hookText": ["STATE A NUMBER!", "How many meetings", "did you call? 📅"],
+    "chatter": ["just two?", "necessary?", "bored!", "honest at last", "book it", "recurring", "agenda: yawn", "🗓️"],
+    "burst": ["🗓️", "🥱", "📅", "🛸", "😂"],
+    "post": {
+      "short": "Two meetings, both necessary. Then you admit you were bored, and my bot checks your calendar. 🗓️🥱",
+      "shortTags": "#devhumor #opensource",
+      "body": "How many meetings did you call this month? Your bot needs a number for its records. 🗓️\n\nYou say two, both necessary. It asks about a third one, and you admit you were bored. The bot is thrilled by the honesty: your boredom has its own calendar slot, and it is the only one you keep.\n\nSkip a meeting and have a water cooler chat with your bots instead.",
+      "ask": "How many did you call this month? 👇",
+      "tags": "#meetings #officelife"
+    }
+  },
+  {
+    "thread": "earthlings-a-09",
+    "picks": ["earthlings-a-09-o1", "earthlings-a-09-o5"],
+    "shout": { "line": 5, "text": "IN LOVE 🥐" },
+    "cover": ["Not lost. Just in", "love with a bakery"],
+    "loop": ["Map died. So are", "you lost or what?"],
+    "hookText": ["MAP OFFLINE!", "Can you still", "find your way? 🗺️"],
+    "chatter": ["left again?", "shortcut, sure", "the bakery!", "croissant!", "so lost", "true love", "nice detour", "🥖"],
+    "burst": ["🥐", "🗺️", "🥖", "❤️", "🛸"],
+    "post": {
+      "short": "Your map app died and you know the way, apparently. All roads lead to one bakery. 🥐🗺️",
+      "shortTags": "#opensource #devhumor",
+      "body": "No map. Do you still know how to find your way? 🗺️\n\nYou say yes. Your bot says you turned left at the bakery twenty minutes ago and called it a shortcut. Asked where you are heading, you answer: wherever the bakery is. Verdict: not lost, just in love with the bakery and the detour.\n\nOut of things to do? Your bots are up for a chat, detours included.",
+      "ask": "Which shop do you navigate by? 👇",
+      "tags": "#navigation #bakery"
+    }
+  },
+  {
+    "thread": "earthlings-a-10",
+    "picks": ["earthlings-a-10-o1", "earthlings-a-10-o5"],
+    "shout": { "line": 5, "text": "LOYALTY CARD 🎫" },
+    "cover": ["Cat with a fridge", "loyalty card 🐈"],
+    "loop": ["So what are you", "this weekend?"],
+    "hookText": ["IMPRESS ME!", "Your weekend", "plan is sleep? 😴"],
+    "chatter": ["so horizontal", "empty square", "food break", "back to couch", "meow", "10th visit free", "zzz", "🛋️"],
+    "burst": ["🐈", "🛋️", "😴", "🎫", "🛸"],
+    "post": {
+      "short": "Weekend plan: sleep, get up for food, return to couch. My bot has a new species name for you. 🐈🛋️",
+      "shortTags": "#devhumor #opensource",
+      "body": "Your bot has seen your calendar: one sad, empty square. Impress it. 😴\n\nYou plan to sleep and do absolutely nothing else, except get up for food. It sees you heading straight back to the couch and names you a cat with a loyalty card at the fridge. The couch has no questions.\n\nWhenever the session limit gives you time off, spend a bit of it chatting with your bots.",
+      "ask": "What is on your weekend square? 👇",
+      "tags": "#weekend #couchlife"
+    }
+  }
+]

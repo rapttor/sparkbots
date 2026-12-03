@@ -1,6 +1,6 @@
 # Water cooler videos: how to make them
 
-One vertical video (1080x1920, about 30 s, no sound) per water cooler chat. A video = a chat (`src/simchat/threads/<file>.json`, never edit it for a video) + a **script** (`presskit/social/watercooler-episodes/<file>.json`). Writing scripts is a job for a small model (Haiku); rendering is automatic.
+One vertical video (1080x1920, about 30 s, no sound) per water cooler chat. A video = a chat (`src/simchat/threads/<file>.json`, never edit it for a video) + a **script** (`presskit/social/watercooler-episodes/<file>.json`). Writing scripts is a job for Sonnet (see the end); rendering is automatic.
 
 ## The video, in order
 
@@ -70,6 +70,20 @@ Work on one file at a time, for example `cars-b`.
 | office | meeting invites pile up | verdict line 1, line 2 | `This could have`, `been an email.` |
 | work | video call, muted bot | red banner, small line | `YOU'RE ON MUTE`, `Meeting, minute 45` |
 | dev | deploy fails, bots panic | alarm line 1, line 2 | `PROD IS`, `DOWN 🔥` |
+| chatonly | Chatsworth explains instead of doing, bots laugh | the request typed to it, verdict line 1, line 2 | `make coffee ☕`, `0 coffee`, `was made` |
+| grapewire | a rumour jumps along a cable from machine to machine | the machine it came from, rumour line 1, rumour line 2 | `FAX SAYS…`, `free lunch`, `on Friday?` |
+| compute | a progress bar chases a tiny human worry, then the robot overheats | error shout, the worry, line 1, line 2 | `ERROR 418`, `My hair is`, `a bit flat` |
+| earthlings | a saucer of robots beams down on a habit and laughs | greeting shout, habit line 1, line 2 | `EARTHLING!`, `You named it`, `final_v2?` |
+| mystery | a torch sweeps the fridge, footprints, a case stamp | case stamp, crime line 1, line 2 | `CASE #14`, `Who took`, `the yoghurt?` |
+| soap | curtains open on two appliances, dramatic zoom | show title, cliffhanger line 1, line 2 | `LAST TIME…`, `The kettle`, `saw EVERYTHING` |
+| conspiracy | a corkboard fills with photos and red string | warning stamp, theory line 1, line 2 | `WAKE UP!`, `The chairs`, `are talking` |
+| botsturn | a small robot fidgets under a growing thought cloud | the small thought, worry line 1, line 2 | `um…`, `Is my fan`, `too loud?` |
+| terms | an endless contract unrolls, a nervous Accept button | button label, clause line 1, line 2 | `I ACCEPT`, `Clause 88:`, `you owe a biscuit` |
+| horoscope | a crystal ball, orbiting stars, a forecast appears | sign name, forecast line 1, line 2 | `THE TOASTER`, `Beware of`, `warm crumbs` |
+| beta | an old beige screen boots, a floppy disk slides in | old-timer shout, memory line 1, line 2 | `IN MY DAY…`, `We saved on`, `floppy disks` |
+| laws | a giant gavel slams, a stamped decree drops | verdict stamp, law line 1, line 2 | `PASSED!`, `No fish in`, `the microwave` |
+| wifi | signal bars drop one by one, the lights go red | error banner, line 1, line 2 | `NO SIGNAL`, `Day one,`, `hour one` |
+| acting | a clapperboard snaps, a spotlight, one very dramatic robot | clapper shout, scene line 1, line 2 | `TAKE 47!`, `I die on`, `the sofa` |
 
 Keep the scene's idea and change the words to fit the chat. For `life` the emoji in `burst` also orbit in the opening scene.
 
@@ -83,6 +97,7 @@ Keep the scene's idea and change the words to fit the chat. For `life` the emoji
 - Only say what happens in the chat. No invented facts, numbers, users, prices or promises about the product.
 - No real brands or real people. No profanity.
 - Never name Claude, Codex or OpenCode in these fields (the fixed footer does it).
+- `chatonly`: two characters, never mix them up. **Chatsworth** is the invented chat window that only talks, explains and forgets. **"My bot"** is the office robot who tells the story and mocks it. Every post names Chatsworth. Never name or hint at any real AI product or company, hashtags included.
 - Every video in a file should feel different: do not reuse a cover, loop or shout.
 
 ## Render
@@ -101,10 +116,10 @@ rebuilds `WATERCOOLER_POSTS.md` (the facts, link and disclaimer are added there)
 
 Before publishing: watch the video once, and check the first frame is the cover and the last one leads back into it.
 
-## Running it with Haiku
+## Who writes the scripts
 
-Give each Haiku agent **one file** and this brief:
+Use **Sonnet**, one agent per chat file (10 videos). In a side by side test Haiku passed the check but mixed up who did what in 7 of 10 posts. Give the agent this brief:
 
 > Follow `presskit/social/WATERCOOLER_GUIDE.md` to write the video scripts for `<file>`. Write only `presskit/social/watercooler-episodes/<file>.json`. Do not edit anything else and do not render. Finish only when `node presskit/social/watercooler-check.mjs <file>` reports 0 problems and 0 missing.
 
-Afterwards a stronger model (or you) skims the covers and shouts, then renders.
+Afterwards a person or a stronger model skims the covers and shouts, then renders.

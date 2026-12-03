@@ -7,7 +7,8 @@ import { fileURLToPath } from "node:url";
 const DIR = fileURLToPath(new URL("./", import.meta.url));
 const THREADS = join(DIR, "../../src/simchat/threads");
 export const EPISODE_DIR = join(DIR, "watercooler-episodes");
-export const TOPICS = ["gossip", "cars", "games", "life", "office", "work", "dev"];
+export const TOPICS = ["gossip", "cars", "games", "life", "office", "work", "dev", "chatonly", "grapewire", "compute", "earthlings", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting"];
+export const LABELS = { gossip: "Gossip", cars: "Cars", games: "Games", life: "Life", office: "Office", work: "Work", dev: "Dev", chatonly: "Chat Only", grapewire: "Grapewire", compute: "Does not compute", earthlings: "Earthlings", mystery: "Lunch Mystery", soap: "Appliance Soap", conspiracy: "Conspiracy", botsturn: "Bot's Turn", terms: "Terms", horoscope: "Horoscope", beta: "Beta Days", laws: "Office Laws", wifi: "No Wi-Fi", acting: "Acting Club" };
 /** What each line of `hookText` is, per topic (the opening scene, watercooler-hooks.js). */
 export const HOOK_SLOTS = {
   gossip: ["big word", "small line", "small line, coloured"],
@@ -17,8 +18,22 @@ export const HOOK_SLOTS = {
   office: ["verdict line 1", "verdict line 2"],
   work: ["red banner", "small line"],
   dev: ["alarm line 1", "alarm line 2"],
+  chatonly: ["the request typed to Chatsworth", "verdict line 1", "verdict line 2"],
+  grapewire: ["the machine it came from", "rumour line 1", "rumour line 2"],
+  compute: ["error shout", "the worry, line 1", "line 2"],
+  earthlings: ["greeting shout", "habit line 1", "line 2"],
+  mystery: ["case stamp", "crime line 1", "line 2"],
+  soap: ["show title", "cliffhanger line 1", "line 2"],
+  conspiracy: ["warning stamp", "theory line 1", "line 2"],
+  botsturn: ["the small thought", "worry line 1", "line 2"],
+  terms: ["button label", "clause line 1", "line 2"],
+  horoscope: ["sign name", "forecast line 1", "line 2"],
+  beta: ["old-timer shout", "memory line 1", "line 2"],
+  laws: ["verdict stamp", "law line 1", "line 2"],
+  wifi: ["error banner", "line 1", "line 2"],
+  acting: ["clapper shout", "scene line 1", "line 2"],
 };
-const HOOK_SECONDS = { gossip: 2.3, cars: 2.5, games: 2.8, life: 2.4, office: 2.8, work: 2.6, dev: 2.7 };
+const HOOK_SECONDS = { gossip: 2.3, cars: 2.5, games: 2.8, life: 2.4, office: 2.8, work: 2.6, dev: 2.7, chatonly: 2.8, grapewire: 2.7, compute: 2.7, earthlings: 2.8, mystery: 2.7, soap: 2.8, conspiracy: 2.7, botsturn: 2.6, terms: 2.7, horoscope: 2.7, beta: 2.7, laws: 2.7, wifi: 2.7, acting: 2.7 };
 
 const json = (p) => JSON.parse(readFileSync(p, "utf8"));
 /** File names without .json, e.g. "cars-a". */
@@ -71,6 +86,9 @@ export function checkEpisode(topic, thread, ep) {
     else v.forEach((x, i) => text(x, `${name}[${i}]`, max));
   };
   if (!Array.isArray(ep.picks)) return ["picks: missing"];
+  // the Chat Only videos mock an invented chat window: no field may name a real AI or company
+  const realAi = topic === "chatonly" && /\b(gemini|gpt|chatgpt|openai|anthropic|claude\w*|google|bard|llama|mistral|copilot|grok|siri|alexa|deepseek|qwen|perplexity|codex|opencode)\b/i.exec(JSON.stringify(ep));
+  if (realAi) errors.push(`never name a real AI or company ("${realAi[0]}")`);
   const path = walk(thread, ep.picks);
   errors.push(...path.errors);
   if (!Number.isInteger(ep.shout?.line) || ep.shout.line < 2 || ep.shout.line > path.lines.length) errors.push(`shout.line: a bot line number from 2 to ${path.lines.length}`);
@@ -104,4 +122,36 @@ export function select(which = []) {
     }
   }
   return out;
+}
+
+/** Videos that are never published (real game names on screen). */
+export const HELD_BACK = new Set(["games-a-02", "games-a-05"]);
+const PAGE_URL = "https://rapttor.github.io/sparkbots/";
+const synopsis = (short) => short.replace(/\s*Chat with your bots on a break\.\s*$/, "").trim();
+const hashtags = (post) => [...new Map(`${post.shortTags} ${post.tags}`.split(/\s+/).filter(Boolean).map((t) => [t.toLowerCase(), t])).values()].join(" ");
+
+/** One publishable video per entry: file name, episode number in its topic, and the one-line description. */
+export function captions() {
+  const out = [], counts = {};
+  for (const { topic, thread, episode } of select()) {
+    if (!episode?.post) continue;
+    const number = (counts[topic] = (counts[topic] ?? 0) + 1); // counted before skipping, so numbers never move
+    if (HELD_BACK.has(thread.id)) continue;
+    out.push({ name: episode.name ?? thread.id, topic, number, post: episode.post, synopsis: synopsis(episode.post.short),
+      caption: `${LABELS[topic]} / episode ${number}: ${thread.title} — ${synopsis(episode.post.short)} ${hashtags(episode.post)} ${PAGE_URL}` });
+  }
+  return out;
+}
+
+let handWritten; // the first video of the first topics also has a hand-written post in PROMO.md: video name -> its first line
+function handWrittenLine(name) {
+  handWritten ??= new Map([...readFileSync(join(DIR, "PROMO.md"), "utf8")
+    .matchAll(/^#### [^\n]*\(`([\w-]+)\.mp4`\)\n(?:(?!#### )[^\n]*\n)*?Long:\n```text\n([^\n]+)/gm)].map((m) => [m[1], m[2]]));
+  return handWritten.get(name);
+}
+
+/** True when one of the texts on a social page is this video: its one-line description, or a long or short post. */
+export function isPosted(video, texts) {
+  const marks = [`${video.caption.split(":")[0]}:`, video.synopsis, video.post.body.split("\n")[0], handWrittenLine(video.name)];
+  return texts.some((text) => marks.some((mark) => mark && text.includes(mark)));
 }

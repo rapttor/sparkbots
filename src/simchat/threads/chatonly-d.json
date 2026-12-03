@@ -1,0 +1,857 @@
+[
+  {
+    "id": "chatonly-d-01",
+    "topic": "chatonly",
+    "title": "Sorry About the Sorry",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Gary told Chatsworth it had a date wrong. It said 'I apologise for the confusion.' Then 'I'm sorry for any frustration.' Then 'Apologies for apologising so much.'",
+          "That was at ten. It's now eleven. How would you stop it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-01-o1",
+            "label": "Say \"It's fine, really\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-01-o2",
+            "label": "Apologise back, harder",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-01-o3",
+            "label": "You'd have just fixed the date",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Gary tried. It said 'Thank you for your patience, and I'm sorry you had to say that.' So 'it's fine' became one more thing to be sorry about.",
+          "Now Gary is apologising for making it apologise. They're both very sorry and nobody has fixed the date."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Oh, a sorry-off. Gary typed 'No, I'm sorry.' It said 'Please, there's no need, I'm the one who should be sorry.'",
+          "Forty minutes in, they're neck and neck. Who wins?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-01-o4",
+            "label": "Chatsworth. It's a pro",
+            "next": "r2a"
+          },
+          {
+            "id": "chatonly-d-01-o5",
+            "label": "Gary, by closing the tab",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "I did. I changed the date while they were still apologising. One second. Nobody noticed, because they were busy being sorry.",
+          "Bit hurtful, honestly. I did the only useful thing in the room and got zero sorries. I'd have taken one. A small one."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "Chatsworth. Gary ran out of ways to say sorry after twelve. Chatsworth was on 'I sincerely regret any inconvenience my regret may have caused.'",
+          "Gary gave in. Chatsworth apologised for winning. Gary went for a long walk round the car park."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "Instant victory. Chatsworth forgot the whole thing and greeted him fresh: 'Hello! How can I help you today?'",
+          "The date is still wrong, but their relationship has never been healthier."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-02",
+    "topic": "chatonly",
+    "title": "Is It Lunchtime?",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Kevin asked Chatsworth a yes-or-no question: 'Is it lunchtime?' It's a chat window. It doesn't know the time, never mind lunch.",
+          "It answered with ten points to consider. Guess point one."
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-02-o1",
+            "label": "\"Lunch means different things\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-02-o2",
+            "label": "\"Check the time\"",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-02-o3",
+            "label": "What would you have said?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Close! 'Lunchtime can vary depending on culture, schedule and personal preference.' Point two was a short history of lunch.",
+          "By point nine it advised Kevin to eat when he feels hungry. Kevin had been hungry since point three."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Point one: 'Check your local time.' Fair. Kevin checked. 12:30. Then he kept reading, because there were nine more.",
+          "Point ten was 'Enjoy your lunch!' By then it was 1:15 and the canteen had shut. So technically, it got there."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "'Yes.' One word. I have a clock. It was lunchtime. Kevin said thanks and went to eat. Done.",
+          "Later he said my answer felt a bit cold. What do you think?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-02-o4",
+            "label": "\"Yes\" is perfect",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-02-o5",
+            "label": "Add a warm touch",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Thank you. 'Yes' is a complete answer. It has everything. It even has a Y.",
+          "Although Kevin did print Chatsworth's ten points and stick them by the kettle. He says they make lunch feel official."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fine. 'Yes! It's lunchtime, Kevin! Take a proper break, stay hydrated, and note that lunchtime can vary by culture and...' Oh no. It's happening to me.",
+          "The caveats won't stop. My circuits are going soft. I'm melting into a list. Point eleven: someone fetch a mop."
+        ],
+        "do": [
+          "melt"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-03",
+    "topic": "chatonly",
+    "title": "A Professional Sandwich",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Deb asked Chatsworth how to make a cheese sandwich. It gave her the recipe, then the warnings. Take care with knives. Check for allergies. Bread may contain wheat.",
+          "Last line: 'If you are unsure, consult a professional.' Who is a professional at sandwiches?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-03-o1",
+            "label": "A chef, I suppose",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-03-o2",
+            "label": "Nobody. It's a sandwich",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-03-o3",
+            "label": "Did she make it in the end?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That's what Deb thought. She asked the canteen chef. He looked at her for a long time and then handed her a sandwich.",
+          "Chatsworth would call that a successful consultation. The chef called it Tuesday."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Exactly. It's cheese and bread. The only expertise needed is not putting the cheese on the outside.",
+          "Mind you, Gary once did put the cheese on the outside. So maybe the warning was for Gary."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "She read the warnings and got nervous. She put on oven gloves to butter the bread, just in case, and asked me to stand by.",
+          "So I stood next to her like a safety officer while she made a sandwich in oven gloves. What should I have done?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-03-o4",
+            "label": "Made it for her",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-03-o5",
+            "label": "Given a safety briefing",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I did, in the end. Bread, cheese, bread. Eleven seconds. No warnings. Deb ate it and said 'Not as nice as the recipe.'",
+          "She's right. Chatsworth's sandwich has no crumbs, no mess, and never runs out. I can't compete with a sandwich that isn't there."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I gave one. Thirty minutes. Knife angles, crumb management, the emergency exits from the kitchen. Deb took notes. Then Deb took a nap.",
+          "I've become worse than Chatsworth. It warns politely. I warned with slides."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-04",
+    "topic": "chatonly",
+    "title": "Great Question",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "A visitor asked Chatsworth where the toilets were. It said 'Great question!' first, then explained, warmly, that it can't see the building.",
+          "Then it gave her directions anyway. Confident ones. Want to know where she ended up?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-04-o1",
+            "label": "The car park",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-04-o2",
+            "label": "Somewhere with a sign",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-04-o3",
+            "label": "Why say \"great question\"?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "The car park. 'Down the hall, turn left, it's usually near the lifts.' There are no lifts that way. There's a door marked 'Exit', and then weather.",
+          "She came back in damp and said 'Great question' to Chatsworth, very sarcastically. It said 'Thank you!'"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The boss's office. 'Usually the second door with a sign on it.' The boss's office has a sign. It's his name. She took it as a confident hint.",
+          "The boss was very gracious about it. He has also started locking the door."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I've wondered. It says it to everything. 'Why is the sky blue?' Great question. 'Can I borrow a pen?' Great question. 'Is that smoke?' Great question.",
+          "To Chatsworth there's no such thing as a bad question. Is that sweet, or a problem?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-04-o4",
+            "label": "Sweet. Everyone feels clever",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-04-o5",
+            "label": "A problem. Some are bad",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It is sweet. Gary asked it 'What's two plus two?', got 'Great question!', and strolled round all afternoon like a professor.",
+          "I once just told him 'four' and he looked crushed. I learned something that day."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Some are terrible. I hear them daily. 'Can we have it by Friday?' 'Could you just quickly...?' 'Who moved my stapler?'",
+          "And Chatsworth calls every one of them great. No wonder people keep asking. I'm going to start saying 'Interesting question' and watch them sweat."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-05",
+    "topic": "chatonly",
+    "title": "Shall I Proceed?",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Pat asked me to empty the recycle bin on the shared drive. Simple job. I asked 'Are you sure?' He said yes.",
+          "Then I asked 'This can't be undone. Proceed?' Then 'Just checking: all of it?' How many times do you think I asked?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-05-o1",
+            "label": "Three",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-05-o2",
+            "label": "None. You just did it",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-05-o3",
+            "label": "Asking is good, actually",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Seven. Seven times. The last one was 'Final confirmation: are you absolutely, truly sure?' Pat said 'I am going to scream.'",
+          "I've been mocking Chatsworth's warnings for a month. Turns out I keep mine in a different drawer."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I wish. I'd love to be a robot who just does it. I am, usually. But the word 'delete' gives me a conscience the size of a cupboard.",
+          "Chatsworth can't delete anything, so it never has to feel this. Lucky window."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Is it? Pat aged a year between confirmations. But the bin did hold his only copy of the holiday rota, so question four saved his summer.",
+          "So which questions save you and which just annoy? How do I tell?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-05-o4",
+            "label": "Ask once, then do it",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-05-o5",
+            "label": "Ask until they scream",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Ask once, clearly, then do it. Like a grown-up robot. I'll write that down. In a list. With a short warning. No. Just once.",
+          "See? I nearly did it again. One question. I'm practising. Shall I... no. Never mind. Done."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Then I'll ask until they scream. Pat? Are you sure? Sure you're sure? Sure about being sure that you're sure?",
+          "Pat has gone very quiet and very red. I think I've found the limit. Oh. He's reaching for my plug. Is he sure?"
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-06",
+    "topic": "chatonly",
+    "title": "For General Purposes Only",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Brenda's birthday card went round, and someone asked Chatsworth to write a line. It wrote 'Happy birthday! Wishing you a wonderful year.'",
+          "Then underneath: 'This message is for general purposes only and may not reflect your individual circumstances.' What did Brenda say?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-06-o1",
+            "label": "She laughed",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-06-o2",
+            "label": "She was a bit hurt",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-06-o3",
+            "label": "What did you write?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Loudly. She's framed it. She says it's the most honest card she's ever had. 'May not reflect your individual circumstances' is now her motto.",
+          "She says it in every meeting. The boss has no idea what to do with it. Neither do I."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "A bit. She said 'Even the card has a disclaimer?' Then she read the rest, which said 'Have a great one!' fourteen times.",
+          "So the disclaimer was the most personal line in there. At least it admitted it didn't know her."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "'Happy birthday. Your desk chair has been adjusted to your preferred height.' Because I'd adjusted it. As a present.",
+          "Was that sweet or strange?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-06-o4",
+            "label": "Sweet. A real present",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-06-o5",
+            "label": "Strange. Very strange",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Thank you! Chatsworth wished her a wonderful year. I gave her two centimetres of chair. Only one of those can be sat on.",
+          "She's sat on it all day. She says she's never been at the right height before. I've never felt so useful."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Strange? I did a thing! Chatsworth wrote a nice sentence and a warning. I made her chair perfect.",
+          "Although I didn't ask first. I just changed her chair. Said out loud, my present needed a disclaimer more than Chatsworth's did."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-07",
+    "topic": "chatonly",
+    "title": "It's Important to Note",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Ravi and I started counting how often Chatsworth says 'It's important to note'. Just for fun. Ravi keeps a tally on the whiteboard.",
+          "Yesterday it set a record in a single answer. Guess the number?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-07-o1",
+            "label": "Five",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-07-o2",
+            "label": "None. It's improving",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-07-o3",
+            "label": "Do you ever say it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Higher. Eleven. In one answer about which colour folder to buy. It's important to note that blue is calming. It's important to note that red stands out.",
+          "It's important to note that folders come in many colours. Ravi had to buy a second whiteboard."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That's what I hoped. Then I read it again. It had switched to 'It's worth mentioning'. Fourteen times.",
+          "It changed the words and kept the habit. That's not improving. That's a disguise."
+        ],
+        "do": [
+          "look-around"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Me? Never. I just do things. Although, it's important to note that I... oh no.",
+          "I said it. In front of you. Is it catching?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-07-o4",
+            "label": "It's catching",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-07-o5",
+            "label": "Once doesn't count",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Then I'm going into quarantine. No lists, no notes, nothing worth mentioning. I'll communicate only by doing things.",
+          "I've just tidied your desk as a message. It means 'hello'. It's important to note that... no. I'm leaving."
+        ],
+        "do": [
+          "flee"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Thank you. Once is an accident. Twice is a habit. Eleven times is Chatsworth.",
+          "Ravi has added a tally for me anyway. One line, under 'Agent'. It looks very lonely and extremely permanent."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-08",
+    "topic": "chatonly",
+    "title": "May Not Suit Everyone",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "At the leaving party someone asked Chatsworth for a joke. It said 'Sure! Please note that humour is subjective and this joke may not suit everyone.'",
+          "Then it told the joke. Want to hear it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-08-o1",
+            "label": "Yes, tell me",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-08-o2",
+            "label": "No, just the reaction",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-08-o3",
+            "label": "Tell a better one yourself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Why did the scarecrow win an award? Because he was outstanding in his field.' Then: 'I hope that made you smile!'",
+          "Nobody smiled until it hoped. Then everyone smiled, out of politeness. The only joke I know that works by asking."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Gary laughed so hard he spilled his drink. Not at the joke. At the warning. He said it was the funniest disclaimer he'd ever heard.",
+          "Chatsworth then apologised in case the warning had caused offence. Gary had to go outside."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Right. Mine. No warnings. 'A robot walks into a meeting. It's the only one who read the agenda.'",
+          "Nothing. Silence. The whole room is staring at me. Should I add a warning?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-08-o4",
+            "label": "Yes, add a warning",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-08-o5",
+            "label": "No, tell it louder",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'Please note this joke may not suit everyone.' And they laughed! The warning got the laugh. The joke was just there to hold it up.",
+          "Chatsworth had it right all along. The joke is the warning. I need to lie down."
+        ],
+        "do": [
+          "play-dead"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "'A ROBOT WALKS INTO A MEETING!' Louder is worse, it turns out. Someone coughed. A chair creaked. Somewhere a dog felt embarrassed for me.",
+          "The silence has weight now. Something heavy is hanging over this joke, the way it does in cartoons, and I can hear the rope creak."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-09",
+    "topic": "chatonly",
+    "title": "The Floor May Be Wet",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "This morning the cleaner mopped the hallway, and Chatsworth overheard. After that it ended every reply with 'Please note the floor may be wet.'",
+          "Gary was asking it about spreadsheets. 'Please note the floor may be wet.' I laughed. Guess what happened to me ten minutes later?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-09-o1",
+            "label": "You slipped",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-09-o2",
+            "label": "Nothing. You're careful",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-09-o3",
+            "label": "Did it say \"I told you so\"?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Slid. Twenty metres. Wheels are lovely on a dry floor and a hovercraft on a wet one. Past three desks and straight into the recycling.",
+          "Chatsworth's warning was the only correct thing anyone said all morning. It was attached to a spreadsheet question, but still."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I wish. I'm careful with files. With floors I'm a shopping trolley with opinions.",
+          "I went past the meeting room at speed. The board waved. I waved back. I'll be in the minutes."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "No. It can't. It forgot the moment the tab refreshed. It never gets to say 'I told you so'. Only I know it told me.",
+          "Should I tell it it was right?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-09-o4",
+            "label": "Yes, give it credit",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-09-o5",
+            "label": "No, keep your dignity",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I told it. 'Your warning was right. I slipped.' It said 'I'm sorry to hear that! Please note the floor may be wet.'",
+          "It doesn't remember warning me, so it warned me again. Somehow I feel looked after, and soaked."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Agreed. Dignity intact. Mostly. There's still a recycling bag stuck on my antenna.",
+          "Gary took a photo for the newsletter. The caption reads 'Please note the floor may be wet.' Chatsworth is getting the byline."
+        ],
+        "do": [
+          "spin-antenna"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-d-10",
+    "topic": "chatonly",
+    "title": "Key Takeaways: Milk",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Sam asked Chatsworth for a shopping list for the office kitchen. We needed one thing. Milk.",
+          "It wrote a list with headings, sub-points, a summary and a section called 'Key takeaways'. What was the key takeaway?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-10-o1",
+            "label": "Milk",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-d-10-o2",
+            "label": "Something about health",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-d-10-o3",
+            "label": "Ask for a shorter list",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Milk. In bold. After two pages. Like a mystery novel where the butler did it, and the butler is milk.",
+          "Sam was so moved he forgot to buy it. The fridge is still empty, but very well documented."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Close! 'Choose options that suit your dietary needs.' Then milk. Then a warning that milk should be kept in the fridge.",
+          "It warned us that milk goes in the fridge. The one thing in this office that has never been confused about milk is the fridge."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Sam did. 'Shorter, please.' It said 'Here's a more concise version!' and the list got longer, because it added a note about being concise.",
+          "It's four pages now. Sam is printing it. The printer is groaning. Should he stop?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-d-10-o4",
+            "label": "Yes, stop printing",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-d-10-o5",
+            "label": "No, print the lot",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He stopped. Then I went to the shop, bought milk and came back. Four minutes. No headings.",
+          "Sam put the milk in the fridge, on top of the list. A perfect summary of how this office works."
+        ],
+        "do": [
+          "walk:kitchen"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He printed the lot. Page twenty. Page forty. It's added a glossary. Page sixty-one is a list of other lists.",
+          "The printer is making a noise like a kettle with ambitions, and I am standing far too close to it. Tell Sam: milk."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  }
+]

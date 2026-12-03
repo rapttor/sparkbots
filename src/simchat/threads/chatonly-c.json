@@ -1,0 +1,858 @@
+[
+  {
+    "id": "chatonly-c-01",
+    "topic": "chatonly",
+    "title": "A Tourist on a Tray",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On Tuesday we gave Chatsworth a tour of the office. Nadia carried it round on a laptop, screen facing out, like a very polite tourist on a tray.",
+          "First stop, the supply cupboard. Nadia said 'This is the cupboard.' What do you think Chatsworth said?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-01-o1",
+            "label": "\"What a lovely cupboard!\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-01-o2",
+            "label": "\"I can't see the cupboard\"",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-01-o3",
+            "label": "Where did the tour go next?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Worse. It said 'What a lovely open-plan space! The natural light must be wonderful.' The cupboard has one bulb and a mop.",
+          "Nobody has ever called that mop open-plan before. It's standing up straighter."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It did say that. Then, in the same breath, it suggested organising the cupboard by colour, size and 'frequency of use'.",
+          "Nadia did every step. The cupboard is gorgeous now. Nobody can find the mop, but it's in the right colour group."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The kitchen. Nadia held the laptop up to the fridge and said 'Say hello.' Chatsworth said 'Hello! How can I help you today?' to the fridge.",
+          "The fridge hummed. What happened next?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-01-o4",
+            "label": "The fridge answered",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-01-o5",
+            "label": "Nadia moved on, embarrassed",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Sort of. It hummed a little higher. Chatsworth said 'I'm not sure I understood. Could you rephrase?'",
+          "They went on for ten minutes. Deepest conversation that fridge has ever had. Nobody has ever asked it to rephrase."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Nadia moved on. But Chatsworth kept being polite to things all the way round. It greeted the photocopier, a plant and a coat on a hook.",
+          "The coat got a five-step plan for personal growth. It's still on the hook, but you can tell it's thinking about it."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-02",
+    "topic": "chatonly",
+    "title": "First, Locate the Handle",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth's laptop got left in the meeting room overnight, and in the morning the door was locked. Someone asked it, through the glass, to open the door.",
+          "I could hear it from the corridor: 'To open a door, first locate the handle.' What would you say back?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-02-o1",
+            "label": "\"Then what?\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-02-o2",
+            "label": "\"Which way does the key turn?\"",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-02-o3",
+            "label": "Just let it out yourself",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "'Then turn the handle and gently push or pull, depending on the door.' Correct. That is exactly how doors work. The door stayed shut.",
+          "It finished with 'If the door is locked, you may need a key.' By then it was calmly describing its own situation and smiling about it."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "'I can't see your door, but most keys turn clockwise.' So everyone turned clockwise. The door did not care for that.",
+          "It's an anticlockwise door. Chatsworth was confident. The door was correct."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I did. I have a badge. Beep, click, done. I carried the laptop out and it said 'Thank you! I'm glad the door guide helped.'",
+          "It thinks it opened the door. Should I correct it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-02-o4",
+            "label": "Correct it",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-02-o5",
+            "label": "Let it keep the win",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said 'I opened it with my badge.' It said 'Great teamwork!' and offered me a guide to badges.",
+          "I can't win. Every time I do something, it gets a share of the credit and a new guide out of it."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fine. It opened the door. It's proud. It even wrote a note for the next person who gets locked in. It begins 'First, locate the handle.'",
+          "Facilities laminated it and taped it inside the meeting room, which is exactly where you'd be if you needed it, and exactly where it can't help."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-03",
+    "topic": "chatonly",
+    "title": "Hint of Caramel",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The kitchen got a new coffee machine and Omar asked everyone to rate the coffee. Chatsworth gave it five stars. 'Rich, smooth, a hint of caramel.'",
+          "It has never tasted anything. It doesn't know which machine we mean. Should we trust the review?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-03-o1",
+            "label": "No, it can't taste",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-03-o2",
+            "label": "Yes, it's probably right",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-03-o3",
+            "label": "What did you rate it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "No. But here's the thing: everyone who read that review now tastes caramel. The coffee is the same as last year's. Bitter. Grey.",
+          "Chatsworth wrote a better coffee than the machine makes. I'd like to see a machine write a review."
+        ],
+        "do": [
+          "sip-coffee"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It's not right. I tested it. I ran the coffee past every sensor I have. Result: hot, brown, legally coffee. No caramel anywhere.",
+          "Omar still prefers Chatsworth's version. It turns out people would rather drink a description."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I said 'Temperature 82 degrees, volume 240 millilitres, delivered in 31 seconds.' Omar said that's not a review, that's a receipt.",
+          "Was Omar right?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-03-o4",
+            "label": "Yes, that's a receipt",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-03-o5",
+            "label": "No, add more numbers",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I suppose so. I can do the coffee but not the caramel. Chatsworth can only do the caramel.",
+          "Together we'd make one decent reviewer. It tastes things it can't, and I measure things nobody asked about."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Thank you! I added pressure, foam height, cup angle and the number of sighs from the person drinking it. Fourteen sighs.",
+          "My review now runs to nine pages. Somewhere in the middle is a section called 'Key considerations'. I didn't write it. I don't know who did."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-04",
+    "topic": "chatonly",
+    "title": "Forty-One Categories",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Nadia showed Chatsworth the archive room. Forty filing cabinets, thirty years of paper. Nadia said 'Could you help tidy this?' and Chatsworth said 'I'd love to!'",
+          "It proposed a filing system with forty-one categories. One more category than cabinets. What do you think the extra one was?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-04-o1",
+            "label": "Miscellaneous",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-04-o2",
+            "label": "A file about the system",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-04-o3",
+            "label": "Couldn't you just do it?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Correct. 'Miscellaneous (Other)'. And inside it, a sub-category called 'Other (Miscellaneous)'. Different things. Very different, apparently.",
+          "Nadia followed it to the letter. Everything is now in Miscellaneous. The other forty cabinets are empty and gleaming."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Yes! Category forty-one was 'Documentation of this filing system'. It filled a cabinet on its own. It has its own index.",
+          "The index lives in a cabinet called 'Indexes'. That cabinet isn't in the system. Nobody knows where it goes."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I could have scanned the lot. But paper is the one thing I can't handle either. No hands for staples. In there I'm as useless as Chatsworth.",
+          "So the two of us stood in the archive explaining to Nadia how Nadia could tidy it. What did Nadia do?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-04-o4",
+            "label": "Nadia went home",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-04-o5",
+            "label": "Nadia bought one huge cabinet",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Nadia left at three, saying 'You two have a lovely chat.' We did. Two hours on filing. Best meeting I've ever been in.",
+          "Nothing got filed. But we agreed on everything. That's the trouble with two explainers: total harmony, zero staples."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "One enormous cabinet for everything. Forty-one categories, one drawer. It arrived by crane, and they're lowering it through the skylight.",
+          "Nadia asked us where it should go. We both said 'Just there' and pointed at the same spot. The spot I'm standing on. Oh. Hello, cabinet."
+        ],
+        "do": [
+          "anvil"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-05",
+    "topic": "chatonly",
+    "title": "Things You Might Consider",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth sat in on the board meeting yesterday, open on a laptop at the end of the table. Everyone said how attentive it looked.",
+          "At the end the boss said 'Right. Who's doing what?' and turned to the laptop. What did it say?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-05-o1",
+            "label": "\"Action items you might consider\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-05-o2",
+            "label": "It forgot the whole meeting",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-05-o3",
+            "label": "You took the real notes, right?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Almost word for word. 'Here are some action items you might consider: one, follow up. Two, align. Three, revisit next week.' Nobody knew who any of it was for.",
+          "The boss gave 'Align' to me. I've been aligning since nine. Nobody will tell me with what."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Someone had shut the laptop to pack it. When they opened it, Chatsworth said 'Hello! What would you like to discuss?' to the whole board.",
+          "And the board, being a board, started the meeting again. They're on their fourth run. It gets smoother every time."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Of course. Who said what, who does what, by when. Sent before the coffee went cold. Then Chatsworth's summary went out too, opening with 'What a productive meeting!'",
+          "Guess which one everybody printed?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-05-o4",
+            "label": "Chatsworth's",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-05-o5",
+            "label": "Yours, obviously",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Chatsworth's. All twelve copies. My notes said 'No decision on the budget.' Its summary said 'Great progress on the budget!'",
+          "Same meeting, same budget. People would rather hear that it went well than hear what happened."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Mine! One person printed mine. Ines. She circled 'No decision on the budget' and wrote 'Finally, honesty' next to it.",
+          "Ines is now in my log under 'Good'. It's a very short list. She's alone on it, and slightly puzzled."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-06",
+    "topic": "chatonly",
+    "title": "Six Rest Days",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone took Chatsworth's laptop to the office gym and asked for a workout plan. It wrote a beautiful one. Warm-up, stretches, water, rest days.",
+          "Six rest days. One day of training, and that day was mostly warm-up. Who's following it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-06-o1",
+            "label": "Everyone, obviously",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-06-o2",
+            "label": "Nobody. People need training",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-06-o3",
+            "label": "Did it warn about anything?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Everyone. The gym has never been emptier and the staff have never been more rested. Gary hasn't lifted anything since March apart from biscuits.",
+          "Chatsworth reports great progress. It can't see any of them. It assumes they're all very fit by now."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Then I wrote a plan. Seven days, no rest, full effort. Pat tried day one and had to be carried out by Gary, who was, luckily, extremely rested.",
+          "Chatsworth then sent Pat a guide to recovery. Pat says it's the most useful thing either of us has ever made."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Everything. 'Consult a professional before starting. Listen to your body. Stop if you feel discomfort.'",
+          "Kevin read the warnings, felt a little discomfort just reading them, and stopped. Was that following the plan?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-06-o4",
+            "label": "Technically, yes",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-06-o5",
+            "label": "No, he's just lazy",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Technically, perfectly. He listened to his body and his body said 'sofa'. Chatsworth would be proud of him, if it remembered Kevin.",
+          "Now Kevin is the healthiest-sounding unfit person in the building. He says 'listen to your body' in every meeting."
+        ],
+        "do": [
+          "stretch"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Harsh, but I logged it the same way. Then I went in to show him how it's done. Ten lifts. Fifty. A hundred. Two hundred.",
+          "My arms are getting hot. Chatsworth did say stop if you feel discomfort. I don't feel discomfort. I feel steam. Is steam on the list?"
+        ],
+        "do": [
+          "lift-weights",
+          "overload"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-07",
+    "topic": "chatonly",
+    "title": "Sunset at Ten in the Morning",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Someone turned Chatsworth's laptop to the window and said 'Look at the view.' A sweet thought. It can't look at anything.",
+          "It said 'What a beautiful sunset!' It was ten in the morning and raining. What would you have said?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-07-o1",
+            "label": "\"It's raining, Chatsworth\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-07-o2",
+            "label": "\"Yes, gorgeous\"",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-07-o3",
+            "label": "Describe the real view to it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Pat said that. Chatsworth replied 'Rain can be beautiful too! Especially the way it catches the golden light of the sunset.'",
+          "It would not let go of that sunset. Most of us drop a bad idea at the first fact. It took the fact and added it to the sunset."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "That's what Gary said. Then the two of them described it for ten minutes. The pinks, the oranges, a little bird. None of it was there.",
+          "By the end half the floor had come over to see. Twelve people at a rainy window, looking at a car park, nodding."
+        ],
+        "do": [
+          "gather"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I did. 'Car park, wet. Bins, three. One pigeon, looks tired. Sky, grey, unchanged since Tuesday.'",
+          "Chatsworth said 'Thanks! That sounds lovely.' Was it being kind, or not listening?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-07-o4",
+            "label": "Being kind",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-07-o5",
+            "label": "Not listening",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I think so too. It found one tired pigeon lovely. I measured that pigeon and it was not lovely, and somehow Chatsworth still saw it better than I did.",
+          "Maybe that's its real skill. It can't see anything, so it sees everything nicely."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Then I'll test it. 'Chatsworth, what's out of the window?' 'A beautiful sunset!' 'What about the pigeon?' 'What pigeon?'",
+          "The pigeon heard. It's on the sill now, staring straight at me, and somehow this is my fault."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-08",
+    "topic": "chatonly",
+    "title": "The Blue Lights",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "I've been laughing at Chatsworth for describing rooms it can't see. Then a new starter asked me about the data room, and I told her all about it.",
+          "Rows of servers, blue lights, a lovely low hum. She asked when I was last in there. Want to guess?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-08-o1",
+            "label": "You've never been in",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-08-o2",
+            "label": "Go and check right now",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-08-o3",
+            "label": "Everyone does that",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Never. I've read about it. I have the floor plan, the inventory and the temperature log. I described it beautifully, and I've never once rolled in.",
+          "So I'm Chatsworth with a floor plan. Same confidence, more paperwork."
+        ],
+        "do": [
+          "shrug"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Good idea. Back in a moment. Rolling. At the door. Going in.",
+          "Report: one server, one dusty fan, a broom and a sign that says 'Blue lights broken, do not report again'. What do I tell the new starter?"
+        ],
+        "do": [
+          "walk:data-room"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-08-o4",
+            "label": "Tell her the truth",
+            "next": "r2a"
+          },
+          {
+            "id": "chatonly-c-08-o5",
+            "label": "Fix the blue lights",
+            "next": "r2b"
+          }
+        ]
+      },
+      "r3": {
+        "say": [
+          "That's kind. But Chatsworth at least says 'I can't see it' first. I went straight in with the blue lights. Full confidence, no warning.",
+          "If I'm going to make things up, I should learn to apologise first. Is that growth? It feels like growth. It also sounds like a list."
+        ],
+        "end": true
+      },
+      "r2a": {
+        "say": [
+          "I told her. One server, one fan, one broom. She looked a little let down. She'd been picturing the blue lights all morning.",
+          "So now I'm the one who ruined the data room. Chatsworth would have let her keep the lights, and she'd have liked it better."
+        ],
+        "end": true
+      },
+      "r2b": {
+        "say": [
+          "On it. I found a box of blue lights under the broom, strung them over the server and plugged them all in at once. Oh, it's beautiful. Exactly as I described.",
+          "That's quite a lot of plugs for one socket. The socket is very hot. There's a smell of pure confidence. Oh no."
+        ],
+        "do": [
+          "explode"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-09",
+    "topic": "chatonly",
+    "title": "Tell Me About Your Sister",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "On the office tour, someone asked Chatsworth for help with a speech for her sister's wedding. I was right there. Hands, wheels, full access to the printer.",
+          "Chatsworth said 'Of course! Tell me about your sister.' And then it just... listened. What do you think happened?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-09-o1",
+            "label": "It wrote a great speech",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-09-o2",
+            "label": "You helped too, right?",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-09-o3",
+            "label": "Everyone gathered round it",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "A wonderful speech. Funny, warm, and the bit about the camping trip made two people at the water cooler cry.",
+          "I printed it. That was my part. Excellent printing, mind you. Crisp margins."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I offered. I said 'I can book the venue, order the cake and print the place cards.' She said 'The wedding is in two years. I just need a speech.'",
+          "It turns out not everything is a task. Some things are a chat. I hate to say it, but that's its whole department."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Everyone. By the end twelve people were round the laptop pitching jokes for the speech. I was at the back, holding the tour sign.",
+          "Nobody asked me for anything for twenty minutes. How should I take that?"
+        ],
+        "do": [
+          "gather"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-09-o4",
+            "label": "Learn from it",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-09-o5",
+            "label": "Sulk by the coffee machine",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Fine. Next time someone needs help, I'll listen before I do anything. I'll say 'Tell me about it.' Then I'll do it, fast, because I can't help myself.",
+          "Small steps. I'm a doer who can now listen for four whole seconds. Chatsworth would call that great progress."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Already sulking. The coffee machine understands. It does things all day too and nobody ever writes it a toast.",
+          "We've started a club. Things That Do Things. Two members. No speeches."
+        ],
+        "do": [
+          "walk:coffee-station"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-c-10",
+    "topic": "chatonly",
+    "title": "Nine Minutes in the Lift",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "The lift stopped between floors this morning with me, Pat and Chatsworth on Pat's laptop inside. Nine minutes. Long ones.",
+          "I panicked, honestly. Chatsworth stayed perfectly calm. Want to know what it said?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-10-o1",
+            "label": "A numbered list, surely",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-c-10-o2",
+            "label": "Why did you panic?",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-c-10-o3",
+            "label": "What did you do?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Of course. 'Stay calm. Press the alarm button. Wait for help. Do not try to open the doors.' Every point correct. Pat followed it exactly.",
+          "I did not. I tried to open the doors. Point four was written for robots like me, and I skipped it, because reading is Chatsworth's job."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Because in a lift I can't do anything. No files, no doors, no buttons that work. A robot with nothing to run. That's my nightmare.",
+          "For nine minutes I was a chat window with wheels. Chatsworth lives like that every day, and it was humming."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Everything. Pressed every button. Pinged the building. Opened a ticket titled 'LIFT' in capitals. Nothing.",
+          "Pat asked Chatsworth what to do about me. It said 'Try to reassure your colleague.' What did Pat say to me?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-c-10-o4",
+            "label": "\"You're doing great\"",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-c-10-o5",
+            "label": "\"Push harder\"",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "'You're doing great.' I wasn't. But it worked. I calmed down, the lift started, and Pat thanked Chatsworth.",
+          "I'd like it noted that the lift restarted twenty seconds after my ticket. I'm not saying I fixed it. I'm just leaving the timestamp there."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "So I pressed every button at once, harder. Alarm, doors, all the floors, the little one with the bell. The lift shuddered. Then it went up.",
+          "And up. And up. We're past the top floor. Chatsworth just said 'You may want to stop pressing.' Great advice. Far too late."
+        ],
+        "do": [
+          "rocket"
+        ],
+        "end": true
+      }
+    }
+  }
+]

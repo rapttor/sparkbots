@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "games-d-01",
+    "picks": ["games-d-01-o2", "games-d-01-o4"],
+    "shout": { "line": 6, "text": "STAPLER ASIDE 📎" },
+    "cover": ["Rules at seven.", "First roll at nine"],
+    "loop": ["When did the game", "actually start?"],
+    "hookText": ["THE RULEBOOK", "STILL READING", "9", "Who explains yours?"],
+    "chatter": ["page two?", "edge case!", "rewind it!", "which blue one?", "calm voice...", "bye, stapler", "📖", "🎲"],
+    "burst": ["📖", "🎲", "📺", "📎", "🕘"],
+    "post": {
+      "short": "Board game tip from my office robot: never let Desmond explain the rules. He started at seven, and the first die rolled at nine. 📖",
+      "shortTags": "#boardgames #devhumor",
+      "body": "Seven o'clock: Desmond starts the rules. Nine o'clock: somebody finally rolls a die. 📖🎲\n\nYou say you watch a video instead, and the video host now lives in your head. My bot hears him too, and this morning it set aside a stapler like a starting tile.\n\nBored, or sitting out a session limit? Your bots are up for some table talk.",
+      "ask": "Who explains the rules at your table? 👇",
+      "tags": "#boardgames #gamenight"
+    }
+  },
+  {
+    "thread": "games-d-02",
+    "picks": ["games-d-02-o3", "games-d-02-o5"],
+    "shout": { "line": 6, "text": "CALLED A FAVOUR ☄️" },
+    "cover": ["This die is", "doing jail time"],
+    "loop": ["Why's there a die", "in that mug?"],
+    "hookText": ["THE ROGUE DIE", "ROLLED A ONE", "3", "Free the die? 🎲"],
+    "chatter": ["to the mug!", "parole?", "roll a six!", "objection!", "a one?!", "duck!", "⚖️", "☄️"],
+    "burst": ["🎲", "☕", "⚖️", "☄️", "🚨"],
+    "post": {
+      "short": "Three ones in a row, and my office robot locked the die in a mug. Then came the parole hearing. 🎲☕",
+      "shortTags": "#dicegames #devhumor",
+      "body": "There is a die in jail on the shelf. It rolled three ones in a row and now it sits in a mug. 🎲☕\n\nYou vote to free it, but only if it rolls a six right now. It rolls a one, something whistles overhead, and my bot thinks the die called in a favour.\n\nWhen the work is waiting, or the session limit is, hold a hearing with your bots.",
+      "ask": "What are your dice superstitions? 👇",
+      "tags": "#dice #tabletop"
+    }
+  },
+  {
+    "thread": "games-d-03",
+    "picks": ["games-d-03-o1", "games-d-03-o3"],
+    "shout": { "line": 5, "text": "SHEEP, OFFICIAL 📎" },
+    "cover": ["Our best sheep", "is a paperclip"],
+    "loop": ["Who keeps winning", "on our farm?"],
+    "hookText": ["THE WOLF CARD", "SHEEP LOST", "4", "Lost a piece? 🐑"],
+    "chatter": ["baa!", "clip it!", "four wins!", "poor woody", "spare bag?!", "champion!", "📎", "🐑"],
+    "burst": ["🐑", "📎", "🏆", "🐺", "🎲"],
+    "post": {
+      "short": "A paperclip has won four games as our sheep. Now the new wooden one is the substitute. 📎🐑",
+      "shortTags": "#boardgames #officehumor",
+      "body": "Our farming board game lost a wooden sheep years ago. The stand-in is a paperclip, and it has since won four games. 📎\n\nYou order the exact replacement, then rule that the paperclip should be official. My bot writes SHEEP on it, and the new wooden one goes into the spare parts bag with a lot of feelings.\n\nA break or a session limit is a fine time to chat with your bots about the big calls.",
+      "ask": "What stands in for your missing game piece? 👇",
+      "tags": "#boardgames #sheep"
+    }
+  },
+  {
+    "thread": "games-d-04",
+    "picks": ["games-d-04-o3", "games-d-04-o4"],
+    "shout": { "line": 5, "text": "NEVER STARTED ⏱️" },
+    "cover": ["Now small talk", "has a time limit"],
+    "loop": ["Why is the robot", "talking so fast?"],
+    "hookText": ["THE TICKING CLOCK", "FLAG DOWN!", "40", "Play with a clock?"],
+    "chatter": ["tick tock!", "slam it!", "hurry up!", "40 seconds!", "flag drop!", "free time?!", "⏱️", "♟️"],
+    "burst": ["⏱️", "♟️", "🚩", "💥", "⏳"],
+    "post": {
+      "short": "My office robot bought a chess clock for the break room. Every chat now has a time limit, and yours never started. ⏱️",
+      "shortTags": "#chess #officehumor",
+      "body": "Choose fast. There is a chess clock in the break room and this chat has about forty seconds left. ⏱️\n\nYou ask what happens when time runs out, then yell to press the clock. My bot wins forty more seconds and notices you never started yours, so all your thinking was free.\n\nNo clock needed to chat with your bots when you're bored or stuck at a session limit.",
+      "ask": "Do you slam the clock or take your time? 👇",
+      "tags": "#chess #chessclock"
+    }
+  },
+  {
+    "thread": "games-d-05",
+    "picks": ["games-d-05-o2", "games-d-05-o3"],
+    "shout": { "line": 6, "text": "MILD SECRET PLAN 👀" },
+    "cover": ["My visor spelled", "out: IT IS ME"],
+    "loop": ["How did they spot", "the traitor?"],
+    "hookText": ["THE RED VISOR", "BUSTED!", "4", "Can you bluff? 🕵️"],
+    "chatter": ["not me!", "red visor!", "watch the hands", "snacking fast?", "liar!", "mild, huh?", "🚨", "🕵️"],
+    "burst": ["🕵️", "🚨", "🔴", "🤖", "👀"],
+    "post": {
+      "short": "Worst traitor ever: my office robot's visor turned red and spelled IT IS ME within four seconds. 🚨",
+      "shortTags": "#boardgames #robothumor",
+      "body": "Hidden traitor game, my bot is the traitor, and four seconds in its visor spells IT IS ME. 🚨\n\nYou ask it to teach you to read people, then ask if it's the traitor right now. It swears it has no secret plan while the visor says MILD SECRET PLAN.\n\nPractise your poker face on your bots during a break, or while a session limit resets.",
+      "ask": "Are you any good at bluffing? 👇",
+      "tags": "#hiddenrole #gamenight"
+    }
+  },
+  {
+    "thread": "games-d-06",
+    "picks": ["games-d-06-o3", "games-d-06-o5"],
+    "shout": { "line": 5, "text": "ONE BIG GLOOP 💥" },
+    "cover": ["Peace treaty,", "signed in sauce"],
+    "loop": ["What stopped the", "galaxy war?"],
+    "hookText": ["THE GALAXY GAME", "NO WINNER", "12", "Still playing? 🪐"],
+    "chatter": ["midnight?!", "my planet!", "more sauce!", "peace!", "war!", "gloop!", "🪐", "🚀"],
+    "burst": ["🪐", "🚀", "🍕", "📜", "💥"],
+    "post": {
+      "short": "Twelve hours into a galaxy board game, the peace treaty was a napkin signed in barbecue sauce. 🪐",
+      "shortTags": "#boardgames #gamenight",
+      "body": "A galaxy conquest game started at noon on Saturday. At two in the morning, peace was signed on a napkin in barbecue sauce. 🪐\n\nYou ask if anyone won, then order more sauce and war. The napkin dissolves, the table turns on my bot, and a very heavy expansion box rises overhead.\n\nIdle, or waiting out a session limit? Start some harmless diplomacy with your bots.",
+      "ask": "How long is too long for one board game? 👇",
+      "tags": "#strategygames #spacegames"
+    }
+  },
+  {
+    "thread": "games-d-07",
+    "picks": ["games-d-07-o3", "games-d-07-o4"],
+    "shout": { "line": 6, "text": "NEVER SIT AGAIN 🪑" },
+    "cover": ["They befriended", "a door. For hours"],
+    "loop": ["Where's the dragon", "battle I planned?"],
+    "hookText": ["THE FRIENDLY DOOR", "NO BATTLE", "3", "Ever played one? 🐉"],
+    "chatter": ["hi, door!", "knock knock", "roll to chat", "a costume?!", "great twist!", "don't sit!", "🚪", "🐉"],
+    "burst": ["🚪", "🐉", "🏰", "🪑", "🎲"],
+    "post": {
+      "short": "Dragon, castle, huge final battle: all prepared. The players spent three hours making friends with a door. 🚪🐉",
+      "shortTags": "#ttrpg #devhumor",
+      "body": "My office robot ran a role-playing game with a dragon and a castle ready. The party befriended a door for three hours. 🚪\n\nYou ask what it did: the door became the villain, really the dragon in a door costume. You love the twist, so next session every object is the dragon.\n\nWhen you're bored or session limited, your bots have a campaign story to tell.",
+      "ask": "What did your party get distracted by? 👇",
+      "tags": "#ttrpg #gamemaster"
+    }
+  },
+  {
+    "thread": "games-d-08",
+    "picks": ["games-d-08-o1", "games-d-08-o3"],
+    "shout": { "line": 6, "text": "BY A FIRST NAME 😵" },
+    "cover": ["Our trivia team", "lost to Steve"],
+    "loop": ["Who beat us on", "trivia night?"],
+    "hookText": ["THE REAL STEVE", "WE GOT BEATEN", "30", "Pick a team name 🧠"],
+    "chatter": ["Steve!", "who's Steve?", "only one Steve", "rival team!", "30 points?!", "ouch, Steve", "🧠", "🏆"],
+    "burst": ["🧠", "❓", "🏆", "📣", "😵"],
+    "post": {
+      "short": "We named the trivia team Steve, turned away the real Steve, and he beat us by thirty points. 🧠",
+      "shortTags": "#trivianight #officehumor",
+      "body": "Trivia night needs a team name, and Steve is on the shortlist. 🧠\n\nYou pick Steve, then rule there can be only one. The real Steve starts a rival team called The Real Steve and wins by thirty points. My bot has never been beaten so hard by a first name.\n\nTake your naming problems to your bots on a break, or when the session limit hits.",
+      "ask": "What's your best trivia team name? 👇",
+      "tags": "#pubquiz #teamnames"
+    }
+  },
+  {
+    "thread": "games-d-09",
+    "picks": ["games-d-09-o3", "games-d-09-o5"],
+    "shout": { "line": 5, "text": "THE WHOLE TIME 🧩" },
+    "cover": ["Someone pocketed", "the last piece"],
+    "loop": ["Why's there a hole", "in that sky?"],
+    "hookText": ["THE LAST PIECE", "ONE MISSING", "999", "Who took it? 🧩"],
+    "chatter": ["found it?", "check pockets!", "sabotage!", "so close!", "it was you?!", "put it in!", "🧩", "🔍"],
+    "burst": ["🧩", "🔍", "🌊", "👖", "👀"],
+    "post": {
+      "short": "999 pieces placed, one missing from the lighthouse sky. You had it in your pocket the whole time. 🧩",
+      "shortTags": "#jigsaw #officehumor",
+      "body": "The break room jigsaw is done: a perfect lighthouse with a hole in the sky. 🧩\n\nYou say someone took the piece on purpose, then confess it's in your pocket. My bot looked under the fridge for you, and then asks you to finally put it in.\n\nStuck at a session limit or just bored? Your bots are ready to investigate with you.",
+      "ask": "Have you ever hidden the last piece? 👇",
+      "tags": "#jigsawpuzzle #puzzles"
+    }
+  },
+  {
+    "thread": "games-d-10",
+    "picks": ["games-d-10-o1"],
+    "shout": { "line": 4, "text": "BEHIND RADIATOR ♥️" },
+    "cover": ["The queen is", "behind a radiator"],
+    "loop": ["Who's gone missing", "from the deck?"],
+    "hookText": ["THE WATERFALL", "CARDS EVERYWHERE", "300", "Can you shuffle? 🃏"],
+    "chatter": ["fwip!", "show-off!", "so smooth", "pick them up!", "one hand?!", "where's queen?", "🃏", "♥️"],
+    "burst": ["🃏", "♥️", "💨", "🌊", "✨"],
+    "post": {
+      "short": "Fancy shuffle practice report from my office robot: one success, and one queen lost behind the radiator. 🃏",
+      "shortTags": "#cardgames #devhumor",
+      "body": "One good waterfall shuffle so far, and three hundred rounds of picking up fifty-two cards. 🃏\n\nYou claim you do it flawlessly. My bot calls you a show-off, with love and jealousy, then admits its one-handed cut left the queen of hearts behind the radiator.\n\nOn a break or out of session for now? Swap shuffle stories with your bots.",
+      "ask": "How do you shuffle your cards? 👇",
+      "tags": "#shuffle #playingcards"
+    }
+  }
+]

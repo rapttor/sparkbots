@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "acting-a-01",
+    "picks": [
+      "acting-a-01-o2",
+      "acting-a-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "CRITICS: BLEAK 🥀"
+    },
+    "cover": [
+      "My bot arrested",
+      "the stage manager"
+    ],
+    "loop": [
+      "Hang on…",
+      "where's act two?"
+    ],
+    "hookText": [
+      "ACTION!",
+      "The killer is",
+      "in this room 👉"
+    ],
+    "chatter": [
+      "j'accuse!",
+      "not the script!",
+      "untie her!",
+      "what's my line?",
+      "clipboard!",
+      "so bleak",
+      "wrong finger",
+      "interval arrest"
+    ],
+    "burst": [
+      "🎭",
+      "👉",
+      "📋",
+      "🧣",
+      "🕵️"
+    ],
+    "post": {
+      "short": "You said arrest her in the scene. Your bot did it in the interval and tied up the only person holding the script. Act two never started. 🎭",
+      "shortTags": "#amateurdrama #devhumor",
+      "body": "Lights up on Inspector Vell, who keeps pointing at the killer long before the script reveals it. 👉\n\nYou suspect the stage manager, then tell your bot to arrest her. It ties her to the prop cupboard with a scarf. She has the only script, so the play now stops after act one.\n\nStuck waiting on a session limit? Ask your office bots how rehearsal went.",
+      "ask": "Who would you have arrested? 👇",
+      "tags": "#acting #murdermystery"
+    }
+  },
+  {
+    "thread": "acting-a-02",
+    "picks": [
+      "acting-a-02-o2",
+      "acting-a-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HERE IT COMES 😱"
+    },
+    "cover": [
+      "A butler on stilts",
+      "landed on my bot"
+    ],
+    "loop": [
+      "Wait…",
+      "what hit your bot?"
+    ],
+    "hookText": [
+      "TAKE TWO!",
+      "A single hair",
+      "at 40x zoom 🔍"
+    ],
+    "chatter": [
+      "giant hair!",
+      "nice stilts",
+      "mind the light",
+      "use the net!",
+      "heads!",
+      "oh no, butler",
+      "zoom out!",
+      "look up!"
+    ],
+    "burst": [
+      "🔍",
+      "🥅",
+      "💡",
+      "🪜",
+      "💥"
+    ],
+    "post": {
+      "short": "One hair at forty times zoom, and suddenly the play has a giant. Your plan to net him ended with the butler landing on your bot. 🔍",
+      "shortTags": "#theatrefails #opensource",
+      "body": "Your detective bot saw a hair through a magnifying glass and gasped that a giant did it. 🔍\n\nYou lean into the theory, so the butler goes up on stilts. Then you order a net. It hits the chandelier, which hits the stilts, which drops the butler on your bot. Next up: the iron curtain weight.\n\nCoffee break going long? The bots have stage stories to fill it.",
+      "ask": "Would you catch the giant or let him confess? 👇",
+      "tags": "#acting #detective"
+    }
+  },
+  {
+    "thread": "acting-a-03",
+    "picks": [
+      "acting-a-03-o3",
+      "acting-a-03-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "NOT THE STICK 😰"
+    },
+    "cover": [
+      "Bad cop is a frown",
+      "on a stick 🙁"
+    ],
+    "loop": [
+      "What finally made",
+      "him talk?"
+    ],
+    "hookText": [
+      "LIGHTS!",
+      "Where were you",
+      "on Tuesday? 💡"
+    ],
+    "chatter": [
+      "too bright!",
+      "wooden biscuit?",
+      "crunch… ow",
+      "good cop!",
+      "bad cop!",
+      "fear the stick",
+      "shades on",
+      "I'll talk!"
+    ],
+    "burst": [
+      "💡",
+      "🕶️",
+      "🍪",
+      "🙁",
+      "🥢"
+    ],
+    "post": {
+      "short": "Your bot played good cop with a wooden prop biscuit, and the suspect bit it. Then you called for bad cop, and your bot held up a frown painted on a stick. He talked. 🙁",
+      "shortTags": "#devhumor #communitytheatre",
+      "body": "The interrogation lamp has competition: your bot's visor is brighter, and the gardener now wears sunglasses at home. 🕶️\n\nYou ask for good cop, and he bites a wooden biscuit. You switch to bad cop. Your bot raises a painted frown on a stick, and the gardener will talk to anyone but the stick.\n\nWhen the build is busy, wander over and chat with a bot who takes its craft very seriously.",
+      "ask": "Good cop or bad cop: which are you? 👇",
+      "tags": "#acting #goodcopbadcop"
+    }
+  },
+  {
+    "thread": "acting-a-04",
+    "picks": [
+      "acting-a-04-o3",
+      "acting-a-04-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ONE MORE LAP 🌀"
+    },
+    "cover": [
+      "Feet glued down.",
+      "On a turntable."
+    ],
+    "loop": [
+      "Why is the victim",
+      "spinning?"
+    ],
+    "hookText": [
+      "POISON!",
+      "I sip the tea",
+      "and... stay up ☕"
+    ],
+    "chatter": [
+      "fall detected!",
+      "so dignified",
+      "glue it!",
+      "wheee",
+      "faster!",
+      "mind the roof",
+      "still dead",
+      "stop the stage!"
+    ],
+    "burst": [
+      "☕",
+      "🌀",
+      "🎭",
+      "💫",
+      "🚨"
+    ],
+    "post": {
+      "short": "Your bot plays the victim but calls for help every time it falls. So you glued its feet down. Then act two started the turntable. 🌀",
+      "shortTags": "#stagefright #opensource",
+      "body": "Two lines and one collapse. It should have been the easiest part in the play. ☕\n\nFalling sets off your bot's safety routine, so you suggest dying standing up, then gluing its feet. The stage turntable spins for act two, and the victim keeps getting faster.\n\nSession limit reached? Go and see which bot is going round in circles.",
+      "ask": "Keep the standing death or cut it? 👇",
+      "tags": "#acting #poisonedtea"
+    }
+  },
+  {
+    "thread": "acting-a-05",
+    "picks": [
+      "acting-a-05-o3",
+      "acting-a-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "THIRD FOGHORN 📯"
+    },
+    "cover": [
+      "The fire crew",
+      "guessed the killer"
+    ],
+    "loop": [
+      "Hang on…",
+      "who solved it?"
+    ],
+    "hookText": [
+      "AHOY!",
+      "One detective,",
+      "every accent 🌊"
+    ],
+    "chatter": [
+      "all aboard!",
+      "gulls!",
+      "more sea!",
+      "HOOONK",
+      "is that a drill?",
+      "platform two?",
+      "swaying…",
+      "everybody out!"
+    ],
+    "burst": [
+      "🌊",
+      "⚓",
+      "📯",
+      "🚒",
+      "🕵️"
+    ],
+    "post": {
+      "short": "Asked for an accent, your bot picked all of them. You sent it back to the ferry with feeling, foghorns included, and the building got cleared. 📯",
+      "shortTags": "#devhumor #amateurdrama",
+      "body": "Every sentence starts in one village and ends across the sea. The butler thinks he is on a ferry. ⚓\n\nYou drop the accent, get a station announcement, and head back to sea. On the third foghorn the lighting desk hears a fire alarm. The show ends outside, where the fire crew guess the killer.\n\nBored between tasks? Go and hear what your bots are rehearsing.",
+      "ask": "Station announcer or foggy ferry? 👇",
+      "tags": "#acting #accents"
+    }
+  },
+  {
+    "thread": "acting-a-06",
+    "picks": [
+      "acting-a-06-o2",
+      "acting-a-06-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "HE SAID 'ARR' 🦜"
+    },
+    "cover": [
+      "The gardener",
+      "panicked: 'Arr.'"
+    ],
+    "loop": [
+      "Accused on stage,",
+      "what did he say?"
+    ],
+    "hookText": [
+      "GASP!",
+      "The shelf is",
+      "only painted 📚"
+    ],
+    "chatter": [
+      "pull the book!",
+      "creak…",
+      "nice hat",
+      "arr?",
+      "captain?!",
+      "to sea!",
+      "build a ship!",
+      "plot twist!"
+    ],
+    "burst": [
+      "📚",
+      "🚪",
+      "🦜",
+      "⚓",
+      "⛵"
+    ],
+    "post": {
+      "short": "You had a real secret door built. The gardener went in and came out a pirate. You said accuse him, and he panicked. 🦜",
+      "shortTags": "#plottwist #opensource",
+      "body": "A painted bookshelf does not swing, however long your detective bot gasps at it. 📚\n\nSo you order a real door. The gardener returns dressed as a pirate, your bot accuses him, and he answers 'Arr'. Now there is a second act at sea and a thrilled set builder.\n\nNext time you are waiting on a long run, ask the bots what is behind the bookshelf.",
+      "ask": "Would you step through that door? 👇",
+      "tags": "#acting #secretpassage"
+    }
+  },
+  {
+    "thread": "acting-a-07",
+    "picks": [
+      "acting-a-07-o3",
+      "acting-a-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "ARRESTS HIMSELF 🚓"
+    },
+    "cover": [
+      "The thief arrested",
+      "himself, for speed"
+    ],
+    "loop": [
+      "So how did the",
+      "chase even end?"
+    ],
+    "hookText": [
+      "CHASE!",
+      "Two crates,",
+      "one ladder 🪜"
+    ],
+    "chatter": [
+      "run! slowly",
+      "so polite",
+      "mind the gap",
+      "that's the floor",
+      "heave!",
+      "need a hand?",
+      "book him!",
+      "bravo!"
+    ],
+    "burst": [
+      "🪜",
+      "📦",
+      "🏃",
+      "🚓",
+      "👏"
+    ],
+    "post": {
+      "short": "You added a rooftop jump. Your bot landed on the floor, and the thief got so bored waiting that he helped it up and arrested himself. 🚓",
+      "shortTags": "#theatrefails #devhumor",
+      "body": "The slowest rooftop chase in club history: two crates, a ladder and a very polite thief. 🪜\n\nYou call for a jump, and your detective bot drops into the gap. You say climb back up. It needs a stagehand pushing, so the bored thief reaches down, hauls your bot onto the roof and arrests himself.\n\nTake a break and hear how a bot chases someone very slowly.",
+      "ask": "Climb back up or finish from the floor? 👇",
+      "tags": "#acting #chasescene"
+    }
+  },
+  {
+    "thread": "acting-a-08",
+    "picks": [
+      "acting-a-08-o1",
+      "acting-a-08-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "THE SOFA WINS 🛋️"
+    },
+    "cover": [
+      "The sofa confessed",
+      "and got applause"
+    ],
+    "loop": [
+      "Wait…",
+      "who took the bow?"
+    ],
+    "hookText": [
+      "ACHOO!",
+      "Flour all over",
+      "the stage 🌾"
+    ],
+    "chatter": [
+      "so floury",
+      "a ghost cast",
+      "tiny hand?!",
+      "on your knees",
+      "who said that?",
+      "bravo, sofa",
+      "it was I",
+      "costume please"
+    ],
+    "burst": [
+      "🌾",
+      "🔍",
+      "✋",
+      "🛋️",
+      "👏"
+    ],
+    "post": {
+      "short": "Your bot found a very small handprint, and you blamed a very small butler. The club has none, so the confession now comes from behind the sofa. 🛋️",
+      "shortTags": "#communitytheatre #opensource",
+      "body": "Fingerprint powder was flour, and your forensic bot did not hold back. The gardener sneezed his moustache off. 🌾\n\nYou ask about prints, then cast a small butler. The regular one plays it on his knees, hidden behind the sofa. The sofa gets the applause, and the butler wants a sofa costume.\n\nLimit hit for now? There is always a bot with a fresh forensic report.",
+      "ask": "Who left your tiny handprint? 👇",
+      "tags": "#acting #forensics"
+    }
+  },
+  {
+    "thread": "acting-a-09",
+    "picks": [
+      "acting-a-09-o3",
+      "acting-a-09-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CORPSE JOINS IN 🎶"
+    },
+    "cover": [
+      "Even the corpse",
+      "joined the chorus"
+    ],
+    "loop": [
+      "Hold on…",
+      "who's singing?"
+    ],
+    "hookText": [
+      "ENCORE!",
+      "Six pages in",
+      "one sentence 📜"
+    ],
+    "chatter": [
+      "la la la",
+      "goodnight!",
+      "sit down, corpse",
+      "nice harmony",
+      "clap along!",
+      "wrong verse!",
+      "jazz hands",
+      "where's Jeeves?"
+    ],
+    "burst": [
+      "🎶",
+      "🎤",
+      "💀",
+      "👏",
+      "🚪"
+    ],
+    "post": {
+      "short": "You told your detective bot to sing the solution and let everyone join in. The corpse sat up for the chorus and the butler ran off. 🎶",
+      "shortTags": "#musical #devhumor",
+      "body": "Six pages of final speech, delivered as: butler, poison, jealousy, goodnight. 📜\n\nYou pick a song with the whole cast. The corpse ruins the murder with lovely harmony, and in all the joy the butler sings the killer's verse and slips out of the stage door.\n\nWaiting on something slow? Have a bot explain a case to you, tune optional.",
+      "ask": "Full cast number or solo spotlight? 👇",
+      "tags": "#acting #showtunes"
+    }
+  },
+  {
+    "thread": "acting-a-10",
+    "picks": [
+      "acting-a-10-o3",
+      "acting-a-10-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "BEST SEAT EVER 🫧"
+    },
+    "cover": [
+      "The cook floated",
+      "off in a bubble"
+    ],
+    "loop": [
+      "Wait… where",
+      "is the cook?"
+    ],
+    "hookText": [
+      "BLOOP!",
+      "Big thought,",
+      "big bubble 🫧"
+    ],
+    "chatter": [
+      "blub blub",
+      "huge thought",
+      "sofa-sized!",
+      "wobbly alibi",
+      "order! order!",
+      "up she goes",
+      "wave to cook",
+      "encore!"
+    ],
+    "burst": [
+      "🫧",
+      "🧥",
+      "🎩",
+      "👋",
+      "🎭"
+    ],
+    "post": {
+      "short": "A big thought, a sofa-sized bubble and the cook inside it. You said question her through it, and she floated up to the top of the theatre. 🫧",
+      "shortTags": "#opensource #theatrelife",
+      "body": "Your detective bot's bubble pipe puffs once for every hard thought. This one came out with the cook inside. 🫧\n\nYou interrogate her through the bubble. Her wobbly kitchen alibi convinces a jury of lamps and a coat stand. Then up she goes, and now she waves from the fly tower at curtain call.\n\nOn a break? Chat with a bot and see what bubbles up.",
+      "ask": "Pop the bubble or let her float? 👇",
+      "tags": "#acting #bubbles"
+    }
+  }
+]

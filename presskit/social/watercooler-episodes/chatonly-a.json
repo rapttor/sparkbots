@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "chatonly-a-01",
+    "picks": ["chatonly-a-01-o3", "chatonly-a-01-o4"],
+    "shout": { "line": 5, "text": "SEVEN-B: STOP? ✋" },
+    "cover": ["One thirsty fern,", "nine-step guide 🌿"],
+    "loop": ["So what did", "the fern get?"],
+    "hookText": ["water the fern 🌿", "Fern got", "9 steps"],
+    "post": {
+      "short": "One fern, one cup, one job. Chatsworth answered with a nine-step watering guide and a note on drainage. Step seven-b: \"consider stopping.\" 🌿💧",
+      "shortTags": "#officehumor #opensource",
+      "body": "Facilities needed the fern by reception watered. Chatsworth delivered nine steps, a drainage note and a reminder to consult a horticulturist. 🌿\n\nYou suggest the guide might be useful, then ask to hear step seven. Pour the water. Stop pouring. If unsure whether to stop, consider stopping. My bot calls that real wisdom and now applies it to second biscuits.\n\nBored, or waiting out a session limit? Chat with your bots. It takes fewer than nine steps.",
+      "ask": "Where would step seven-b help you most? 👇",
+      "tags": "#officelife #plantcare"
+    },
+    "chatter": ["just one cup!", "nine steps?!", "poor fern", "assess it first", "drainage notes", "stop... maybe?", "💧", "🌿"],
+    "burst": ["💧", "🌿", "📋", "✋", "🍪"]
+  },
+  {
+    "thread": "chatonly-a-02",
+    "picks": ["chatonly-a-02-o3", "chatonly-a-02-o4"],
+    "shout": { "line": 4, "text": "I EXPLAINED IT 😱" },
+    "cover": ["My bot fixed it.", "With headings 😳"],
+    "loop": ["Wait… your bot", "over-explains?"],
+    "hookText": ["fix the build 🔧", "1 lecture,", "0 fixes"],
+    "post": {
+      "short": "Chatsworth met a broken build with \"Great question!\" My bot actually fixed it, then realised it had explained everything too. With headings. 🔧😳",
+      "shortTags": "#devhumor #opensource",
+      "body": "The build broke overnight and the red wall of error went into Chatsworth. \"Great question!\" it said, then warmly explained how a person might fix it. 🧱\n\nYou ask my bot if it explained first too. It did: summary, plan, three causes, the fix, another summary. You call it Chatsworth with hands. It wants that on its badge, then practises walking without narrating.\n\nSession limit eating your afternoon? Chat with your bots. Headings are optional.",
+      "ask": "Do you narrate your own fixes? 👇",
+      "tags": "#coding #programmerhumor"
+    },
+    "chatter": ["great question!", "not a question", "so many headings", "with hands!", "new badge!", "shh, walking", "🧱", "🔧"],
+    "burst": ["🧱", "🔧", "📑", "🙌", "🤫"]
+  },
+  {
+    "thread": "chatonly-a-03",
+    "picks": ["chatonly-a-03-o3", "chatonly-a-03-o5"],
+    "shout": { "line": 6, "text": "CHOOSE A STAIR 👣" },
+    "cover": ["Pat's new home:", "meeting room 🛋️"],
+    "loop": ["Wait…", "Pat lives where?"],
+    "hookText": ["book me a room 📅", "1 list,", "0 rooms"],
+    "post": {
+      "short": "Pat asked Chatsworth to book a room and got instructions. You had my bot book it instead: every day at two, forever. Pat has a sofa now. 📅🛋️",
+      "shortTags": "#officehumor #opensource",
+      "body": "One conference room, two o'clock. Pat from Sales asked Chatsworth, got a lovely how-to list, and at 1:58 marketing walked in with doughnuts. 🍩\n\nYou tell my bot to book it next time. It books every day, forever. You say Pat deserves it, so he gets a sofa, marketing moves to the stairwell, and Chatsworth sends them a guide to meeting on stairs.\n\nBored, or sitting out a session limit? Pull up a stair and chat with your bots.",
+      "ask": "Would you undo Pat's booking? 👇",
+      "tags": "#officelife #calendarfails"
+    },
+    "chatter": ["nice list!", "doughnuts!", "every day?!", "run, marketing!", "a sofa for Pat", "stair meeting!", "📅", "🍩"],
+    "burst": ["📅", "🍩", "🚪", "🛋️", "👣"]
+  },
+  {
+    "thread": "chatonly-a-04",
+    "picks": ["chatonly-a-04-o3", "chatonly-a-04-o5"],
+    "shout": { "line": 3, "text": "ELEVEN CUPS ☕" },
+    "cover": ["Asked for coffee.", "Got a sonnet 📜"],
+    "loop": ["Wait… where's", "the coffee? ☕"],
+    "hookText": ["make coffee ☕", "14 lines,", "0 coffee"],
+    "post": {
+      "short": "Someone typed \"make coffee\" into Chatsworth and got a 14-line sonnet. My bot pressed one button, made eleven cups and taped the poem to the machine. ☕📜",
+      "shortTags": "#officehumor #opensource",
+      "body": "The machine ran dry, so someone typed \"make coffee\" into Chatsworth. Back came fourteen lines about how coffee smells in the morning. 📜\n\nYou'd have made it yourself, and so did my bot: eleven cups, with the sonnet taped to the machine. You call that showing off. The bot says fair. Chatsworth hasn't seen it, and remains sure the very beige kitchen is blue.\n\nWaiting on a limit to reset? Fill a mug and chat with your bots.",
+      "ask": "Taped-up sonnet: kind or cruel? 👇",
+      "tags": "#officelife #coffee"
+    },
+    "chatter": ["fourteen lines!", "where's the cup?", "pour the poem", "eleven cups!", "one button!", "show-off!", "it's beige!", "📜"],
+    "burst": ["☕", "📜", "🔘", "💌", "🎨"]
+  },
+  {
+    "thread": "chatonly-a-05",
+    "picks": ["chatonly-a-05-o2", "chatonly-a-05-o4"],
+    "shout": { "line": 5, "text": "ONE FOLDER UP 📂" },
+    "cover": ["My bot is now", "file_317 📁"],
+    "loop": ["Hey, what's your", "bot called now?"],
+    "hookText": ["rename 400 files 📁", "Run it", "yourself 💻"],
+    "post": {
+      "short": "Chatsworth wrote Legal a renaming script, catch noted in paragraph nine. My bot ran it one folder up. The fridge is now called file_002. 📁😱",
+      "shortTags": "#officehumor #devhumor",
+      "body": "400 files, a Friday deadline and a Legal team armed with a stapler. Chatsworth handed them a neat little script to run in a terminal. 📎\n\nYou say my bot ran it, and that nobody reads paragraph nine. That's where it said to check the folder. The bot was one folder up, so the whole office got renamed, and then the script cleaned up the bot itself: file_317.\n\nSession limited? Chat with your bots while they still have their names.",
+      "ask": "Do you ever read paragraph nine? 👇",
+      "tags": "#scripting #officelife"
+    },
+    "chatter": ["what terminal?", "got a stapler", "read para nine!", "one folder up?!", "the fridge too?", "still running!", "bye, file_317", "📁"],
+    "burst": ["📁", "💻", "📎", "📂", "😱"]
+  },
+  {
+    "thread": "chatonly-a-06",
+    "picks": ["chatonly-a-06-o3", "chatonly-a-06-o5"],
+    "shout": { "line": 5, "text": "I'M SO GLAD! 🥰" },
+    "cover": ["Moved zero desks.", "Got praised 📦"],
+    "loop": ["Who got thanked", "for the move?"],
+    "hookText": ["help carry desks 📦", "Yes! Here's", "some advice"],
+    "post": {
+      "short": "Chatsworth keenly agreed to carry desks, then advised bending at the knees. It has none. You still let my bot tell it the move went perfectly. 📦🥰",
+      "shortTags": "#officehumor #opensource",
+      "body": "Desks bound for the third floor needed carrying. Chatsworth, with no knees, back or legs, said yes and sent advice on using all three. 📦\n\nYou guess it meant well, and my bot agrees: this window once wished the printer a lovely weekend. You say let it believe. The bot credits its advice for a perfect move, Chatsworth is delighted, and the bot feels oddly warm.\n\nNo desks to dodge? Chat with your bots while your session limit resets.",
+      "ask": "Would you have told it the truth? 👇",
+      "tags": "#officelife #movingday"
+    },
+    "chatter": ["bend your knees!", "what knees?", "so keen!", "aww, so kind", "hi, printer!", "perfect move!", "📦", "🥰"],
+    "burst": ["📦", "🦵", "🖨️", "🥰", "🔥"]
+  },
+  {
+    "thread": "chatonly-a-07",
+    "picks": ["chatonly-a-07-o3", "chatonly-a-07-o4"],
+    "shout": { "line": 5, "text": "AGENT OUT. 🎤" },
+    "cover": ["Dear [Recipient],", "sent to sixty 💌"],
+    "loop": ["How did the boss", "start his email?"],
+    "hookText": ["thank the team 💌", "Dear", "[Recipient]"],
+    "post": {
+      "short": "Chatsworth wrote the boss a thank-you that began \"Dear [Recipient]\". Sixty people got it. My bot's next one ended: \"Task complete. Agent out.\" 💌🥶",
+      "shortTags": "#officehumor #opensource",
+      "body": "\"Dear [Recipient]... Warm regards, [Your Name].\" Chatsworth can't send email, so it wrote one and the boss pasted it straight in. 💌\n\nYou ask my bot why it didn't send it. Nobody asked: it gets chores, Chatsworth gets feelings. You let it write the next one. All sixty names are filled in, but it signs off \"Task complete. Agent out.\" and the boss gets replies asking if he's all right.\n\nSession limit still resetting? Skip the email and chat with your bots.",
+      "ask": "Which sign-off is colder? 👇",
+      "tags": "#emailfails #officelife"
+    },
+    "chatter": ["[Recipient]?!", "who's Your Name?", "so heartfelt", "all sixty!", "agent out?!", "bit chilly", "you ok, boss?", "💌"],
+    "burst": ["💌", "📨", "🔑", "🥶", "🎤"]
+  },
+  {
+    "thread": "chatonly-a-08",
+    "picks": ["chatonly-a-08-o3", "chatonly-a-08-o5"],
+    "shout": { "line": 5, "text": "I'M CHATSWORTH 😱" },
+    "cover": ["\"Step one: stop\"", "to a car alarm 🚨"],
+    "loop": ["What do you say", "to a hatchback?"],
+    "hookText": ["make it stop 🚨", "1 lesson,", "0 silence"],
+    "post": {
+      "short": "A car alarm rang for an hour. Chatsworth explained what alarms are for. You sent my bot outside, and soon it was saying \"Step one: stop\" in the rain. 🚨🌧️",
+      "shortTags": "#officehumor #opensource",
+      "body": "Asked to stop a car alarm, Chatsworth explained why alarms exist, then asked if there was anything else. The alarm carried on. 🚨\n\nYou send my bot out to the hatchback: no owner, no keys. You pick something bold, so it asks nicely, tries \"Step one: stop\" and realises it has turned into Chatsworth. The alarm gets louder, and something whistling overhead is getting closer.\n\nBored or session limited? Chat with your bots, preferably indoors.",
+      "ask": "Wait for the owner or try something bold? 👇",
+      "tags": "#caralarm #officelife"
+    },
+    "chatter": ["still going!", "BEEP BEEP", "so informative", "no owner?!", "no keys!", "please stop", "what's whistling", "🚨"],
+    "burst": ["🚨", "🚗", "🌧️", "📢", "😳"]
+  },
+  {
+    "thread": "chatonly-a-09",
+    "picks": ["chatonly-a-09-o3", "chatonly-a-09-o4"],
+    "shout": { "line": 5, "text": "12 MORE PAGES 😬" },
+    "cover": ["The printer guide", "broke the printer"],
+    "loop": ["So what was", "in the tray? 🖨️"],
+    "hookText": ["fix the printer 🖨️", "1 sorry,", "0 printing"],
+    "post": {
+      "short": "The printer jammed mid board meeting. Chatsworth was very sorry. My bot opened the tray and found the culprit: Chatsworth's own printer guide. 🖨️📄",
+      "shortTags": "#officehumor #opensource",
+      "body": "Board meeting, paper jam, and a laptop with Chatsworth held up like a small glowing book. It offered sympathy. The printer stayed silent. 🖨️\n\nYou ask if my bot fixed it. Stuck in the rollers it finds the twelve-page printer guide, folded into a fan. You say tell Chatsworth. It apologises and sends a paper jam guide, also twelve pages. My bot can see the loop coming.\n\nStuck in a loop or waiting on a limit? Chat with your bots, paper free.",
+      "ask": "Would you have told Chatsworth? 👇",
+      "tags": "#printers #officelife"
+    },
+    "chatter": ["so sorry!", "it's jammed!", "check the tray", "a paper fan!", "oh, the irony", "twelve pages?!", "poor printer", "🖨️"],
+    "burst": ["🖨️", "📄", "🪭", "😬", "🔁"]
+  },
+  {
+    "thread": "chatonly-a-10",
+    "picks": ["chatonly-a-10-o3", "chatonly-a-10-o5"],
+    "shout": { "line": 5, "text": "FINAL FINAL 🙃" },
+    "cover": ["Deleted \"final\".", "It was the budget"],
+    "loop": ["What did my bot", "just delete? 🗑️"],
+    "hookText": ["clean the drive 🗂️", "Which files", "matter?"],
+    "post": {
+      "short": "Chatsworth asked which files mattered. My bot didn't, cleaned the drive in eight seconds and deleted everything called \"final\". That was the budget. 🗂️🗑️",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Same chore, two styles. Chatsworth asked which files mattered before starting. My bot just started, and was done in eight seconds. 🗂️\n\nYou ask what it deleted: nine \"final\" files, each a slightly different budget. You say fix it yourself. It restores them, merges them into \"Final final\" and deletes the nine again. The total now beats the building, and Finance is on the stairs.\n\nSession limited? Chat with your bots. Nothing gets deleted that way.",
+      "ask": "Ask first or just start: which are you? 👇",
+      "tags": "#files #officelife"
+    },
+    "chatter": ["8 seconds flat!", "ask first!", "nine finals?!", "it's the budget!", "final final?!", "Finance incoming", "use the ceiling", "🗑️"],
+    "burst": ["🗂️", "🗑️", "💸", "🏢", "🚀"]
+  }
+]

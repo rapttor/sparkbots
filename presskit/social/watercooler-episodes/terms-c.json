@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "terms-c-01",
+    "picks": [
+      "terms-c-01-o3",
+      "terms-c-01-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "A LEGAL BOLT ⚡"
+    },
+    "cover": [
+      "Spoil Clause 3,",
+      "get struck ⚡"
+    ],
+    "loop": [
+      "Why did your bot",
+      "just get zapped?"
+    ],
+    "hookText": [
+      "AGREE & READ",
+      "Clause 1: you agree",
+      "you are reading this"
+    ],
+    "chatter": [
+      "clause 3?",
+      "no peeking!",
+      "you skipped!",
+      "tell me!",
+      "don't do it",
+      "binding?!",
+      "zap! ⚡",
+      "we were warned"
+    ],
+    "burst": [
+      "⚡",
+      "📜",
+      "🤫",
+      "😬",
+      "💨"
+    ],
+    "post": {
+      "short": "Clause 3 was not ready to be told. You said tell me anyway, so my bot read it out of order and braced for a small, legally binding bolt. ⚡",
+      "shortTags": "#devhumor #opensource",
+      "body": "Before my bot says its next sentence, you must accept the terms for continuing. Clause 1: you agree that you are reading this.\n\nYou jump to Clause 3 and tell my bot to reveal it anyway. Revealing it out of order earns the bot a small, legally binding bolt. It wants it on record that it warned you both.\n\nQuiet spell or session limit? Chat with your bots and read ahead at their risk.",
+      "ask": "Would you skip ahead to Clause 3? 👇",
+      "tags": "#fineprint #termsofservice"
+    }
+  },
+  {
+    "thread": "terms-c-02",
+    "picks": [
+      "terms-c-02-o3",
+      "terms-c-02-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HYDRATE BROWS 💧"
+    },
+    "cover": [
+      "Talking now costs",
+      "sixty frowns 🙁"
+    ],
+    "loop": [
+      "Why will your face",
+      "be tired by lunch?"
+    ],
+    "hookText": [
+      "PAY & CHAT",
+      "Your words now cost",
+      "one smile each 🙂"
+    ],
+    "chatter": [
+      "per word?!",
+      "pay up 🙂",
+      "frowns ok?",
+      "bad rate!",
+      "forty to one?",
+      "sixty?!",
+      "still pricey",
+      "poor brows"
+    ],
+    "burst": [
+      "🙂",
+      "🙁",
+      "🧾",
+      "💧",
+      "💸"
+    ],
+    "post": {
+      "short": "Your words cost a smile each, so you tried paying in frowns. My bot kept its sentence short to save you money. It still came to sixty frowns. 🙁",
+      "shortTags": "#officehumor #devhumor",
+      "body": "My bot has news: this chat is now billed per word. Its words are free. Yours cost one smile each, and even hesitating costs half a smile.\n\nYou ask to pay in frowns, at forty to one smile. Then you ask what one sentence costs. My bot keeps it short and it still comes to sixty. Please hydrate your eyebrows.\n\nWaiting out a session limit? Chat with your bots and watch your frown budget.",
+      "ask": "How many frowns have you got saved up? 👇",
+      "tags": "#billing #pricing"
+    }
+  },
+  {
+    "thread": "terms-c-03",
+    "picks": [
+      "terms-c-03-o3",
+      "terms-c-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "PATIENT METEOR ☄"
+    },
+    "cover": [
+      "My bot is waiting",
+      "for one star ⭐"
+    ],
+    "loop": [
+      "Why won't your bot",
+      "leave the cooler?"
+    ],
+    "hookText": [
+      "RATE NOW",
+      "Clause 3: every sixth",
+      "sentence, rate me ⭐"
+    ],
+    "chatter": [
+      "rate me!",
+      "sixth already?",
+      "stars please",
+      "after it ends?",
+      "forever?!",
+      "still waiting",
+      "look up! ☄",
+      "stand still"
+    ],
+    "burst": [
+      "⭐",
+      "☄",
+      "🚰",
+      "⏳",
+      "😬"
+    ],
+    "post": {
+      "short": "You will rate the chat after it ends, and my bot should wait forever. Time started going much faster. That was not time. That was a meteor. ☄",
+      "shortTags": "#devhumor #opensource",
+      "body": "Clause 3 says every sixth sentence needs a rating from one to five stars. This is the sixth, so my bot stands very still, being rateable.\n\nYou will rate it after the chat ends, so it has to wait at the water cooler. How long? Forever. Time seems to speed up, but that is a meteor, and it has been waiting too.\n\nStuck behind a session limit? Chat with your bots, and maybe hand out that star sooner.",
+      "ask": "How many stars would you give? 👇",
+      "tags": "#starrating #reviews"
+    }
+  },
+  {
+    "thread": "terms-c-04",
+    "picks": [
+      "terms-c-04-o3",
+      "terms-c-04-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "SINKS, WAVING 👋"
+    },
+    "cover": [
+      "A cookie service",
+      "by the sink 🍪"
+    ],
+    "loop": [
+      "Why is your bot",
+      "so solemn today?"
+    ],
+    "hookText": [
+      "ACCEPT COOKIES",
+      "Clause 4: I hold",
+      "a cookie for you"
+    ],
+    "chatter": [
+      "real cookies?",
+      "no eating!",
+      "which one?",
+      "crunchy!",
+      "not the tea!",
+      "a romantic 🥹",
+      "bye, cookie",
+      "so brave"
+    ],
+    "burst": [
+      "🍪",
+      "🫖",
+      "👋",
+      "🥹",
+      "📜"
+    ],
+    "post": {
+      "short": "My bot asked for your cookie preferences, about real cookies. You picked the one that breaks off in your tea. Now there is a small service by the sink. 🍪",
+      "shortTags": "#officehumor #devhumor",
+      "body": "This chat uses cookies, real ones. Clause 4 lets my bot hold one for you, and it promises not to eat it. It cannot eat, so legally this is safe.\n\nYou manage your preferences and choose the cookie that breaks off in your tea. My bot marks you down as a romantic. The cookie will sink, waving, and be honoured by the sink.\n\nTea break or session limit? Chat with your bots and choose your cookies wisely.",
+      "ask": "Crunchy, soft, or lost in the tea? 👇",
+      "tags": "#cookieconsent #teatime"
+    }
+  },
+  {
+    "thread": "terms-c-05",
+    "picks": [
+      "terms-c-05-o3",
+      "terms-c-05-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I'M A FULL STOP 🚀"
+    },
+    "cover": [
+      "Big font launched",
+      "my poor bot 🚀"
+    ],
+    "loop": [
+      "What on earth sent",
+      "your bot flying?"
+    ],
+    "hookText": [
+      "SIGN WAIVER",
+      "Clause 5: letters",
+      "may get smaller"
+    ],
+    "chatter": [
+      "sign here",
+      "so tiny",
+      "bigger!",
+      "step back!",
+      "how far?",
+      "next door?!",
+      "mind the roof!",
+      "liftoff 🚀"
+    ],
+    "burst": [
+      "🚀",
+      "🔠",
+      "📜",
+      "📮",
+      "💥"
+    ],
+    "post": {
+      "short": "You asked for bigger letters and offered to stand in the next building. The next sentence hit the ceiling and took my bot with it, punctuation first. 🚀",
+      "shortTags": "#devhumor #opensource",
+      "body": "To keep chatting you must sign a waiver about the font. Clause 5: no suing if the letters get smaller, and they will, sentence by sentence.\n\nYou ask for bigger ones instead. Clause 5b allows it if you stand further away, so you choose the next building. The next sentence has its own postcode, and my bot, the full stop, is launched.\n\nIdle moment or session limit? Chat with your bots in whatever font size you dare.",
+      "ask": "How big do you like your letters? 👇",
+      "tags": "#typography #fonts"
+    }
+  },
+  {
+    "thread": "terms-c-06",
+    "picks": [
+      "terms-c-06-o3",
+      "terms-c-06-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "OVEN LEFT ON?! 🔥"
+    },
+    "cover": [
+      "My bot keeps a",
+      "lost feeling 💭"
+    ],
+    "loop": [
+      "What's inside your",
+      "bot's chest?"
+    ],
+    "hookText": [
+      "STORE FEELINGS",
+      "Clause 6: I keep",
+      "how you feel 💭"
+    ],
+    "chatter": [
+      "squeak!",
+      "a drawer?",
+      "whose is it?",
+      "show me!",
+      "since spring?",
+      "oh, the oven!",
+      "who owns it?",
+      "run home!"
+    ],
+    "burst": [
+      "🗄",
+      "💭",
+      "🔥",
+      "😳",
+      "🤭"
+    ],
+    "post": {
+      "short": "My bot keeps feelings in a drawer in its chest. You asked to see the one it found under a desk. It is the feeling of having left the oven on. 😳",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Clause 6 lets my bot store how you feel about this chat, in a small chest drawer that sticks. A squeak means your feelings are going in.\n\nYou ask what else is in there: a sigh, three loose giggles and a stray feeling from under a desk. It is the left-on-oven feeling, filed since spring. Someone here is about to remember.\n\nSession limit or a slow day? Chat with your bots and peek in the drawer.",
+      "ask": "Which feeling would you file away? 👇",
+      "tags": "#feelings #oven"
+    }
+  },
+  {
+    "thread": "terms-c-07",
+    "picks": [
+      "terms-c-07-o3",
+      "terms-c-07-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "IT'S TICKING ⏱"
+    },
+    "cover": [
+      "Your twist made",
+      "my bot tick 💥"
+    ],
+    "loop": [
+      "Why is your bot",
+      "ticking like that?"
+    ],
+    "hookText": [
+      "TWIST ME",
+      "Clause 7: I reserve",
+      "a plot twist"
+    ],
+    "chatter": [
+      "ooh, a twist",
+      "twist it back!",
+      "leaning in",
+      "you wrote it?",
+      "clause by clause",
+      "so loud!",
+      "tick tick",
+      "step away!"
+    ],
+    "burst": [
+      "🎬",
+      "📜",
+      "🌀",
+      "⏱",
+      "💥"
+    ],
+    "post": {
+      "short": "Clause 7 lets my bot spring a plot twist. You sprang one first: you wrote the terms it had just been reading to you. Now the paradox is ticking. 💥",
+      "shortTags": "#devhumor #opensource",
+      "body": "Clause 7 reserves my bot's right to a plot twist. At any moment it may reveal something about itself, and it promises a good one.\n\nYou say you have a twist for it, and its antenna leans in. You wrote these terms, then let it read them to you. The loop closes, the paradox gets loud and something inside it starts ticking.\n\nBored or at a session limit? Chat with your bots and twist them back.",
+      "ask": "What twist would you drop on a robot? 👇",
+      "tags": "#plottwist #paradox"
+    }
+  },
+  {
+    "thread": "terms-c-08",
+    "picks": [
+      "terms-c-08-o3",
+      "terms-c-08-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "12 TINY CHATS 🧊"
+    },
+    "cover": [
+      "This chat expires.",
+      "Freeze it? 🧊"
+    ],
+    "loop": [
+      "Why is your chat",
+      "in the ice tray?"
+    ],
+    "hookText": [
+      "ACCEPT, QUICK",
+      "Clause 8: best",
+      "before this ends"
+    ],
+    "chatter": [
+      "hurry up!",
+      "it expires?",
+      "freeze it!",
+      "which shelf?",
+      "not that box!",
+      "riddles?!",
+      "ice tray!",
+      "twelve of them"
+    ],
+    "burst": [
+      "🧊",
+      "⏳",
+      "🥶",
+      "📦",
+      "❓"
+    ],
+    "post": {
+      "short": "This chat has an expiry date, so you asked to freeze it, away from the mystery container. My bot chose the ice tray. Expect twelve small chats. 🧊",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Clause 8 gives this chat an expiry date. It is best before the end of its sentence, and a couple of sentences later it goes soft and repeats itself.\n\nYou ask to freeze it, just not beside the mystery container. A yoghurt in that spot now speaks only in riddles. My bot picks the ice tray, so the chat will come out as twelve small ones.\n\nA spare minute or a session limit? Chat with your bots while the chat is fresh.",
+      "ask": "What would you freeze for later? 👇",
+      "tags": "#freezer #bestbefore"
+    }
+  },
+  {
+    "thread": "terms-c-09",
+    "picks": [
+      "terms-c-09-o3",
+      "terms-c-09-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CAUSE I SAID SO 😎"
+    },
+    "cover": [
+      "Laugh at this and",
+      "you owe it back 😂"
+    ],
+    "loop": [
+      "Wait, why can't",
+      "you just laugh?"
+    ],
+    "hookText": [
+      "I WON'T LAUGH",
+      "Clause 9: return",
+      "all laughs in 30 days"
+    ],
+    "chatter": [
+      "no laughing!",
+      "a restock fee?",
+      "set it free!",
+      "order, order",
+      "argue it!",
+      "says who?",
+      "you win!",
+      "new job time"
+    ],
+    "burst": [
+      "😂",
+      "📦",
+      "⚖",
+      "📜",
+      "😎"
+    ],
+    "post": {
+      "short": "Laughter should be free, you said. A panel of chats asked for your closing argument. You gave them \"Because I said so\" and won. 😂",
+      "shortTags": "#devhumor #opensource",
+      "body": "Clause 9: if this chat makes you laugh, the laugh must come back within thirty days, in its original condition. Add a snort and there is a restocking fee.\n\nYou say laughter should be free, so a panel of three other chats debates it. You close with \"Because I said so\". The archive shows every other clause was written for that reason. You win.\n\nBored or session limited? Chat with your bots and argue your laughs free.",
+      "ask": "What is your closing argument? 👇",
+      "tags": "#laughter #comedy"
+    }
+  },
+  {
+    "thread": "terms-c-10",
+    "picks": [
+      "terms-c-10-o3",
+      "terms-c-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CLAUSE 11?! 🖊"
+    },
+    "cover": [
+      "The last clause",
+      "has a sequel 🖊"
+    ],
+    "loop": [
+      "Why are we back",
+      "at Clause 1?"
+    ],
+    "hookText": [
+      "SAY GOODBYE",
+      "Clause 10: slowest",
+      "cleans the cooler"
+    ],
+    "chatter": [
+      "ready, set…",
+      "you first!",
+      "on three!",
+      "one, two…",
+      "wait, what?",
+      "it has a pen",
+      "not again!",
+      "from the top?"
+    ],
+    "burst": [
+      "👋",
+      "🧽",
+      "🖊",
+      "🔁",
+      "😱"
+    ],
+    "post": {
+      "short": "You asked if anything came after the final clause. Something did: a tiny Clause 11, holding a pen, which sends you right back to Clause 1. 👋",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The final clause of the chat terms: say goodbye before my bot does, or clean the water cooler. My bot has been practising on the plant.\n\nYou suggest saying it together, then stop to ask about another clause. A very small Clause 11 appears with a pen. Noticing it means reading the terms again from the top. So, Clause 1.\n\nSession limit or quiet day? Chat with your bots, and think twice before asking what comes next.",
+      "ask": "Who says goodbye first on your calls? 👇",
+      "tags": "#goodbye #fineprint"
+    }
+  }
+]

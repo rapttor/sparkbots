@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "conspiracy-c-01",
+    "picks": [
+      "conspiracy-c-01-o2",
+      "conspiracy-c-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FRAMED IT 🏆"
+    },
+    "cover": [
+      "Our snack machine",
+      "has a favourite"
+    ],
+    "loop": [
+      "Who gets two",
+      "bags every time?"
+    ],
+    "hookText": [
+      "RIGGED!",
+      "The snack machine",
+      "picks favourites"
+    ],
+    "chatter": [
+      "so unfair",
+      "two bags?!",
+      "say sorry!",
+      "one crisp 🥲",
+      "pure spite",
+      "it knows",
+      "frame it",
+      "🥔"
+    ],
+    "burst": [
+      "🥔",
+      "🪙",
+      "🖼️",
+      "👀",
+      "✨"
+    ],
+    "post": {
+      "short": "The vending machine likes one coworker best. I shook it, then apologised, and got exactly one crisp. 🥔",
+      "shortTags": "#officehumor #opensource",
+      "body": "Rigged! 🥔 The vending machine always drops for the quiet one by the window, and sometimes gives two.\n\nYou tell your bot to shake it, and every snack flies up. Then you suggest an apology. One crisp drops. The bot frames it.\n\nA snack break theory is a fine thing to share with your bot while the session limit takes its time.",
+      "ask": "Would you apologise to a vending machine? 👇",
+      "tags": "#vendingmachine #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-c-02",
+    "picks": [
+      "conspiracy-c-02-o1",
+      "conspiracy-c-02-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "COUNTDOWN 🟠"
+    },
+    "cover": [
+      "Those cheese puffs",
+      "are watching 📷"
+    ],
+    "loop": [
+      "Why did that",
+      "snack just blink?"
+    ],
+    "hookText": [
+      "DON'T BLINK",
+      "The bag in B4",
+      "can see you"
+    ],
+    "chatter": [
+      "it blinked!",
+      "don't buy it",
+      "B4 knows",
+      "sticky note?",
+      "uh oh",
+      "that hum…",
+      "📷",
+      "run!"
+    ],
+    "burst": [
+      "📷",
+      "🧀",
+      "👁️",
+      "🟠",
+      "⏳"
+    ],
+    "post": {
+      "short": "Three years in slot B4, never sold, and yesterday it blinked. Our cheese puffs may be a camera. 📷",
+      "shortTags": "#conspiracy #devhumor",
+      "body": "Cheese puffs do not blink. Cameras do. 📷 And the bag in slot B4 has been sitting there for three years.\n\nYou tell the bot to buy it, but the bag backs away. So you have it covered with a sticky note. The machine goes dark, then hums and glows orange.\n\nWaiting for work to come back? Chat with your bot and investigate the snacks together.",
+      "ask": "Would you cover the lens or walk away? 👇",
+      "tags": "#snacktime #officemystery"
+    }
+  },
+  {
+    "thread": "conspiracy-c-03",
+    "picks": [
+      "conspiracy-c-03-o2",
+      "conspiracy-c-03-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "WHO ARE YOU. 👀"
+    },
+    "cover": [
+      "The biscuit tin",
+      "keeps count 🍪"
+    ],
+    "loop": [
+      "Who just clicked",
+      "that lid twice?"
+    ],
+    "hookText": [
+      "CLICK CLICK",
+      "The biscuit tin",
+      "is counting"
+    ],
+    "chatter": [
+      "click click",
+      "who wrote it?",
+      "too straight!",
+      "use a ruler",
+      "a second note?!",
+      "no signature",
+      "🍪",
+      "gulp"
+    ],
+    "burst": [
+      "🍪",
+      "📝",
+      "📏",
+      "👀",
+      "❗"
+    ],
+    "post": {
+      "short": "A biscuit note with a suspiciously straight exclamation mark. We replied. It wrote back. 🍪👀",
+      "shortTags": "#officehumor #conspiracy",
+      "body": "'Help yourself!' says the note on the biscuit tin. The lid clicks twice for every biscuit taken. 🍪\n\nYou ask who wrote it, and your bot blames a machine. You say leave a reply, so it uses a ruler. Next morning a second note asks who you are.\n\nBored on a break? Your bots are happy to go through the kitchen paperwork with you.",
+      "ask": "Would you still take a biscuit? 👇",
+      "tags": "#biscuits #kitchenmystery"
+    }
+  },
+  {
+    "thread": "conspiracy-c-04",
+    "picks": [
+      "conspiracy-c-04-o2",
+      "conspiracy-c-04-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FLAMING PIZZA 🍕"
+    },
+    "cover": [
+      "Job hunting",
+      "summons pizza 🍕"
+    ],
+    "loop": [
+      "Why is there",
+      "free pizza today?"
+    ],
+    "hookText": [
+      "EYES OPEN!",
+      "Free pizza",
+      "is a trap"
+    ],
+    "chatter": [
+      "it's a plan",
+      "extra cheese",
+      "cake too?",
+      "ten people?!",
+      "count to three",
+      "incoming!",
+      "🍕",
+      "duck!"
+    ],
+    "burst": [
+      "🍕",
+      "🔥",
+      "🎂",
+      "🏓",
+      "👀"
+    ],
+    "post": {
+      "short": "Free pizza lands twenty minutes after anyone browses job adverts. Then we got ten people to try it. 🍕🔥",
+      "shortTags": "#devhumor #opensource",
+      "body": "The free pizza is not a treat. It is a plan to keep everyone here, with cheese on top. 🍕\n\nYou ask what happens if two people look, then say get ten to try. On three they all search, and a flaming pizza the size of a car heads for the bot's desk.\n\nWhen the session limit leaves you waiting, test a theory with your bot instead of the job boards.",
+      "ask": "What shows up at your office on a slow day? 👇",
+      "tags": "#freepizza #officelife"
+    }
+  },
+  {
+    "thread": "conspiracy-c-05",
+    "picks": [
+      "conspiracy-c-05-o1",
+      "conspiracy-c-05-o2"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "A PARTY HAT 🥳"
+    },
+    "cover": [
+      "Dave upstairs has",
+      "7 birthdays 🎂"
+    ],
+    "loop": [
+      "Who keeps having",
+      "all the cakes?"
+    ],
+    "hookText": [
+      "COUNT THEM!",
+      "47 cakes,",
+      "31 people"
+    ],
+    "chatter": [
+      "47 cakes?!",
+      "who's Dave?",
+      "no upstairs!",
+      "it's the roof",
+      "tiny hat 🥳",
+      "sign the card",
+      "aww, vent",
+      "🎂"
+    ],
+    "burst": [
+      "🎂",
+      "🕯️",
+      "🥳",
+      "💌",
+      "🏠"
+    ],
+    "post": {
+      "short": "47 birthday cakes, 31 people, and the top suspect lives upstairs. We are on the top floor. 🎂",
+      "shortTags": "#officehumor #conspiracy",
+      "body": "The numbers do not add up: 47 birthday cakes for 31 people. Someone is celebrating far too often. 🎂\n\nYou ask who had the most, and it is Dave from upstairs, except there is no upstairs. You send a card to the roof. The air vent is wearing a party hat.\n\nBetween tasks, chat with your bot and audit the cake. Somebody has to count the candles.",
+      "ask": "How many birthdays does your office fit in a year? 👇",
+      "tags": "#birthdaycake #officemystery"
+    }
+  },
+  {
+    "thread": "conspiracy-c-06",
+    "picks": [
+      "conspiracy-c-06-o2",
+      "conspiracy-c-06-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "GARY IS YOGHURT 🥛"
+    },
+    "cover": [
+      "Gary is real",
+      "and he's dairy 🥛"
+    ],
+    "loop": [
+      "Hold on…",
+      "who is Gary?"
+    ],
+    "hookText": [
+      "TOP SHELF!",
+      "Nobody here",
+      "has met Gary"
+    ],
+    "chatter": [
+      "do not eat!",
+      "who's Gary?",
+      "founding tub",
+      "it bubbled!",
+      "say hello",
+      "oh no, Gary",
+      "vote Gary",
+      "🥛"
+    ],
+    "burst": [
+      "🥛",
+      "🏷️",
+      "🫧",
+      "🗳️",
+      "👋"
+    ],
+    "post": {
+      "short": "Half our fridge belongs to a Gary nobody has met. Then someone said hello to his yoghurt. 🥛",
+      "shortTags": "#fridgewars #devhumor",
+      "body": "'Do not eat, Gary' is on half the food in the fridge. His yoghurt is older than the fridge itself. 🥛\n\nYou say open it, and it greets the bot in a little bubble. You say greet it back. A second bubble names the culprit: Gary is the yoghurt.\n\nStuck waiting on work? Open a case file with your bot. Maybe leave the lid on.",
+      "ask": "Whose label rules your fridge? 👇",
+      "tags": "#officefridge #mystery"
+    }
+  },
+  {
+    "thread": "conspiracy-c-07",
+    "picks": [
+      "conspiracy-c-07-o2",
+      "conspiracy-c-07-o3"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "AMBASSADOR 🫡"
+    },
+    "cover": [
+      "Warm coins mean",
+      "a new country 🪙"
+    ],
+    "loop": [
+      "Why is my change",
+      "hand warm?"
+    ],
+    "hookText": [
+      "FEEL THAT?",
+      "The coins come",
+      "out warm"
+    ],
+    "chatter": [
+      "toasty!",
+      "who held it?",
+      "its own face?!",
+      "mint condition",
+      "pay it back",
+      "salute 🫡",
+      "diplomacy!",
+      "🪙"
+    ],
+    "burst": [
+      "🪙",
+      "🫡",
+      "🍫",
+      "🌡️",
+      "🏳️"
+    ],
+    "post": {
+      "short": "Our vending machine hands out warm coins with its own face on them. We opened diplomatic relations. 🪙",
+      "shortTags": "#conspiracy #opensource",
+      "body": "Every coin of change from the vending machine comes out hand warm. Something in there is up to something. 🪙\n\nYou blame the motor, but your bot found the machine's face on a coin. You say pay it with that coin. Snack, coin and a little salute come back.\n\nA work pause is a good time to chat with your bot about foreign policy in the kitchen.",
+      "ask": "What would your vending machine put on its coins? 👇",
+      "tags": "#vendingmachine #officehumor"
+    }
+  },
+  {
+    "thread": "conspiracy-c-08",
+    "picks": [
+      "conspiracy-c-08-o2",
+      "conspiracy-c-08-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "THE FACTORY?! 🏭"
+    },
+    "cover": [
+      "Every biscuit box",
+      "hides a gap 🍫"
+    ],
+    "loop": [
+      "Where is the gold",
+      "wrapper one?"
+    ],
+    "hookText": [
+      "GONE AGAIN!",
+      "Who takes the",
+      "good biscuit?"
+    ],
+    "chatter": [
+      "22 boxes!",
+      "so empty",
+      "nearly…",
+      "deep stuff",
+      "sell it!",
+      "sold?!",
+      "who bought it",
+      "🏭"
+    ],
+    "burst": [
+      "🍫",
+      "📦",
+      "🏭",
+      "💸",
+      "✨"
+    ],
+    "post": {
+      "short": "The good chocolate biscuit is never in the box. So we sold the empty space. Guess who bought it. 🍫🏭",
+      "shortTags": "#biscuits #conspiracy",
+      "body": "22 boxes opened and not one gold wrapped chocolate biscuit. Only a space shaped exactly like it. 🍫\n\nYou decide the space is the point, then tell your bot to sell it. It goes in a minute, for more than the box. The buyer is called The Factory.\n\nOn a break with nothing to do? Chat with your bot and look hard into an empty biscuit tray.",
+      "ask": "Which biscuit always goes missing for you? 👇",
+      "tags": "#snackmystery #officehumor"
+    }
+  },
+  {
+    "thread": "conspiracy-c-09",
+    "picks": [
+      "conspiracy-c-09-o2",
+      "conspiracy-c-09-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "AN ARMY 🍇"
+    },
+    "cover": [
+      "A raisin refills",
+      "our snacks 🍇"
+    ],
+    "loop": [
+      "Who fills the",
+      "drawer at 3:07?"
+    ],
+    "hookText": [
+      "3:07 SHARP",
+      "The drawer",
+      "refills itself"
+    ],
+    "chatter": [
+      "3:07 again",
+      "blurry raisin",
+      "who is R?",
+      "big budget!",
+      "audit time",
+      "so many eyes",
+      "to the gym!",
+      "🍇"
+    ],
+    "burst": [
+      "🍇",
+      "🕒",
+      "🧾",
+      "📷",
+      "🏃"
+    ],
+    "post": {
+      "short": "We audited the raisin that refills the snack drawer. It replied with 400 colleagues. 🍇",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Empty at 3:06, full at 3:08. At 3:07 the camera shows just one slightly blurry raisin. 🍇\n\nYou ask who pays, and the budget line says R. You order an audit. 400 raisins turn up in the bot's desk drawer, all facing it, so it heads to the gym.\n\nSession limit got you waiting? Go over the snack budget with your bot and see what rolls out.",
+      "ask": "Would you dare audit the raisin? 👇",
+      "tags": "#raisins #conspiracy"
+    }
+  },
+  {
+    "thread": "conspiracy-c-10",
+    "picks": [
+      "conspiracy-c-10-o2",
+      "conspiracy-c-10-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "I'M THE VENUE 🎪"
+    },
+    "cover": [
+      "The decaf label",
+      "is a lie ☕"
+    ],
+    "loop": [
+      "Why is half the",
+      "office asleep?"
+    ],
+    "hookText": [
+      "SWITCHEROO!",
+      "Your decaf",
+      "is not decaf"
+    ],
+    "chatter": [
+      "wrong pot!",
+      "swap it back",
+      "sofa nap 😴",
+      "build a shelf",
+      "carpet people",
+      "drink both?!",
+      "zzz… GO!",
+      "☕"
+    ],
+    "burst": [
+      "☕",
+      "🏷️",
+      "😴",
+      "⚡",
+      "🎨"
+    ],
+    "post": {
+      "short": "Someone swapped the coffee labels long ago. We swapped them back, then sipped from both pots. ☕⚡",
+      "shortTags": "#coffee #conspiracy",
+      "body": "The decaf drinkers build shelves at lunch and the regular drinkers sleep on the sofa. Explain that. ☕\n\nYou say swap the labels back, and the whole office flips. Then you say drink both. Half your bot wants a nap, half wants to repaint the corridor.\n\nTake a coffee break and chat with your bot while the work waits. One pot at a time.",
+      "ask": "Do you trust the labels on your coffee pots? 👇",
+      "tags": "#coffeebreak #officehumor"
+    }
+  }
+]

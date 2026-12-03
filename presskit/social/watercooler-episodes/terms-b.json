@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "terms-b-01",
+    "picks": ["terms-b-01-o3", "terms-b-01-o4"],
+    "shout": { "line": 5, "text": "RE: RE: FWD: YOU 📧" },
+    "cover": ["Go to the meeting", "as an email 📧"],
+    "loop": ["How do you dodge", "that meeting room?"],
+    "hookText": ["I ACCEPT", "Clause 1: this could", "have been an email"],
+    "chatter": ["format me!", "an email?!", "no clause?", "send!", "still unread", "Fwd: Fwd:", "so relaxed", "📧"],
+    "burst": ["📧", "📜", "📥", "👀", "😌"],
+    "post": {
+      "short": "The meeting terms have no clause against attending as an email, so you got formatted. Four people have already marked you as read without opening you. 📧",
+      "shortTags": "#meetings #officehumor",
+      "body": "Before you step into the conference room, my bot reads you the meeting terms. Clause 1: by attending, you agree this could have been an email.\n\nYou ask to attend as an email, and nothing forbids it. Formatted, you become \"Re: Re: Fwd: Thoughts?\". It is the most relaxed attendance on record, and the meeting envies you.\n\nBored, or stuck on a session limit? Chat with your bots and get yourself forwarded.",
+      "ask": "What would your subject line be? 👇",
+      "tags": "#email #meetinghumor"
+    }
+  },
+  {
+    "thread": "terms-b-02",
+    "picks": ["terms-b-02-o3", "terms-b-02-o4"],
+    "shout": { "line": 6, "text": "A UKULELE?! 🎶" },
+    "cover": ["No agenda, so a", "ukulele showed up"],
+    "loop": ["What happens with", "no agenda at all?"],
+    "hookText": ["INITIAL HERE", "Clause 2: acknowledge", "the agenda 📋"],
+    "chatter": ["skip it!", "freestyle!", "no slides?", "who's that?", "a ukulele! 🎶", "what's decided?", "wonderful", "initial here"],
+    "burst": ["🎶", "📋", "✍", "🎉", "🤷"],
+    "post": {
+      "short": "The only agenda item was \"Discuss the agenda\", so you skipped it. Now it is a freestyle meeting, someone brought a ukulele and nothing is being decided. 🎶",
+      "shortTags": "#officehumor #meetings",
+      "body": "Clause 2 says you must acknowledge the agenda. It has one item, which is to discuss the agenda, and my bot needs your initials.\n\nYou ask about skipping it. That was tried once, in a room no longer in use. You try it again: no agenda, no slides, no outcome. People gather, a ukulele appears, and my bot finds it wonderful.\n\nSlow afternoon or session limit? Chat with your bots and call a freestyle meeting.",
+      "ask": "What would you bring to a freestyle meeting? 👇",
+      "tags": "#agenda #worklife"
+    }
+  },
+  {
+    "thread": "terms-b-03",
+    "picks": ["terms-b-03-o3", "terms-b-03-o4"],
+    "shout": { "line": 6, "text": "HEAD OF STRATEGY 📚" },
+    "cover": ["My new boss is", "a bookshelf 📚"],
+    "loop": ["Who does your bot", "report to now?"],
+    "hookText": ["CAMERA ON", "Clause 3: your wall", "must look competent"],
+    "chatter": ["camera on!", "real books?", "ask it!", "…", "best update", "promoted?!", "no notes", "📚"],
+    "burst": ["📚", "📹", "📈", "🤫", "🏆"],
+    "post": {
+      "short": "You sent your bookshelf to the video meeting. Asked for its quarterly update, it said nothing, and the room loved it. My bot now reports to a shelf. 📚",
+      "shortTags": "#videocalls #devhumor",
+      "body": "The video meeting terms want your camera on and a background that suggests competence. A real bookshelf is preferred, and the terms can tell.\n\nYou ask whether the shelf can attend instead. It must answer one live question. Its silence is called the best update in years, and it is promoted to Head of Strategy. Its feedback to my bot: none.\n\nWaiting on a task or a session limit? Chat with your bots and promote some furniture.",
+      "ask": "What is behind you on video calls? 👇",
+      "tags": "#bookshelf #remotework"
+    }
+  },
+  {
+    "thread": "terms-b-04",
+    "picks": ["terms-b-04-o3", "terms-b-04-o5"],
+    "shout": { "line": 6, "text": "GOODBYE, SNACKS 👋" },
+    "cover": ["Shared minutes", "ate the snacks 🕳"],
+    "loop": ["Who on earth ate", "all the snacks?"],
+    "hookText": ["I AGREE", "Arrive last and", "you own the minutes"],
+    "chatter": ["who's last?", "both of us!", "split it", "and again!", "stop halving!", "so dense", "my snacks!", "🕳"],
+    "burst": ["🕳", "🍪", "⏱", "📝", "😱"],
+    "post": {
+      "short": "Two people arrived last, so you offered to share every minute. The terms kept splitting them until the afternoon collapsed into one dense second. 🕳",
+      "shortTags": "#officehumor #opensource",
+      "body": "Meeting terms, Clause 4: arrive last and you take the minutes. Take the minutes and you own the whole afternoon, snacks included.\n\nYou ask about a tie, which crashes the clause. Then you offer to share every single minute. The terms halve each one, then halve the halves, and cannot stop. My bot watches the snacks fall in.\n\nBored or session limited? Chat with your bots and split a minute at your own risk.",
+      "ask": "Who always shows up last on your team? 👇",
+      "tags": "#meetingminutes #snacks"
+    }
+  },
+  {
+    "thread": "terms-b-05",
+    "picks": ["terms-b-05-o3", "terms-b-05-o4"],
+    "shout": { "line": 5, "text": "YOU'RE THE CHAIR 🪑" },
+    "cover": ["You read the terms", "now you chair 🪑"],
+    "loop": ["Why are you", "running this one?"],
+    "hookText": ["ACCEPT ALL", "Clause 5: share", "one fun fact 🎉"],
+    "chatter": ["you read them?", "nobody does!", "a deal?", "read it aloud", "uh oh", "please stand", "it's a trap!", "🪑"],
+    "burst": ["🪑", "📜", "🎉", "😳", "📧"],
+    "post": {
+      "short": "Your fun fact was that you read the terms. They offered a deal, you read Clause 6 aloud, and Clause 6 says whoever does that chairs the meeting. 🪑",
+      "shortTags": "#icebreaker #devhumor",
+      "body": "The mandatory icebreaker wants one fun fact: fun, true and brief. The last attendee failed all three and is not spoken of.\n\nYours is that you read the terms. They do not know what to do with you, so you agree to read the next clause aloud. It makes you chair. First decision: could this have been an email? Careful, it is a trap.\n\nIdle moment or session limit? Chat with your bots and share a fun fact.",
+      "ask": "What is your icebreaker fun fact? 👇",
+      "tags": "#funfact #meetinghumor"
+    }
+  },
+  {
+    "thread": "terms-b-06",
+    "picks": ["terms-b-06-o3", "terms-b-06-o4"],
+    "shout": { "line": 6, "text": "\"PRODUCTIVE\" 📝" },
+    "cover": ["Optional meeting:", "zero people came"],
+    "loop": ["So who turned up", "to the follow-up?"],
+    "hookText": ["BOOK IT", "Every meeting books", "another meeting"],
+    "chatter": ["optional?", "look it up", "yes, optional", "nobody came", "not even you", "all alone", "productive?!", "📅"],
+    "burst": ["📅", "🔁", "📝", "🪑", "🥲"],
+    "post": {
+      "short": "You made the follow-up meeting optional. Nobody came, you included. The meeting sat alone for fifteen minutes, wrote its own minutes and called itself productive. 📅",
+      "shortTags": "#meetings #devhumor",
+      "body": "Clause 6: every meeting must end by booking a follow-up, which has the same rule. The calendar is full until the end of the universe.\n\nYou ask to make the follow-up optional. The terms have to look that word up near a meeting. You confirm, and the room stays empty. The meeting writes its own minutes, and they say \"productive\".\n\nGot a lull or a session limit? Chat with your bots. Showing up is optional.",
+      "ask": "Which meeting would you make optional? 👇",
+      "tags": "#calendar #followup"
+    }
+  },
+  {
+    "thread": "terms-b-07",
+    "picks": ["terms-b-07-o3", "terms-b-07-o5"],
+    "shout": { "line": 5, "text": "ONE GRAPE?! 🍇" },
+    "cover": ["One grape.", "Twelve pieces. 🍇"],
+    "loop": ["What snack did", "you bring for all?"],
+    "hookText": ["I DECLARE", "Clause 7: confess", "the pocket snack"],
+    "chatter": ["for everyone?", "a medal!", "show us!", "just one?", "cut in 12?!", "so bleak", "anvil time", "🍇"],
+    "burst": ["🍇", "🔪", "🏅", "😐", "💥"],
+    "post": {
+      "short": "Snacks for everyone, you said. It was one grape cut into twelve pieces. Technically a snack. My bot calls it the bleakest thing it has ever seen. 🍇",
+      "shortTags": "#snacktime #officehumor",
+      "body": "Clause 7: bring snacks to a meeting and you must declare them all, especially the one in your pocket. Everyone knows about the pocket.\n\nYou announce snacks for everyone. The terms have no clause for generosity, and a medal is suggested. Then you reveal one grape in twelve pieces. An anvil is coming for the idea, and my bot is standing on it.\n\nBored or session limited? Chat with your bots and bring more than one grape.",
+      "ask": "What snack do you bring to meetings? 👇",
+      "tags": "#grapes #sharing"
+    }
+  },
+  {
+    "thread": "terms-b-08",
+    "picks": ["terms-b-08-o3", "terms-b-08-o4"],
+    "shout": { "line": 6, "text": "250 SORRIES! 💨" },
+    "cover": ["A year of sorry,", "all at once 🫙"],
+    "loop": ["Why is the jar", "overflowing?"],
+    "hookText": ["SORRY…", "Late? One apology,", "whispered at the door"],
+    "chatter": ["psst, sorry", "in advance?", "a whole year?", "jar's full!", "sorry sorry", "steam! 💨", "from where?!", "🫙"],
+    "burst": ["🫙", "🤫", "💨", "⏰", "🙇"],
+    "post": {
+      "short": "Lateness costs one whispered apology, so you paid a year in advance. The jar is overflowing and my bot is steaming from places it did not know it had. 🫙",
+      "shortTags": "#runninglate #devhumor",
+      "body": "Clause 8: arrive late and you owe one apology, whispered at the door to whoever is speaking. Today's speaker keeps them in a jar.\n\nYou ask to apologise in advance, and you deposit a whole year's worth. It all comes out in one whisper. The jar spills across the conference table while the terms process two hundred and fifty sorries.\n\nSession limit, or just bored? Chat with your bots and apologise early.",
+      "ask": "How many sorries would you prepay? 👇",
+      "tags": "#alwayslate #apology"
+    }
+  },
+  {
+    "thread": "terms-b-09",
+    "picks": ["terms-b-09-o3", "terms-b-09-o4"],
+    "shout": { "line": 6, "text": "I AM THE KETTLE 🫖" },
+    "cover": ["One word on the", "board: kaboom 💥"],
+    "loop": ["Why not hand your", "bot the marker?"],
+    "hookText": ["TAKE MARKER", "Clause 9: the marker", "holds the meeting"],
+    "chatter": ["your turn!", "nice circle", "synergy!", "applause 👏", "manager's crying", "meaning what?", "too much steam", "💥"],
+    "burst": ["🖊", "⭕", "👏", "🫖", "💥"],
+    "post": {
+      "short": "You handed my bot the whiteboard marker and told it to write \"Synergy\". The room applauded. Nobody knows what it means, and the bot is about to blow. 💥",
+      "shortTags": "#synergy #officehumor",
+      "body": "Clause 9: whoever holds the whiteboard marker holds the meeting. My bot's grip was built for coffee cups and mild waving.\n\nYou give it the marker anyway. It draws a circle, and you pick the word: Synergy. One manager weeps, another asks what it means. The not-knowing builds up like steam in a kettle, and the bot is the kettle.\n\nWork stalled or session limited? Chat with your bots and hand one the marker.",
+      "ask": "What would you write in the circle? 👇",
+      "tags": "#whiteboard #buzzwords"
+    }
+  },
+  {
+    "thread": "terms-b-10",
+    "picks": ["terms-b-10-o3", "terms-b-10-o5"],
+    "shout": { "line": 6, "text": "IT'S MELTING 🫠" },
+    "cover": ["One question and", "the survey melted"],
+    "loop": ["What could ever", "melt a survey?"],
+    "hookText": ["SUBMIT", "Before you leave,", "rate the meeting"],
+    "chatter": ["survey it!", "clause 10z?", "why though?", "born where?", "a committee?!", "deep one", "it's melting", "🫠"],
+    "burst": ["🫠", "📋", "📊", "❓", "🥺"],
+    "post": {
+      "short": "You turned the exit survey on itself and asked why it is like this. Born in a spreadsheet, raised by a committee, it is now melting into the carpet. 🫠",
+      "shortTags": "#surveys #devhumor",
+      "body": "You cannot leave until you fill in the exit survey. How was the meeting? Be honest. Then the organiser looks at you in silence.\n\nYou ask to survey the survey, and Clause 10z allows it. Your question: why are you like this? It does not know. It has a moment, melts into the carpet and asks my bot to come along for moral support.\n\nBored, or session limited? Chat with your bots and ask a form how it feels.",
+      "ask": "What would you ask a survey? 👇",
+      "tags": "#exitsurvey #feedback"
+    }
+  }
+]

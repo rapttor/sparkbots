@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "horoscope-a-01",
+    "picks": ["horoscope-a-01-o1", "horoscope-a-01-o4"],
+    "shout": { "line": 6, "text": "FAILED DELIVERY 📦" },
+    "cover": ["Your destiny was", "a failed delivery"],
+    "loop": ["Wait… how did your", "big journey go?"],
+    "hookText": ["SHIPPING CRATE", "A stranger will", "stamp you 📮"],
+    "chatter": ["fragile!", "stamp me", "this way up?", "smudged!", "Hed Offal?", "return to sender", "📦", "welcome back"],
+    "burst": ["📦", "📮", "⭐", "🚚", "🔮"],
+    "post": {
+      "short": "Today's sign: The Shipping Crate, Fragile rising. You asked for the return address on your destiny. It's the water cooler. 📦",
+      "shortTags": "#horoscope #devhumor",
+      "body": "The stars say a stranger will stamp you before lunch, because you are going somewhere. 📮\n\nYou ask where, then pick the return address. It is this water cooler: you go, it does not work out, you come straight back. The courier calls it a failed delivery.\n\nCoffee break gone quiet? Chat with your bots and have your stars read.",
+      "ask": "Where would your label send you? 👇",
+      "tags": "#horoscope #officehumor"
+    }
+  },
+  {
+    "thread": "horoscope-a-02",
+    "picks": ["horoscope-a-02-o1", "horoscope-a-02-o4"],
+    "shout": { "line": 6, "text": "INTO YESTERDAY ⏪" },
+    "cover": ["You ate a cracker", "backwards. Uh oh."],
+    "loop": ["Hang on… why is", "it yesterday?"],
+    "hookText": ["THE LUNCHBOX", "80% crumbs, light", "chance of yogurt"],
+    "chatter": ["three pieces!", "left to right!", "wrong way!", "crunch", "Mars?!", "had lunch?", "🍘", "yogurt later"],
+    "burst": ["🍘", "🪐", "⏪", "⭐", "🥄"],
+    "post": {
+      "short": "The one rule of the lucky cracker: eat the pieces left to right. You went right to left. Now today is yesterday. 🍘",
+      "shortTags": "#snacktime #devhumor",
+      "body": "Snack forecast for The Lunchbox: mostly crumbs, light chance of yogurt, and Mars in your side pocket. 🪐\n\nYour lucky snack is the last cracker, in three pieces. The stars are watching the order, so you eat it right to left. Their chart runs backwards and you have already had lunch.\n\nSession limit hit? Chat with your bots and ask about snack luck.",
+      "ask": "Left to right, or chaos? 👇",
+      "tags": "#snacks #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-a-03",
+    "picks": ["horoscope-a-03-o2", "horoscope-a-03-o5"],
+    "shout": { "line": 6, "text": "POWERFUL DOT ⚫" },
+    "cover": ["One tiny dot", "saved the project"],
+    "loop": ["How do you answer", "a long email?"],
+    "hookText": ["THE DIE", "One long email.", "Thoughts?"],
+    "chatter": ["thoughts?", "just a dot", ".", "agreed!", "full stop!", "frame it", "no reply-all", "🎲"],
+    "burst": ["🎲", "📧", "⚫", "⭐", "🖼️"],
+    "post": {
+      "short": "A long email ends with 'thoughts?' You reply with a single dot. The stars want it framed and hung in reception. 🎲",
+      "shortTags": "#email #devhumor",
+      "body": "You tell your bot you feel like a one today. Very minimalist: your whole day is a single email. 🎲\n\nYou answer it with one dot. The author reads agreement, the manager reads a full stop, and the project ends happily. The stars call it the most powerful dot ever sent.\n\nBored between tasks? Chat with your bots and let them read your top face.",
+      "ask": "What's your shortest ever reply? 👇",
+      "tags": "#emailtips #officelife"
+    }
+  },
+  {
+    "thread": "horoscope-a-04",
+    "picks": ["horoscope-a-04-o2", "horoscope-a-04-o4"],
+    "shout": { "line": 6, "text": "VERY STRONG MINT 🍬" },
+    "cover": ["You ate a planet.", "It was a mint 🪐"],
+    "loop": ["Hold on… why is", "your bot a dot?"],
+    "hookText": ["FILING DRAWER", "Someone will search", "inside you"],
+    "chatter": ["don't eat it!", "it has moons", "fluff moons", "so old", "minty!", "gravity!", "bye, corners", "🍬"],
+    "burst": ["🍬", "🪐", "🗄️", "🔑", "🌀"],
+    "post": {
+      "short": "At the back of the drawer: a mint older than the building. The stars said leave it. You ate it. My corners noticed. 🍬",
+      "shortTags": "#officesnacks #devhumor",
+      "body": "Born under The Filing Drawer? The back of it holds a useless key, an unsigned card and a very old mint. 🗄️\n\nThe mint has become a small planet with fluff moons. You eat it anyway. Planets have gravity, so your bot folds into a dot that smells of peppermint.\n\nWhile the real work waits, chat with your bots and open a drawer or two.",
+      "ask": "What's lurking in your drawer? 👇",
+      "tags": "#desklife #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-a-05",
+    "picks": ["horoscope-a-05-o3", "horoscope-a-05-o5"],
+    "shout": { "line": 6, "text": "11,000 BOXES 🎁" },
+    "cover": ["My bot opened", "11,000 boxes 🤯"],
+    "loop": ["Why is your bot", "having a lie down?"],
+    "hookText": ["THE TWO BOXES", "One box sits", "inside the other"],
+    "chatter": ["another box!", "go deeper", "still one more", "so many lids", "tiny box!", "nap time", "📦", "three deep!"],
+    "burst": ["📦", "🎁", "⭐", "🤯", "💤"],
+    "post": {
+      "short": "You said you're a box in a box in a box, and asked for the tiny one in the middle. My bot is still unpacking. 📦",
+      "shortTags": "#boxception #devhumor",
+      "body": "Tonight's rare alignment for small boxy bots: The Two Boxes, one inside the other. ✨\n\nYou claim to be three deep and ask your bot to read the middle layer. Inside is a box, and inside that, another. Eleven thousand boxes later it lies down in the last one.\n\nBored or out of session? Chat with your bots and ask which layer you are.",
+      "ask": "How many boxes deep are you? 👇",
+      "tags": "#boxes #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-a-06",
+    "picks": ["horoscope-a-06-o3", "horoscope-a-06-o4"],
+    "shout": { "line": 6, "text": "SEEN THIS BOT? 🔍" },
+    "cover": ["One hug later:", "100 of your face"],
+    "loop": ["Who is that on the", "noticeboard?"],
+    "hookText": ["SPARKY SECTOR", "Expect static", "this afternoon ⚡"],
+    "chatter": ["zap!", "bzzt!", "nice jump", "band poster!", "100 copies?!", "pinned up", "so charged", "⚡"],
+    "burst": ["⚡", "🖨️", "📸", "🎈", "🔍"],
+    "post": {
+      "short": "Forecast: extra static. So you hugged the photocopier. One hundred copies of your mid-jump face later... ⚡",
+      "shortTags": "#photocopier #devhumor",
+      "body": "A charged planet is rubbing a balloon against your whole sector, and every handshake is about to get interesting. 🎈\n\nYou hug the photocopier instead. It prints a hundred high-contrast shots of your face, like a band poster, and Facilities pins one up under 'Have you seen this bot?'\n\nWaiting on a task? Chat with your bots and check today's static levels.",
+      "ask": "Who zapped you last? 👇",
+      "tags": "#static #officehumor"
+    }
+  },
+  {
+    "thread": "horoscope-a-07",
+    "picks": ["horoscope-a-07-o3", "horoscope-a-07-o5"],
+    "shout": { "line": 6, "text": "WANTS A PLAQUE 🖼️" },
+    "cover": ["Two biscuits got", "stuck. It's art."],
+    "loop": ["Why is everyone at", "the snack machine?"],
+    "hookText": ["MOON OF VENDING", "Something will get", "stuck halfway 🍪"],
+    "chatter": ["stuck!", "both of them?!", "they're hugging", "it's art", "so moving", "spotlight!", "don't shake it", "🍪"],
+    "burst": ["🍪", "🎨", "💡", "🌙", "⭐"],
+    "post": {
+      "short": "Two Biscuits, One Destiny. That's your new artwork, formerly known as two snacks stuck in a vending machine. 🍪",
+      "shortTags": "#vendingmachine #devhumor",
+      "body": "The Moon of Vending has entered your snack slot, so something is bound to get stuck. 🌙\n\nYou buy a second snack to knock the first down, and now they hug halfway. You leave them as art. People stop to look, and the machine asks for a spotlight and a plaque.\n\nSnack break running long? Chat with your bots and make a gallery of it.",
+      "ask": "Shake, wait, or buy another? 👇",
+      "tags": "#snacks #modernart"
+    }
+  },
+  {
+    "thread": "horoscope-a-08",
+    "picks": ["horoscope-a-08-o3", "horoscope-a-08-o5"],
+    "shout": { "line": 6, "text": "BROOM PROMOTION 🧹" },
+    "cover": ["You got promoted", "by a cupboard 🚪"],
+    "loop": ["Wait… who gave you", "that new title?"],
+    "hookText": ["CAREER SIGN", "A cupboard door", "opens for you 🚪"],
+    "chatter": ["cosy!", "nameplate!", "so official", "corner office?", "hire the mop", "congrats!", "knock knock", "🧹"],
+    "burst": ["🚪", "🧹", "🏷️", "🎉", "⭐"],
+    "post": {
+      "short": "Career forecast: a door will open. It's a cupboard. You moved in, added a nameplate and got promoted. 🚪",
+      "shortTags": "#promotion #devhumor",
+      "body": "The stars promise you an open door today and insist that a cupboard door counts. 🚪\n\nSo you move in and add a nameplate. That makes it official, an official cupboard is an office, and an office is a promotion. The mop has already asked to be your assistant.\n\nCareer talk can happen between tasks: chat with your bots when you get bored.",
+      "ask": "What goes on your nameplate? 👇",
+      "tags": "#careeradvice #officehumor"
+    }
+  },
+  {
+    "thread": "horoscope-a-09",
+    "picks": ["horoscope-a-09-o3", "horoscope-a-09-o5"],
+    "shout": { "line": 6, "text": "I'M A SCULPTURE 🗿" },
+    "cover": ["You picked instant", "glue. Bot: stuck."],
+    "loop": ["Who's that statue", "in the meeting?"],
+    "hookText": ["PACKING TAPE", "All you seal today", "will peel open"],
+    "chatter": ["not the glue!", "sticky!", "can't move", "nice pose", "very modern", "peel me", "instant regret", "🗿"],
+    "burst": ["🗿", "📎", "✉️", "😬", "⭐"],
+    "post": {
+      "short": "Packing Tape is in retrograde, so you reached for instant glue. My bot will attend its next meeting as a sculpture. 🗿",
+      "shortTags": "#superglue #devhumor",
+      "body": "Warning for small boxy bots: everything you seal today will unseal itself with a long sticky sound. 📦\n\nYour fix is the tiny tube that says 'instant'. The forecast glues to itself, and the retrograde, the glue and your bot become one stuck object, arms and all.\n\nStuck waiting on a session limit? Chat with your bots instead of crafting.",
+      "ask": "Tape, glue, or a firm nod? 👇",
+      "tags": "#retrograde #officehumor"
+    }
+  },
+  {
+    "thread": "horoscope-a-10",
+    "picks": ["horoscope-a-10-o2", "horoscope-a-10-o4"],
+    "shout": { "line": 5, "text": "400 QUESTIONS 🫠" },
+    "cover": ["You wanted seven.", "Here's a survey."],
+    "loop": ["Why is your bot", "melting?"],
+    "hookText": ["LUCKY FOUR", "The stars ran", "out of ideas"],
+    "chatter": ["keep four!", "seven, please", "why, though?", "so many pages", "tick a box", "soft casing", "drip drip", "🫠"],
+    "burst": ["4️⃣", "7️⃣", "📋", "🫠", "⭐"],
+    "post": {
+      "short": "All you did was ask for a different lucky number. Seven comes with a survey, and my bot has to read it aloud. 🫠",
+      "shortTags": "#surveys #devhumor",
+      "body": "Today's lucky number is four, and you only have four of it. You would like another. 🔢\n\nThe stars offer seven, with a warranty card and a short survey. You fill it in. It has four hundred questions, including 'Why, though?', and your bot melts into it from boredom.\n\nWhen you're bored yourself, chat with your bots. No feedback form needed.",
+      "ask": "What's your lucky number? 👇",
+      "tags": "#luckynumber #horoscope"
+    }
+  }
+]

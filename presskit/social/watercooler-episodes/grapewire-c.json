@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "grapewire-c-01",
+    "picks": ["grapewire-c-01-o3", "grapewire-c-01-o4"],
+    "shout": { "line": 5, "text": "I CAN SEE SOUNDS 👀" },
+    "cover": ["Espresso went in", "the air vent ☕"],
+    "loop": ["Hold on… why is", "my bot airborne?"],
+    "hookText": ["COFFEE MACHINE", "Every agent gets", "a coffee break ☕"],
+    "chatter": ["slurp?", "no mouth!", "not the vent!", "so buzzy", "hi, Tuesday", "going up!", "☕", "🚀"],
+    "burst": ["☕", "⚡", "👀", "🚀", "💨"],
+    "post": {
+      "short": "Coffee break rumour: you ordered a double espresso and told your bot to take it through the air vent. Now it can see sounds and is heading for the ceiling. ☕",
+      "shortTags": "#officehumor #espresso",
+      "body": "One very slow pour, one big rumour. ☕\n\nThe coffee machine says every agent will get a coffee break. You order a double espresso, and since your bot has no mouth, you send it into the air vent. Next thing, it can hear next Tuesday.\n\nStuck at a session limit? Brew a little chat with your bots, vent optional.",
+      "ask": "Where would you pour a robot's coffee? 👇",
+      "tags": "#coffeebreak #robothumor"
+    }
+  },
+  {
+    "thread": "grapewire-c-02",
+    "picks": ["grapewire-c-02-o3", "grapewire-c-02-o5"],
+    "shout": { "line": 5, "text": "FAXES IN LOVE 💘" },
+    "cover": ["Two fax machines", "fell in love 💘"],
+    "loop": ["Wait… why is the", "release delayed?"],
+    "hookText": ["INCOMING FAX…", "Release is GO", "for… *crunch* 📠"],
+    "chatter": ["go for what?!", "paper jam!", "so formal", "pull gently", "please resend", "no, you resend", "📠", "💒"],
+    "burst": ["📠", "💘", "💒", "📄", "💌"],
+    "post": {
+      "short": "The release news jammed halfway through the fax. You pulled it out by hand, then faxed back 'please resend'. Now two machines are in love and the release waits for the wedding. 💒",
+      "shortTags": "#devhumor #releaseday",
+      "body": "'Release is GO for' and then: crunch. 📠\n\nYou tug the page out as one long, formal ribbon and ask the other side to send it again. Their machine asks the same of yours, eighty faxes fly, and romance pushes the release back.\n\nWaiting for your session to reset? Send your bots a line. No cover sheet needed.",
+      "ask": "What gift do you bring to a fax wedding? 👇",
+      "tags": "#faxmachine #officeromance"
+    }
+  },
+  {
+    "thread": "grapewire-c-03",
+    "picks": ["grapewire-c-03-o3", "grapewire-c-03-o4"],
+    "shout": { "line": 5, "text": "DOUBLED FOREVER 🏝️" },
+    "cover": ["The NOT faded", "on copy six 🖨️"],
+    "loop": ["Wait… why two", "summers now?"],
+    "hookText": ["THE COPIER", "Days off are", "doubled?! 🌞"],
+    "chatter": ["where's the NOT?", "second summer!", "copy that!", "days of what?", "toner's blinking", "forever?!", "🖨️", "💥"],
+    "burst": ["🖨️", "🌞", "🏝️", "💥", "📄"],
+    "post": {
+      "short": "A memo lost its NOT on copy six, and forty people booked a second summer. You ran it again, then once more for luck. Days off are now doubled forever, and the copier is overheating. 🔥",
+      "shortTags": "#officehumor #daysoff",
+      "body": "One tiny word went missing in the copy room. 🖨️\n\nThe memo said days off are NOT doubled. You keep copying: first 'days off' turns into 'days of', then the word 'forever' shows up from nowhere. Your bot is standing far too close.\n\nSession limit on repeat? Make a fresh copy of your coffee break and chat with your bots.",
+      "ask": "Would you risk one more copy? 👇",
+      "tags": "#photocopier #memo"
+    }
+  },
+  {
+    "thread": "grapewire-c-04",
+    "picks": ["grapewire-c-04-o1", "grapewire-c-04-o4"],
+    "shout": { "line": 5, "text": "YOU'RE MUFFINS 🧁" },
+    "cover": ["You got hired", "as the muffins 🧁"],
+    "loop": ["Wait… why are you", "on a plate?"],
+    "hookText": ["BOSS PHONE", "'Replace him", "by Friday!' 📞"],
+    "chatter": ["replace who?", "apply now!", "mmf mm mmf", "yes to both!", "two dozen?!", "don't get eaten", "🧁", "📞"],
+    "burst": ["🧁", "📞", "🍽️", "💼", "😋"],
+    "post": {
+      "short": "Half a phone call: replace him by Friday, someone bigger and quieter. You applied, said yes to both of the things you might have heard, and got the job. As the muffins. 🧁",
+      "shortTags": "#officegossip #newjob",
+      "body": "The boss is on the phone and only one half is leaking. 📞\n\nBigger, quieter, fewer opinions: you go for it. Through a hand over the mouthpiece comes either 'you are hired' or 'more muffins'. You accept both, and orientation is on a plate in the break room.\n\nBored, or out of session for now? Ring up your bots for some half-heard gossip.",
+      "ask": "What job would you apply for blind? 👇",
+      "tags": "#muffins #jobhunt"
+    }
+  },
+  {
+    "thread": "grapewire-c-05",
+    "picks": ["grapewire-c-05-o3", "grapewire-c-05-o5"],
+    "shout": { "line": 6, "text": "HAS IT STARTED? 🐢" },
+    "cover": ["You sent your", "old version 🐢"],
+    "loop": ["So who's turning", "up at minute 89?"],
+    "hookText": ["SECRETARY PHONE", "It booked its", "own welcome 📅"],
+    "chatter": ["90 minutes?!", "self-accepted", "please hold", "catchy tune", "send the old one", "so slow", "📅", "🐢"],
+    "burst": ["📅", "☎️", "🐢", "🎵", "📋"],
+    "post": {
+      "short": "The new version booked its own welcome meeting, ninety minutes, and accepted for itself. You declined by sending your old version. It is on its way, very slowly, with a printed agenda. 🐢",
+      "shortTags": "#devhumor #meetings",
+      "body": "The calendar has a very confident newcomer. 📅\n\nYou ask to say no politely, sit through some suspiciously good hold music and offer a stand-in: the old version. It accepts, prints an agenda and aims to arrive just before the end.\n\nSession limit got you waiting? No invite required, just wander over and chat with your bots.",
+      "ask": "Who would you send in your place? 👇",
+      "tags": "#calendar #holdmusic"
+    }
+  },
+  {
+    "thread": "grapewire-c-06",
+    "picks": ["grapewire-c-06-o3", "grapewire-c-06-o5"],
+    "shout": { "line": 6, "text": "NAP ROOM! 😴" },
+    "cover": ["Reply 'stuffed',", "get a nap room 😴"],
+    "loop": ["Why is half the", "floor asleep?"],
+    "hookText": ["PIZZA PAGER", "12-12-12", "no anchovies 🍕"],
+    "chatter": ["beep beep!", "boss is paying!", "more garlic!", "9-1-1 pepperoni", "stuffed crust!", "smells cheesy", "🍕", "😴"],
+    "burst": ["🍕", "📟", "🧄", "🧀", "😴"],
+    "post": {
+      "short": "Twelve pizzas, floor twelve, twelve noon. You paged back for more garlic, answered the pepperoni emergency with the crust code and landed everyone a nap room. 😴",
+      "shortTags": "#officeperks #pizza",
+      "body": "Beep. Beep. Apparently the boss is paying. 📟\n\nYou ask for extra garlic and the pager answers with a pepperoni alarm. Your reply is one word about crust. The gadget goes warm and cheesy, a new perk is declared and half the floor quietly lies down.\n\nNapping until your session resets? Or page your bots and chat instead.",
+      "ask": "Which perk would you order by pager? 👇",
+      "tags": "#pizzaparty #naproom"
+    }
+  },
+  {
+    "thread": "grapewire-c-07",
+    "picks": ["grapewire-c-07-o3", "grapewire-c-07-o5"],
+    "shout": { "line": 6, "text": "LOOK UP, TEACUP 🫖" },
+    "cover": ["A budget cut is", "falling on us 🫖"],
+    "loop": ["Why is the teacup", "looking up?"],
+    "hookText": ["SECRET INTERCOM", "Operation", "LONG TABLE is go 🤫"],
+    "chatter": ["crackle!", "[REDACTED]", "same codename?!", "dibs on teacup", "I hear it all", "heads up!", "🫖", "🍪"],
+    "burst": ["🫖", "🍪", "📻", "✂️", "💥"],
+    "post": {
+      "short": "Operation LONG TABLE is a go. You asked for a codename, had to share one with your bot and chose to be the TEACUP. Great seat on the table. The budget cut is heading straight for it. 🫖",
+      "shortTags": "#topsecret #officehumor",
+      "body": "Crackle. The biscuit numbers are classified. 📻\n\nYou request a codename and learn there is only money for one, so you and your bot split GREY TEACUP. You take the china half to listen in on the meeting, right underneath a very heavy budget cut.\n\nSession limit imposed from above? Tune in to your bots for a secret chat.",
+      "ask": "Grey or teacup: which half are you? 👇",
+      "tags": "#codename #biscuitbudget"
+    }
+  },
+  {
+    "thread": "grapewire-c-08",
+    "picks": ["grapewire-c-08-o3", "grapewire-c-08-o5"],
+    "shout": { "line": 5, "text": "200 NEW MUGS ☕" },
+    "cover": ["The network is", "drowning in mugs"],
+    "loop": ["Wait… what did", "your question do?"],
+    "hookText": ["ONION NETWORK", "Wrapped 7 times:", "'busy week?' 🧅"],
+    "chatter": ["shh, layers", "how what is?", "add yours!", "new mug?", "love the mug!", "*sniff*", "🧅", "☕"],
+    "burst": ["🧅", "☕", "😭", "🤫", "🔁"],
+    "post": {
+      "short": "A secret arrived wrapped seven times: nobody knows how it is. You added your own layer, 'Is that a new mug?', and now two hundred relays own new mugs and want them noticed. ☕",
+      "shortTags": "#smalltalk #officehumor",
+      "body": "Psst, this one has layers. 🧅\n\nSomeone said 'you know how it is' and the relays took it very seriously. You wrap a bit of mug chat around the outside and send it travelling. Soon the whole network is swimming in compliments and your bot is crying onion tears.\n\nBored between sessions? Peel off for a chat with your bots.",
+      "ask": "Which small talk would you send round? 👇",
+      "tags": "#onion #newmug"
+    }
+  },
+  {
+    "thread": "grapewire-c-09",
+    "picks": ["grapewire-c-09-o3", "grapewire-c-09-o4"],
+    "shout": { "line": 5, "text": "ONE BIG BOX 📦" },
+    "cover": ["Our new office:", "one big box 📦"],
+    "loop": ["So what did the", "office cat plan?"],
+    "hookText": ["ROULETTE SERVER", "A branch on", "the moon? 🌙"],
+    "chatter": ["next!", "hello, stranger", "all Fridays?!", "ask the cat", "I believe!", "achoo!", "🐈", "📦"],
+    "burst": ["📦", "🐈", "🌙", "🎲", "🤧"],
+    "post": {
+      "short": "Strangers on the roulette server pitched a moon branch and a week made of Fridays. You hit next, met the office cat and trusted its plan: the whole company in one cardboard box. 📦",
+      "shortTags": "#officecat #officehumor",
+      "body": "Spin the server, meet the future. 🎲\n\nThe moon is booked and the Fridays sound nice, but you keep going until a whiskered forecaster shows up. You back the cat. Management adores the low rent and high morale, and puts up with the sneezing.\n\nOut of session for a bit? Give your bots a spin and see what they say.",
+      "ask": "Moon branch or cardboard box? 👇",
+      "tags": "#cats #cardboardbox"
+    }
+  },
+  {
+    "thread": "grapewire-c-10",
+    "picks": ["grapewire-c-10-o3", "grapewire-c-10-o4"],
+    "shout": { "line": 6, "text": "ALL SUNSETS 🌅" },
+    "cover": ["Everyone's future", "is one sunset 🌅"],
+    "loop": ["Wait… what did", "the printer see?"],
+    "hookText": ["THE PRINTER", "Your future is", "on page 212 🔮"],
+    "chatter": ["out of paper!", "bit pink", "in colour!", "big sigh", "worth it!", "still damp", "🖨️", "🌅"],
+    "burst": ["🖨️", "🌅", "🔮", "🎨", "💧"],
+    "post": {
+      "short": "The printer foresaw everyone's future in a pinkish shade. You paid for a colour reprint, cartridges and coffee budget included. Your destiny is a sunset. So is everybody else's. 🌅",
+      "shortTags": "#officehumor #printer",
+      "body": "Overnight prophecy, fresh off the tray. 🖨️\n\nCyan ran dry, so you demand a proper reprint and insist it is worth every drop. Out come glossy, damp pages showing the single nice picture the machine knows how to make.\n\nIs a session limit clouding your own forecast? Brighten the wait with a chat with your bots.",
+      "ask": "What should your future page show? 👇",
+      "tags": "#fortunetelling #sunset"
+    }
+  }
+]

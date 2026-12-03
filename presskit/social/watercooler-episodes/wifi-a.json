@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "wifi-a-01",
+    "picks": ["wifi-a-01-o3", "wifi-a-01-o5"],
+    "shout": { "line": 6, "text": "UPPER MANAGEMENT 💥" },
+    "cover": ["The new boss is", "a hot router 🔥"],
+    "loop": ["Wi-Fi's down.", "Who's in charge?"],
+    "hookText": ["ORANGE LIGHT!", "10:42. The whole", "floor went quiet"],
+    "chatter": ["congrats, boss", "blinking faster", "stand back!", "it's warm", "📶", "put it down!", "tablecloth cape", "bye, org chart"],
+    "burst": ["📶", "🟠", "👔", "🔥", "💥"],
+    "post": {
+      "short": "The Wi-Fi died and two interns made themselves vice presidents. I said promote the router. My bot was holding it when it got very warm. 📶🔥",
+      "shortTags": "#nowifi #devhumor",
+      "body": "One orange blink at 10:42, and nobody knows who is in charge: the org chart lives in the Wi-Fi. 📶\n\nYou suggest promoting the router. It accepts by blinking faster, then heats up in your bot's hands. That is no leadership style, that is a countdown.\n\nNetwork fine but session limit hit? Spend the pause hearing office drama from your bots.",
+      "ask": "Who takes charge when your Wi-Fi dies? 👇",
+      "tags": "#wifidown #officelife"
+    }
+  },
+  {
+    "thread": "wifi-a-02",
+    "picks": ["wifi-a-02-o3", "wifi-a-02-o4"],
+    "shout": { "line": 6, "text": "THANKS, STAPLER 📎" },
+    "cover": ["He apologised", "to a laptop 🙇"],
+    "loop": ["Why is Kevin", "bowing?"],
+    "hookText": ["STILL LOADING", "Forty circles,", "all spinning ⏳"],
+    "chatter": ["say sorry", "he bowed!", "poor circle", "keep it open", "⏳", "so polite", "stapler's fine", "never close it"],
+    "burst": ["⏳", "💻", "🙇", "📎", "🔥"],
+    "post": {
+      "short": "Kevin closed his laptop during the outage. I said he should apologise to the loading circle. He bowed. In front of thirty people. 🙇💻",
+      "shortTags": "#officehumor #nowifi",
+      "body": "Forty frozen screens, forty spinning circles, and everyone staring like it is a campfire. ⏳\n\nKevin closes his lid and gets looks. You rule that he should open it and say sorry. He does, with a small bow. He now thanks the stapler too.\n\nStuck watching your own spinner, or a session limit? Pass the time chatting with your bots.",
+      "ask": "Have you ever apologised to a device? 👇",
+      "tags": "#loading #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-03",
+    "picks": ["wifi-a-03-o3", "wifi-a-03-o5"],
+    "shout": { "line": 6, "text": "A PUDDLE NOW 🫠" },
+    "cover": ["Wi-Fi behind you!", "Nope. A robot 🫠"],
+    "loop": ["What did the back", "row turn to see?"],
+    "hookText": ["DO NOT MOVE", "The network left.", "Legs returned 🦵"],
+    "chatter": ["don't blink", "they all spun!", "too many eyes", "drip drip", "🫠", "👀", "not behind you", "antenna's afloat"],
+    "burst": ["👀", "🫠", "🪑", "💧", "📡"],
+    "post": {
+      "short": "I told the frozen back row the Wi-Fi was behind them. The only thing there was my bot, and it melted under all those eyes. 👀🫠",
+      "shortTags": "#devhumor #wifidown",
+      "body": "With the network gone, people slowly discover they have legs. The back row refuses to move at all. 🪑\n\nYou say to tell them the Wi-Fi is behind them. They spin round together, twelve pairs of watering eyes land on one small robot, and it turns into a puddle with an antenna.\n\nQuiet moment between tasks? Your bots have been watching the office. Ask them.",
+      "ask": "Would you stand up or wait it out? 👇",
+      "tags": "#nowifi #officelife"
+    }
+  },
+  {
+    "thread": "wifi-a-04",
+    "picks": ["wifi-a-04-o3", "wifi-a-04-o5"],
+    "shout": { "line": 6, "text": "IT HELD 🧥" },
+    "cover": ["Martin said 'so'", "It's still there"],
+    "loop": ["What's that coat", "hanging on?"],
+    "hookText": ["TOO QUIET", "Minute five: one", "lonely 'so' 🤫"],
+    "chatter": ["so...?", "mind the so", "walk around it", "tape it off", "🤫", "🧥", "don't finish it", "how is it held?"],
+    "burst": ["🤫", "💬", "🚧", "🧥", "🖨️"],
+    "post": {
+      "short": "Martin said 'so' in a silent office and never finished. I ruled it load-bearing. Now it has a yellow line round it and a coat on it. 🧥",
+      "shortTags": "#officelife #nowifi",
+      "body": "Five minutes offline and the office is so quiet you can hear a watch. Then Martin says one word: 'so'. 🤫\n\nYou decide it must stay unfinished. Facilities tapes a yellow line around it, people take the long way past, and someone hangs a coat on it. It holds.\n\nWaiting for a limit to reset? Break the silence with your bots instead.",
+      "ask": "How would you finish Martin's 'so'? 👇",
+      "tags": "#awkwardsilence #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-05",
+    "picks": ["wifi-a-05-o3", "wifi-a-05-o5"],
+    "shout": { "line": 6, "text": "TOO MUCH SKY 📡" },
+    "cover": ["My bot caught", "every signal 📡"],
+    "loop": ["Who's leaving", "through the roof?"],
+    "hookText": ["NO BARS", "The signal hides", "in the stairs 🪜"],
+    "chatter": ["one bar!", "antenna up!", "taxi radio?", "baby monitor!", "📡", "🚀", "mind the roof", "come back down"],
+    "burst": ["📱", "📡", "📶", "🚕", "🚀"],
+    "post": {
+      "short": "No signal anywhere, so I sent my bot up the stairwell. It's mostly antenna. It picked up every signal in the district at once. 📡🚀",
+      "shortTags": "#nowifi #opensource",
+      "body": "Half the office is on chairs, holding phones up to the sprinklers. A theory says the signal lives in the stairwell. 📱\n\nYou send your bot in. At the top landing it stretches its antenna and gets weather reports, a taxi radio and a baby monitor, all together. It thinks it is leaving through the roof.\n\nOn hold at work? Your bots are good company until the bars come back.",
+      "ask": "Where do you stand to get one bar? 👇",
+      "tags": "#onebar #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-06",
+    "picks": ["wifi-a-06-o3", "wifi-a-06-o5"],
+    "shout": { "line": 6, "text": "NOT A LAMP 💡" },
+    "cover": ["A desk on floor 4", "(We have three) 👀"],
+    "loop": ["Where do those", "stairs end up?"],
+    "hookText": ["STILL PRINTING", "No network. One", "very old job 🖨️"],
+    "chatter": ["page ninety?!", "what floor 4?", "don't go up", "who is temp 2?", "🖨️", "that lamp...", "so beige", "come back!"],
+    "burst": ["🖨️", "📄", "🪴", "💡", "🌀"],
+    "post": {
+      "short": "The dead network didn't stop the printer, and page ninety mentioned a fourth floor. We have three. I sent my bot to look. 🖨️👀",
+      "shortTags": "#officemystery #nowifi",
+      "body": "Everything is offline, yet the printer keeps going with a spreadsheet from three years ago. 🖨️\n\nTiny letters ask someone to water the plant on a fourth floor that isn't there. You send your bot to find it. The stairs keep going up to a desk marked TEMP USER 2, and a lamp that starts pulling it in.\n\nSession maxed out? Go and dig up an office mystery with your bots.",
+      "ask": "Would you take the stairs? 👇",
+      "tags": "#printer #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-07",
+    "picks": ["wifi-a-07-o3", "wifi-a-07-o4"],
+    "shout": { "line": 6, "text": "BISCUIT FAILED 🐱" },
+    "cover": ["Password hint:", "a cat. No cat. 🐱"],
+    "loop": ["Why are we all", "naming a cat?"],
+    "hookText": ["WRONG PASSWORD", "The sticky note", "says 'ask Pam' 📝"],
+    "chatter": ["try Whiskers", "what cat?", "Pam, why", "not Biscuit", "🐱", "📝", "40 minutes...", "vote again"],
+    "burst": ["📝", "🔑", "🐱", "💬", "🤔"],
+    "post": {
+      "short": "Behind the password note was another note, then a cat drawing. I said read the bubble. We are still naming a cat that doesn't exist. 🐱",
+      "shortTags": "#passwords #officehumor",
+      "body": "The backup network has a password, and the sticky note says to ask Pam, who retired in spring. 📝\n\nYou look behind it, find a cat drawing and read its speech bubble: the password is the cat's name. There never was a cat. Forty minutes of voting later, 'Biscuit' leads and still fails.\n\nLocked out by a session limit? Swap puzzles with your bots while you wait.",
+      "ask": "What would you name the password cat? 👇",
+      "tags": "#stickynotes #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-08",
+    "picks": ["wifi-a-08-o3", "wifi-a-08-o5"],
+    "shout": { "line": 6, "text": "SEEN THE BILL 🧾" },
+    "cover": ["We're rehearsing", "a done meeting 🎭"],
+    "loop": ["Why practise your", "surprised face?"],
+    "hookText": ["CALL FROZEN", "The boss is stuck", "mid-word 😮"],
+    "chatter": ["from the top!", "look shocked", "never tell him", "one eye shut", "😮", "🎭", "learn your lines", "act natural"],
+    "burst": ["😮", "🖥️", "🤫", "🎭", "🧾"],
+    "post": {
+      "short": "We finished the meeting while the boss was frozen on screen. I said never tell him. Now the team is rehearsing it all for his return. 🎭",
+      "shortTags": "#meetings #nowifi",
+      "body": "The network drops mid video call and the boss freezes with one eye shut and his mouth in a perfect O. 😮\n\nYou have the team finish without him, then keep it secret. Everyone will redo it word for word with surprised faces. Martin's still needs work.\n\nCaught between meetings or limits? Chat with your bots and rehearse nothing at all.",
+      "ask": "Would you tell the boss? 👇",
+      "tags": "#videocall #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-09",
+    "picks": ["wifi-a-09-o3", "wifi-a-09-o5"],
+    "shout": { "line": 5, "text": "JUST WARM BREAD 🍞" },
+    "cover": ["My bot argued", "with a toaster 🍞"],
+    "loop": ["Why switch desks", "tonight?"],
+    "hookText": ["BEAN CLOUD LOST", "The coffee maker", "honks like a goose"],
+    "chatter": ["brutal.", "it purred!", "toaster heard", "not plugged in", "🍞", "😡", "sleep elsewhere", "goose noises"],
+    "burst": ["☕", "🪿", "🍞", "😡", "🏃"],
+    "post": {
+      "short": "The offline coffee machine sounded beaten, so I had my bot win it an argument. It picked on the toaster. The toaster is furious. ☕🍞",
+      "shortTags": "#devhumor #coffee",
+      "body": "The smart coffee machine can't reach the bean cloud and honks like a goose that lost a debate. ☕\n\nYou ask the bot to win an argument for it. It calls toast warm bread with a high opinion of itself. The coffee machine purrs, the unplugged toaster turns red, and the bot is changing desks.\n\nWork stalled? Stir up some appliance trouble with your bots.",
+      "ask": "Coffee or toast: whose side are you on? 👇",
+      "tags": "#coffeemachine #wifidown"
+    }
+  },
+  {
+    "thread": "wifi-a-10",
+    "picks": ["wifi-a-10-o3", "wifi-a-10-o4"],
+    "shout": { "line": 6, "text": "IT WAS SUNNY ☀️" },
+    "cover": ["Cake scout wrote:", "'carrot. sorry.'"],
+    "loop": ["What was on", "that napkin?"],
+    "hookText": ["OFFLINE!", "The party plan", "is out there 🎂"],
+    "chatter": ["brave Kevin", "not carrot", "take a scarf", "he's back!", "🥕", "☀️", "hero's welcome", "napkin news"],
+    "burst": ["🎂", "🥕", "🧣", "☂️", "☀️"],
+    "post": {
+      "short": "No Wi-Fi, and the party cake was being picked without us. I let Kevin go to the café. He returned with a napkin and bad news. 🥕",
+      "shortTags": "#officeparty #nowifi",
+      "body": "The group chat is choosing the cake on mobile data, somewhere in a café, without the office. 🎂\n\nKevin draws the short straw, packs for a two-minute walk, and you let him go. He comes back with a napkin that says carrot, sorry, and speaks of the sunny day like a survivor.\n\nWaiting for something to come back online? Plan a tiny adventure with your bots.",
+      "ask": "Which cake would you fight for? 👇",
+      "tags": "#cake #wifidown"
+    }
+  }
+]

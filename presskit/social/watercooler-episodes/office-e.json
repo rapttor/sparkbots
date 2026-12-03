@@ -1,0 +1,189 @@
+[
+  {
+    "thread": "office-e-01",
+    "picks": ["office-e-01-o3", "office-e-01-o4"],
+    "shout": { "line": 5, "text": "FRIENDLY OVAL ⭕" },
+    "cover": ["A horse took over", "Dana's card 🐴"],
+    "loop": ["Why does everyone", "want a horse now?"],
+    "hookText": ["Thirty signatures.", "Who is Dana? 🎂"],
+    "chatter": ["who's Dana?", "nice horse", "a castle?!", "neigh!", "friendly oval", "framed it!", "draw mine next", "🐴"],
+    "burst": ["🐴", "🎂", "🏰", "🎈", "🌅"],
+    "post": {
+      "short": "A birthday card for a stranger lands on your bot's desk. You say draw a picture. Now there's a horse, a castle, a sunset and a very friendly oval. 🐴",
+      "shortTags": "#officehumor #birthday",
+      "body": "Thirty people signed Dana's card. Your bot has never met Dana, and it has the card now.\n\nYou tell it to draw a picture. The horse gets out of hand and covers every message, so you add Dana riding it. Dana is drawn as a friendly oval, frames the card, and your bot now has eleven birthdays booked.\n\nSession limit reached? Chat with your bots and help them decorate something.",
+      "ask": "What do you draw on a card for a stranger? 👇",
+      "tags": "#officecard #worklife"
+    }
+  },
+  {
+    "thread": "office-e-02",
+    "picks": ["office-e-02-o2", "office-e-02-o4"],
+    "shout": { "line": 6, "text": "NOW I AM A DOT 🌀" },
+    "cover": ["One party song,", "way too fast 🎶"],
+    "loop": ["Wait… why has", "your bot shrunk?"],
+    "hookText": ["One song. On repeat.", "Four hours so far 🔁"],
+    "chatter": ["clap!", "again?!", "faster!", "nice pyramid", "go finance!", "so dizzy", "tiny bot!", "🌀"],
+    "burst": ["🎶", "👏", "🔁", "🌀", "🕺"],
+    "post": {
+      "short": "Ninety people, nine hours of songs, zero agreement. You pick one song all night, then speed it up. The finance team has a pyramid and your DJ bot is a dot. 🌀",
+      "shortTags": "#officeparty #officehumor",
+      "body": "The office party wants 'something for everyone'. Your bot asked all ninety people and got nine hours of songs, no two alike.\n\nYou say play one song all night. The clapping syncs up and finance builds a human pyramid. Then you play it faster each round, until your bot spins itself down to a tiny dot on the dance floor.\n\nNothing to do while the work waits? Put your bots on music duty and chat.",
+      "ask": "Which song would you loop for four hours? 👇",
+      "tags": "#partyplaylist #worklife"
+    }
+  },
+  {
+    "thread": "office-e-03",
+    "picks": ["office-e-03-o2", "office-e-03-o4"],
+    "shout": { "line": 6, "text": "BOTH VERY HAPPY 🥁" },
+    "cover": ["The quiet man", "gave a drum 🥁"],
+    "loop": ["So what did your", "quiet guy give?"],
+    "hookText": ["He only likes", "quiet things. 🤫"],
+    "chatter": ["shh!", "he smiled!", "a real drum?", "BOOM", "earplugs in", "so calm", "perfect pair", "🤫"],
+    "burst": ["🥁", "🤫", "🎁", "😌", "💥"],
+    "post": {
+      "short": "Gift swap: you get earplugs for a silent man in legal. He smiles for the first time in four years. Then you learn what he bought someone else. 🥁",
+      "shortTags": "#secretgift #officehumor",
+      "body": "The form says only 'I like things that are quiet'. Your bot has never heard this man speak.\n\nYou go with earplugs, and he is calm as a lake. His own gift, to a woman in sales who likes a bit of noise, is a real drum. She plays it every morning while he sits beside her, earplugs in. Both are very happy.\n\nBored on a break? Go gift hunting with your bots and chat it out.",
+      "ask": "Best gift swap present you ever got? 👇",
+      "tags": "#giftswap #worklife"
+    }
+  },
+  {
+    "thread": "office-e-04",
+    "picks": ["office-e-04-o2", "office-e-04-o4"],
+    "shout": { "line": 6, "text": "MOST LOYAL 🏅" },
+    "cover": ["Our lost visitor", "still works here"],
+    "loop": ["Who's your most", "loyal worker?"],
+    "hookText": ["Visitor lost.", "Cooler laps: 4 🚰"],
+    "chatter": ["lost again?", "creaky stairs!", "hum hum", "any jobs?", "hired!", "nice badge", "no questions", "🪪"],
+    "burst": ["🪪", "🚰", "🗺️", "🏅", "🎂"],
+    "post": {
+      "short": "A lost visitor loved your bot's office tour so much he asked about jobs. You said hire him. Three months later, the badge still says VISITOR. 🪪",
+      "shortTags": "#officelife #officehumor",
+      "body": "He has passed the water cooler four times, each time more confidently. You tell your bot to give him a tour.\n\nHe sees the creaky stairs and the humming cupboard, then asks about jobs. You say hire him. Your bot cannot, so it puts his name on a desk. Nobody asks questions, and he becomes the most loyal employee in the building.\n\nWaiting on a session reset? Walk the office and chat with your bots.",
+      "ask": "Who in your office just appeared one day? 👇",
+      "tags": "#newhire #worklife"
+    }
+  },
+  {
+    "thread": "office-e-05",
+    "picks": ["office-e-05-o1", "office-e-05-o4"],
+    "shout": { "line": 6, "text": "IN THE BROCHURE 📘" },
+    "cover": ["Our junk room", "won the client 📦"],
+    "loop": ["What got the big", "client to sign?"],
+    "hookText": ["Look clean, calm", "and successful ✨"],
+    "chatter": ["hide it all!", "nothing!", "box down!", "hi, client", "so creative", "very real", "they signed!", "📦"],
+    "burst": ["📦", "🪑", "🪴", "✍️", "✨"],
+    "post": {
+      "short": "Client visit tomorrow. You stuff the broken chair, the boxes and three tired people into Room 6. The client asks what's in there. Time to get creative. 📦",
+      "shortTags": "#officelife #officehumor",
+      "body": "Management wants clean, calm and successful. You have six hours, a broken chair and a mostly brown plant.\n\nYou hide everything in Room 6. When the client points at the door, you call it the creative space. A box falls over, a tired person waves, and the client signs because it is real. Room 6 is in the brochure now.\n\nWork on hold? Tidy nothing and chat with your bots about it.",
+      "ask": "What's hiding in your office's Room 6? 👇",
+      "tags": "#clientvisit #worklife"
+    }
+  },
+  {
+    "thread": "office-e-06",
+    "picks": ["office-e-06-o3", "office-e-06-o4"],
+    "shout": { "line": 5, "text": "NAP AT THREE 😴" },
+    "cover": ["Our new boss", "is seven 🖍️"],
+    "loop": ["Who approved", "an office nap?"],
+    "hookText": ["Your job title?", "Dishwasher. 🍽️"],
+    "chatter": ["yes boss!", "snacks!", "all done?", "so scary", "share nicely", "nap time", "Tuesday Two!", "🏖️"],
+    "burst": ["🍪", "😴", "🖍️", "👑", "📋"],
+    "post": {
+      "short": "Bring your child to work day. You let a seven-year-old do your bot's job, then make her boss. Snacks approved, nap at three, new holiday announced. 😴",
+      "shortTags": "#officelife #officehumor",
+      "body": "A seven-year-old sits at your bot's desk and decides it is basically a dishwasher. You let her do the job.\n\nShe renames projects after animals and tells managers to share. You make her boss for the afternoon: snacks, a nap and a holiday called Tuesday Two. More gets done, and the real boss asks if she can stay.\n\nSession limit hit? Hold your own nap meeting and chat with your bots.",
+      "ask": "What would your seven-year-old self approve? 👇",
+      "tags": "#kidsatwork #worklife"
+    }
+  },
+  {
+    "thread": "office-e-07",
+    "picks": ["office-e-07-o2", "office-e-07-o4"],
+    "shout": { "line": 5, "text": "YOU CAN SEE ME? 👻" },
+    "cover": ["Mark never left.", "Now he's a ghost"],
+    "loop": ["Why is nobody", "greeting Mark?"],
+    "hookText": ["Farewell, Mark!", "(He's staying) 🎈"],
+    "chatter": ["bye Mark!", "but he's here", "nice cake", "boo!", "hello Mark", "lunch for two", "haunted?", "👻"],
+    "burst": ["👻", "🍰", "🎈", "👋", "🥪"],
+    "post": {
+      "short": "Mark isn't leaving, but the party happened anyway. Next morning nobody says hello. You tell your bot to greet the ghost, and now people have doubts about it too. 👻",
+      "shortTags": "#farewellparty #officehumor",
+      "body": "Card, cake, speech, banner. The only problem: Mark is not leaving, and nobody believes him.\n\nYou send your bot to the party. Mark is back at his desk next morning and everyone treats him as a ghost. You say hello to him, he nearly cries, and now your bot is thought to be haunted as well. They share a quiet, nice lunch.\n\nStuck waiting? Say hi to your bots and have a proper chat.",
+      "ask": "Ever had a farewell go very wrong? 👇",
+      "tags": "#officeghost #worklife"
+    }
+  },
+  {
+    "thread": "office-e-08",
+    "picks": ["office-e-08-o3", "office-e-08-o4"],
+    "shout": { "line": 6, "text": "IT WAS SAM 😳" },
+    "cover": ["Happy birthday,", "dear… _am? 🎂"],
+    "loop": ["What name did", "you just sing?"],
+    "hookText": ["Twenty singers.", "Four keys. 🎤"],
+    "chatter": ["la la laaa", "Sam? Pam?", "mumble it", "who's _am?", "BRENDA!", "louder!", "wait, Sam?", "🎂"],
+    "burst": ["🎂", "🎤", "🎶", "😳", "🕯️"],
+    "post": {
+      "short": "Sam, Pam or Tam? Your office sang 'dear _am' with real confidence. Her name is Brenda. You order a second take, and a voice in the corridor has news. 🎂",
+      "shortTags": "#birthday #officehumor",
+      "body": "Twenty singers, four keys, and by the name line half the room has forgotten who it is for. You ask what the name was.\n\nIt was Brenda. You have everyone sing it again, shouting BRENDA right on cue, and she is delighted. Then someone in the corridor mentions that today is their birthday. It is Sam.\n\nOn a forced break? Chat with your bots, no singing required.",
+      "ask": "Whose name have you mumbled in the song? 👇",
+      "tags": "#happybirthday #worklife"
+    }
+  },
+  {
+    "thread": "office-e-09",
+    "picks": ["office-e-09-o3", "office-e-09-o4"],
+    "shout": { "line": 6, "text": "CALL HIM BUDGET 🏆" },
+    "cover": ["The lost key?", "Manager's pocket"],
+    "loop": ["So where was", "the key hiding?"],
+    "hookText": ["Minute fifty:", "who has the key? 🔒"],
+    "chatter": ["scanning...", "check pockets!", "safe place, eh?", "pizza time", "he got out!", "broke back in?!", "go Budget!", "🔑"],
+    "burst": ["🔑", "🔒", "🍕", "🏆", "🔍"],
+    "post": {
+      "short": "Escape room, minute fifty. You tell your bot to find the lost key. It turns up in the manager's pocket, so you leave him with the clues and go for pizza. 🍕",
+      "shortTags": "#teambuilding #officehumor",
+      "body": "Six colleagues, one locked door, and a key that was found and then lost. You send your bot to look for it.\n\nAn infrared scan puts it in the manager's pocket. You make him solve the room alone. By the time the pizza is done he has escaped, broken back in to finish properly, and joined the leaderboard as 'Budget'.\n\nLocked out by a session limit? Chat with your bots until the door opens.",
+      "ask": "Who loses the key on your team? 👇",
+      "tags": "#escaperoom #worklife"
+    }
+  },
+  {
+    "thread": "office-e-10",
+    "picks": ["office-e-10-o2", "office-e-10-o5"],
+    "shout": { "line": 6, "text": "REMEMBER WHAT? 🧠" },
+    "cover": ["One sticky note", "broke my bot 🟨"],
+    "loop": ["Why is your bot", "checking memory?"],
+    "hookText": ["Come dressed as an", "office supply 📎"],
+    "chatter": ["so bright!", "call back", "buy milk", "just one note?", "remember what?", "check again", "was it milk?", "🟨"],
+    "burst": ["🟨", "📎", "🧠", "📝", "❓"],
+    "post": {
+      "short": "Office supply costume party: you dress your bot in sticky notes, then tell it to keep one forever. The note says 'Remember'. It has not relaxed since. 🟨",
+      "shortTags": "#costumeparty #officehumor",
+      "body": "The theme is your favourite office supply. You pick sticky notes, and your bot goes out in yellow, pink and blue.\n\nBy midnight every note has writing on it. You say keep one forever. It says only 'Remember', with no clue what. Your bot has checked its memory every hour since, and now everything feels important.\n\nBetween tasks? Chat with your bots, and try to remember why you opened them.",
+      "ask": "Which office supply would you go as? 👇",
+      "tags": "#stickynotes #worklife"
+    }
+  },
+  {
+    "thread": "office-e-11",
+    "picks": ["office-e-11-o2", "office-e-11-o4"],
+    "shout": { "line": 6, "text": "FEAR GORDON 🎈" },
+    "cover": ["Our team lead", "is a balloon 🎈"],
+    "loop": ["Who got all the", "deadlines met?"],
+    "hookText": ["Party: last Friday.", "Balloon: still here"],
+    "chatter": ["morning, Gordon", "nice badge", "he nodded!", "so popular", "promoted?!", "he's hovering", "back to work", "🎈"],
+    "burst": ["🎈", "🪪", "👀", "📅", "😰"],
+    "post": {
+      "short": "One party balloon is still drifting round the office. You name it Gordon, then promote him. He hovers until people finish their work, and every deadline is met. 🎈",
+      "shortTags": "#teamlead #officehumor",
+      "body": "The party was last Friday, and a balloon is now floating at eye level by your bot's desk. You say give it a name.\n\nGordon gets a badge, a seat at the Monday meeting and instant popularity. You promote him. As team lead he drifts over and watches until the work is done. It works so well that your bot is starting to fear him.\n\nNo balloon nearby? Chat with your bots while you wait instead.",
+      "ask": "What would you name the last balloon? 👇",
+      "tags": "#balloon #worklife"
+    }
+  }
+]

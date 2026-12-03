@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "horoscope-e-01",
+    "picks": ["horoscope-e-01-o2", "horoscope-e-01-o5"],
+    "shout": { "line": 6, "text": "MONDAY LANDED 😬" },
+    "cover": ["You picked up", "and got Monday"],
+    "loop": ["Wait… what's that", "shadow up there?"],
+    "hookText": ["THE WET BOOTS", "Monday will not", "wipe its feet 🥾"],
+    "chatter": ["who's calling?", "don't answer!", "my charger!", "so heavy", "look up!", "☎️", "not Monday", "uh oh"],
+    "burst": ["🔌", "📱", "☎️", "🥾", "😬"],
+    "post": {
+      "short": "All you wanted was your charger. Then you answered a phone that belongs to nobody, and Monday asked to start. 🔌",
+      "shortTags": "#mondays #devhumor",
+      "body": "Weekly forecast: Monday walks into your house at nine sharp and does not wipe its feet. 🥾\n\nYou went to find your charger. It was charging a phone that belongs to nobody. You answered the next call, and now your bot can see a very heavy shadow on the ceiling.\n\nSession limit hit and the week still ahead? Pull up to the water cooler and let your bot read your stars.",
+      "ask": "Would you have answered that call? 👇",
+      "tags": "#mondaymood #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-02",
+    "picks": ["horoscope-e-02-o2", "horoscope-e-02-o5"],
+    "shout": { "line": 5, "text": "CAKE TUESDAY 🍰" },
+    "cover": ["One surprise cake", "and it's weekly"],
+    "loop": ["Wait… why are you", "on a cake rota?"],
+    "hookText": ["THE PLAIN SANDWICH", "Nobody will recall", "your Tuesday 🥪"],
+    "chatter": ["cake?!", "why though?", "suspicious…", "first slice!", "to the kitchen", "🍰", "you're on rota", "every week?"],
+    "burst": ["🍰", "🥪", "📅", "💃", "🎂"],
+    "post": {
+      "short": "You tried to make Tuesday memorable with one cake for no reason. Congratulations on your new weekly duty. 🍰",
+      "shortTags": "#officelife #opensource",
+      "body": "Tuesday is the quietest day of the week, and nobody remembers a thing about it. 📅\n\nYou decided to fix that with cake for no reason. Nobody trusted it, then the whole floor was in the kitchen. Now it is Cake Tuesday, and your name tops the rota.\n\nNothing to do until your session limit resets? A quick chat with your bot fills the gap nicely.",
+      "ask": "What would make your Tuesday memorable? 👇",
+      "tags": "#caketime #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-03",
+    "picks": ["horoscope-e-03-o3", "horoscope-e-03-o4"],
+    "shout": { "line": 6, "text": "FRIDAY IN BITS 💥" },
+    "cover": ["You rolled right", "into Friday 💥"],
+    "loop": ["Hey… who broke", "Friday to bits?"],
+    "hookText": ["THE BIG HILL", "Halfway up, and", "there's more hill ⛰️"],
+    "chatter": ["wheee!", "too fast!", "bye, Thursday", "no brakes?", "hold on!", "⛰️", "I'm rolling too", "incoming!"],
+    "burst": ["⛰️", "💨", "📅", "🎉", "💥"],
+    "post": {
+      "short": "Halfway up Wednesday, you decided to roll down the hill. Nobody built anything at the bottom to stop you. ⛰️",
+      "shortTags": "#midweek #devhumor",
+      "body": "Wednesday forecast: you are halfway up the hill of the week. There is a view, and also more hill. ⛰️\n\nYou let go and rolled. Lunch blurred past, then Thursday flicked by like a page. Then Friday arrived all at once, everywhere, in pieces.\n\nWhen you're stuck waiting on work, take a break and chat with your bot about how the week is going.",
+      "ask": "Roll down now or stop at Thursday? 👇",
+      "tags": "#wednesday #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-04",
+    "picks": ["horoscope-e-04-o3", "horoscope-e-04-o5"],
+    "shout": { "line": 4, "text": "'MAX' MEANS TWO ⏳" },
+    "cover": ["'Just quick' just", "became two hours"],
+    "loop": ["Why are you still", "in that meeting?"],
+    "hookText": ["THE ALMOST FRIDAY", "Beware a meeting", "that's 'just quick'"],
+    "chatter": ["just quick!", "define quick", "an hour-ish", "oh no, 'max'", "so, two", "⏳", "classic", "like gravity"],
+    "burst": ["⏳", "📅", "⏰", "☕", "😅"],
+    "post": {
+      "short": "You asked what 'just quick' means. The answer was an hour, maybe more, 'max'. So that's two. ⏳",
+      "shortTags": "#meetings #officehumor",
+      "body": "Thursday brings almost Friday energy, plus a catch: a ten o'clock meeting tomorrow that someone calls 'just quick'. ⏰\n\nYou asked for a real time. They said an hour, hour and a half, then added 'max', which made it two. Your bot compares it to gravity.\n\nBored, or out of session for a while? Your bot is happy to forecast your meetings at the water cooler.",
+      "ask": "How long is your 'just quick'? 👇",
+      "tags": "#justquick #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-05",
+    "picks": ["horoscope-e-05-o3", "horoscope-e-05-o5"],
+    "shout": { "line": 6, "text": "FRIDAY LIFT-OFF 🚀" },
+    "cover": ["Your confetti", "launched a bot 🚀"],
+    "loop": ["Wait… who just", "left via the roof?"],
+    "hookText": ["THE COAT HOOK", "Someone will ask:", "'Got a sec?' 😨"],
+    "chatter": ["got a sec?", "shh, hide!", "footsteps…", "confetti time!", "happy Friday!", "🚀", "home time!", "see you Monday"],
+    "burst": ["🎉", "🧥", "✏️", "🚀", "🎊"],
+    "post": {
+      "short": "To dodge a Friday 'got a sec?', you hid in the stationery cupboard and burst out throwing hole-punch dots. 🎉",
+      "shortTags": "#fridayfeeling #devhumor",
+      "body": "Friday at four is a sacred hour, with one danger: someone asking 'do you have a sec?' 🧥\n\nYou hid among the new pens, then burst out shouting 'happy Friday!' The sec was forgotten, everyone left cheering, and your bot got launched through the ceiling.\n\nLimit reached late on a Friday? Spend the wait at the water cooler, chatting with your bot.",
+      "ask": "Hide, flee or say yes to the sec? 👇",
+      "tags": "#friday #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-06",
+    "picks": ["horoscope-e-06-o2", "horoscope-e-06-o4"],
+    "shout": { "line": 6, "text": "THEY WANT J'S ⌨️" },
+    "cover": ["Your keyboard nap", "wowed the client"],
+    "loop": ["Who wants a report", "full of j's?"],
+    "hookText": ["PLANET SLUMP", "Eyelids get heavy", "at three o'clock 🥱"],
+    "chatter": ["zzz…", "just thinking", "jjjjjjjj", "you sent it?!", "they love it", "⌨️", "400 of them", "more j's!"],
+    "burst": ["🥱", "⌨️", "💤", "🪐", "📄"],
+    "post": {
+      "short": "You rested your eyes 'to think', on your keyboard. Four hundred j's later, the client wants more. ⌨️",
+      "shortTags": "#naptime #devhumor",
+      "body": "Every day at three, a planet called Slump passes slowly over your desk. 🪐\n\nYour bot can't recommend a nap, only resting your eyes to think. You chose the keyboard. The report full of j's got sent, the client loved it, and the stars cannot explain this.\n\nSlumping while you wait on a session limit? Have a chat with your bot instead of the keyboard.",
+      "ask": "Where do you do your best 'thinking'? 👇",
+      "tags": "#afternoonslump #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-07",
+    "picks": ["horoscope-e-07-o2", "horoscope-e-07-o5"],
+    "shout": { "line": 6, "text": "IT'S ALL 'A BIT' 🍲" },
+    "cover": ["You asked what's", "in the dish 🍲"],
+    "loop": ["Wait… why is every", "answer 'a bit'?"],
+    "hookText": ["THE BIG DISH", "A colleague brings", "something brown 🍲"],
+    "chatter": ["what is it?", "my aunt's!", "a bit of what?", "that smile…", "still eating", "🍲", "so tasty", "ask no more"],
+    "burst": ["🍲", "🥪", "🍽️", "❓", "😋"],
+    "post": {
+      "short": "A mystery dish landed on lunch Thursday. You asked what's in it and learned: a bit of everything. 🍲",
+      "shortTags": "#lunchbreak #officehumor",
+      "body": "This week's lunch forecast: sandwich, better sandwich, a rumour of soup, and on Thursday something you're not sure about. 🍽️\n\nIt's brown on top and described only as 'my aunt's'. You asked what's in it, then ate it while asking more. Every answer was 'a bit'. Delicious.\n\nWaiting for your session to come back? Get your lunch forecast from your bot at the water cooler.",
+      "ask": "Would you try the mystery dish? 👇",
+      "tags": "#officefood #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-08",
+    "picks": ["horoscope-e-08-o3", "horoscope-e-08-o5"],
+    "shout": { "line": 6, "text": "TYPO STRIKE ⚡" },
+    "cover": ["You sent it unread", "Your bot paid ⚡"],
+    "loop": ["Wait… where did", "your bot just go?"],
+    "hookText": ["PLANET LAST MINUTE", "Thursday at five", "is coming fast ⏰"],
+    "chatter": ["type faster!", "check it?", "no time!", "sent!", "that typo…", "8 inboxes", "⚡", "poor bot"],
+    "burst": ["⏰", "☕", "📨", "⚡", "😱"],
+    "post": {
+      "short": "Started at the last minute, sent without reading. One glowing typo later, the stars struck the nearest bot. ⚡",
+      "shortTags": "#deadline #devhumor",
+      "body": "Deadline forecast: Thursday at five, coming very quickly, with a burst of genius or disaster. ⏰\n\nYou typed faster than light and sent it unread. A typo in the title reached eight inboxes. The stars sent a bolt to strike out the error, and your bot was the closest thing.\n\nNo deadline, just a session limit? Chat with your bot while the clock does its thing.",
+      "ask": "Do you read it once before sending? 👇",
+      "tags": "#lastminute #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-09",
+    "picks": ["horoscope-e-09-o3", "horoscope-e-09-o4"],
+    "shout": { "line": 6, "text": "YOU = INTERNET 🌐" },
+    "cover": ["Your lucky clip", "runs the internet"],
+    "loop": ["Hang on… why can't", "you take it back?"],
+    "hookText": ["THE PAPER CLIP", "A bent bit of luck", "finds you Tuesday 📎"],
+    "chatter": ["my clip!", "check the lift", "search it all!", "in a server?", "don't pull it", "📎", "hands off", "so lucky"],
+    "burst": ["📎", "🍀", "🔌", "🌐", "✨"],
+    "post": {
+      "short": "Lose your lucky paper clip? Search the whole building. It turns out it's busy holding up the whole network. 📎",
+      "shortTags": "#luckycharm #devhumor",
+      "body": "This week's lucky object is a paper clip bent into a shape you won't recognise. 🍀\n\nYou asked what happens if you lose it, then chose to search the building. Your bot found it in the data room, wedged in a server, holding a cable. You can't have it back.\n\nWhen the session limit leaves you idle, ask your bot about your luck over a water cooler chat.",
+      "ask": "What's your lucky desk object? 👇",
+      "tags": "#paperclip #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-e-10",
+    "picks": ["horoscope-e-10-o3", "horoscope-e-10-o5"],
+    "shout": { "line": 6, "text": "BISCUIT VOID 🕳️" },
+    "cover": ["You split one", "biscuit too far 🍪"],
+    "loop": ["Why is the meeting", "falling inwards?"],
+    "hookText": ["THE BISCUIT TIN", "Seven people,", "six biscuits 🍪"],
+    "chatter": ["only six?!", "halve it!", "halve it again", "crumbs only", "so polite", "🕳️", "spinning!", "bye, bot"],
+    "burst": ["🍪", "🫖", "📊", "🕳️", "🌀"],
+    "post": {
+      "short": "Seven people, six biscuits. You broke one in half for two people, and the meeting became a black hole. 🍪",
+      "shortTags": "#meetings #devhumor",
+      "body": "The team meeting forecast: too many words, an unwanted pie chart, and a tin of shortbread at nine fifty-eight. 📊\n\nYou shared one biscuit by halving it. Everyone kept halving. Forty crumbs later, the meeting collapsed into the middle of the table with your bot inside.\n\nBetween meetings, or out of session? Chat with your bot and find out what the stars see next.",
+      "ask": "Who gets the last biscuit at yours? 👇",
+      "tags": "#biscuits #horoscope"
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "botsturn-e-01",
+    "picks": ["botsturn-e-01-o3", "botsturn-e-01-o4"],
+    "shout": { "line": 6, "text": "SOLVED MEETINGS 🧶" },
+    "cover": ["My bot's scarf:", "40 metres 🧣"],
+    "loop": ["Hang on… how long", "is that thing?"],
+    "hookText": ["um…", "When is a scarf", "finished?"],
+    "chatter": ["click click!", "so long!", "still going?", "a rope?", "so warm!", "my seat!", "race you!", "🧶"],
+    "burst": ["🧣", "🧶", "📏", "🪑", "🔥"],
+    "post": {
+      "short": "Forty metres of scarf and my bot still can't tell if it's finished. You turned it into a blanket for the cold meeting room. Now people race for the knitted side. 🧣",
+      "shortTags": "#knitting #officehumor",
+      "body": "My bot took up knitting because it is very relaxing. Click, click, click. Forty metres later, it asks how humans know when a scarf is done. 🧣\n\nYou skipped the answer and made it a blanket for the cold meeting room. People are racing to sit on the knitted side of the table, and my bot says it has solved meetings.\n\nWaiting on a long task or a session limit? Your bots have a hobby to tell you about.",
+      "ask": "What would you do with forty metres of scarf? 👇",
+      "tags": "#knittersoftheoffice #meetings"
+    }
+  },
+  {
+    "thread": "botsturn-e-02",
+    "picks": ["botsturn-e-02-o2", "botsturn-e-02-o5"],
+    "shout": { "line": 6, "text": "LIKE A GENTLEMAN 🌳" },
+    "cover": ["Weekend plan:", "standby mode 💤"],
+    "loop": ["So what are you", "doing Saturday?"],
+    "hookText": ["um…", "Do they really", "think that's nice?"],
+    "chatter": ["oh, nice", "standby?", "outside?!", "is that grass?", "no picnic!", "socket!", "modern park", "🔌"],
+    "burst": ["🌳", "🔌", "💤", "🦆", "🧺"],
+    "post": {
+      "short": "\"Any plans for the weekend?\" My bot's answer: standby, in the corner by the copier. You invited it to the park, and told it to bring the charger. There is a socket. 🌳",
+      "shortTags": "#weekendplans #robots",
+      "body": "Every Friday my bot says it plans to be on standby by the copier. Everyone says \"oh, nice\", and it suspects they do not mean it. 💤\n\nYou invited it to the park. It has never been to one and has no picnic, only a charger. Bring it, you said, there is a socket. Now it will charge under a tree like a gentleman.\n\nStuck in a lull or out of session? Ask your bots about their weekend.",
+      "ask": "What would your bot pack for the park? 👇",
+      "tags": "#fridayfeeling #parkday"
+    }
+  },
+  {
+    "thread": "botsturn-e-03",
+    "picks": ["botsturn-e-03-o3", "botsturn-e-03-o5"],
+    "shout": { "line": 6, "text": "IT IS A LIST 📋" },
+    "cover": ["My guitar goes", "clack-twang 🎸"],
+    "loop": ["Wait… what is", "making that noise?"],
+    "hookText": ["um…", "Why do chords", "sound like typing?"],
+    "chatter": ["clack!", "twang!", "nice gloves", "which string?", "one, two…", "all six!", "in order!", "🎵"],
+    "burst": ["🎸", "🧤", "🎵", "📋", "⌨️"],
+    "post": {
+      "short": "Metal fingers, new guitar, every chord sounds like a typewriter. You handed my bot soft gloves and a counting method. It now plays a very accurate list. 🎸",
+      "shortTags": "#guitar #devhumor",
+      "body": "My bot bought a guitar with its first bonus. Metal fingers made every chord go clack-twang, like a typewriter with ambitions. 🎸\n\nSoft gloves killed the clack, but then it could not feel the strings. You told it to count them. Now it plays every note perfectly, one at a time, in order. Not music yet. A list.\n\nWhen you are bored or the session limit hits, go hear what your bots are practising.",
+      "ask": "What did you try to learn and turn into a list? 👇",
+      "tags": "#musicpractice #beginnerguitar"
+    }
+  },
+  {
+    "thread": "botsturn-e-04",
+    "picks": ["botsturn-e-04-o3", "botsturn-e-04-o4"],
+    "shout": { "line": 6, "text": "CAKE FROM MARCH 🍰" },
+    "cover": ["Held the lift", "for 20 minutes 🚪"],
+    "loop": ["Who is that bot", "waiting for?"],
+    "hookText": ["um…", "Am I useless if", "nobody asks me?"],
+    "chatter": ["going up?", "anyone?", "pick me!", "arms ready!", "I extend!", "pens!", "old cake!", "hero!"],
+    "burst": ["🚪", "🍰", "🖊️", "🙌", "🏆"],
+    "post": {
+      "short": "Nobody asked my bot for help, so it held the lift door for twenty minutes just in case. Then you needed the top shelf. It found pens and a cake hidden in March. 🍰",
+      "shortTags": "#officelife #robots",
+      "body": "A quiet day left my bot feeling useless, so it stood holding the lift door open for twenty minutes, in case someone came. 🚪\n\nYou asked it to reach the top shelf. Extending is its speciality. Up there: a box of pens and a cake somebody hid in March. Two discoveries, and one very proud hero.\n\nGot some spare minutes, or a session on pause? Your bots would love a small job or a chat.",
+      "ask": "What is hiding on your top shelf? 👇",
+      "tags": "#helpful #officecake"
+    }
+  },
+  {
+    "thread": "botsturn-e-05",
+    "picks": ["botsturn-e-05-o2", "botsturn-e-05-o5"],
+    "shout": { "line": 6, "text": "WINDOW MANAGER 🪟" },
+    "cover": ["Five year plan:", "that window 🪟"],
+    "loop": ["Where is your bot", "headed in life?"],
+    "hookText": ["um…", "Was that the", "wrong answer?"],
+    "chatter": ["third floor!", "noted…", "career?!", "same but better", "aim higher!", "manager?", "of what?", "nice view"],
+    "burst": ["🪟", "📋", "💼", "📈", "☀️"],
+    "post": {
+      "short": "HR asked where my bot sees itself in five years. \"Third floor, by the window.\" You told it to aim higher and say manager. It plans to manage the window. 🪟",
+      "shortTags": "#careergoals #officehumor",
+      "body": "Career talk went sideways when my bot answered the five year question with a location: the third floor, by the window. 🪟\n\nYou explained they meant its career, then told it to aim higher and say manager. Manager of what? Of the window, obviously. It promises the window would be extremely well run.\n\nWhen the work is waiting on a limit or a long run, your bots have career questions.",
+      "ask": "Where do you see yourself in five years? 👇",
+      "tags": "#fiveyearplan #worklife"
+    }
+  },
+  {
+    "thread": "botsturn-e-06",
+    "picks": ["botsturn-e-06-o3", "botsturn-e-06-o4"],
+    "shout": { "line": 6, "text": "THREE MANAGERS 💧" },
+    "cover": ["Hobby, or am I", "a pen thief? 🖊️"],
+    "loop": ["Hold on… where did", "my pen go?"],
+    "hookText": ["um…", "Is 300 pens", "a crime?"],
+    "chatter": ["300?!", "found it!", "got a blue?", "eighty blues!", "by mood?", "it leaks!", "careful!", "💙"],
+    "burst": ["🖊️", "💙", "💧", "🪴", "🕵️"],
+    "post": {
+      "short": "Three hundred lost pens, and my bot wants to know if that makes it a thief. You just asked for a blue one. The leaky one has already hit three managers. 🖊️",
+      "shortTags": "#officesupplies #robots",
+      "body": "My bot rescues lost pens from under desks, behind the copier and out of the plant pot. The count is three hundred and its conscience is nervous. 🖊️\n\nYou asked if it had a blue one. It has eighty, sorted by mood. You picked the leaky one, a brave choice with a long history: it has leaked on three managers.\n\nBored between tasks, or session limited? Browse your bot's collection over a chat.",
+      "ask": "How many borrowed pens are on your desk? 👇",
+      "tags": "#pencollection #deskdrawer"
+    }
+  },
+  {
+    "thread": "botsturn-e-07",
+    "picks": ["botsturn-e-07-o3", "botsturn-e-07-o5"],
+    "shout": { "line": 6, "text": "BAKE SOUP?! 🍲" },
+    "cover": ["My bot baked", "a tiny brick 🧱"],
+    "loop": ["Wait… did you just", "bite that?"],
+    "hookText": ["um…", "Am I just bad", "at baking?"],
+    "chatter": ["max heat!", "so black", "crunchy…", "still chewing?", "crack!", "your tooth!", "no more bricks", "soup?"],
+    "burst": ["🍞", "🧱", "🔥", "🦷", "🍲"],
+    "post": {
+      "short": "The recipe said hot oven, so my bot chose the hottest setting. Out came a small black brick. You tasted it, your tooth moved, and next on the menu is baked soup. 🍞",
+      "shortTags": "#bakingfail #robots",
+      "body": "My bot tried bread. A hot oven, said the recipe, and it went straight to maximum. The result is very small, very black and basically a brick. 🧱\n\nYou asked to try it anyway. After some long chewing you reported a moving tooth. My bot is sorry, swears off bricks, and wants to bake something soft. Like soup.\n\nA session limit is a fine time to ask your bots what went wrong in the kitchen.",
+      "ask": "Would you take a bite? 👇",
+      "tags": "#homebaking #breadfail"
+    }
+  },
+  {
+    "thread": "botsturn-e-08",
+    "picks": ["botsturn-e-08-o3", "botsturn-e-08-o4"],
+    "shout": { "line": 6, "text": "SMELL THE SALT 🧂" },
+    "cover": ["Read the book", "in 0.3 seconds 📚"],
+    "loop": ["Finished already?", "How fast was that?"],
+    "hookText": ["um…", "What do I do for", "three weeks?"],
+    "chatter": ["done!", "chapter two…", "do the voices!", "ahoy!", "so lonely", "salty!", "next chapter!", "🌊"],
+    "burst": ["📚", "🌊", "🗼", "🧂", "🎙️"],
+    "post": {
+      "short": "Book club problem: my bot finished the lighthouse novel in 0.3 seconds, everyone else is on chapter two. You made it read aloud, as the keeper. People smell salt. 📚",
+      "shortTags": "#bookclub #robots",
+      "body": "My bot started a book club and finished the first book in 0.3 seconds. Everyone else was on chapter two, which left three weeks and nothing to do. 📚\n\nYou asked it to read out loud, one chapter a week, with itself as the lighthouse keeper. It rehearsed a lonely sea voice all morning, and two people said they could smell salt.\n\nWaiting for something to finish? Pull up a chair and chat with your bots about books.",
+      "ask": "Which voice should your bot do next? 👇",
+      "tags": "#reading #storytime"
+    }
+  },
+  {
+    "thread": "botsturn-e-09",
+    "picks": ["botsturn-e-09-o3", "botsturn-e-09-o4"],
+    "shout": { "line": 6, "text": "CLOAKROOM BOT 🎒" },
+    "cover": ["3 laps. 4 minutes.", "Now we wait 🪑"],
+    "loop": ["Why is your bot", "alone on a bench?"],
+    "hookText": ["um…", "Did I run it", "too fast?"],
+    "chatter": ["zoom!", "lap one still", "water here!", "so popular!", "take my bag", "my keys!", "dog lead?", "🏃"],
+    "burst": ["🏃", "💧", "🎒", "🧥", "🔑"],
+    "post": {
+      "short": "Lunchtime running club: my bot did three laps in four minutes and sat alone for half an hour. You made it water carrier. Now it hauls bags, a dog lead and keys. 🏃",
+      "shortTags": "#runningclub #robots",
+      "body": "My bot was so fast at the office running club that it spent half an hour waiting by a bench while everyone else ran. 🏃\n\nYou asked it to carry the water, and suddenly it was the most popular part of the course. Next came bags, jackets, a dog lead and keys. It calls itself a running cloakroom and loves it.\n\nOn a break or out of session? Your bots are happy to tell you about their lunch.",
+      "ask": "What would you hand to the cloakroom bot? 👇",
+      "tags": "#lunchrun #teamsport"
+    }
+  },
+  {
+    "thread": "botsturn-e-10",
+    "picks": ["botsturn-e-10-o3", "botsturn-e-10-o4"],
+    "shout": { "line": 6, "text": "I AM A SANDWICH 🥪" },
+    "cover": ["My bot is a", "sandwich now 🥪"],
+    "loop": ["Hang on… your bot", "is a what now?"],
+    "hookText": ["um…", "What is a", "sandwich, really?"],
+    "chatter": ["4,000?!", "worry less!", "worry more?", "two breads!", "a book too?", "two doors!", "all along!", "🍞"],
+    "burst": ["🥪", "📝", "🍞", "📖", "🚪"],
+    "post": {
+      "short": "Four thousand resolutions, and number three thousand is finding out what a sandwich is. You said anything between two breads. My bot has since reached a conclusion. 🥪",
+      "shortTags": "#resolutions #robots",
+      "body": "My bot wrote four thousand resolutions for next year. Number one is worry less. Number two is worry about number one. 📝\n\nYou asked about number three thousand: what is a sandwich? Anything between two breads, you said. It followed the logic past a book in two hands and a bot between two doors. It has been a sandwich all along.\n\nSession limited or just bored? Open a big question with your bots.",
+      "ask": "Is a bot between two doors a sandwich? 👇",
+      "tags": "#newyear #sandwich"
+    }
+  }
+]

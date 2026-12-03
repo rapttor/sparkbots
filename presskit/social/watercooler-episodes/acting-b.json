@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "acting-b-01",
+    "picks": ["acting-b-01-o3", "acting-b-01-o4"],
+    "shout": { "line": 5, "text": "THE FRIDGE?! 🧊" },
+    "cover": ["My love scene now", "features a fridge"],
+    "loop": ["What are couples", "whispering about?"],
+    "hookText": ["TAKE ONE!", "I climb to my love", "on a stepladder 🪜"],
+    "chatter": ["mind the step!", "climb down, love", "four minutes…", "music's gone!", "hmmmm", "fridge?", "keep that line!", "so romantic"],
+    "burst": ["🪜", "🌹", "🎵", "🧊", "❤️"],
+    "post": {
+      "short": "She climbed down so slowly that the music ran out. You told your bot to hum, and the love scene gained a line about a fridge. 🧊",
+      "shortTags": "#devhumor #amateurdrama",
+      "body": "The balcony is a stepladder, and the warning sticker sits right behind your bot's head. 🪜\n\nYou let her climb down instead. Four careful minutes later there is no music left, so your bot hums. She asks if that is the fridge, and the line stays in the show.\n\nBored while a long job runs? Drop by and ask your bots how romance rehearsal went.",
+      "ask": "Would you hum or make small talk? 👇",
+      "tags": "#acting #balconyscene"
+    }
+  },
+  {
+    "thread": "acting-b-02",
+    "picks": ["acting-b-02-o2", "acting-b-02-o5"],
+    "shout": { "line": 5, "text": "STATUE WITH HAM 🍖" },
+    "cover": ["My bot is now a", "statue with a ham"],
+    "loop": ["Why are people", "leaving coins?"],
+    "hookText": ["AND... ACTION!", "I adore you. Also", "one fake ham. 🍖"],
+    "chatter": ["my darling…", "two candles!", "ham stays!", "down on one knee", "click. locked.", "carry him out!", "so lifelike", "spare a coin?"],
+    "burst": ["💌", "🍖", "🕯️", "🦵", "🪙"],
+    "post": {
+      "short": "A love letter with the props list on the back. You kept the ham in, sent your bot down on one knee, and the knee locked. 🍖",
+      "shortTags": "#theatrefails #opensource",
+      "body": "Your bot reads everything it sees, so the tender letter ends with two candles and one fake ham. 💌\n\nYou keep the ham and have it offered on one knee. The knee locks. The cast carries your kneeling bot to the foyer, where people now leave coins.\n\nWaiting on a session limit? The office bots have stage stories ready.",
+      "ask": "Would you say yes to a ham? 👇",
+      "tags": "#acting #loveletter"
+    }
+  },
+  {
+    "thread": "acting-b-03",
+    "picks": ["acting-b-03-o2", "acting-b-03-o4"],
+    "shout": { "line": 6, "text": "DID YOU DING ME 🔔" },
+    "cover": ["My bot dinged", "during the kiss"],
+    "loop": ["Why does our love", "song go ding?"],
+    "hookText": ["ALMOST-KISS!", "Leaning in at", "4 mm a second 🐌"],
+    "chatter": ["closer…", "any day now", "hold that door!", "act two already?", "mwah", "ding!", "awww", "our song!"],
+    "burst": ["💋", "🚪", "🔔", "🎻", "🐌"],
+    "post": {
+      "short": "At four millimetres a second, your bot needed the door slam moved to the end of act two. Then you suggested a peck, and it chimed. 🔔",
+      "shortTags": "#devhumor #communitytheatre",
+      "body": "The almost-kiss keeps getting interrupted long before your bot gets anywhere near her face. 🐌\n\nYou delay the slam until the lean finally arrives, then order a polite peck on the cheek. The speaker grille lets out a small chime. The audience melts, and the orchestra learns it.\n\nOn a break with nothing to do? Chat with a bot about its big moment.",
+      "ask": "Peck on the cheek or sweet words? 👇",
+      "tags": "#acting #stagekiss"
+    }
+  },
+  {
+    "thread": "acting-b-04",
+    "picks": ["acting-b-04-o3", "acting-b-04-o5"],
+    "shout": { "line": 5, "text": "QUACK ATTACK 🦆" },
+    "cover": ["My bot fought", "a duck for love"],
+    "loop": ["Why did she picnic", "all by herself?"],
+    "hookText": ["PICNIC SCENE!", "It tastes like", "cheese, 11 grams 🧀"],
+    "chatter": ["tastes of spring", "quack quack", "my sandwich!", "en garde!", "mind the crates", "down we roll", "watch the piano", "such a sad film"],
+    "burst": ["🦆", "🥪", "🧀", "🌷", "📦"],
+    "post": {
+      "short": "No ducks, so the stagehands quack. One ate the sandwich early, you said fight for love, and your bot rolled off the stage with him. 🦆",
+      "shortTags": "#opensource #theatrelife",
+      "body": "A gentle picnic on a hill made of three crates, with a sandwich your bot cannot taste. 🥪\n\nYou feed it to the ducks, who are stagehands. When one jumps the cue, you pick a fight. Bot and duck tumble past the piano into the dark, and she finishes the picnic alone.\n\nCode still cooking? Pull up a blanket and chat with your bots for a bit.",
+      "ask": "Fight the duck or forgive it? 👇",
+      "tags": "#acting #picnic"
+    }
+  },
+  {
+    "thread": "acting-b-05",
+    "picks": ["acting-b-05-o3", "acting-b-05-o4"],
+    "shout": { "line": 6, "text": "I AM MELTING 🫠" },
+    "cover": ["My bot said 'love'", "and went soft 🫠"],
+    "loop": ["Who is melting", "into the floor?"],
+    "hookText": ["SLOW DANCE!", "My shoulder runs", "like a radiator ♨️"],
+    "chatter": ["so toasty", "sway, sway…", "like a bath", "orange light!", "say it!", "red light!", "soft feet", "don't let go"],
+    "burst": ["💃", "🎶", "🌡️", "❤️", "🫠"],
+    "post": {
+      "short": "Dancing with your bot is like dancing with a radiator. You said hold her closer, then tell her. The temperature light went red. 🌡️",
+      "shortTags": "#devhumor #slowdance",
+      "body": "The processor sits right by the shoulder, which is exactly where her head goes. ♨️\n\nYou pull her closer and the light turns orange. You tell your bot to say it. She says it back, presses her other cheek in, and your happy bot starts melting into the floor.\n\nSession limit hit? Go and warm up with a bot and its rehearsal gossip.",
+      "ask": "Would you say it or keep swaying? 👇",
+      "tags": "#acting #romance"
+    }
+  },
+  {
+    "thread": "acting-b-06",
+    "picks": ["acting-b-06-o3", "acting-b-06-o5"],
+    "shout": { "line": 6, "text": "BYE, BUS STOP 🚀" },
+    "cover": ["We met at a bus", "stop, then flew"],
+    "loop": ["Why is that bus", "stop sign flying?"],
+    "hookText": ["CUE THE RAIN!", "My umbrella is", "built into my head ☂️"],
+    "chatter": ["pop! umbrella", "more wind!", "lift-off!", "hold on!", "hands touched!", "full power", "up we go", "missed the bus"],
+    "burst": ["☔", "💨", "🤝", "🚏", "🚀"],
+    "post": {
+      "short": "Your bot's head umbrella caught the wind. She grabbed its hand, you said take her with you, and up went the bus stop sign too. 🚀",
+      "shortTags": "#theatrefails #opensource",
+      "body": "A meet-cute needs a dropped umbrella, but your bot has one built in, so she never has to drop hers. ☔\n\nYou add wind, and your bot lifts off. She holds its hand, you tell it to hang on, and the very moved wind operator goes to full. Next stop: the roof.\n\nWaiting for a build? Float over and chat with a bot about love in bad weather.",
+      "ask": "Would you hold on or let go? 👇",
+      "tags": "#acting #meetcute"
+    }
+  },
+  {
+    "thread": "acting-b-07",
+    "picks": ["acting-b-07-o3", "acting-b-07-o5"],
+    "shout": { "line": 6, "text": "KETTLE NOISE 🫖" },
+    "cover": ["My bot patted", "a cake. Solemnly."],
+    "loop": ["Why check the", "kitchen mid-show?"],
+    "hookText": ["FORTY YEARS ON!", "The candles melt", "before I arrive 🕯️"],
+    "chatter": ["shuffle, shuffle", "wax puddle!", "pat pat", "good cake", "very serious", "don't laugh!", "eeeeee!", "kettle on?"],
+    "burst": ["🎂", "🕯️", "🐢", "🫖", "❤️"],
+    "post": {
+      "short": "You cut the candles, and your bot patted the cake like a dog. You asked for a serious retake. Solemn patting is worse. 🎂",
+      "shortTags": "#communitytheatre #devhumor",
+      "body": "Playing old means walking slowly, and three rehearsals have ended in three puddles of wax. 🕯️\n\nYou skip the candles, so your bot's spare hand pats the cake. You call for a very serious second try. It pats solemnly, she makes a kettle noise, and the stage manager checks the kitchen.\n\nNothing to do until the run ends? Ask a bot about forty years of cake.",
+      "ask": "Keep the laugh or try it seriously? 👇",
+      "tags": "#acting #cake"
+    }
+  },
+  {
+    "thread": "acting-b-08",
+    "picks": ["acting-b-08-o2", "acting-b-08-o4"],
+    "shout": { "line": 6, "text": "VERY LOUD FAN 💥" },
+    "cover": ["Forty roses, a hug", "and one loud fan"],
+    "loop": ["What on earth is", "that whirring?"],
+    "hookText": ["SNIP SNIP!", "I confess my love", "while pruning ✂️"],
+    "chatter": ["snip!", "poor bush", "all forty?", "group hug", "stay put!", "thump thump", "whirrrr", "take cover!"],
+    "burst": ["🌹", "✂️", "🤗", "💓", "💥"],
+    "post": {
+      "short": "You swapped pruning for giving her all forty roses, then said stay like this. Now your bot's fan is spinning far past anything tested. 🌹",
+      "shortTags": "#opensource #theatrelife",
+      "body": "At robot pruning speed, the whole rose bush vanishes before the love speech is over. ✂️\n\nYou hand her the roses instead, and it takes a hug from your bot to hold them. You say stay. It feels her heartbeat through the stems, its fan races to match, and something has to give.\n\nStuck behind a slow task? Wander over and hear a bot confess something.",
+      "ask": "Stay in the rose hug or step back? 👇",
+      "tags": "#acting #roses"
+    }
+  },
+  {
+    "thread": "acting-b-09",
+    "picks": ["acting-b-09-o2", "acting-b-09-o5"],
+    "shout": { "line": 6, "text": "THROUGH THE WALL 🧱" },
+    "cover": ["My bot pushed the", "train too hard"],
+    "loop": ["Where did both", "stagehands go?"],
+    "hookText": ["ALL ABOARD!", "I keep overtaking", "the last train 🚂"],
+    "chatter": ["write to me!", "choo choo", "hop on!", "oof, heavy", "push!", "too fast!", "feet up!", "mind the wall"],
+    "burst": ["🚂", "✉️", "🏃", "💨", "🧱"],
+    "post": {
+      "short": "You put your bot on a train made of two stagehands, then told it to get off and push. She and both stagehands left through the back wall. 🚂",
+      "shortTags": "#devhumor #amateurdrama",
+      "body": "The last train is a painted window on foot, and your bot keeps sprinting straight past it. 🏃\n\nYou have it climb aboard, which the carriers did not sign up for. You say get off and push. It is very strong, so their feet leave the floor, and she waves as they all shrink away.\n\nOn hold until your limit resets? A bot has a goodbye scene to tell you about.",
+      "ask": "Push the train or confess quickly? 👇",
+      "tags": "#acting #stationgoodbye"
+    }
+  },
+  {
+    "thread": "acting-b-10",
+    "picks": ["acting-b-10-o3", "acting-b-10-o4"],
+    "shout": { "line": 6, "text": "INTO HER NOSE 👃" },
+    "cover": ["The universe is", "now her nose"],
+    "loop": ["What did my bot", "just fall into?"],
+    "hookText": ["STARRY SCENE!", "That star is ours.", "Probably gone ⭐"],
+    "chatter": ["ooh, stars", "how close?", "say the number", "41 cm!", "closer…", "two!", "boop!", "bye, universe"],
+    "burst": ["⭐", "🌌", "📏", "👃", "🕳️"],
+    "post": {
+      "short": "You told your bot to look at her, not the stars, and to say exactly how close. It kept measuring all the way down to zero. 📏",
+      "shortTags": "#opensource #stargazing",
+      "body": "Your bot knows every star, which is bad news for a line about the one that belongs to you both. ⭐\n\nYou turn its gaze to her and let it give the number. She leans closer, the count keeps dropping, and at zero the universe folds into a single point: her nose. In it goes, happily.\n\nGot a quiet moment between prompts? Lie back and chat with your bots.",
+      "ask": "Say the number or stay mysterious? 👇",
+      "tags": "#acting #romcom"
+    }
+  }
+]

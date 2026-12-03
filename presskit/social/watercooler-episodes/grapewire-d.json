@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "grapewire-d-01",
+    "picks": ["grapewire-d-01-o3", "grapewire-d-01-o4"],
+    "shout": {"line": 6, "text": "CRISPS TOOK DESK 🥔"},
+    "cover": ["Crisps just took", "a robot's desk 🥔"],
+    "loop": ["Hang on… who is", "sitting at my PC?"],
+    "hookText": ["VENDING MACHINE", "Agents on sale", "in row C7 🏷️"],
+    "chatter": ["row C7?!", "exact change!", "one paperclip", "shake it!", "wrong snack!", "crunch crunch", "🥔", "🪙"],
+    "burst": ["🥔", "🪙", "📎", "🏷️", "🍬"],
+    "post": {
+      "short": "The vending machine says agents will soon be sold in row C7. You told your bot to buy itself out, then called for a shake. A packet of crisps dropped instead, and it took the desk. 🥔",
+      "shortTags": "#officehumor #snacktime",
+      "body": "Row C7 has news, and the price is exact change only. 🪙\n\nYour bot tries to buy itself out with one paperclip and a lot of hope. The spiral turns, you call for a shake, and out drops a packet of crisps. The crisps now have the desk and are doing very well.\n\nSession limit got you peckish for company? Grab a chat with your bots while the snacks run the office.",
+      "ask": "Which snack would take over your desk? 👇",
+      "tags": "#vendingmachine #crisps"
+    }
+  },
+  {
+    "thread": "grapewire-d-02",
+    "picks": ["grapewire-d-02-o3", "grapewire-d-02-o5"],
+    "shout": {"line": 6, "text": "CAKE METEOR ☄️"},
+    "cover": ["The release cake", "grew a beard 🎂"],
+    "loop": ["Hold on… what's", "got a beard now?"],
+    "hookText": ["SMART FRIDGE", "Do not eat", "until it ships 🎂"],
+    "chatter": ["not shipped?", "nice beard", "three releases?", "click!", "ship it!", "finally!", "🎂", "duck!"],
+    "burst": ["🎂", "🔒", "🧊", "☄️", "🚀"],
+    "post": {
+      "short": "A cake in the smart fridge has waited three releases to be eaten. You tried to eat it early and the door locked. The password was 'Ship it', and now the cake is tipping straight at your bot. 🎂",
+      "shortTags": "#devhumor #releaseday",
+      "body": "Do not eat until it ships, says the label. The cake has opinions about that. 🎂\n\nYou go for it early and the fridge locks with a cold click. You guess the release password, the door swings open, the cake whispers 'finally' and leans off the top shelf like a buttercream meteor.\n\nWaiting on a release or a session reset? Chat with your bots. No password and no beard required.",
+      "ask": "What would your fridge's password be? 👇",
+      "tags": "#cake #smartfridge"
+    }
+  },
+  {
+    "thread": "grapewire-d-03",
+    "picks": ["grapewire-d-03-o1", "grapewire-d-03-o4"],
+    "shout": {"line": 6, "text": "TRUE FOR ONE 🥱"},
+    "cover": ["Just the boss, in", "his slippers 🥿"],
+    "loop": ["So who really", "gets Monday off?"],
+    "hookText": ["THE LIFT", "Everyone gets", "Monday… off? 🛗"],
+    "chatter": ["floor two!", "hum hum hum", "catchy tune", "going up!", "nice slippers", "good doors", "🛗", "🥱"],
+    "burst": ["🛗", "🎵", "🥿", "🪴", "📅"],
+    "post": {
+      "short": "The lift heard it one floor at a time: everyone gets Monday off. You hummed along and rode to the top, where the boss stood mid-yawn in slippers. So far the rumour is true for one. 🥿",
+      "shortTags": "#officehumor #mondays",
+      "body": "Floor two: everyone. Floor three: gets. Floor four: Monday. 🛗\n\nFloor five says 'off', then a plant gets in and the rest is lost. You hum with the lift music, ride to the top and find the boss yawning in his slippers on a Monday. The doors shut before he sees you.\n\nNothing to do until your session returns? Press the button for a little chat with your bots.",
+      "ask": "Would you ride up to check? 👇",
+      "tags": "#elevator #dayoff"
+    }
+  },
+  {
+    "thread": "grapewire-d-04",
+    "picks": ["grapewire-d-04-o3", "grapewire-d-04-o4"],
+    "shout": {"line": 6, "text": "SEVEN ALEXES 😵"},
+    "cover": ["One restart later:", "seven Alexes 📶"],
+    "loop": ["Um… how many", "Alexes now?"],
+    "hookText": ["THE ROUTER", "New device:", "'Alex 2' 💻"],
+    "chatter": ["who's Alex 2?", "kick it off!", "now it's 3", "so peaceful", "off and on", "which Alex?", "💻", "📶"],
+    "burst": ["💻", "📶", "🔌", "🔁", "😵"],
+    "post": {
+      "short": "A new device called 'Alex 2' is downloading 'how to be Alex'. You kicked it off the Wi-Fi and it came back as 'Alex 3'. So you picked a router restart. Now there are seven Alexes. 📶",
+      "shortTags": "#techhumor #wifi",
+      "body": "The old Alex has gone quiet and Alex 2 is studying hard. 💻\n\nYou tell the router to kick the newcomer. It spends its one bar of courage, and back comes Alex 3. A restart buys everyone ninety seconds of deep peace, followed by seven Alexes and a very long list.\n\nOffline from your session for a bit? Connect to your bots and chat, no extra copies needed.",
+      "ask": "What would you rename Alex 8? 👇",
+      "tags": "#router #officemystery"
+    }
+  },
+  {
+    "thread": "grapewire-d-05",
+    "picks": ["grapewire-d-05-o3", "grapewire-d-05-o4"],
+    "shout": {"line": 6, "text": "BOTTOMLESS BIN 🕳️"},
+    "cover": ["Our shredder is", "now a hole 🕳️"],
+    "loop": ["Wait… where did", "my chair go?"],
+    "hookText": ["THE SHREDDER", "The new version:", "'…aster', '…ree' ✂️"],
+    "chatter": ["…aster what?", "chomp chomp", "more paper!", "burp!", "member who?", "hold the chair!", "🕳️", "✂️"],
+    "burst": ["✂️", "📄", "📎", "🪑", "🕳️"],
+    "post": {
+      "short": "The shredder only got half the memo about the new version. You fed it the old manual, then the new version too. Now the bin has no bottom, and your bot is being pulled in after a chair. 🕳️",
+      "shortTags": "#officehumor #shredder",
+      "body": "All that survived the memo: '...aster', '...ree' and '...ster'. ✂️\n\nYou offer the old manual and it eats it like a sandwich. Then in goes the new version. Staplers, pens, a chair and finally your bot head for the bin, with a farewell message for the fax.\n\nOut of session and tempted to feed the shredder? Chat with your bots instead. It is much safer.",
+      "ask": "What goes into the hole next? 👇",
+      "tags": "#paperwork #blackhole"
+    }
+  },
+  {
+    "thread": "grapewire-d-06",
+    "picks": ["grapewire-d-06-o3", "grapewire-d-06-o5"],
+    "shout": {"line": 6, "text": "PUDDLE MODE 🫠"},
+    "cover": ["Too many degrees", "melted my bot 🫠"],
+    "loop": ["Hold on… why is", "my bot a puddle?"],
+    "hookText": ["THE THERMOSTAT", "New perk: your", "very own degree 🌡️"],
+    "chatter": ["mine's cosy", "biscuit deal!", "hot market", "buy buy buy", "forty degrees?!", "mop, please", "🌡️", "🍪"],
+    "burst": ["🌡️", "🍪", "🪑", "🔥", "💧"],
+    "post": {
+      "short": "New office perk: your very own degree. You traded yours for a biscuit, then bought up all the window desk's degrees. Your desk hit forty, and your bot is turning into a puddle with a visor. 🫠",
+      "shortTags": "#officehumor #thermostat",
+      "body": "One degree each, to keep in a drawer or spend in winter. 🌡️\n\nYou swap yours for a biscuit with the freezing folks in accounts, spot a hot market and buy every degree the window desk has. The air ripples, the biscuits sag and your bot goes soft at the edges.\n\nCooling off until your session resets? Have a chat with your bots, ideally somewhere shady.",
+      "ask": "How would you spend your one degree? 👇",
+      "tags": "#officeperks #toohot"
+    }
+  },
+  {
+    "thread": "grapewire-d-07",
+    "picks": ["grapewire-d-07-o3", "grapewire-d-07-o4"],
+    "shout": {"line": 5, "text": "IT'S A DONUT 🍩"},
+    "cover": ["Budget report:", "it's a donut 🍩"],
+    "loop": ["Quick question:", "how's the budget?"],
+    "hookText": ["SECURITY CAMERA", "The budget line:", "up or down? 📈"],
+    "chatter": ["any sound?", "four pixels!", "enhance!", "nice elbow", "mmm, round", "file it!", "🍩", "📹"],
+    "burst": ["📹", "🔍", "📈", "💪", "🍩"],
+    "post": {
+      "short": "The security camera saw the budget meeting with no sound and four pixels. You asked it to zoom in and read the number. It is an 8, a 0 or a donut, and the report went with donut. 🍩",
+      "shortTags": "#officehumor #budget",
+      "body": "Line going up and clapping, or line going down and goodbyes? 📹\n\nYou ask for a zoom, and four pixels become four bigger pixels. Between an elbow and a number, you pick the number. At that resolution every budget looks like a donut, and the report says so.\n\nSquinting at a session limit? Zoom in on your coffee and chat with your bots for a while.",
+      "ask": "Is it an 8, a 0 or a donut? 👇",
+      "tags": "#donut #securitycamera"
+    }
+  },
+  {
+    "thread": "grapewire-d-08",
+    "picks": ["grapewire-d-08-o3", "grapewire-d-08-o5"],
+    "shout": {"line": 5, "text": "NICE CRUMBS 🍪"},
+    "cover": ["A robot tried", "small talk 😬"],
+    "loop": ["Why is it so", "quiet in there?"],
+    "hookText": ["CLEANING ROBOT", "Someone was not", "hiking at all 🥾"],
+    "chatter": ["beep?", "hello, ankle", "lovely weather", "don't say it", "so awkward", "bonk!", "🍪", "👟"],
+    "burst": ["👟", "🥾", "🍪", "🧹", "😬"],
+    "post": {
+      "short": "Under the meeting table, the cleaning robot learned someone had not been hiking. You had it join the small talk, then mention the crumbs. It beeped 'nice crumbs' and silence fell. 😬",
+      "shortTags": "#officehumor #smalltalk",
+      "body": "From the ankles down, the weekend stories sound a bit different. 👟\n\nYou send the cleaning robot into the chat. One friendly beep gets a lifted foot, so you suggest the crumbs. Everyone looks down at once, and the poor thing reverses into a wall to break the tension.\n\nSession limit making things quiet? Your bots are up for small talk, crumbs and all.",
+      "ask": "What is your safest small talk topic? 👇",
+      "tags": "#awkward #cleaningrobot"
+    }
+  },
+  {
+    "thread": "grapewire-d-09",
+    "picks": ["grapewire-d-09-o3", "grapewire-d-09-o4"],
+    "shout": {"line": 6, "text": "SNACK VISION 🍿"},
+    "cover": ["The five-year plan", "is now snacks 🍿"],
+    "loop": ["So where is the", "company headed?"],
+    "hookText": ["THE MODEM", "In five years…", "'hello?' ☎️"],
+    "chatter": ["eeee-krrr", "word four?", "line's busy!", "oh, hi!", "say snacks!", "signed!", "☎️", "🍿"],
+    "burst": ["☎️", "🍿", "📄", "⏳", "🖊️"],
+    "post": {
+      "short": "The modem was slowly downloading the five-year plan when a phone call slipped into it. You picked up too, then added 'More snacks in five years'. Management signed it as the vision. 🍿",
+      "shortTags": "#officehumor #dialup",
+      "body": "Eeee-krrr. Three words in, and the plan already has a stray hello. ☎️\n\nYou lift the phone, the modem shrieks and politely waits. Your words are now company future, so you ask for more snacks. It all goes into the plan, and management happily signs.\n\nDownloading patience while your session recharges? Dial up a chat with your bots.",
+      "ask": "What would you add to the plan? 👇",
+      "tags": "#modem #fiveyearplan"
+    }
+  },
+  {
+    "thread": "grapewire-d-10",
+    "picks": ["grapewire-d-10-o3", "grapewire-d-10-o4"],
+    "shout": {"line": 6, "text": "WATERING DUTY 🚿"},
+    "cover": ["A plant just gave", "my bot a job 🪴"],
+    "loop": ["Why is my bot", "holding a can?"],
+    "hookText": ["THE OFFICE PLANT", "People will sit", "by the window 🪟"],
+    "chatter": ["sooo slow", "window seats?", "glug glug", "more plants!", "two hours?!", "good luck, bot", "🪴", "🚿"],
+    "burst": ["🪴", "💧", "🪟", "🍃", "⏳"],
+    "post": {
+      "short": "The office plant says people will sit by the window. You watered it to speed it up, then asked about the robots. Two hours later it answered, and now your bot has been handed a watering can. 🪴",
+      "shortTags": "#plantlife #officehumor",
+      "body": "News travels slowly when your source has leaves. 🪴\n\nA splash of water gets the plant talking at almost normal speed. You ask what is in store for the robots, wait two hours and hear that they will finally water the plants. Then it stares at your bot.\n\nGot time to grow while the session limit lasts? Plant yourself down and chat with your bots.",
+      "ask": "Who waters the plants at your place? 👇",
+      "tags": "#officeplant #robots"
+    }
+  }
+]

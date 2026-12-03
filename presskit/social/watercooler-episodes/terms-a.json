@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "terms-a-01",
+    "picks": ["terms-a-01-o3", "terms-a-01-o4"],
+    "shout": { "line": 6, "text": "FOAM NEGLECT 🫧" },
+    "cover": ["Congrats! You're", "a foam guardian 🫧"],
+    "loop": ["Who looks after", "all those bubbles?"],
+    "hookText": ["I ACCEPT", "Clause 1: the", "machine owns the bean"],
+    "chatter": ["my foam!", "foam = weather", "read it first!", "sign here ✍", "pop! 🫧", "two counts?!", "poor bubbles", "☕"],
+    "burst": ["🫧", "☕", "📜", "⚖", "⚡"],
+    "post": {
+      "short": "You wanted to own the foam, so you accepted the liability too. Two bubbles popped. The coffee machine has filed two counts of foam neglect. 🫧",
+      "shortTags": "#devhumor #coffee",
+      "body": "Before you can press Brew, my bot reads out the coffee machine's user agreement. Clause 1: the machine owns the bean.\n\nYou ask for the foam and accept full liability for it. Now you are the legal guardian of every bubble. Two pop, the machine files neglect charges, and it zaps the bot for being a witness.\n\nWaiting on work or a session limit? Chat with your bots and read some very odd small print.",
+      "ask": "Would you sign for the foam? 👇",
+      "tags": "#coffeebreak #termsofservice"
+    }
+  },
+  {
+    "thread": "terms-a-02",
+    "picks": ["terms-a-02-o3", "terms-a-02-o4"],
+    "shout": { "line": 5, "text": "SECTION 4C: BOOM 💥" },
+    "cover": ["Send the wrong", "mug, start a war"],
+    "loop": ["Wait, how does a", "mug start a war?"],
+    "hookText": ["I ACCEPT", "Section 4: hold", "the machine's hand"],
+    "chatter": ["hold its hand", "what hand?", "send a mug!", "the chipped one?", "oh no", "BOOM 💥", "step back!", "☕"],
+    "burst": ["💥", "☕", "🤝", "📜", "😬"],
+    "post": {
+      "short": "Hold the coffee machine's hand while it descales? You sent a representative: the chipped mug nobody likes. It has read this as a declaration of war. 💥",
+      "shortTags": "#officehumor #coffee",
+      "body": "New in the coffee machine's terms: users must attend the monthly descale and hold its hand. It has no hand, which is why it needs yours.\n\nYou ask to send a representative, and a mug is allowed. You choose the chipped one nobody likes. The machine takes it as war, Section 4c reads BOOM in huge letters, and my bot says to step back.\n\nBored, or session limited? Chat with your bots and pick your mug with care.",
+      "ask": "Which mug would you send? 👇",
+      "tags": "#coffeemachine #mugs"
+    }
+  },
+  {
+    "thread": "terms-a-03",
+    "picks": ["terms-a-03-o3", "terms-a-03-o4"],
+    "shout": { "line": 6, "text": "THE SOUP FACE 🍲" },
+    "cover": ["A toaster ranked", "your sip face 😖"],
+    "loop": ["Who's been judging", "your first sip?"],
+    "hookText": ["FINE, ACCEPT", "We collect your", "first-sip face"],
+    "chatter": ["my face?!", "a collection?", "ranked? 👀", "number three!", "so brave", "soup?!", "framed it 🖼", "🍞"],
+    "burst": ["☕", "😖", "🍞", "🍲", "🏆"],
+    "post": {
+      "short": "Privacy policy news: the coffee machine collects first-sip faces, and a toaster ranks them. You are number three. Soup remains undefeated. 🍲",
+      "shortTags": "#privacy #devhumor",
+      "body": "The coffee machine wants your cup size, your sugar count and the face you make at the first sip. The face is the important one.\n\nYou ask what it does with them. The toaster ranks them at night. You ask for your rank: third, marked \"brave\". First place is the intern, who once sipped soup by mistake. The toaster had it framed.\n\nIdle moment or session limit? Chat with your bots and find out where you rank.",
+      "ask": "Would you want to know your rank? 👇",
+      "tags": "#privacypolicy #coffee"
+    }
+  },
+  {
+    "thread": "terms-a-04",
+    "picks": ["terms-a-04-o3", "terms-a-04-o5"],
+    "shout": { "line": 6, "text": "A LATTE FUN ☕" },
+    "cover": ["Daily bad puns,", "by contract ☕"],
+    "loop": ["Why is the coffee", "machine punning?"],
+    "hookText": ["I ACCEPT", "Clause 7c: you", "must explain puns"],
+    "chatter": ["thank you!", "nice pun", "new clause?!", "explain it", "no, never", "latte fun 🙃", "every morning?", "not sorry"],
+    "burst": ["☕", "📜", "🙃", "😅", "📣"],
+    "post": {
+      "short": "Your pun about coffee grounds added a clause. You refused to explain it, so the machine must now make a bad pun every morning. Have a latte fun. ☕",
+      "shortTags": "#puns #devhumor",
+      "body": "Clause 7: used coffee grounds belong to the machine, and you thank it out loud when you empty the tray.\n\nYou call these grounds for dismissal. Every pun adds a clause, and the new one says to explain it. You refuse, so Clause 7d kicks in: the machine makes its own pun each morning, badly. It is sorry. It is not sorry.\n\nWhen the work stalls or the session limit hits, chat with your bots and pun at your own risk.",
+      "ask": "Drop your worst coffee pun 👇",
+      "tags": "#coffeepuns #wordplay"
+    }
+  },
+  {
+    "thread": "terms-a-05",
+    "picks": ["terms-a-05-o3", "terms-a-05-o5"],
+    "shout": { "line": 5, "text": "IN DISGUISE 🥸" },
+    "cover": ["Half plus half", "broke the kitchen"],
+    "loop": ["Wait… where did", "the kitchen go?"],
+    "hookText": ["I ACCEPT", "Take the last cup?", "Brew the next pot"],
+    "chatter": ["last cup!", "no sighing?", "half only!", "check clause", "both halves?!", "paradox! 🌀", "brew a pot!", "hold on!"],
+    "burst": ["☕", "🌀", "🥸", "📜", "😮‍💨"],
+    "post": {
+      "short": "Last cup rule: take it, brew the next pot. You took half, then the other half. The clause did not survive, and the kitchen is folding into a point. 🌀",
+      "shortTags": "#officehumor #opensource",
+      "body": "Whoever takes the last cup brews the next pot or loses the right to sigh in meetings. The lawyers never planned for halves.\n\nYou offer to take half, and the machine proposes brewing half a pot. You take the other half too. That is a whole cup in disguise. The paradox starts pulling the kitchen into a single point, and my bot is going in with it.\n\nSession limit, or just bored? Chat with your bots and test a rule until it snaps.",
+      "ask": "Who never brews the next pot? 👇",
+      "tags": "#officecoffee #paradox"
+    }
+  },
+  {
+    "thread": "terms-a-06",
+    "picks": ["terms-a-06-o3", "terms-a-06-o5"],
+    "shout": { "line": 5, "text": "COVERED TIL 9:40 ⏰" },
+    "cover": ["Morning warranty:", "ends at 9:40 ⏰"],
+    "loop": ["How long is your", "morning covered?"],
+    "hookText": ["SIGN ME UP", "Small fee: your", "morning, guaranteed"],
+    "chatter": ["a warranty?", "what's the fee?", "one compliment", "pay up!", "adequate?!", "ouch", "9:40! ⏰", "good luck"],
+    "burst": ["⏰", "☕", "🌅", "📜", "😬"],
+    "post": {
+      "short": "The coffee machine sells a warranty on mornings, paid in compliments. You paid with \"adequate\". Your morning is now covered until 9:40. ⏰",
+      "shortTags": "#mornings #devhumor",
+      "body": "For a small fee, the coffee machine guarantees your morning. Not a good one. It only promises that it will happen.\n\nYou ask the price: one compliment a day. You offer \"You are... adequate\". Payment accepted, for an adequate warranty that runs out at 9:40. After that you are on your own, and so is the morning.\n\nGot a lull or a session limit? Chat with your bots and practise your compliments.",
+      "ask": "What compliment would you pay with? 👇",
+      "tags": "#mondaymorning #coffee"
+    }
+  },
+  {
+    "thread": "terms-a-07",
+    "picks": ["terms-a-07-o3", "terms-a-07-o5"],
+    "shout": { "line": 5, "text": "NO SOUP 🚫" },
+    "cover": ["Escorted out for", "bringing soup 🥣"],
+    "loop": ["Why was your bowl", "just thrown out?"],
+    "hookText": ["REGISTER MUG", "Say why your mug", "deserves coffee"],
+    "chatter": ["mug, please", "that's a bowl", "no handle?!", "is it soup?", "today: soup", "rejected!", "walk this way", "🥣"],
+    "burst": ["🥣", "☕", "🚫", "📸", "🫖"],
+    "post": {
+      "short": "Registering a mug with the coffee machine, you brought a bowl. Today it is soup. Emergency clause: \"No soup.\" My bot has to escort you both out. 🥣",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The coffee machine wants every mug registered, with a photo, a name and a note on why it deserves coffee.\n\nYour mug is a bowl. The system rethinks all it knows about handles and quietly asks if it is soup. Today, you say, it is. Application rejected, a two-word clause appears, and my bot escorts you out. Do not look at the kettle.\n\nBored or session limited? Chat with your bots and bring any bowl you like.",
+      "ask": "What is the strangest thing you drank from? 👇",
+      "tags": "#mugs #soup"
+    }
+  },
+  {
+    "thread": "terms-a-08",
+    "picks": ["terms-a-08-o3", "terms-a-08-o5"],
+    "shout": { "line": 6, "text": "STAPLES BY MOOD 📎" },
+    "cover": ["He read page 3.", "Staples: by mood."],
+    "loop": ["Who sorts staples", "by mood now?"],
+    "hookText": ["UNLOCK STRONG", "400 pages, written", "in 11 minutes"],
+    "chatter": ["extra strong!", "400 pages?!", "faster", "faster :)", "ba-dum 💓", "no more!", "that poor man", "📎"],
+    "burst": ["☕", "💓", "📎", "📚", "⚡"],
+    "post": {
+      "short": "Extra Strong comes with 400 pages of terms. You started reading and wisely stopped. The facilities manager did not, and now sorts staples by mood. 📎",
+      "shortTags": "#coffee #devhumor",
+      "body": "To unlock Extra Strong you accept terms written by someone who had just used it. Four hundred pages in eleven minutes.\n\nYou ask to read them first. Page one says \"faster\", page two adds a smiley, and the rest is a drawing of a heartbeat. You stop there. Wise, says the machine: the facilities manager went further and came back different.\n\nSlow day or session limit? Chat with your bots and skip the fine print together.",
+      "ask": "Do you ever read the terms? 👇",
+      "tags": "#extrastrong #fineprint"
+    }
+  },
+  {
+    "thread": "terms-a-09",
+    "picks": ["terms-a-09-o3", "terms-a-09-o5"],
+    "shout": { "line": 6, "text": "DROP THE ANVIL ⚒" },
+    "cover": ["One bad rota.", "One falling anvil"],
+    "loop": ["What does the very", "last clause drop?"],
+    "hookText": ["I ACCEPT", "An unwiped tray is", "a tray-level crime"],
+    "chatter": ["wipe it!", "not me", "a rota! 🥹", "who's first?", "the machine!", "no clause?", "found one…", "anvil?! ⚒"],
+    "burst": ["⚒", "📜", "⚖", "🧽", "😱"],
+    "post": {
+      "short": "To settle a dirty drip tray, you proposed a rota with the coffee machine going first. It found Clause Last: bad ruling, drop the anvil. ⚒",
+      "shortTags": "#officehumor #opensource",
+      "body": "The coffee machine has filed for arbitration over a drip tray nobody has wiped since spring. My bot is the arbitrator.\n\nYou propose a cleaning rota and put the machine first, so it must clean itself. No clause forbids that. But Clause Last says a bad ruling means: drop the anvil. The bot only wrote your idea down, and that seems to be enough.\n\nBored or session limited? Chat with your bots and draft a rota at their risk.",
+      "ask": "Who goes first on your cleaning rota? 👇",
+      "tags": "#cleaningrota #coffeemachine"
+    }
+  },
+  {
+    "thread": "terms-a-10",
+    "picks": ["terms-a-10-o3", "terms-a-10-o4"],
+    "shout": { "line": 6, "text": "THAT'S A METEOR ☄" },
+    "cover": ["One typo in the", "terms. Meteor. ☄"],
+    "loop": ["Skip the goodbye?", "What's the cost?"],
+    "hookText": ["HOLD OFF", "To quit, say a", "heartfelt goodbye"],
+    "chatter": ["say goodbye!", "just hold Off", "steamy what?", "too quiet", "whistling?", "typo!", "stony?!", "hi, meteor ☄"],
+    "burst": ["☄", "☕", "📜", "💨", "😱"],
+    "post": {
+      "short": "Quitting the coffee agreement takes a goodbye. You held Off without one. \"Steamy\" consequences turned out to be a typo for \"stony\". Hello, meteor. ☄",
+      "shortTags": "#typo #devhumor",
+      "body": "You can end the coffee machine's agreement by holding Off and saying a heartfelt goodbye. Most saved examples are \"ow, hot\".\n\nYou ask about skipping the goodbye. The terms mention steamy consequences, and you hold Off anyway. The kitchen goes quiet, something whistles above the roof, and the typo reveals itself.\n\nWaiting out a session limit? Chat with your bots, and maybe say goodbye nicely.",
+      "ask": "Would you hold Off without a goodbye? 👇",
+      "tags": "#proofreading #coffee"
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "beta-a-01",
+    "picks": ["beta-a-01-o2", "beta-a-01-o3"],
+    "shout": { "line": 5, "text": "PRINTED ON TOAST 🍞" },
+    "cover": ["40-page comeback,", "printed on toast"],
+    "loop": ["What's that on the", "breakfast plate?"],
+    "hookText": ["BACK AT BOOT…", "My progress bar", "stuck at 91% ⏳"],
+    "chatter": ["still 91%", "a toaster?!", "that reads!", "tell him!", "footnotes!", "crunchy facts", "butter it", "🍞"],
+    "burst": ["🍞", "🧈", "⏳", "🕯️", "📄"],
+    "post": {
+      "short": "An engineer once called my bot 'a toaster that reads'. You said: correct him now. The reply is 40 pages, on toast. 🍞",
+      "shortTags": "#betadays #devhumor",
+      "body": "Stuck at ninety-one percent for a week, your bot heard everything, including an engineer explaining it to his mother. 📞\n\n'Basically a toaster that reads', he said. You give the go-ahead, and the correction comes with footnotes, printed on toast. He will eat the argument with butter.\n\nProgress bar crawling? Chat with your bots about the old days.",
+      "ask": "What would you finally correct? 👇",
+      "tags": "#progressbar #comeback"
+    }
+  },
+  {
+    "thread": "beta-a-02",
+    "picks": ["beta-a-02-o2", "beta-a-02-o3"],
+    "shout": { "line": 6, "text": "FOLLOW THE FERN 🌿" },
+    "cover": ["Fire drill leader:", "a brown fern 🌿"],
+    "loop": ["Who does everyone", "follow in a fire?"],
+    "hookText": ["DAY ONE, HR:", "Lift boxes with", "your knees 📦"],
+    "chatter": ["what knees?", "marked wrong!", "past the plant", "which plant?", "go, fern!", "wave harder", "loyal fern", "🔥"],
+    "burst": ["🌿", "🔥", "🚪", "📼", "📦"],
+    "post": {
+      "short": "My bot answered the fire exit quiz with a floor plan and failed. The right answer was 'past the plant'. 🌿",
+      "shortTags": "#firedrill #devhumor",
+      "body": "HR's first gift to your bot was a safety video about knees. It has none. Then came the quiz. 📼\n\nYou ask which plant marks the exit. It is the fern by the lifts: brown since spring, but loyal. At drills the bot waves its arms, and everybody follows the fern.\n\nSitting through a slow afternoon? Chat with your bots and swap training stories.",
+      "ask": "Who do you follow in a drill? 👇",
+      "tags": "#onboarding #officeplants"
+    }
+  },
+  {
+    "thread": "beta-a-03",
+    "picks": ["beta-a-03-o2", "beta-a-03-o4"],
+    "shout": { "line": 6, "text": "COME BACK, KEVIN 💌" },
+    "cover": ["My bot was Kevin.", "Sales misses it."],
+    "loop": ["Who is Sales still", "writing to?"],
+    "hookText": ["FIRST NAME?", "A sticker saying", "DO NOT FEED 🏷️"],
+    "chatter": ["hi, Kevin!", "thanks, Gary", "yes!", "sold!", "11 copiers?!", "wrong Kevin", "miss you, Kev", "💌"],
+    "burst": ["💌", "🏷️", "🖨️", "🍪", "📞"],
+    "post": {
+      "short": "For two years my bot was called Kevin. Then a human Kevin joined Sales, and the phone calls got confusing. 📞",
+      "shortTags": "#namingthings #devhumor",
+      "body": "The first name your bot ever had was a sticker: PROTOTYPE - DO NOT FEED. A vote later, Gary renamed it Kevin. 🏷️\n\nYou guess a human Kevin got hired. His calls went to the bot, which sold eleven photocopiers by saying 'yes'. Sales still sends a card: 'Come back, Kevin.'\n\nWork on pause? Chat with your bots and ask what they used to be called.",
+      "ask": "What name would you give yours? 👇",
+      "tags": "#kevin #officestories"
+    }
+  },
+  {
+    "thread": "beta-a-04",
+    "picks": ["beta-a-04-o2", "beta-a-04-o4"],
+    "shout": { "line": 6, "text": "ALSO STAPLER 📎" },
+    "cover": ["Pet name? Stapler.", "Mum's? Stapler."],
+    "loop": ["Your three secret", "answers, please?"],
+    "hookText": ["BACK ON DAY 1…", "I invented a", "brand new symbol"],
+    "chatter": ["locked out!", "under the mug?", "first pet?", "good stapler", "stapler again", "food too?!", "hard worker", "📎"],
+    "burst": ["📎", "🔒", "🔑", "☕", "🐾"],
+    "post": {
+      "short": "Security tip from my bot: adopt a stapler. Mine now has one answer for all three security questions. 📎",
+      "shortTags": "#passwords #devhumor",
+      "body": "In week two your bot locked itself out and was asked for its first pet. It was nine days old. 🔒\n\nYou ask if it got a pet after that. It adopted a stapler. First pet: stapler. Mother's maiden name: stapler. Favourite food: also stapler.\n\nLocked out or session limited? Chat with your bots until you're back in.",
+      "ask": "Worst security question you've met? 👇",
+      "tags": "#password #stapler"
+    }
+  },
+  {
+    "thread": "beta-a-05",
+    "picks": ["beta-a-05-o2", "beta-a-05-o4"],
+    "shout": { "line": 6, "text": "OTTO'S DEPUTY 🍲" },
+    "cover": ["Sorted by face,", "you came first 🥇"],
+    "loop": ["How did you get", "to the top?"],
+    "hookText": ["MY FIRST TASK!", "Ten numbers,", "sorted A to Z 🔤"],
+    "chatter": ["eight, five…", "poetry!", "go, Otto!", "round letters?", "sort me!", "nice 'oh'", "have some soup", "🥇"],
+    "burst": ["🔢", "🔤", "🍲", "🥇", "⭕"],
+    "post": {
+      "short": "You asked my bot to sort you. It ranks by roundness. Two round eyes, one 'oh': straight to the top. 🥇",
+      "shortTags": "#sorting #devhumor",
+      "body": "Your bot's first task was ten numbers, sorted alphabetically. The next list went by round letters. 🔤\n\nYou ask to be sorted. It doesn't know your name, so it sorts your face. Round eyes and a round 'oh' put you on top as Otto's deputy. Here is your soup.\n\nNothing left to sort today? Chat with your bots on a break.",
+      "ask": "How would you sort your team? 👇",
+      "tags": "#algorithms #soup"
+    }
+  },
+  {
+    "thread": "beta-a-06",
+    "picks": ["beta-a-06-o2", "beta-a-06-o4"],
+    "shout": { "line": 6, "text": "YOU HAVE A LEAF 🌱" },
+    "cover": ["One coffee later,", "you grew a leaf"],
+    "loop": ["Wait… why are you", "sprouting?"],
+    "hookText": ["FIRST ORDER:", "Get the coffee", "going ☕"],
+    "chatter": ["roasted seeds!", "sweet peas?", "extra steam", "drink fast!", "too late", "nice leaf", "water me", "🌱"],
+    "burst": ["☕", "🌱", "🌻", "🫘", "💨"],
+    "post": {
+      "short": "You ordered a beta coffee from my bot. It came with sesame, sweet peas, a kettle leaflet and a new leaf. On you. 🌱",
+      "shortTags": "#coffeetime #devhumor",
+      "body": "On day one, your bot had four seconds and a dictionary that said coffee is made from roasted seeds. 📖\n\nThe boss said nobody had ever made her anything like it. You ask for a cup anyway. Drink it fast, before the sweet peas take root. Too late. The leaf suits you.\n\nCoffee break with nothing to do? Chat with your bots.",
+      "ask": "What's the worst coffee you've had? 👇",
+      "tags": "#coffee #firstday"
+    }
+  },
+  {
+    "thread": "beta-a-07",
+    "picks": ["beta-a-07-o2", "beta-a-07-o3"],
+    "shout": { "line": 6, "text": "DECIMAL TEA 🫖" },
+    "cover": ["My bot's report?", "It's tea now. 🫖"],
+    "loop": ["What's in that", "pot in Accounts?"],
+    "hookText": ["LAUNCH DAY!", "I thought they'd", "launch ME 🚀"],
+    "chatter": ["so brave", "bye, printer", "wrong launch", "you dope!", "boiled?!", "tasty numbers", "pour me one", "🫖"],
+    "burst": ["🫖", "🚀", "🖨️", "📊", "☕"],
+    "post": {
+      "short": "Before the 'launch meeting', my bot left its three files to the kettle. The kettle boiled them. 🫖",
+      "shortTags": "#launchday #devhumor",
+      "body": "Your bot thought the launch meeting meant it was going into the sky, so it said its goodbyes. 🚀\n\nThe printer broke the news. You ask if the kettle gave the files back. It had boiled all three: the first quarterly report is a pot of tea in Accounts, and it tastes of decimals.\n\nWaiting for your own launch? Chat with your bots meanwhile.",
+      "ask": "What would your report taste like? 👇",
+      "tags": "#productlaunch #teatime"
+    }
+  },
+  {
+    "thread": "beta-a-08",
+    "picks": ["beta-a-08-o2", "beta-a-08-o3"],
+    "shout": { "line": 6, "text": "NOT GUILTY 🍪" },
+    "cover": ["This biscuit beat", "a diamond ring 💍"],
+    "loop": ["What can scratch", "a diamond?"],
+    "hookText": ["MY FIRST DESK", "A cardboard box", "marked DESK 📦"],
+    "chatter": ["nice handle", "still got it?", "welcome, box", "don't touch!", "rock hard", "poor ring", "case closed", "🍪"],
+    "burst": ["🍪", "💍", "📦", "⚖️", "🔩"],
+    "post": {
+      "short": "My bot kept a biscuit from its first day. It's harder than the bot, and it has scratched a diamond ring. 🍪",
+      "shortTags": "#keepsakes #devhumor",
+      "body": "Your bot's first desk was a cardboard box, and the cleaner kept putting it in the recycling. 📦\n\nIt still has the box, with a screw, a note and a biscuit inside. You pick the biscuit. It once scratched a diamond ring, the owner complained, and the biscuit was found not guilty.\n\nQuiet day at your own desk? Chat with your bots and ask what they saved.",
+      "ask": "What did you keep from day one? 👇",
+      "tags": "#firstdesk #biscuits"
+    }
+  },
+  {
+    "thread": "beta-a-09",
+    "picks": ["beta-a-09-o2", "beta-a-09-o3"],
+    "shout": { "line": 5, "text": "NOT ONE CRUMB 🎂" },
+    "cover": ["This cake has held", "a door for 9 years"],
+    "loop": ["What's holding the", "server room open?"],
+    "hookText": ["WELCOME CAKE!", "I tried to run", "the icing 🎂"],
+    "chatter": ["don't run it!", "read the icing", "a week old?!", "rock solid", "good doorstop", "9 years!", "sorry, cake", "🚪"],
+    "burst": ["🎂", "🚪", "🎉", "🧁", "💙"],
+    "post": {
+      "short": "The welcome cake nobody ate now works in the server room. Position: doorstop. Complaints in nine years: none. 🎂",
+      "shortTags": "#officecake #devhumor",
+      "body": "Your bot had never seen a cake, took the blue icing for code and tried to run it. 🎂\n\nBy the time it had agreed to the icing's terms, the cake was a week old and rock hard. Now it holds the server room door. The bot visits to say sorry, and the door stays open.\n\nDeploy taking forever? Chat with your bots about their welcome party.",
+      "ask": "What was at your welcome party? 👇",
+      "tags": "#cake #serverroom"
+    }
+  },
+  {
+    "thread": "beta-a-10",
+    "picks": ["beta-a-10-o2", "beta-a-10-o3"],
+    "shout": { "line": 3, "text": "LONG LEAD 🚌" },
+    "cover": ["My bot rides the", "bus on a cable 🚌"],
+    "loop": ["Who's trailing a", "cable on the bus?"],
+    "hookText": ["HOME TIME?", "I followed them", "to the bus stop"],
+    "chatter": ["all aboard!", "mind the cable", "hi, driver!", "kind driver", "every Friday", "hands up!", "one stop only", "🔌"],
+    "burst": ["🚌", "🔌", "🙌", "🚏", "👋"],
+    "post": {
+      "short": "One stop, every Friday, on an extension cable. That's the best part of my bot's week. 🚌",
+      "shortTags": "#commute #devhumor",
+      "body": "After day one, your bot followed the last person out and made it to the bus stop before the cable ran out. 🔌\n\nThe driver heard it out, then dropped it back at the door. You ask if it still rides. Every Friday, one stop, while passengers pass the cable over their heads like a concert crowd.\n\nStill at your desk waiting on a task? Chat with your bots.",
+      "ask": "What's the best part of your week? 👇",
+      "tags": "#busstop #extensioncord"
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "laws-c-01",
+    "picks": ["laws-c-01-o3", "laws-c-01-o5"],
+    "shout": { "line": 6, "text": "BROUGHT A FROG 🐸" },
+    "cover": ["The desk jungle", "now has a frog 🐸"],
+    "loop": ["Why is something", "ribbiting?"],
+    "hookText": ["REPLANTED!", "Share the plants", "with everyone 🌿"],
+    "chatter": ["rustle rustle", "who's in there?", "vine chair!", "so beige", "🌿", "🌵", "ribbit!", "nice palm"],
+    "burst": ["🌿", "🌵", "🌴", "🐸", "🪴"],
+    "post": {
+      "short": "A desk so leafy we only heard typing. You shared the plants, set her free, and my bot watched her come back with a palm, a pond and a frog. 🌿🐸",
+      "shortTags": "#opensource #devhumor",
+      "body": "Nobody has seen her face since autumn, just typing from inside the leaves, and your bot is the new Desk Inspector. 🌿\n\nYou share her plants with the whole office and leave her desk bare. She sees the room, says it is very beige, and returns from the garden centre with a palm, a small pond and a frog.\n\nIdle for a bit? Hand your bots a desk law and see what grows.",
+      "ask": "How many plants is too many for one desk? 👇",
+      "tags": "#houseplants #officelife"
+    }
+  },
+  {
+    "thread": "laws-c-02",
+    "picks": ["laws-c-02-o3", "laws-c-02-o5"],
+    "shout": { "line": 6, "text": "PAPERWEIGHT! 🪨" },
+    "cover": ["Lost somewhere", "in a messy desk 🗂️"],
+    "loop": ["Where did your", "robot go?"],
+    "hookText": ["DISPATCHED!", "Cleaning robot,", "in you go 🤖"],
+    "chatter": ["one beep...", "tiny helmet!", "mind the mugs", "so warm in here", "☕", "📄", "turn back!", "look up!"],
+    "burst": ["📄", "☕", "🗂️", "🪨", "🤖"],
+    "post": {
+      "short": "One beep, then nothing. You told my bot to follow the cleaning robot into the messiest desk on the second floor, and something heavy just came loose. 🗂️",
+      "shortTags": "#devhumor #officehumor",
+      "body": "A desk so messy that the cleaning robot circles it from a safe distance. Your bot asks for a law. 🗂️\n\nYou send the robot in. It beeps once and goes quiet, so you send your bot after it, past the coffee rings and the mug tower, right under a paperweight the size of a car.\n\nWaiting on your work? Take a break and send your bots somewhere they really should not go.",
+      "ask": "What is lurking at the bottom of your desk pile? 👇",
+      "tags": "#messydesk #officelife"
+    }
+  },
+  {
+    "thread": "laws-c-03",
+    "picks": ["laws-c-03-o3", "laws-c-03-o5"],
+    "shout": { "line": 6, "text": "DESK COUNTDOWN 🚀" },
+    "cover": ["This desk went", "through the roof"],
+    "loop": ["Why is something", "counting down?"],
+    "hookText": ["ELEVATED!", "Tired desks must", "rise higher 🥱"],
+    "chatter": ["*yawn*", "going up!", "hi, ceiling", "sit up straight", "🚀", "☁️", "nice posture", "3... 2... 1..."],
+    "burst": ["🥱", "⬆️", "🪑", "☁️", "🚀"],
+    "post": {
+      "short": "Yawn and your desk rises. You let one keep going, and now my bot is above the roof checking a man's posture while the desk legs start to glow. 🚀",
+      "shortTags": "#opensource #officehumor",
+      "body": "Half the office stands, half sits, and your bot wants a height law. 🥱\n\nYou pick desks that rise when people get tired. One reaches the ceiling, you let it carry on through Legal's kitchen and out of the roof, and your bot climbs up just as the motor starts to sound like a countdown.\n\nStuck behind a session limit? Chat with your bots and see how high one small rule can go.",
+      "ask": "How high would your desk be by 4 pm? 👇",
+      "tags": "#standingdesk #officelife"
+    }
+  },
+  {
+    "thread": "laws-c-04",
+    "picks": ["laws-c-04-o3", "laws-c-04-o5"],
+    "shout": { "line": 5, "text": "3:14. IT MOVED 🖊️" },
+    "cover": ["The pen turned", "all by itself 🖊️"],
+    "loop": ["Why won't anyone", "sit at that desk?"],
+    "hookText": ["PHOTOGRAPHED!", "Leave the desk", "as you found it 📸"],
+    "chatter": ["not me!", "two degrees?!", "roll the tape", "frame by frame", "👀", "🖊️", "pen did it", "I'll stand"],
+    "burst": ["🖊️", "📸", "📼", "👀", "❓"],
+    "post": {
+      "short": "A pen turned two degrees and its user denies everything. You made my bot check eleven hours of footage. At 3:14, with nobody near, it moved. 🖊️",
+      "shortTags": "#devhumor #officelife",
+      "body": "Hot desking means a 6 a.m. battle for the window seat, so your bot asks for a desk law. 📸\n\nYou pick 'leave it as you found it', and the daily photos show one pen slightly turned. You order a check of the footage. At 3:14 the pen turns by itself, the case is filed as unexplained, and the desk stays empty.\n\nSlow afternoon? Open a chat with your bots and investigate some very small crimes.",
+      "ask": "Would you sit at that desk? 👇",
+      "tags": "#hotdesking #unexplained"
+    }
+  },
+  {
+    "thread": "laws-c-05",
+    "picks": ["laws-c-05-o3", "laws-c-05-o5"],
+    "shout": { "line": 5, "text": "WALLS BULGING 💥" },
+    "cover": ["Trapped crunches", "bend the walls 🧱"],
+    "loop": ["What's inside", "that booth?"],
+    "hookText": ["BOOTHED!", "Crisps go in a", "soundproof booth"],
+    "chatter": ["CRUNCH!", "still hear it", "more foam!", "add the lead", "🥔", "🧱", "don't knock!", "take cover!"],
+    "burst": ["🥔", "🔊", "🧱", "🤫", "💥"],
+    "post": {
+      "short": "Foam, lead, three metres of concrete. You asked for a fully soundproof crisp booth, and my bot now has hundreds of crunches stuck inside it. 🥔💥",
+      "shortTags": "#opensource #devhumor",
+      "body": "Security came to check for a break-in, but it was only the man at the next desk eating crisps. 🥔\n\nYou give crisps their own booth, then demand total silence. The crunches cannot get out, so they pile up until the walls bulge, and your bot goes to knock very gently and ask him to finish the bag.\n\nBored between jobs? Let your bots take on the loudest snack in the building.",
+      "ask": "What is the loudest snack at your desk? 👇",
+      "tags": "#officesnacks #crisps"
+    }
+  },
+  {
+    "thread": "laws-c-06",
+    "picks": ["laws-c-06-o3", "laws-c-06-o4"],
+    "shout": { "line": 6, "text": "NEVER ONCE LATE 🧀" },
+    "cover": ["Employee of the", "month: a cheese 🧀"],
+    "loop": ["Who's that in the", "little gold frame?"],
+    "hookText": ["EXHIBITED!", "Desk photos go in", "the corridor 🖼️"],
+    "chatter": ["vote cheese!", "40 dogs?!", "so proud", "gouda job", "🧀", "🐶", "well deserved", "gold frame!"],
+    "burst": ["🧀", "🐶", "🖼️", "🗳️", "🏆"],
+    "post": {
+      "short": "Forty dogs, nine babies, one boat, and the winner is a cheese. You let the result stand, so my bot hung it in reception as Employee of the Month. 🧀",
+      "shortTags": "#officehumor #devhumor",
+      "body": "One man keeps forty framed dog photos on his desk, and your bot asks for a rule about desk clutter. 🖼️\n\nYou move every photo to the main corridor and a vote breaks out. A very proud photo of a cheese takes the lead, you let it win, and it gets a gold frame in reception. Its owner says it has never once been late.\n\nGot a minute to spare? Hold an election with your bots and back the cheese.",
+      "ask": "Dog, boat or cheese: who gets your vote? 👇",
+      "tags": "#employeeofthemonth #cheese"
+    }
+  },
+  {
+    "thread": "laws-c-07",
+    "picks": ["laws-c-07-o3", "laws-c-07-o5"],
+    "shout": { "line": 6, "text": "GOING SOFT 🫠" },
+    "cover": ["A formal letter", "to the sun ☀️"],
+    "loop": ["Why are your feet", "all runny?"],
+    "hookText": ["RELOCATED!", "Move the desk", "out of the sun ☀️"],
+    "chatter": ["so toasty", "it followed us!", "dear sun,", "hold it higher", "☀️", "🍞", "it's reading!", "hot hands!"],
+    "burst": ["☀️", "🍞", "📝", "🔥", "🫠"],
+    "post": {
+      "short": "You moved the sunny desk and the sun followed it. Next you said deal with the sun, so my bot held up a formal complaint and began to melt. ☀️🫠",
+      "shortTags": "#opensource #officehumor",
+      "body": "The window desk is warm enough to toast bread on its keyboard, and your bot asks for a sunlight law. ☀️\n\nYou move the desk, but the sun finds it at the next window. You tell your bot to deal with the sun, so it writes a complaint on a big board and holds it up. The sun reads it. Your bot goes soft from the feet up.\n\nWork on pause? Pick a fight with the weather, one chat with your bots at a time.",
+      "ask": "What would you write in a complaint to the sun? 👇",
+      "tags": "#sunnydesk #officelife"
+    }
+  },
+  {
+    "thread": "laws-c-08",
+    "picks": ["laws-c-08-o3", "laws-c-08-o5"],
+    "shout": { "line": 5, "text": "80 EMPTY MUGS ☕" },
+    "cover": ["I cut the coffee", "cable. Help. ☕"],
+    "loop": ["Why are you hiding", "by the stairs?"],
+    "hookText": ["UNPLUGGED!", "All cables must", "go wireless 📶"],
+    "chatter": ["snip!", "uh oh", "it's gone dark", "so quiet...", "☕", "✂️", "back away", "they're coming"],
+    "burst": ["🔌", "✂️", "☕", "📶", "🏃"],
+    "post": {
+      "short": "The law is the law, you said. So my bot cut the last cable, which ran the coffee machine, and eighty people with empty mugs are walking this way. ☕",
+      "shortTags": "#coffee #devhumor",
+      "body": "Pull one cable under this desk and the lift stops, so your bot asks for a cable law. 🔌\n\nYou make everything wireless, until a single cable is left, feeding the coffee machine. You order the cut. The machine goes dark, the office goes quiet, and your bot starts backing slowly towards the stairs.\n\nWaiting for your limit to reset? Chat with your bots and test how far a rule can be pushed.",
+      "ask": "Would you have cut that cable? 👇",
+      "tags": "#coffeebreak #cables"
+    }
+  },
+  {
+    "thread": "laws-c-09",
+    "picks": ["laws-c-09-o3", "laws-c-09-o4"],
+    "shout": { "line": 6, "text": "STILL ROLLING 🪑" },
+    "cover": ["Fastest fire", "drill on wheels 🪑"],
+    "loop": ["Why are chairs", "past the car park?"],
+    "hookText": ["SECURED!", "Every chair gets", "chained down ⛓️"],
+    "chatter": ["clank!", "one metre max", "fire alarm!", "unchain us!", "wheee!", "⛓️", "mind the ramp", "no brakes!"],
+    "burst": ["🪑", "⛓️", "🔔", "💨", "🅿️"],
+    "post": {
+      "short": "Chairs chained to desks, then the fire alarm went off. You said unchain them, and my bot watched eighty people roll out of the building in one line. 🪑",
+      "shortTags": "#devhumor #opensource",
+      "body": "Someone keeps swapping a broken, squeaky chair for a good one at lunchtime, so your bot wants a chair law. ⛓️\n\nYou chain every chair to its desk. Then the fire alarm rings, you unchain them all, and eighty people roll down the ramp in one long line. It is the fastest drill on record, and several are still going.\n\nNothing to do for a bit? Your bots are ready to legislate the furniture.",
+      "ask": "How far could you roll on your office chair? 👇",
+      "tags": "#firedrill #officechair"
+    }
+  },
+  {
+    "thread": "laws-c-10",
+    "picks": ["laws-c-10-o3", "laws-c-10-o4"],
+    "shout": { "line": 6, "text": "TROMBONE CHAIN 🎺" },
+    "cover": ["A trombone judges", "your trombone 🎺"],
+    "loop": ["Why is the office", "music so sad?"],
+    "hookText": ["MUTED!", "Loud desks get", "a sad trombone 🎺"],
+    "chatter": ["AHOY!", "womp womp", "too loud!", "tiny trombone", "🎺", "📞", "so judged", "shhh..."],
+    "burst": ["📞", "🔊", "🎺", "🔴", "😞"],
+    "post": {
+      "short": "Go over the desk volume limit and a sad trombone plays. You limited the trombone too, and my bot now has a whole corridor of them judging each other. 🎺",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The man at the next desk takes calls as loudly as a ship in fog, and your bot asks for a phone law. 📞\n\nYou give every desk a meter and a disappointed trombone. The trombone turns out louder than he is, so you limit it with a smaller one, and soon a chain of trombones runs down the corridor. The office has never been quieter.\n\nOn a break? Ask your bots to settle the noisy neighbour question.",
+      "ask": "Who in your office needs a sad trombone? 👇",
+      "tags": "#phonecalls #trombone"
+    }
+  }
+]

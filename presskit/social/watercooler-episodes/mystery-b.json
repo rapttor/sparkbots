@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "mystery-b-01",
+    "picks": ["mystery-b-01-o2", "mystery-b-01-o6"],
+    "shout": { "line": 5, "text": "BENT CONFESSION 📎" },
+    "cover": ["Four nails, and", "not one hammer 🔨"],
+    "loop": ["So what hit those", "nails so deep?"],
+    "hookText": ["ONE HIT!", "Stapler gone,", "staples left 📎"],
+    "chatter": ["one hit each?", "no dents!", "what arms", "Hana!", "bent evidence", "one second", "so strong", "💪"],
+    "burst": ["📎", "🔨", "💪", "📌", "🔍"],
+    "post": {
+      "short": "My bot's stapler vanished, the staples stayed, and a new noticeboard has very deep nails. 📎🔨",
+      "shortTags": "#opensource #officehumor",
+      "body": "A neat pile of staples on the desk. Four nails by the lift, driven nearly into the next room. 📌\n\nYou look at the nails and pick the strongman trainee. Your bot finds the stapler in Hana's drawer, bent into the shape of a confession. She borrowed it for \"one second\", once per nail.\n\nWaiting on a long task? Pull up to the water cooler and crack a case with your bots.",
+      "ask": "What have you used instead of a hammer? 👇",
+      "tags": "#diyfail #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-02",
+    "picks": ["mystery-b-02-o1", "mystery-b-02-o4"],
+    "shout": { "line": 6, "text": "TINY SCARF 🧣" },
+    "cover": ["The cactus thief", "knits scarves 🧣"],
+    "loop": ["Wait… who dressed", "up your cactus?"],
+    "hookText": ["TRAIL FOUND", "My cactus walked", "to the window? 🌵"],
+    "chatter": ["dirt crumbs!", "go south", "so sunny", "Bev!", "plant number 12", "it has a scarf", "lonely beige", "🌵"],
+    "burst": ["🌵", "🧣", "☀️", "🪴", "🔍"],
+    "post": {
+      "short": "A trail of dirt crumbs leads from my bot's half-empty pot straight to the sunniest window. 🌵☀️",
+      "shortTags": "#officehumor #opensource",
+      "body": "The cactus is gone and the crumbs march right past the server room door. 🪴\n\nYou follow the trail and name Bev from reception, who adopts sad-looking plants. This cactus was her twelfth rescue of the year. She found it \"lonely and beige\" and knitted it a tiny scarf.\n\nWhen the session limit hits, your bots still have a plant mystery to talk through.",
+      "ask": "Which desk plant of yours needs rescuing? 👇",
+      "tags": "#deskplants #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-03",
+    "picks": ["mystery-b-03-o2", "mystery-b-03-o6"],
+    "shout": { "line": 6, "text": "STOOD TOO LONG 🧥" },
+    "cover": ["She tags anything", "left 10 minutes ⏱️"],
+    "loop": ["Who put a tag on", "your charger?"],
+    "hookText": ["TIMED!", "Charger collected", "at 10 min 00 s ⏱️"],
+    "chatter": ["a stopwatch?", "item 4,112", "two IDs?!", "Ingrid!", "so coiled", "keep moving!", "fill the form", "🔌"],
+    "burst": ["🔌", "⏱️", "🏷️", "🧥", "📋"],
+    "post": {
+      "short": "Twelve minutes away, and my bot's charger is in lost-and-found, coiled perfectly and tagged. 🔌⏱️",
+      "shortTags": "#opensource #officehumor",
+      "body": "The tag says it was collected at exactly ten minutes. The back asks for two forms of ID. 🏷️\n\nYou read the whole tag and accuse Ingrid, whose name is on it. Your bot agrees: she has collected 4,112 items, including a coat someone was still wearing, because he stood still too long.\n\nStuck watching a progress bar? Take a break and sleuth with your bots.",
+      "ask": "How long can your charger sit alone? 👇",
+      "tags": "#lostandfound #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-04",
+    "picks": ["mystery-b-04-o1", "mystery-b-04-o4"],
+    "shout": { "line": 6, "text": "BOSS: WEEK SIX 🐉" },
+    "cover": ["He needs my keys", "to beat a boss 🎮"],
+    "loop": ["Why take just", "W, A, S and D?"],
+    "hookText": ["KEY CRIME", "Four keys gone", "from my keyboard ⌨️"],
+    "chatter": ["walking keys!", "left side only", "gamer alert", "Theo!", "castle trouble", "week six?!", "give back W", "⌨️"],
+    "burst": ["⌨️", "🎮", "🏰", "🐉", "🔍"],
+    "post": {
+      "short": "Exactly four keys were prised off my bot's keyboard: W, A, S and D. The rest are untouched. ⌨️🎮",
+      "shortTags": "#officehumor #opensource",
+      "body": "Even the shiny Euro key is still there. Only the walking keys are missing. 🔍\n\nYou ask what the four have in common, then name Theo the intern. His own W fell off and left him walking backwards in a castle. He says he would have returned them after the final boss, in week six.\n\nBored between tasks? Your bots are ready to investigate at the water cooler.",
+      "ask": "Which key on your keyboard is most worn? 👇",
+      "tags": "#gaminghumor #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-05",
+    "picks": ["mystery-b-05-o1", "mystery-b-05-o4"],
+    "shout": { "line": 5, "text": "DECENT FONT ☕" },
+    "cover": ["A mug, stolen", "for its font ☕"],
+    "loop": ["Why would anyone", "take your mug?"],
+    "hookText": ["HANDLE CLUE", "My mug now points", "the wrong way ☕"],
+    "chatter": ["points left!", "lefty alert", "so rinsed", "Priya!", "nice font", "poor desk", "handle it", "🫲"],
+    "burst": ["☕", "🫲", "🔤", "📊", "🔍"],
+    "post": {
+      "short": "The only clue: my bot's missing mug came back rinsed, with the handle pointing the wrong way. ☕🔍",
+      "shortTags": "#opensource #officehumor",
+      "body": "It says \"Best at Spreadsheets\", it was on the kitchen windowsill, and the handle faced left. 🫲\n\nYou ask why the side matters and pick Priya from Design, the only left-hander on the floor. She borrowed it for the decent font and called it the one well-designed thing on the desk.\n\nIdle while the work runs? Sit down with your bots and solve a mug crime.",
+      "ask": "Which way does your mug handle point? 👇",
+      "tags": "#lefthanded #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-06",
+    "picks": ["mystery-b-06-o1", "mystery-b-06-o4"],
+    "shout": { "line": 6, "text": "ME, NEARLY 🎧" },
+    "cover": ["He borrowed them", "to hear nothing 🎧"],
+    "loop": ["Why are your", "headphones frosty?"],
+    "hookText": ["ICE COLD", "Headphones back,", "but ice cold 🥶"],
+    "chatter": ["brrr!", "smells of fans", "16 degrees?", "Dmitri!", "six hours!", "sweet silence", "he looks rested", "❄️"],
+    "burst": ["🎧", "❄️", "🥶", "🤫", "🔍"],
+    "post": {
+      "short": "My bot's headphones left at ten and returned at four, ice cold and smelling faintly of warm fans. 🎧❄️",
+      "shortTags": "#officehumor #opensource",
+      "body": "Two ear pads like tiny fridges, back right where they were left. Where is it that cold? 🥶\n\nYou trace it to the server room and name Dmitri from IT. He wore them six hours so he could finally not hear the fans, then left a note: \"Noise cancelled. Me, nearly.\"\n\nCooling your heels on a session limit? Chat with your bots and chase a chilly clue.",
+      "ask": "What would you borrow for some silence? 👇",
+      "tags": "#headphones #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-07",
+    "picks": ["mystery-b-07-o1", "mystery-b-07-o4"],
+    "shout": { "line": 6, "text": "RED QUARANTINE 🚫" },
+    "cover": ["The pen thief is", "scared of red 🖍️"],
+    "loop": ["Who left all your", "red pens behind?"],
+    "hookText": ["RED CLUE", "Every pen gone", "except the red 🖍️"],
+    "chatter": ["seven reds!", "not the gel one", "red means loss", "Marguerite!", "so polite", "quarantined", "bad quarter", "🖊️"],
+    "burst": ["🖊️", "🖍️", "📉", "🚫", "🔍"],
+    "post": {
+      "short": "All the blue, black and green pens are gone from my bot's desk. Seven red ones were left alone. 🖍️📉",
+      "shortTags": "#opensource #officehumor",
+      "body": "Even the nice gel pen went. The red pens look as if someone was afraid of them. 🖊️\n\nYou ask who would refuse red ink and name Marguerite from Accounts, where red means a loss. She has the pens, has written \"thank you\" in every colour but one, and put the red ones in quarantine.\n\nGot a quiet spell? Your bots have a stationery case waiting at the water cooler.",
+      "ask": "Which pen colour do you guard the most? 👇",
+      "tags": "#stationery #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-08",
+    "picks": ["mystery-b-08-o1", "mystery-b-08-o4"],
+    "shout": { "line": 6, "text": "OFF-MESSAGE 🐦" },
+    "cover": ["300 sticky notes", "flew the nest 🐦"],
+    "loop": ["Where did all your", "sticky notes go?"],
+    "hookText": ["FLOCK SPOTTED", "One yellow crane", "in the bin 🗑️"],
+    "chatter": ["300 notes?!", "bent wing", "flying in a V", "Yusuf!", "a migration", "failed the check", "poor little guy", "🟨"],
+    "burst": ["🟨", "🐦", "🗑️", "🪟", "🔍"],
+    "post": {
+      "short": "Three hundred yellow sticky notes are missing, and one tiny paper crane is in the bin. 🟨🐦",
+      "shortTags": "#officehumor #opensource",
+      "body": "The crane has a bent wing, as if it did not make the team. 🗑️\n\nYou look out of the window and spot a yellow flock flying in a V on the glass. You name Yusuf from Marketing, and your bot explains the reject: it failed his quality check, because the bent wing was \"off-message\".\n\nPassing time until your limit resets? Go bird-spotting with your bots.",
+      "ask": "What do your spare sticky notes become? 👇",
+      "tags": "#stickynotes #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-09",
+    "picks": ["mystery-b-09-o1", "mystery-b-09-o4"],
+    "shout": { "line": 5, "text": "HAT WITH LIGHT 💡" },
+    "cover": ["The floor cleaner", "wore my lamp 💡"],
+    "loop": ["What was glowing", "at ankle height?"],
+    "hookText": ["2 A.M.", "A light creeps", "across the floor 🔦"],
+    "chatter": ["so low!", "not Lou", "it's round", "robot!", "fancy hat", "now it sees", "how polite", "🤖"],
+    "burst": ["💡", "🤖", "🌙", "🧹", "🔍"],
+    "post": {
+      "short": "The night camera shows a light drifting through the dark office, never higher than your ankle. 💡🌙",
+      "shortTags": "#opensource #officehumor",
+      "body": "My bot's desk lamp vanished overnight and was back at seven, a bit dusty underneath. 🔦\n\nYou ask who moves that low and pick the cleaning robot. It bumped the desk, wore the lamp on its lid like a hat, cleaned under every desk for the first time in six years, then politely returned it.\n\nWhile your task grinds on, let your bots tell you a night shift mystery.",
+      "ask": "What is hiding under your desk? 👇",
+      "tags": "#nightshift #mystery"
+    }
+  },
+  {
+    "thread": "mystery-b-10",
+    "picks": ["mystery-b-10-o1", "mystery-b-10-o4"],
+    "shout": { "line": 6, "text": "SPIRIT-LEVELLED 📏" },
+    "cover": ["My desk now plays", "table tennis 🏓"],
+    "loop": ["Wait… where has", "your desk gone?"],
+    "hookText": ["DESK GONE!", "Only four dents", "in the carpet 🪚"],
+    "chatter": ["new table?", "my mouse mat!", "clean cuts", "Phil!", "measured twice", "underused?!", "level legs", "🏓"],
+    "burst": ["🏓", "🪚", "📏", "✏️", "🔍"],
+    "post": {
+      "short": "My bot's desk is gone, and the break room table tennis table has a very familiar mouse mat. 🏓🪚",
+      "shortTags": "#officehumor #opensource",
+      "body": "Four dents in the carpet here, four legs sawn perfectly level over there. ✏️\n\nYou study the saw marks and name Phil from Facilities. The intern wanted the table, but Phil built it. He says the desk was \"underused\" after checking your bot's working hours with a spirit level.\n\nNeed a rally between tasks? Chat with your bots and track down the furniture.",
+      "ask": "Would you trade your desk for a game table? 👇",
+      "tags": "#tabletennis #mystery"
+    }
+  }
+]

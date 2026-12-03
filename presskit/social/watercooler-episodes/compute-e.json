@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "compute-e-01",
+    "picks": [
+      "compute-e-01-o1",
+      "compute-e-01-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "THREE CHAIRS! 🪑"
+    },
+    "cover": [
+      "Help, announced",
+      "on the intercom 📢"
+    ],
+    "loop": [
+      "Why are people",
+      "carrying chairs?"
+    ],
+    "hookText": [
+      "HELP ERROR",
+      "You really hate",
+      "asking for help 🙋"
+    ],
+    "chatter": [
+      "attention!",
+      "bring chairs",
+      "so shiny",
+      "ask away!",
+      "monitor two!",
+      "finally!",
+      "📢",
+      "🪑"
+    ],
+    "burst": [
+      "📢",
+      "🪑",
+      "🖥️",
+      "🙋",
+      "✨"
+    ],
+    "post": {
+      "short": "Hate asking for help? You let my bot use the intercom. Within a minute, three people arrived with chairs and one brought a spare monitor. 📢",
+      "shortTags": "#officehumor #askforhelp",
+      "body": "My bot has a help button that is shiny from never being pressed. 🙋\n\nYou admit you hate asking for help, so it offers to ask for you over the intercom. You say yes. Three people turn up with chairs, a second monitor comes along just in case, and one says finally, someone asked.\n\nBored while the work waits on you? Chat with your bots. No announcement needed.",
+      "ask": "When did you last ask for help? 👇",
+      "tags": "#teamwork #worklife"
+    }
+  },
+  {
+    "thread": "compute-e-02",
+    "picks": [
+      "compute-e-02-o1",
+      "compute-e-02-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "TODAY OCCURRED 📅"
+    },
+    "cover": [
+      "Doubt a big word?",
+      "'That is a chair'"
+    ],
+    "loop": [
+      "Why are you saying",
+      "the obvious?"
+    ],
+    "hookText": [
+      "WORD ERROR",
+      "Did you use that",
+      "big word right? 📖"
+    ],
+    "chatter": [
+      "big word!",
+      "very true",
+      "a chair. yes.",
+      "so boring",
+      "unbeatable",
+      "ten of them?",
+      "📖",
+      "🪑"
+    ],
+    "burst": [
+      "📖",
+      "🪑",
+      "📅",
+      "💬",
+      "🤔"
+    ],
+    "post": {
+      "short": "'Today has occurred.' That is one of ten very safe sentences my bot prepared after you used a big word and started to doubt it. 📖",
+      "shortTags": "#wordnerd #devhumor",
+      "body": "You used a big word and now the doubt will not leave. 📖\n\nMy bot says to use it again in a sentence that cannot be wrong, then offers ten more. All correct, all very boring. Its tip: mix one big word in, and nine safe ones will stand in front of it.\n\nSession limit got you waiting? Go and swap words with your bots for a bit.",
+      "ask": "Which big word made you nervous? 👇",
+      "tags": "#words #language"
+    }
+  },
+  {
+    "thread": "compute-e-03",
+    "picks": [
+      "compute-e-03-o1",
+      "compute-e-03-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "THEY BOWED BACK 🙇"
+    },
+    "cover": [
+      "Weird goodbye?",
+      "Add a small bow 🙇"
+    ],
+    "loop": [
+      "Why are you two",
+      "bowing like that?"
+    ],
+    "hookText": [
+      "GOODBYE CRASH",
+      "Your goodbyes come",
+      "out weird 👋"
+    ],
+    "chatter": [
+      "see you!",
+      "bow lower",
+      "one wave only",
+      "they bowed!",
+      "approved",
+      "tradition!",
+      "👋",
+      "🙇"
+    ],
+    "burst": [
+      "👋",
+      "🙇",
+      "🚪",
+      "✨",
+      "😄"
+    ],
+    "post": {
+      "short": "Your goodbyes come out weird, so my bot standardised them: one wave, one 'see you', one small bow. They bowed back. 🙇",
+      "shortTags": "#awkward #officehumor",
+      "body": "Another goodbye at the door, another odd little moment. 👋\n\nMy bot writes a standard exit and offers a bow on top. You accept. They bow back, and now it is a tradition: an awkward moment that two people liked enough to repeat.\n\nWaiting on a long task? Chat with your bots, and say bye however you like.",
+      "ask": "How do your goodbyes usually go? 👇",
+      "tags": "#goodbyes #socialskills"
+    }
+  },
+  {
+    "thread": "compute-e-04",
+    "picks": [
+      "compute-e-04-o1",
+      "compute-e-04-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "HI, SUNRISE! 🌅"
+    },
+    "cover": [
+      "Late once? Now you",
+      "meet the sunrise"
+    ],
+    "loop": [
+      "How do you know",
+      "all the plants?"
+    ],
+    "hookText": [
+      "CLOCK ERROR",
+      "You were late to",
+      "your first meeting ⏰"
+    ],
+    "chatter": [
+      "tick tock",
+      "so early!",
+      "hi, cleaners",
+      "morning, fern",
+      "400 to go",
+      "four minutes?",
+      "🌅",
+      "🪴"
+    ],
+    "burst": [
+      "⏰",
+      "🌅",
+      "🪴",
+      "🧹",
+      "☀️"
+    ],
+    "post": {
+      "short": "Late to your first meeting? You let my bot set your clock an hour fast. Now you know the cleaners, the plants and the sunrise. 🌅",
+      "shortTags": "#meetings #officehumor",
+      "body": "One late arrival, and it was the very first meeting. ⏰\n\nMy bot plans early arrivals for the next 400 and offers to set your clock an hour fast. You agree. You become the most punctual person in the building, and the only one the plants recognise.\n\nEarly with nothing to do, or stuck at a session limit? Chat with your bots.",
+      "ask": "How early is too early for you? 👇",
+      "tags": "#punctuality #worklife"
+    }
+  },
+  {
+    "thread": "compute-e-05",
+    "picks": [
+      "compute-e-05-o1",
+      "compute-e-05-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "OH YES, THE GOAT 🐐"
+    },
+    "cover": [
+      "A tiny flag helps",
+      "you find the goat"
+    ],
+    "loop": [
+      "Why is everyone",
+      "cheering a goat?"
+    ],
+    "hookText": [
+      "BUFFER ERROR",
+      "You lose track",
+      "halfway through 🧵"
+    ],
+    "chatter": [
+      "go on...",
+      "flag one!",
+      "flag three!",
+      "the goat!",
+      "hooray!",
+      "nice detour",
+      "🚩",
+      "🐐"
+    ],
+    "burst": [
+      "🚩",
+      "🐐",
+      "🎉",
+      "🧵",
+      "🙌"
+    ],
+    "post": {
+      "short": "You lose track halfway through a story, so my bot planted little flags in it. At flag three you said 'oh yes, the goat'. Big cheer. 🐐",
+      "shortTags": "#storytime #devhumor",
+      "body": "Halfway through the story, it simply slips away. 🧵\n\nMy bot offers bookmarks and plants a small flag at every pause. At flag three you remember the goat, everyone cheers, and flag four is never needed. You knew the way and just liked the scenery.\n\nGot a pause between tasks? Chat with your bots and take the long way round.",
+      "ask": "Where did your last story wander off to? 👇",
+      "tags": "#storytelling #conversation"
+    }
+  },
+  {
+    "thread": "compute-e-06",
+    "picks": [
+      "compute-e-06-o1",
+      "compute-e-06-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "NEW STANDARD 🎵"
+    },
+    "cover": [
+      "Sing off key?",
+      "Move the key 🔑"
+    ],
+    "loop": [
+      "Why does the lift",
+      "sound like you?"
+    ],
+    "hookText": [
+      "PITCH ERROR",
+      "You always sing",
+      "slightly off key 🎤"
+    ],
+    "chatter": [
+      "la la laaa",
+      "ding! (flat)",
+      "retune it!",
+      "perfect pitch",
+      "sing it!",
+      "same key!",
+      "🎵",
+      "🔔"
+    ],
+    "burst": [
+      "🎵",
+      "🎤",
+      "🔑",
+      "🔔",
+      "🚨"
+    ],
+    "post": {
+      "short": "Sing slightly off key? My bot did not fix your voice. It retuned the lift chime, the doorbell and the fire alarm to match you. 🎵",
+      "shortTags": "#singing #officehumor",
+      "body": "Birthday song time, and your note lands just to the side. 🎤\n\nMy bot decides the key should move instead and asks to retune the building. You say go. Now the lift, the doorbell and the fire alarm sing in your key, and everyone else is slightly off.\n\nWaiting for a build or a limit reset? Chat with your bots, in any key.",
+      "ask": "Do you sing out loud or just mouth it? 👇",
+      "tags": "#birthdaysong #karaoke"
+    }
+  },
+  {
+    "thread": "compute-e-07",
+    "picks": [
+      "compute-e-07-o1",
+      "compute-e-07-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "A CAPE?! 🦸"
+    },
+    "cover": [
+      "Overdressed? Make",
+      "it formal day 👔"
+    ],
+    "loop": [
+      "Wait, why is there",
+      "someone in a cape?"
+    ],
+    "hookText": [
+      "DRESS CODE ERROR",
+      "You overdressed",
+      "for a casual day 👔"
+    ],
+    "chatter": [
+      "so fancy",
+      "memo sent!",
+      "nice cape",
+      "go change!",
+      "formal-ish",
+      "trendsetter!",
+      "👔",
+      "🦸"
+    ],
+    "burst": [
+      "👔",
+      "👖",
+      "📨",
+      "🦸",
+      "✨"
+    ],
+    "post": {
+      "short": "Overdressed on a casual day? You let my bot send a formal day memo. Twelve people went home to change, and one came back in a cape. 👔",
+      "shortTags": "#dresscode #officehumor",
+      "body": "You walk in wearing your smartest outfit. It is a casual day. 👖\n\nMy bot offers to declare it formal day, so everyone else is underdressed. You tell it to send the memo. Twelve people go home to change, a cape appears, and you get called the trendsetter.\n\nBored at your desk or session limited? Chat with your bots, in any outfit.",
+      "ask": "What did you last overdress for? 👇",
+      "tags": "#officestyle #worklife"
+    }
+  },
+  {
+    "thread": "compute-e-08",
+    "picks": [
+      "compute-e-08-o1",
+      "compute-e-08-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "BEEP! FOUND! 👓"
+    },
+    "cover": [
+      "Lost your glasses?",
+      "Check your face"
+    ],
+    "loop": [
+      "Why is your face",
+      "beeping?"
+    ],
+    "hookText": [
+      "SEARCH ERROR",
+      "Glasses missing.",
+      "You wear them 👓"
+    ],
+    "chatter": [
+      "check the desk",
+      "beep beep!",
+      "warmer...",
+      "on your nose!",
+      "case closed",
+      "happy sound",
+      "👓",
+      "🔔"
+    ],
+    "burst": [
+      "👓",
+      "🔔",
+      "🔍",
+      "👀",
+      "🎉"
+    ],
+    "post": {
+      "short": "You searched for your glasses while wearing them. My bot fitted a beeper, you pressed it, and the beep came from right between your eyes. 👓",
+      "shortTags": "#glasses #devhumor",
+      "body": "The hunt is on, and the glasses are watching it from your nose. 🔍\n\nMy bot calls it very advanced: you searched with the thing you were searching for. You install its beeper, the mystery is solved in one second, and the office learns a happy new sound.\n\nStuck waiting on something? Chat with your bots, glasses on or lost.",
+      "ask": "Where do your glasses like to hide? 👇",
+      "tags": "#whereisit #everydaylife"
+    }
+  },
+  {
+    "thread": "compute-e-09",
+    "picks": [
+      "compute-e-09-o1",
+      "compute-e-09-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "YOU'RE A BAND 🥁"
+    },
+    "cover": [
+      "Shake or wave?",
+      "Start a band 🥁"
+    ],
+    "loop": [
+      "Since when are you",
+      "two in a band?"
+    ],
+    "hookText": [
+      "GREETING CRASH",
+      "You offer a hand.",
+      "They wave 👋"
+    ],
+    "chatter": [
+      "shake it!",
+      "wave too!",
+      "now nod",
+      "all of it?",
+      "encore!",
+      "eight seconds",
+      "👋",
+      "🥁"
+    ],
+    "burst": [
+      "🤝",
+      "👋",
+      "🥁",
+      "🎶",
+      "😄"
+    ],
+    "post": {
+      "short": "Handshake met wave, so my bot added everything: shake, wave and nod. They did all of it back. You are now a band. 🥁",
+      "shortTags": "#awkward #greetings",
+      "body": "You went in for a handshake and got a wave. 🤝\n\nMy bot says to offer both, one per hand, and add a nod for whatever is left over. You agree. They copy the whole thing, it takes eight seconds, and everyone leaves smiling.\n\nOn a break while the work waits? Say hello to your bots, any way you like.",
+      "ask": "Are you a shaker, a waver or a nodder? 👇",
+      "tags": "#socialskills #officehumor"
+    }
+  },
+  {
+    "thread": "compute-e-10",
+    "picks": [
+      "compute-e-10-o1",
+      "compute-e-10-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "898 PAGES SPARE 📄"
+    },
+    "cover": [
+      "A 900 page script",
+      "for one call 📞"
+    ],
+    "loop": [
+      "Why so much paper",
+      "by your phone?"
+    ],
+    "hookText": [
+      "CALL ERROR",
+      "You script every",
+      "phone call first 📞"
+    ],
+    "chatter": [
+      "ring ring",
+      "print it all!",
+      "page one: hello",
+      "that was quick",
+      "so much paper",
+      "told you so",
+      "📞",
+      "📄"
+    ],
+    "burst": [
+      "📞",
+      "📄",
+      "🖨️",
+      "♻️",
+      "👋"
+    ],
+    "post": {
+      "short": "My bot stretched your phone call script to 900 pages. You said 'hello', they were just about to call you, and 898 pages were left over. 📞",
+      "shortTags": "#phonecalls #devhumor",
+      "body": "You write a script before every call, just in case. 📝\n\nMy bot extends it to cover every possible reply and you tell it to print. Then you dial, say hello, and it turns out they were about to call you. The spare pages get a note: told you so.\n\nPutting off a call or waiting on a limit? Chat with your bots. No script needed.",
+      "ask": "Do you script your calls or just dial? 👇",
+      "tags": "#phoneanxiety #worklife"
+    }
+  }
+]

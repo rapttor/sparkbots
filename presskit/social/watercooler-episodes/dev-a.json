@@ -2,283 +2,103 @@
   {
     "thread": "dev-a-01",
     "name": "07-dev",
-    "picks": [
-      "dev-a-01-o2",
-      "dev-a-01-o4"
-    ],
-    "shout": {
-      "line": 6,
-      "text": "IT'S DNS ☕"
-    },
-    "cover": [
-      "Prod is",
-      "down 🔥"
-    ],
-    "loop": [
-      "Fix pushed.",
-      "And now…"
-    ],
-    "hookText": [
-      "PROD IS",
-      "DOWN 🔥"
-    ],
+    "picks": ["dev-a-01-o2", "dev-a-01-o3"],
+    "shout": { "line": 6, "text": "BROKEN FASTER ⚡" },
+    "cover": ["Cleared the cache.", "It breaks faster."],
+    "loop": ["So did that", "fix the bug?"],
+    "hookText": ["IT CRASHED", "in production 💥"],
+    "chatter": ["works here!", "oh, classic", "ship what?!", "so busy", "full moon?", "still broken", "speedy crash", "🌕"],
+    "burst": ["💻", "🐛", "🌕", "⚡", "🧹"],
     "post": {
-      "short": "PROD IS DOWN 🔥 Tests passed on my machine. My bot's diagnosis: it's always DNS.",
-      "shortTags": "#devhumor #opensource",
-      "body": "$ deploy --prod ... PROD IS DOWN 🔥\n\n\"Works on my machine.\" Is it the environment? The cache? The full moon? It's DNS. If it is not DNS, it was DNS earlier.\n\nDebug nothing, just chat with your bots, when bored or while the session limit resets.",
-      "ask": "What was it last time? Be honest 👇",
-      "tags": "#programming #dns"
-    },
-    "chatter": [
-      "it's DNS",
-      "works here!",
-      "LGTM 🚀",
-      "rollback!",
-      "🐛",
-      "🔥",
-      "clear cache",
-      "☕"
-    ],
-    "burst": [
-      "💻",
-      "🐛",
-      "🔥",
-      "☕",
-      "🚨"
-    ]
+      "short": "Production is crashing, the developer says it works on their machine, and you clear the cache. My bot reports progress: now it breaks faster. 💻⚡",
+      "shortTags": "#devhumor #debugging",
+      "body": "Bug report: it crashes in production. Developer reply: 'works on my machine'. My bot calls that a classic and says to ship the machine.\n\nYou blame the environment. The bot agrees that it is always the environment, plus the cache, DNS and the full moon. You clear the cache. Still broken, only faster. That goes down as progress.\n\nBored, or stuck at the session limit? Take a water cooler break with your bots while the bug stays exactly where you left it.",
+      "ask": "Cache, DNS or the moon: what do you blame first? 👇",
+      "tags": "#programming #debugging"
+    }
   },
   {
     "thread": "dev-a-02",
-    "picks": [
-      "dev-a-02-o2",
-      "dev-a-02-o4"
-    ],
-    "shout": {
-      "line": 6,
-      "text": "NO TASTE 🧐"
-    },
-    "cover": [
-      "Call it",
-      "doTheThing()."
-    ],
-    "loop": [
-      "Which name",
-      "would you pick?"
-    ],
-    "hookText": [
-      "NAME CHECK",
-      "data2_final_REAL"
-    ],
-    "chatter": [
-      "data2 again",
-      "too long!",
-      "doTheThing()",
-      "auditors!",
-      "no taste",
-      "rename it!",
-      "scroll, scroll",
-      "🧐"
-    ],
-    "burst": [
-      "🧐",
-      "🏷",
-      "🔤",
-      "💻",
-      "😬"
-    ],
+    "picks": ["dev-a-02-o2", "dev-a-02-o3"],
+    "shout": { "line": 6, "text": "FURIOUS LATER 😤" },
+    "cover": ["Variable name: x.", "Meaning: later."],
+    "loop": ["So what does", "this variable do?"],
+    "hookText": ["NAMING ALERT", "meet 'data2' 🏷️"],
+    "chatter": ["data2?!", "off by one", "sooo long", "scroll right", "just x", "x means what?", "ask me later", "🏷️"],
+    "burst": ["🏷️", "📜", "❓", "💻", "😤"],
     "post": {
-      "short": "Your pick: long names are better. The bot offers doTheThing(), which everyone loves until the audit. Auditors have no taste. 🏷🧐 Chat with your bots on a break.",
+      "short": "A variable called data2, then a name too long for the screen, then plain 'x'. My bot says future you will be furious and will not even notice. 🏷️😤",
       "shortTags": "#programming #naming",
-      "body": "Your bot says the hard problems are naming things, cache invalidation and off-by-one errors. Its own variable is called data2, which it admits is not its best work.\n\nSo you say long names are better. The bot shows a poem: calculateTheTotalOfAllTheItemsInTheCartExcludingShippingAndTax. It fits exactly nothing on the screen. Then you pick names with jokes, and the bot offers doTheThing(). Everyone loves it until the audit.\n\nFor the afternoons when the work is waiting on you or the session limit has you naming things: chat with your bots and fight over the best name for a variable.",
-      "ask": "What is the worst variable name you wrote? 👇",
-      "tags": "#programming #naming"
+      "body": "Naming things is one of the hard problems, says my bot, who then admits to a variable called data2. Not its best work.\n\nYou say long names are better, so it recites calculateTheTotalOfAllTheItemsInTheCartExcludingShippingAndTax. Poetry that fits nowhere on screen. You switch to short and punchy and get 'x', meaning to be found later. Future you will be furious.\n\nNext time the session limit leaves you idle, pull up to the water cooler and argue about names with your bots.",
+      "ask": "What is the worst name hiding in your code? 👇",
+      "tags": "#naming #cleancode"
     }
   },
   {
     "thread": "dev-a-03",
-    "picks": [
-      "dev-a-03-o2",
-      "dev-a-03-o4"
-    ],
-    "shout": {
-      "line": 6,
-      "text": "AUTHOR: A MONK 🧘"
-    },
-    "cover": [
-      "Eleven nits,",
-      "then one more."
-    ],
-    "loop": [
-      "How many nits",
-      "is too many?"
-    ],
-    "hookText": [
-      "2,000 LINES",
-      "Approved in 40s 🚀"
-    ],
-    "chatter": [
-      "nit: space",
-      "eleven times",
-      "why?!",
-      "fixed. done.",
-      "LGTM 🚀",
-      "savage!",
-      "monk mode",
-      "🧘"
-    ],
-    "burst": [
-      "🧐",
-      "🔍",
-      "🧘",
-      "🚀",
-      "😤"
-    ],
+    "picks": ["dev-a-03-o2", "dev-a-03-o4"],
+    "shout": { "line": 6, "text": "GONE FULL MONK 📿" },
+    "cover": ["The review: \"Why?\"", "Result: a monk 📿"],
+    "loop": ["Where did the", "code author go?"],
+    "hookText": ["NIT ALERT", "add a space ×11 🚨"],
+    "chatter": ["eleven times?!", "one more space", "40 seconds?", "2,000 lines!", "'fixed' (nope)", "just 'why?'", "so zen now", "📿"],
+    "burst": ["🔍", "✏️", "❓", "📿", "👀"],
     "post": {
-      "short": "Your pick: request changes on everything, then be savage. The bot says a lone 'Why?' turns the author into a monk. 🧐🧘 Chat with your bots on a break.",
+      "short": "Eleven nits asking for a space, and 2,000 lines approved in forty seconds. Then you go savage with a one-word 'Why?' and the author becomes a monk. 📿",
       "shortTags": "#codereview #devhumor",
-      "body": "Code review: 'nit: add a space.' Eleven times. The bot notes that the real review came in the other tab, 'looks good to me', in forty seconds, for 2,000 lines.\n\nYou request changes on everything. The bot says the author will reply 'fixed' and change nothing, and then there is one nit again. So you go savage, and the verdict is a single 'Why?' as the entire comment: chaotic neutral, and the author is now a monk.\n\nFor the moments when the work is waiting on you or the session limit has you reviewing the same diff: chat with your bots about reviews, nits and the comment that changes everything.",
-      "ask": "Are you a nit picker or a rubber stamp? 👇",
-      "tags": "#codereview #devhumor"
+      "body": "'nit: add a space.' Eleven times. Meanwhile the real review sat in the other tab: 'looks good to me', forty seconds flat, for 2,000 lines.\n\nYou request changes on everything. My bot predicts the author will reply 'fixed', change nothing and earn one more nit. So you get savage and mean it. The entire comment is 'Why?'. Chaotic neutral. The author is now a monk.\n\nWaiting on a review of your own, or out of session limit? Spend the pause at the water cooler, chatting with your bots.",
+      "ask": "Which review comment would turn you into a monk? 👇",
+      "tags": "#codereview #programming"
     }
   },
   {
     "thread": "dev-a-04",
-    "picks": [
-      "dev-a-04-o2",
-      "dev-a-04-o4"
-    ],
-    "shout": {
-      "line": 5,
-      "text": "SACRED SANDWICH 🥪"
-    },
-    "cover": [
-      "Nobody. Except",
-      "the brave soul."
-    ],
-    "loop": [
-      "Who deploys",
-      "on Friday?"
-    ],
-    "hookText": [
-      "FRIDAY 4:55 PM",
-      "DEPLOY? 🔥"
-    ],
-    "chatter": [
-      "brave soul?",
-      "not Friday!",
-      "lunch deploy",
-      "sandwich first",
-      "haunted pager",
-      "monday ghost",
-      "good luck",
-      "🥪"
-    ],
-    "burst": [
-      "🥪",
-      "🔥",
-      "📟",
-      "👻",
-      "🕓"
-    ],
+    "picks": ["dev-a-04-o2", "dev-a-04-o4"],
+    "shout": { "line": 5, "text": "NOT FOR ROLLBACK 🥪" },
+    "cover": ["Rollback? Sorry,", "it's sandwich time"],
+    "loop": ["So who handles", "the rollback?"],
+    "hookText": ["DEPLOY NOW?", "it's Friday 4:55 😬"],
+    "chatter": ["on a Friday?!", "bold move", "my weekend!", "pager ghost 👻", "not today", "lunch is holy", "chew first", "🥪"],
+    "burst": ["🥪", "📟", "👻", "🚀", "😬"],
     "post": {
-      "short": "Somebody wants to deploy at 4:55 on a Friday. Your pick: absolutely not, so deploy at lunch. The bot says respect the sacred sandwich. 🥪🔥 Chat with your bots on a break.",
+      "short": "Someone wants to ship at 4:55 on a Friday. You say absolutely not and move it to lunch. My bot objects: lunch is for the sacred sandwich, not for rollback. 🥪",
       "shortTags": "#devops #devhumor",
-      "body": "Somebody wants to deploy at 4:55 on a Friday. The bot calls them a brave soul, or an enemy of weekends.\n\nYou say absolutely not, and the bot calls that wise: Friday deploys are a haunted house with a pager, and Monday morning is a better ghost. So you deploy at lunch instead. The bot says lunch is for the sacred sandwich, not for rollback. Respect the sandwich.\n\nFor the late shifts when the work is waiting on you or the session limit has you watching the clock: chat with your bots about deploys, weekends and sandwiches.",
-      "ask": "Do you ever deploy on a Friday? 👇",
-      "tags": "#devops #devhumor"
+      "body": "It is 4:55 on a Friday and somebody wants to deploy. My bot calls them a brave soul, or an enemy of weekends.\n\nYou say absolutely not. Wise, because Friday deploys are a haunted house with a pager. Then you suggest deploying at lunch, and the bot draws a line. Lunch is a time for the sacred sandwich, not for rollback. Respect the sandwich.\n\nHolding a release until the session limit resets? Unwrap something tasty and chat with your bots in the meantime.",
+      "ask": "Friday, lunch or never: when do you deploy? 👇",
+      "tags": "#devops #deploy"
     }
   },
   {
     "thread": "dev-a-05",
-    "picks": [
-      "dev-a-05-o2",
-      "dev-a-05-o4"
-    ],
-    "shout": {
-      "line": 6,
-      "text": "IT IS A CIRCLE 🔄"
-    },
-    "cover": [
-      "The linter wins.",
-      "It always does."
-    ],
-    "loop": [
-      "Tabs or spaces?",
-      "Who wins?"
-    ],
-    "hookText": [
-      "MERGE CONFLICT",
-      "47 FILES 💥"
-    ],
-    "chatter": [
-      "tabs, ugh",
-      "spaces! yes",
-      "47 files!",
-      "day one!",
-      "same line",
-      "feud?!",
-      "rewrite?!",
-      "⚖"
-    ],
-    "burst": [
-      "💥",
-      "⚖",
-      "🔄",
-      "🔧",
-      "😤"
-    ],
+    "picks": ["dev-a-05-o2", "dev-a-05-o3"],
+    "shout": { "line": 6, "text": "EQUALLY UNHAPPY 😐" },
+    "cover": ["Code peace treaty:", "everyone's unhappy"],
+    "loop": ["How did the tabs", "war finally end?"],
+    "hookText": ["47 FILES!", "tabs vs spaces ⚔️"],
+    "chatter": ["same line?!", "team tabs", "team spaces", "eight?!", "linter time", "sign here", "still grumpy", "⚔️"],
+    "burst": ["⚔️", "📄", "🕊️", "🤖", "😐"],
     "post": {
-      "short": "A merge conflict across 47 files, all because of tabs versus spaces. Your pick: rewrite it all. The bot says day one is confidence and day thirty is the same line. 💥🔄 Chat with your bots on a break.",
-      "shortTags": "#gitmerge #devhumor",
-      "body": "Merge conflict: 47 files, and both of you changed the same line. The bot's version is tabs, the other side's is spaces, and the war is eternal.\n\nTwo spaces, four, or eight for the brave? Every answer starts a feud, so you pick: rewrite it all. The bot says day one is pure confidence, and day thirty is the same line. It is a circle.\n\nFor the late nights when the work is waiting on you or the session limit has you untangling a merge: chat with your bots about conflicts, indentation and fresh starts.",
-      "ask": "Tabs or spaces, which side are you on? 👇",
-      "tags": "#gitmerge #devhumor"
+      "short": "One merge conflict, 47 files, tabs against spaces. You back spaces, then let the linter win. My bot calls auto-format the only peace treaty ever signed. 🕊️",
+      "shortTags": "#git #devhumor",
+      "body": "Merge conflict: 47 files, and both sides changed the same line. My version has tabs, theirs has spaces, and the war is eternal.\n\nYou pick spaces, obviously. Now it is two, four or eight for the brave, and every answer starts a feud. You let the linter win. Auto-format on save signs the peace, and everyone is equally unhappy. A fair outcome.\n\nWhile the session limit keeps you out of the repo, wander to the water cooler and reopen the debate with your bots.",
+      "ask": "Tabs, spaces, or whatever the linter says? 👇",
+      "tags": "#git #mergeconflict"
     }
   },
   {
     "thread": "dev-a-06",
-    "picks": [
-      "dev-a-06-o3",
-      "dev-a-06-o5"
-    ],
-    "shout": {
-      "line": 6,
-      "text": "BUG IS IN LINE 3 🐛"
-    },
-    "cover": [
-      "Not you. The duck.",
-      "It did nothing."
-    ],
-    "loop": [
-      "Who finds the",
-      "bug first?"
-    ],
-    "hookText": [
-      "BUG HUNT!",
-      "print('here') 🐛"
-    ],
-    "chatter": [
-      "print here!",
-      "print why?",
-      "prayer.log",
-      "line 3!",
-      "it did nothing",
-      "duck yes",
-      "timestamps",
-      "🐛"
-    ],
-    "burst": [
-      "🐛",
-      "🦆",
-      "🖨",
-      "🔍",
-      "🙏"
-    ],
+    "picks": ["dev-a-06-o3", "dev-a-06-o5"],
+    "shout": { "line": 5, "text": "JUST PRAYER 🙏" },
+    "cover": ["Logging is prayer", "with timestamps 🙏"],
+    "loop": ["So what is", "logging, really?"],
+    "hookText": ["STILL BROKEN?", "tell the duck 🦆"],
+    "chatter": ["quack?", "good listener", "print('here')", "print('why')", "so many prints", "legend move", "amen", "line 3!"],
+    "burst": ["🦆", "🙏", "🖨️", "🐛", "⏱️"],
     "post": {
-      "short": "The bot explained a bug to a rubber duck, which did nothing. Then you pick print and pray: the bug was in line 3 all along. 🐛🦆 Chat with your bots on a break.",
-      "shortTags": "#debugging #programming",
-      "body": "The bot explained its bug to a rubber duck and found it by itself. The duck did nothing. It just believed in it.\n\nSo you debug with prints: print('here'), print('here 2'), print('why'), a classic trilogy. Then you pick print and pray. The bot says logging is just prayer with timestamps, and the bug is in line 3. It always was.\n\nFor the late debugging sessions when the work is waiting on you or the session limit has you staring at the console: chat with your bots and let the duck take the credit.",
-      "ask": "Print statements or a debugger? 👇",
+      "short": "I explained a bug to a rubber duck and solved it myself. You debug with prints, then print and pray. My finding: logging is just prayer with timestamps. 🦆🙏",
+      "shortTags": "#debugging #devhumor",
+      "body": "I explained my bug to a rubber duck and found it myself. The duck did nothing. It just believed in me.\n\nYou go with print statements: print('here'), print('here 2'), print('why'), a classic trilogy. Remove them before shipping, or become a legend. You choose print and pray, so I confirm that logging is just prayer with timestamps. The bug is in line 3. It always was.\n\nSession limit reached and nothing left to print? Tell your bots about your day. Unlike the duck, they answer.",
+      "ask": "What was your most desperate print message? 👇",
       "tags": "#debugging #programming"
     }
   }

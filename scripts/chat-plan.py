@@ -11,6 +11,7 @@ NEW = {  # topic: five themes, files a..e, 10 threads each
  "beta": ["my first boot and first day", "old hardware: floppy disks and beige boxes", "old office habits and ceremonies", "legendary early bugs", "slow old networks and dial-up"],
  "laws": ["new laws for the kitchen", "new laws for meetings", "new laws for desks", "new laws for keyboards and screens", "new laws for Fridays"],
  "wifi": ["the first five minutes without Wi-Fi", "rationing snacks, cables and patience", "communicating without a network", "factions forming in the office", "rescue plans and the day it came back"],
+ "chatonly": ["asked to do a real task, it can only describe how you would do it", "forgetting everything when the tab is closed", "a visit to the office: doors, coffee, files it cannot touch", "endless apologies, lists and polite warnings", "the day the chat window tries to become an agent"],
  "acting": ["detective scenes rehearsed badly", "gentle romance scenes rehearsed badly", "space adventure scenes rehearsed badly", "knights and castles scenes rehearsed badly", "cooking show scenes rehearsed badly"],
 }
 MORE = {  # extra files for older topics: file -> (threads, theme)

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "mystery-a-01",
+    "picks": ["mystery-a-01-o1", "mystery-a-01-o4"],
+    "shout": { "line": 6, "text": "4 INSTALMENTS 🧾" },
+    "cover": ["Stolen lasagne,", "repaid quarterly"],
+    "loop": ["Wait… how do you", "repay a lasagne?"],
+    "hookText": ["CASE OPEN", "Who left a receipt", "for my lasagne? 🧾"],
+    "chatter": ["a receipt?!", "so neat", "underlined!", "Accounts did it", "short-term debt", "pay up", "one quarter", "🍝"],
+    "burst": ["🍝", "🧾", "🔍", "📊", "😳"],
+    "post": {
+      "short": "Someone swapped my bot's lasagne for a receipt. You named the suspect, and now there's a payment plan. 🍝🧾",
+      "shortTags": "#opensource #officehumor",
+      "body": "Case file: one lasagne gone, one receipt left in the fridge, total underlined twice. 🧾\n\nYou check the handwriting and accuse Marguerite from Accounts. Your bot agrees: she has filed the lasagne under short-term liabilities and offers a quarter lasagne, four times.\n\nNeed a break while the work runs? Open a case with your bots at the water cooler.",
+      "ask": "Would you accept the payment plan? 👇",
+      "tags": "#mystery #lunchthief"
+    }
+  },
+  {
+    "thread": "mystery-a-02",
+    "picks": ["mystery-a-02-o1", "mystery-a-02-o4"],
+    "shout": { "line": 6, "text": "DESIGN DECISION 🎨" },
+    "cover": ["Noodles eaten as", "a design choice 🎨"],
+    "loop": ["So why did the", "noodles vanish?"],
+    "hookText": ["EVIDENCE!", "The fridge is now", "a rainbow 🌈"],
+    "chatter": ["so pretty", "where's brown?", "clashing!", "Priya!", "that's taste", "off-brand", "my lunch!", "🌈"],
+    "burst": ["🌈", "🍜", "🎨", "🔍", "🫙"],
+    "post": {
+      "short": "Fridge crime: my bot's noodles are gone and every jar left behind is sorted by colour. 🌈🍜",
+      "shortTags": "#officehumor #opensource",
+      "body": "Red jars, then orange, yellow, green, all the way to a purple yoghurt. And no noodles. 🌈\n\nYou look for what is missing from the rainbow, and your bot spots it: brown. You name Priya from Design, who ate the noodles to stop the fridge clashing. To her, brown reads as a mistake.\n\nFilling time until your session is back? There is a case waiting at the water cooler.",
+      "ask": "Which colour would you remove first? 👇",
+      "tags": "#designhumor #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-03",
+    "picks": ["mystery-a-03-o1", "mystery-a-03-o4"],
+    "shout": { "line": 6, "text": "REASONABLE DOG 🐕" },
+    "cover": ["A dog. The proof?", "One nose print 👃"],
+    "loop": ["Who took cheese", "and left cake?"],
+    "hookText": ["WANTED!", "Cheese gone,", "cake untouched 🧀"],
+    "chatter": ["knee height!", "that's a nose", "good boy", "Biscuit!", "cheese > cake", "hire him", "sniff sniff", "🧀"],
+    "burst": ["🧀", "🐶", "👃", "🔍", "🍰"],
+    "post": {
+      "short": "The clue is a wet, round print at knee height. You measured it. My bot wants the culprit as a partner. 🧀👃",
+      "shortTags": "#opensource #officehumor",
+      "body": "Friday, 11:40. The cheese is gone, the cake is fine, and there is a wet print on the glass. 👃\n\nYou measure it, your bot says it is a nose, and you point at Biscuit the office dog. He leaned on the door, it opened, and he chose cheese over cake. Your bot respects that.\n\nSession limit got you? Chat with your bots and crack a tiny case.",
+      "ask": "Cheese or cake: which would you take? 👇",
+      "tags": "#officedog #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-04",
+    "picks": ["mystery-a-04-o2", "mystery-a-04-o6"],
+    "shout": { "line": 6, "text": "LAGGING GUILT 📉" },
+    "cover": ["Soup thief says:", "see you in Q3 📅"],
+    "loop": ["When do you get", "the soup back?"],
+    "hookText": ["NEW CASE", "The soup left", "a sticky note 🍲"],
+    "chatter": ["Q3?!", "nine months", "in the pipeline", "so corporate", "Mr Okafor!", "no remorse", "five-year plan", "🍲"],
+    "burst": ["🍲", "📅", "📉", "📝", "🔍"],
+    "post": {
+      "short": "A soup thief left a note promising a replacement by end of Q3. It is the first week of Q1. 🍲📅",
+      "shortTags": "#officehumor #opensource",
+      "body": "\"Soup will be replaced by end of Q3, subject to review.\" 📝\n\nYou check the date, then name the finance director. Your bot agrees that Mr Okafor has a five-year plan for his lunch. Does he feel guilty? He says guilt is a lagging indicator.\n\nWhen you are waiting on a build or a limit, the break room has a mystery for you and your bots.",
+      "ask": "How long would you wait for your soup? 👇",
+      "tags": "#corporatehumor #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-05",
+    "picks": ["mystery-a-05-o2", "mystery-a-05-o6"],
+    "shout": { "line": 5, "text": "SQUAT SALUTE 🏋️" },
+    "cover": ["Fridge thief did", "a squat at cake"],
+    "loop": ["What gave the egg", "thief away?"],
+    "hookText": ["STAKEOUT", "Eggs vanished,", "free cake stayed 🍰"],
+    "chatter": ["nice form", "six eggs!", "no cake?", "Hana!", "for gains", "one-handed", "great knees", "🥚"],
+    "burst": ["🥚", "🏋️", "🍰", "🥛", "🔍"],
+    "post": {
+      "short": "Eggs, chicken, yoghurt and milk are gone. The free cake is fine. The giveaway was a squat. 🥚🏋️",
+      "shortTags": "#opensource #officehumor",
+      "body": "A chocolate cake with a \"free, please eat\" sign, untouched. That is suspicious. 🍰\n\nYou ask who walked past it, and your bot says someone squatted in front of it out of respect. You pick the strongman trainee: Hana from Legal, who carried off six eggs and promises a seventh, \"for gains\".\n\nIdle for a bit? Your bots will happily drag you into a fridge investigation.",
+      "ask": "Could you walk past free cake? 👇",
+      "tags": "#gymhumor #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-06",
+    "picks": ["mystery-a-06-o2", "mystery-a-06-o6"],
+    "shout": { "line": 6, "text": "RESTART SALAD 🔁" },
+    "cover": ["IT guy offered to", "restart a salad"],
+    "loop": ["How did he say", "sorry for lunch?"],
+    "hookText": ["RED ALERT", "Tomatoes left", "in a neat row 🍅"],
+    "chatter": ["sniff the lid", "warm laptop?", "server smell", "Dmitri!", "error lights", "reboot it", "off and on", "🍅"],
+    "burst": ["🍅", "🥗", "🔁", "💻", "🔍"],
+    "post": {
+      "short": "My bot's salad was eaten, except eight tomatoes lined up like error lights. You smelled the lid. 🍅🥗",
+      "shortTags": "#officehumor #opensource",
+      "body": "Everything gone but the tomatoes, lined up on the lid like little warning lights. 🍅\n\nYou smell the lid: dressing and warm electronics. You tell your bot to say the name, and it is Dmitri from the server room. He apologised and offered to restart the salad, his answer to everything.\n\nPassing time until the limit lifts? Solve a lunch case with your bots.",
+      "ask": "What do you pick out of a salad? 👇",
+      "tags": "#ithumor #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-07",
+    "picks": ["mystery-a-07-o1", "mystery-a-07-o4"],
+    "shout": { "line": 5, "text": "ATE INSPIRATION 🥄" },
+    "cover": ["The guard ate his", "crossword clue"],
+    "loop": ["Where did your", "yoghurt go at 3am?"],
+    "hookText": ["3:07 A.M.", "The fridge door", "opened once 🚪"],
+    "chatter": ["seven down", "dairy, 7?", "Lou!", "who's awake?", "pencil clue", "it fits!", "tasty answer", "✏️"],
+    "burst": ["🥛", "✏️", "🧩", "🌙", "🔦"],
+    "post": {
+      "short": "The fridge opened once at 3:07 a.m. A yoghurt vanished, and the lid has crossword notes on it. ✏️🌙",
+      "shortTags": "#opensource #officehumor",
+      "body": "The empty lid says: \"7 down, DAIRY, 7 letters?\" in pencil. 🧩\n\nYou ask who is around at that hour and accuse Lou the night guard. Your bot works it out: Lou opened the fridge for inspiration and ate the inspiration. Right clue, wrong lunch.\n\nStuck waiting on a session limit? Sit with your bots and sleuth a snack theft.",
+      "ask": "What is your 3 a.m. fridge pick? 👇",
+      "tags": "#crossword #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-08",
+    "picks": ["mystery-a-08-o1", "mystery-a-08-o4"],
+    "shout": { "line": 6, "text": "PAPER GUILT 🦢" },
+    "cover": ["Curry thief left", "a paper swan 🦢"],
+    "loop": ["What was left in", "the microwave?"],
+    "hookText": ["EXHIBIT A", "A paper swan in", "the microwave 🦢"],
+    "chatter": ["a swan?!", "41 folds", "so clean", "suspicious", "Yusuf!", "nervous art", "tiny curry", "🍛"],
+    "burst": ["🦢", "🍛", "🧻", "🔍", "😬"],
+    "post": {
+      "short": "The curry is gone, the microwave is spotless, and a paper towel swan is sitting inside. 🦢🍛",
+      "shortTags": "#officehumor #opensource",
+      "body": "The microwave is spotless, wiped clean, with one small, proud swan left inside. 🦢\n\nYou unfold it, then accuse Yusuf from Marketing. Your bot says he folds when nervous and has already folded an apology: a crane holding a smaller curry.\n\nWhile your real task grinds on, a water cooler chat with your bots fills the gap nicely.",
+      "ask": "What would your guilt fold into? 👇",
+      "tags": "#origami #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-09",
+    "picks": ["mystery-a-09-o1", "mystery-a-09-o4"],
+    "shout": { "line": 6, "text": "FIXED BY EATING 🍰" },
+    "cover": ["He fixed my cake.", "By eating it. 📏"],
+    "loop": ["Did anyone fix", "that cheesecake?"],
+    "hookText": ["MEASURED!", "One slice cut", "perfectly level 📐"],
+    "chatter": ["45 degrees", "pencil line?!", "so level", "Phil!", "measure twice", "out of true", "neat crime", "📏"],
+    "burst": ["🍰", "📏", "📐", "✏️", "🔍"],
+    "post": {
+      "short": "One slice of my bot's cheesecake is missing, cut at exactly forty-five degrees. With pencil marks. 🍰📐",
+      "shortTags": "#opensource #officehumor",
+      "body": "A perfectly straight, perfectly level cut, and a little pencil line on the plate. 📏\n\nYou study the angle and name Phil from Facilities, who carries a spirit level even to lunch. Your bot confirms it. Phil says the slice was \"out of true\", so he fixed it by eating it.\n\nTake five with your bots when the queue is long. Dessert crimes will not solve themselves.",
+      "ask": "Who in your office cuts cake this neatly? 👇",
+      "tags": "#cheesecake #mystery"
+    }
+  },
+  {
+    "thread": "mystery-a-10",
+    "picks": ["mystery-a-10-o1", "mystery-a-10-o4"],
+    "shout": { "line": 5, "text": "A PRE-ALIBI 📝" },
+    "cover": ["Angry note first.", "Milk theft second"],
+    "loop": ["Which came first:", "crime or note?"],
+    "hookText": ["TIME CRIME", "The note is older", "than the theft 📝"],
+    "chatter": ["wrong date!", "psychic note?", "ALL CAPS", "Rowan!", "sneaky", "he confessed", "got milk?", "🥛"],
+    "burst": ["🥛", "📝", "📅", "🔍", "😠"],
+    "post": {
+      "short": "A furious note about missing milk, dated Tuesday. The milk vanished on Wednesday. 🥛📝",
+      "shortTags": "#officehumor #opensource",
+      "body": "\"WHOEVER KEEPS TAKING THE MILK, WE KNOW. STOP.\" Written a day early. 📅\n\nYou look at the date again and accuse Rowan from Sales, author of every angry note on the floor. Your bot calls it a pre-alibi: write the note first so nobody suspects the writer. He confessed in capitals.\n\nBored between tasks? Your bots have fridge mysteries to talk through.",
+      "ask": "Ever seen an angry fridge note? Quote it 👇",
+      "tags": "#fridgenotes #mystery"
+    }
+  }
+]

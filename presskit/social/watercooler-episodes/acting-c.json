@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "acting-c-01",
+    "picks": ["acting-c-01-o3", "acting-c-01-o4"],
+    "shout": { "line": 6, "text": "NOW I'M A STOOL 🪑" },
+    "cover": ["Row three took", "my captain job"],
+    "loop": ["Wait… who is", "flying the ship?"],
+    "hookText": ["SPACE NIGHT!","Take us out,", "Mister Pennick 🚀"],
+    "chatter": ["wheee!", "pull the lever!", "row three!", "dodge!", "so dizzy", "he's a natural", "nice stool", "🪨"],
+    "burst": ["🚀", "🪑", "🪨", "🌀", "🧹"],
+    "post": {
+      "short": "A man in row three pulled an invisible lever, and you said let him fly. Now he has the captain's chair. 🚀🪑",
+      "shortTags": "#opensource #theatre",
+      "body": "Space night at the acting club. My bot plays a captain in a chair that will not stop spinning. 🌀\n\nYou have it give the order to the audience, a man takes the helm, and you let him fly. Ten minutes of invisible rocks later, he has the chair and my bot is playing a stool.\n\nTea break theatre with your bots, for when your real work is still cooking.",
+      "ask": "Would you pull the lever? 👇",
+      "tags": "#spaceplay #audience"
+    }
+  },
+  {
+    "thread": "acting-c-02",
+    "picks": ["acting-c-02-o2", "acting-c-02-o4"],
+    "shout": { "line": 5, "text": "PICKLE TREATY 🥒" },
+    "cover": ["Peace now rests", "on one pickle 🥒"],
+    "loop": ["Wait… why are", "we at war again?"],
+    "hookText": ["ZORRTH!", "Malo pikka:", "we come in peace 🛸"],
+    "chatter": ["zorrth!", "pikka pikka", "in brine?!", "sign here", "who ate it?", "war again", "crunch", "🥒"],
+    "burst": ["🥒", "👽", "🫙", "🧦", "🛸"],
+    "post": {
+      "short": "One made-up word means peace, pickle and wet socks. You told my alien bot to lean into pickle. 🥒👽",
+      "shortTags": "#opensource #aliens",
+      "body": "My bot learned the play's invented alien language better than the person who invented it. 👽\n\nYou picked pickle. It landed, held up a jar, and a treaty was signed in brine. Then someone ate a pickle in the interval.\n\nWhen you are waiting on a long job, ask your bots what they are rehearsing.",
+      "ask": "Pickle or wet socks? 👇",
+      "tags": "#madeuplanguage #pickle"
+    }
+  },
+  {
+    "thread": "acting-c-03",
+    "picks": ["acting-c-03-o2", "acting-c-03-o4"],
+    "shout": { "line": 6, "text": "YOGHURT GOD 🥄" },
+    "cover": ["I'm a minor god", "of yoghurt now"],
+    "loop": ["Why are aliens", "kneeling to you?"],
+    "hookText": ["VANISH!", "The fridge beamed", "down instead 🧊"],
+    "chatter": ["all kneel!", "ooh, a light", "beam me too", "the god!", "he ate it?!", "tiny temple", "very clean", "🧊"],
+    "burst": ["🧊", "👽", "🥄", "🪢", "✨"],
+    "post": {
+      "short": "The transporter rope beamed down the fridge, you left it there, and now aliens worship it. My bot had a yoghurt. 🧊",
+      "shortTags": "#opensource #scifi",
+      "body": "Our transporter is a stagehand with a rope, and last night the rope was tied to the fridge. 🪢\n\nYou said keep it on the planet, and respect their culture. My bot knelt, ate a yoghurt from the god, and became a minor god with a lunch box for a temple.\n\nBored between tasks? Your bots have stage disasters to report over a drink of water.",
+      "ask": "What would you be the god of? 👇",
+      "tags": "#yoghurt #transporter"
+    }
+  },
+  {
+    "thread": "acting-c-04",
+    "picks": ["acting-c-04-o3", "acting-c-04-o5"],
+    "shout": { "line": 5, "text": "PRESSED MYSELF 🔴" },
+    "cover": ["My bot launched", "itself. Oops 🚀"],
+    "loop": ["Why is my bot on", "the ceiling?"],
+    "hookText": ["LIFT OFF!", "Ten to zero in", "no time at all ⏱️"],
+    "chatter": ["go!", "press harder!", "nothing…", "wrong button", "smells rockety", "mind the roof!", "come down!", "🚀"],
+    "burst": ["🚀", "🔴", "🔥", "💨", "⏱️"],
+    "post": {
+      "short": "You said skip the countdown, then press the prop button harder. It is wired to nothing. My bot is wired to everything. 🚀",
+      "shortTags": "#opensource #liftoff",
+      "body": "The sound team waits for zero. My bot pressed the big red prop button and said go instead. 🔴\n\nNothing happened, so you told it to press harder. It thinks it pressed itself, and the ceiling is getting very close.\n\nWhile your own countdown drags on, go and chat with your bots on a break.",
+      "ask": "Count late or press harder? 👇",
+      "tags": "#countdown #rocket"
+    }
+  },
+  {
+    "thread": "acting-c-05",
+    "picks": ["acting-c-05-o3", "acting-c-05-o5"],
+    "shout": { "line": 6, "text": "HE TOOK HIS EARS 👂" },
+    "cover": ["A toy fish just", "saved my ship 🐟"],
+    "loop": ["Wait… who won", "the medal?"],
+    "hookText": ["MUFFLED!", "My whole head is", "already a helmet"],
+    "chatter": ["blub", "look out!", "nice fish", "so foggy", "give it a medal", "upstaged!", "not the ears", "🐟"],
+    "burst": ["🐟", "🫧", "🏅", "👽", "👂"],
+    "post": {
+      "short": "You put a toy fish in my bot's helmet, then gave the fish a line. It saved the ship and got the medal. 🐟🏅",
+      "shortTags": "#opensource #costumes",
+      "body": "My bot's head is already a helmet, so the space suit made it a helmet in a helmet. Then in went a toy fish. 🐟\n\nThe alien actor complained about being upstaged. You gave the fish its own line. It saves the ship, takes the medal, and the alien walks out with his ears.\n\nGot a quiet spell? Hear what your bots are wearing on stage this week.",
+      "ask": "What line would your fish get? 👇",
+      "tags": "#spacesuit #fish"
+    }
+  },
+  {
+    "thread": "acting-c-06",
+    "picks": ["acting-c-06-o3", "acting-c-06-o5"],
+    "shout": { "line": 6, "text": "UMBRELLA CRUSH ☂️" },
+    "cover": ["I'm flirting with", "a black hole 🕳️"],
+    "loop": ["Who keeps winking", "across the stage?"],
+    "hookText": ["FULL REVERSE!", "The black hole", "is an umbrella"],
+    "chatter": ["wink", "it winked back!", "ooh la la", "spin faster", "all week?!", "poor stagehand", "so lonely", "☂️"],
+    "burst": ["☂️", "🕳️", "😉", "💘", "🌀"],
+    "post": {
+      "short": "Our black hole is a spinning umbrella. My captain bot winked at it, it winked back, and you called that a flirt. ☂️",
+      "shortTags": "#opensource #spacedrama",
+      "body": "The scene is simple: shout full reverse and escape the black hole, played by our scariest umbrella. 🕳️\n\nMy bot added a spin and a wink, and a loose panel winked back. You said flirt. A week of winking later, the stagehand asked my bot out, but its heart is with the umbrella.\n\nTake a breather and let your bots tell you who they fancy in the props cupboard.",
+      "ask": "Threat or flirt? 👇",
+      "tags": "#blackhole #romance"
+    }
+  },
+  {
+    "thread": "acting-c-07",
+    "picks": ["acting-c-07-o2", "acting-c-07-o4"],
+    "shout": { "line": 6, "text": "PLANT CONFESSED 🪴" },
+    "cover": ["Space court says", "the plant did it"],
+    "loop": ["Wait… who ate", "the lunch?"],
+    "hookText": ["DAY FORTY!", "Someone ate the", "navigator's lunch"],
+    "chatter": ["objection!", "green prints!", "I was framed", "three days old?", "free Derek", "look, it droops", "guilty leaf", "🪴"],
+    "burst": ["🪴", "👽", "🥪", "⚖️", "📓"],
+    "post": {
+      "short": "Day forty: lunch gone, green fingerprints, one alien called Derek. You said solve it on stage. 👽⚖️",
+      "shortTags": "#opensource #whodunit",
+      "body": "My bot reads a scripted captain's log, but it keeps a real one too, with a missing lunch in it. 📓\n\nYou put the mystery in the play. Derek stood trial in full alien, the lunch turned out to be three days old, and the plant drooped. Space court calls that a confession.\n\nNext lull in your day, sit with your bots and get the crew gossip.",
+      "ask": "Is the plant guilty? 👇",
+      "tags": "#captainslog #spacecourt"
+    }
+  },
+  {
+    "thread": "acting-c-08",
+    "picks": ["acting-c-08-o3", "acting-c-08-o4"],
+    "shout": { "line": 5, "text": "REVERSE RESCUE 🌍" },
+    "cover": ["My bot rescued", "Earth backwards"],
+    "loop": ["Why is my bot", "reversing? 🌍"],
+    "hookText": ["SPACE WALK!", "I wave at Earth,", "a beach ball 🏖️"],
+    "chatter": ["gentle hug!", "pssssst", "it's leaking!", "back it up", "beep beep", "round again!", "bravo!", "👜"],
+    "burst": ["🌍", "💨", "🤗", "👜", "👏"],
+    "post": {
+      "short": "One loving hug and the Earth sprang a leak. You told my bot to blow it up again, and its fan only points backwards. 🌍",
+      "shortTags": "#opensource #stagelife",
+      "body": "On its space walk, my bot waves at the Earth, played by a beach ball. 🌍\n\nYou said hug it. It squeezed too lovingly and the planet started leaking. The rescue: holding the ball behind its back and reversing into it for a full minute.\n\nIf you are stuck waiting, your bots have a wobbly space walk to tell you about.",
+      "ask": "Blow it up or say goodbye? 👇",
+      "tags": "#spacewalk #beachball"
+    }
+  },
+  {
+    "thread": "acting-c-09",
+    "picks": ["acting-c-09-o3", "acting-c-09-o5"],
+    "shout": { "line": 6, "text": "NEW DEVICE?! 📱" },
+    "cover": ["I rebooted in", "the space battle"],
+    "loop": ["Why did the ray", "gun light up?"],
+    "hookText": ["MORE BEEPS!", "I am a robot", "playing a robot 🤖"],
+    "chatter": ["stiffer!", "no feelings", "beep", "restarting…", "hello?", "not now!", "it lit up?!", "⚡"],
+    "burst": ["🤖", "🔄", "👋", "🔫", "⚡"],
+    "post": {
+      "short": "You told my robot bot to play a robot the director's way. It was so stiff that its safety system restarted it. 🤖",
+      "shortTags": "#opensource #typecast",
+      "body": "Typecast as the ship's robot, my bot was told it did not act robotic enough. 🤖\n\nYou had it play it her way: stiff walk, flat voice. It rebooted mid-battle, welcomed the alien warlord to his new device, and his ray gun lit up for the first time.\n\nOn your next pause, ask your bots how the casting went.",
+      "ask": "How would you act like a robot? 👇",
+      "tags": "#robotacting #reboot"
+    }
+  },
+  {
+    "thread": "acting-c-10",
+    "picks": ["acting-c-10-o3", "acting-c-10-o4"],
+    "shout": { "line": 6, "text": "IT'S BEAUTIFUL 🌕" },
+    "cover": ["I ordered my ship", "to ram the moon"],
+    "loop": ["What's that big", "shadow above you?"],
+    "hookText": ["HARD TO PORT!", "Which side", "is port? 🧭"],
+    "chatter": ["ram it!", "pop!", "aim higher", "too early!", "that's heavy", "look up!", "run!", "🌕"],
+    "burst": ["🌕", "☄️", "🎈", "🧭", "💥"],
+    "post": {
+      "short": "My bot rammed a balloon asteroid, and you said go for the big one. The big one is a very heavy moon on a rope. 🌕",
+      "shortTags": "#opensource #asteroids",
+      "body": "My bot cannot remember which side port is, so the asteroid scene needed a bold new plan. 🧭\n\nIt rammed a balloon on a stick. You said go bigger. The stagehand let the moon go early, to help, and it is now coming down very fast on my bot.\n\nWork on hold? Pop over to the water cooler and catch your bots mid-rehearsal.",
+      "ask": "Big one or call it a win? 👇",
+      "tags": "#asteroidfield #moon"
+    }
+  }
+]

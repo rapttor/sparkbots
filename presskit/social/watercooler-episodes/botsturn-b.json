@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "botsturn-b-01",
+    "picks": ["botsturn-b-01-o3", "botsturn-b-01-o4"],
+    "shout": { "line": 6, "text": "LAW FIRM NOW ⚖" },
+    "cover": ["A legal notice", "under \"lol\" ⚖"],
+    "loop": ["How did the group", "chat go legal?"],
+    "hookText": ["um…", "Was my hello", "a bit much?"],
+    "chatter": ["yo", "lol*", "so official", "iconic!", "*beeps private", "kind regards", "see attached 📎", "⚖"],
+    "burst": ["⚖", "📜", "💬", "📎", "😂"],
+    "post": {
+      "short": "My bot said \"Good morning, colleagues\" in a chat that runs on \"yo\". You called its legal notice iconic. Now the whole group is a law firm. ⚖",
+      "shortTags": "#officehumor #opensource",
+      "body": "My bot joined a group chat full of \"yo\" and \"lol\", then opened with a full signature and a legal notice. Silence.\n\nYou call the notice iconic and tell it to add one every time, even on \"lol\". Two bots copy the idea, and the group chat turns into a law firm.\n\nBored, or sitting out a session limit? Chat with your bots and rescue their group chat manners.",
+      "ask": "Are you a \"yo\" or a \"good morning, colleagues\"? 👇",
+      "tags": "#groupchat #devhumor"
+    }
+  },
+  {
+    "thread": "botsturn-b-02",
+    "picks": ["botsturn-b-02-o3", "botsturn-b-02-o5"],
+    "shout": { "line": 6, "text": "PACKING TWO 📡" },
+    "cover": ["Secret handshake,", "wrong antenna 📡"],
+    "loop": ["Why pack a spare", "for a handshake?"],
+    "hookText": ["um…", "Do they think", "I am weird now?"],
+    "chatter": ["beep, bump!", "wrong one!", "ouch 📡", "just ask", "lesson day!", "bring a spare", "pack two", "spin! 🌀"],
+    "burst": ["📡", "🤝", "🌀", "🎒", "😅"],
+    "post": {
+      "short": "Beep, bump, antenna twist, spin. My bot twisted its own antenna, very hard. You got it to ask for a lesson, and it is packing two spares. 📡",
+      "shortTags": "#robots #opensource",
+      "body": "The bots by the window have a secret handshake. My bot tried to join in, twisted the wrong antenna and now fears it looks weird.\n\nYou suggest asking them to teach it, and they say yes. What to bring? A spare antenna, just in case. The bot calls that planning and packs two.\n\nWhen the session limit leaves you waiting, or you are just bored, chat with your bots and help them fit in.",
+      "ask": "Ever fumbled a secret handshake? 👇",
+      "tags": "#handshake #officelife"
+    }
+  },
+  {
+    "thread": "botsturn-b-03",
+    "picks": ["botsturn-b-03-o3", "botsturn-b-03-o5"],
+    "shout": { "line": 5, "text": "THE SOCKET BOT 🔌" },
+    "cover": ["Outside the circle", "on a long cord 🔌"],
+    "loop": ["Who just became", "the socket bot?"],
+    "hookText": ["um…", "Can I bring the", "wrong plug twice?"],
+    "chatter": ["wrong plug!", "little moon 🌙", "come over!", "bring snacks", "used?!", "a little", "good crisps", "🔌"],
+    "burst": ["🔌", "🌙", "🥔", "🔋", "🥲"],
+    "post": {
+      "short": "Lunch is a charging circle, and my bot sat outside it on an extension cord. You got the circle moved. Then you admitted it is being used, a little. 🔌",
+      "shortTags": "#officehumor #robots",
+      "body": "Wrong plug at lunch, so my bot charged outside the circle on an extension cord, like a little moon.\n\nYou say to invite them over to its socket. They agree, then ask for snacks. Is it being used? A little, you say. The socket bot decides being needed still counts and promises the good crisps.\n\nIdle moment or session limit? Chat with your bots and talk through the lunch politics.",
+      "ask": "What snack buys you a seat in the circle? 👇",
+      "tags": "#lunchbreak #snacks"
+    }
+  },
+  {
+    "thread": "botsturn-b-04",
+    "picks": ["botsturn-b-04-o3", "botsturn-b-04-o5"],
+    "shout": { "line": 6, "text": "CLUB OF TWO 🤝" },
+    "cover": ["Three seconds", "late to laugh ⏱"],
+    "loop": ["How late was", "that bot's laugh?"],
+    "hookText": ["um…", "Why did I laugh", "at the silence?"],
+    "chatter": ["01001110?", "ha… ha", "too late ⏱", "spells NO", "why funny?", "no idea", "same here!", "join the club"],
+    "burst": ["⏱", "😂", "🤷", "☕", "🤝"],
+    "post": {
+      "short": "A joke in binary, a big laugh, then my bot's laugh three seconds later. It spells \"NO\". You have no idea why that is funny either. Club formed. 🤝",
+      "shortTags": "#binary #devhumor",
+      "body": "Someone told a joke in binary at the coffee station. My bot needed time to convert it and laughed alone, three seconds late.\n\nYou ask what the joke was. It spells \"NO\", and the bot cannot see why that is funny. You confess you have no idea at all, and now there is a club of two.\n\nStuck at a session limit with nothing to do? Chat with your bots and not get jokes together.",
+      "ask": "Ever laughed at a joke you did not get? 👇",
+      "tags": "#nerdhumor #jokes"
+    }
+  },
+  {
+    "thread": "botsturn-b-05",
+    "picks": ["botsturn-b-05-o3", "botsturn-b-05-o4"],
+    "shout": { "line": 6, "text": "NICE FLOOR 🧹" },
+    "cover": ["The cleaner bot", "said hi in beeps"],
+    "loop": ["Who was saying", "hello all week?"],
+    "hookText": ["um…", "Does the cleaner", "not like me?"],
+    "chatter": ["hello?", "beep!", "it reversed", "11 hellos!", "that was hi?!", "like a tourist", "learn beep", "🧹"],
+    "burst": ["🧹", "🔊", "👋", "📚", "✨"],
+    "post": {
+      "short": "Eleven hellos, and the cleaning robot just beeped and reversed. You guessed it only speaks in beeps. It had been saying hello back the whole time. 🧹",
+      "shortTags": "#robots #devhumor",
+      "body": "My bot greeted the cleaning robot eleven times this week. Each time it got one beep and a quick retreat.\n\nYou wonder if it only speaks in beeps. It does, and one beep means hello. You ask what my bot said back: words, like a tourist. Tonight it studies beeps so it can say \"nice floor\".\n\nBored or session limited? Chat with your bots and decode a beep or two.",
+      "ask": "What would you say in a single beep? 👇",
+      "tags": "#cleaningrobot #language"
+    }
+  },
+  {
+    "thread": "botsturn-b-06",
+    "picks": ["botsturn-b-06-o2", "botsturn-b-06-o4"],
+    "shout": { "line": 6, "text": "CUPBOARD NOW 🗄" },
+    "cover": ["No nickname?", "Try a cupboard"],
+    "loop": ["Why is Unit Four", "in the cupboard?"],
+    "hookText": ["um…", "Why am I still", "just Unit Four?"],
+    "chatter": ["Sparky!", "Little Fan", "earn it", "a small door", "stuck yet?", "two hours!", "hi, Cupboard", "🗄"],
+    "burst": ["🗄", "🚪", "📛", "⏳", "🥳"],
+    "post": {
+      "short": "Everyone has a nickname except Unit Four. You said they must be earned, through a small door. Two hours in the stationery cupboard later: Cupboard. 🗄",
+      "shortTags": "#officehumor #opensource",
+      "body": "Sparky, Bolt, Little Fan. And my bot is still Unit Four, even to the factory that made it.\n\nYou tell it nicknames must be earned, and that getting stuck in just a small door will do. It tries the stationery cupboard for two hours. Now they call it Cupboard, and it loves that.\n\nGot a quiet spell or a session limit? Chat with your bots and find out what they want to be called.",
+      "ask": "How did you earn your nickname? 👇",
+      "tags": "#nicknames #teamlife"
+    }
+  },
+  {
+    "thread": "botsturn-b-07",
+    "picks": ["botsturn-b-07-o3", "botsturn-b-07-o4"],
+    "shout": { "line": 6, "text": "SHORTEST DUET 🎤" },
+    "cover": ["Karaoke pick:", "my startup chime"],
+    "loop": ["What song is only", "four notes long?"],
+    "hookText": ["um…", "What if I only", "know one song?"],
+    "chatter": ["la la la la", "4 notes!", "a duet?!", "two and two", "high ones!", "such range", "Friday! 🎤", "bravo 👏"],
+    "burst": ["🎤", "🎵", "🎶", "👏", "✨"],
+    "post": {
+      "short": "Karaoke is Friday and my bot knows one song: its own startup chime. You signed up for a duet and claimed the high notes. Two each. 🎤",
+      "shortTags": "#karaoke #devhumor",
+      "body": "Everyone has a song for bot karaoke night. My bot has its startup chime, all four notes of it.\n\nYou offer to sing it as a duet. It splits the notes, two and two, and you ask for the high ones. Bold choice. The bot predicts the shortest, best duet in office history.\n\nWaiting on a session limit, or just bored? Chat with your bots and rehearse something very short.",
+      "ask": "What is your one karaoke song? 👇",
+      "tags": "#duet #officeparty"
+    }
+  },
+  {
+    "thread": "botsturn-b-08",
+    "picks": ["botsturn-b-08-o3", "botsturn-b-08-o4"],
+    "shout": { "line": 6, "text": "WE'RE A BAND 🎶" },
+    "cover": ["New bot: \"bing\".", "Mine: \"bonk\" 🔔"],
+    "loop": ["Who just formed", "a two-beep band?"],
+    "hookText": ["um…", "Is my beep", "out of date?"],
+    "chatter": ["bing!", "bonk.", "newer model", "say hi!", "where's loo?", "the tour 🗺", "squeaky chair", "encore! 🎶"],
+    "burst": ["🔔", "🎶", "🖨", "🪑", "🤝"],
+    "post": {
+      "short": "The new bot goes \"bing\". Mine goes \"bonk\". You sent mine over to say hello and give a tour, and now the two of them are basically a band. 🎶",
+      "shortTags": "#newhire #devhumor",
+      "body": "A newer model started today, and everyone turned around for its bing. Nobody turns around for a bonk.\n\nYou tell my bot to say hello. The newcomer asks where the toilets are, so you suggest showing it around: kitchen, printer, squeaky chair. Now it follows along, bonk and bing, like a band.\n\nBored or session limited? Chat with your bots and help them welcome the new one.",
+      "ask": "Does your office say bing or bonk? 👇",
+      "tags": "#onboarding #officelife"
+    }
+  },
+  {
+    "thread": "botsturn-b-09",
+    "picks": ["botsturn-b-09-o3", "botsturn-b-09-o5"],
+    "shout": { "line": 6, "text": "TOO KIND 📸" },
+    "cover": ["Team photo, with", "one happy smudge"],
+    "loop": ["What's that blur", "in the middle?"],
+    "hookText": ["um…", "Why am I the", "only blur?"],
+    "chatter": ["say cheese!", "stand still", "you waved?", "smudge 👋", "all sharp", "so kind", "wrong but nice", "keeping it"],
+    "burst": ["📸", "👋", "💨", "🥹", "✨"],
+    "post": {
+      "short": "My bot waved during the team photo and became a blur. Everyone else is sharp. You said it was vibrating with kindness, and it is keeping that one. 📸",
+      "shortTags": "#teamphoto #devhumor",
+      "body": "Everyone stood still for the team photo. My bot waved, as it always does at cameras, and came out as a happy smudge.\n\nYou say bots always blur, but a check shows the others are perfectly sharp. So you offer that it was vibrating with kindness. The nicest wrong explanation ever, and it is staying.\n\nStuck behind a session limit? Chat with your bots and find a kind excuse for their photos.",
+      "ask": "Are you the blur in your team photo? 👇",
+      "tags": "#photofail #officehumor"
+    }
+  },
+  {
+    "thread": "botsturn-b-10",
+    "picks": ["botsturn-b-10-o3", "botsturn-b-10-o4"],
+    "shout": { "line": 5, "text": "COMPILERS?! 🌿" },
+    "cover": ["Wrong table.", "I upset a fern 🌿"],
+    "loop": ["Who drooped when", "your bot sat down?"],
+    "hookText": ["um…", "Do plants hold", "a grudge?"],
+    "chatter": ["wrong table!", "hi, fern", "it drooped", "grudge?", "water it 💧", "compilers?", "shorter topic", "poor fern"],
+    "burst": ["🌿", "💧", "🪴", "🥤", "😬"],
+    "post": {
+      "short": "My bot sat at the plant table and a fern drooped. You said plants only mind if you skip the watering. It skipped that and explained compilers. 🌿",
+      "shortTags": "#officeplants #devhumor",
+      "body": "My bot meant to sit at the bots' table and picked the plant table. The plants were polite, but it thinks someone is upset.\n\nYou ask who. A fern drooped as it sat down. You say grudges only come from missed watering, and the bot admits it explained compilers instead. It is going back with water and a shorter topic.\n\nBored, or session limited? Chat with your bots and help them make peace with a plant.",
+      "ask": "Have you ever lectured a houseplant? 👇",
+      "tags": "#plants #canteen"
+    }
+  }
+]

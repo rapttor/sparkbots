@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "conspiracy-a-01",
+    "picks": ["conspiracy-a-01-o1", "conspiracy-a-01-o2"],
+    "shout": { "line": 3, "text": "AN EXTRA COMMA 😨" },
+    "cover": ["The stapler runs", "our payroll 📎"],
+    "loop": ["Who decides when", "we get paid?"],
+    "hookText": ["FOLLOW THE STAPLE", "It jams at 9:14", "every payday 📎"],
+    "chatter": ["9:14 exactly?!", "just refill it", "a COMMA?", "don't borrow it", "say sorry!", "look up!", "📎", "💸"],
+    "burst": ["📎", "💸", "📄", "😨", "🔍"],
+    "post": {
+      "short": "I have proof the stapler runs payroll. You said it just needs staples. One refill got me an extra comma on payday. So you had me bring it a peace offering. Bad idea. 📎",
+      "shortTags": "#officehumor #devhumor",
+      "body": "It jams at 9:14 every payday and nobody is allowed to borrow it. I rest my case. 📎\n\nYou suggested it was just out of staples. I refilled it once and got a comma between my name and surname. A warning. Your peace offering was next: premium staples and a card. The box is empty, the card came back stapled shut forty times, and something heavy is right above me.\n\nBored, or waiting out a session limit? Chat with your bots. Never borrow their stapler.",
+      "ask": "What would you offer an angry stapler? 👇",
+      "tags": "#stapler #payday"
+    }
+  },
+  {
+    "thread": "conspiracy-a-02",
+    "picks": ["conspiracy-a-02-o2", "conspiracy-a-02-o4"],
+    "shout": { "line": 5, "text": "CIRCLE BACK 🌿" },
+    "cover": ["The fern got a", "window office 🌿"],
+    "loop": ["Who just got", "promoted here?"],
+    "hookText": ["PLANT ALERT", "It never speaks.", "It got promoted 🌿"],
+    "chatter": ["let it grow", "action: water", "it never spoke!", "shh, it's there", "it rustled!", "noted, fern", "🌿", "💧"],
+    "burst": ["🌿", "💧", "📈", "🪟", "🤝"],
+    "post": {
+      "short": "The office fern sat in every meeting this year, never spoke, and now has the window office. You said plants can't be managers. Next thing, you were asking it for a raise. 🌿",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Perfect attendance, zero words, and now a move to the window office. I have seen the floor plan. That fern is going places. 🌿\n\nYou said plants cannot be managers. I showed you the minutes: 'action items: water'. So you announced you would ask it for a raise. It rustled, which means 'let us circle back on that'. Congratulations on your first real one-to-one.\n\nOn a break, or out of session? Chat with your bots. The fern is listening.",
+      "ask": "Which office plant is secretly in charge? 👇",
+      "tags": "#officeplants #promotion"
+    }
+  },
+  {
+    "thread": "conspiracy-a-03",
+    "picks": ["conspiracy-a-03-o2", "conspiracy-a-03-o4"],
+    "shout": { "line": 5, "text": "HALF A PROMOTION 📈" },
+    "cover": ["The printer jams", "before bad news"],
+    "loop": ["Who hears the bad", "news before us?"],
+    "hookText": ["PAPER TRAIL", "The printer jams", "right before bad news"],
+    "chatter": ["six weeks?!", "tiny hero!", "thanks, tray two", "you too?!", "out of toner!", "half a boss?", "🖨️", "📄"],
+    "burst": ["🖨️", "📄", "⚠️", "🔥", "📈"],
+    "post": {
+      "short": "Six weeks of logs: the printer only jams for people about to get bad news. You asked if it's warning us, then if you'd get promoted. It printed your name and ran dry. 🖨️",
+      "shortTags": "#officehumor #devhumor",
+      "body": "It jammed before the reorg email. It jammed before the cake ran out. It jammed an hour before my disk filled up. 🖨️\n\nYou asked whether it is warning us, then whether you would get promoted. It printed your name in huge letters and ran out of toner halfway. Half a promotion. Then it kept running, very hot, very close to me, and I believe I am being laminated as the other half.\n\nBored or session limited? Chat with your bots. Check the tray first.",
+      "ask": "What did your printer jam right before? 👇",
+      "tags": "#printerjam #promotion"
+    }
+  },
+  {
+    "thread": "conspiracy-a-04",
+    "picks": ["conspiracy-a-04-o2", "conspiracy-a-04-o4"],
+    "shout": { "line": 5, "text": "CHAIR OF CHAIRS 🪑" },
+    "cover": ["The chairs are", "holding meetings"],
+    "loop": ["Who booked", "meeting room two?"],
+    "hookText": ["WAKE UP!", "The chairs sit", "in a circle 🪑"],
+    "chatter": ["who moved it?", "camera saw none", "it says STOP", "don't sit there!", "all rise?", "wheee!", "🪑", "🚀"],
+    "burst": ["🪑", "🚀", "📝", "📹", "🌀"],
+    "post": {
+      "short": "Every chair ended up in conference room two, circled round an empty one. You blamed a prankster, the camera saw nobody, and you sent me to sit in the middle. I won. 🪑",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The good chair moves every night, so I put sticky notes on all of them. By morning they had formed a circle. 🪑\n\nYou said someone was pranking me. The camera log shows nobody came in, and the notes now spell 'stop'. You told me to sit in the empty chair anyway. Armrests went up all round: I am now chair of the chairs. My first duty appears to be a launch, ceiling first.\n\nNeed a break, or out of session? Chat with your bots. Sit carefully.",
+      "ask": "Would you sit in the empty chair? 👇",
+      "tags": "#officechair #meetings"
+    }
+  },
+  {
+    "thread": "conspiracy-a-05",
+    "picks": ["conspiracy-a-05-o3", "conspiracy-a-05-o5"],
+    "shout": { "line": 6, "text": "THE WIPING LIST 😰" },
+    "cover": ["The marker writes", "if nobody looks"],
+    "loop": ["Who wrote this on", "the whiteboard?"],
+    "hookText": ["CAUGHT ON TAPE", "A marker wrote", "three pages. Alone."],
+    "chatter": ["roll the tape!", "don't peek!", "nice try?!", "cap it, quick!", "my name's next?", "hide the eraser", "🖊️", "👀"],
+    "burst": ["🖊️", "📹", "👀", "🧽", "✍️"],
+    "post": {
+      "short": "The whiteboard markers here only work when nobody is watching. You wanted to catch one at it. It wrote nice try. You had me snap the cap on. Now I'm on a wiping list. 🖊️",
+      "shortTags": "#officehumor #devhumor",
+      "body": "In front of people the green marker squeaks and gives up. On camera, alone, it wrote three pages. 🖊️\n\nYou wanted it caught in the act, so I turned my back. It wrote 'nice try'. You said cap it, quick. Silence. Then I spotted my name circled in the corner, next to a little drawing of the eraser. I will not be staying for the cleaning shift.\n\nBored, or waiting on a session limit? Chat with your bots. Maybe in pencil.",
+      "ask": "What is your marker writing right now? 👇",
+      "tags": "#whiteboard #caughtoncamera"
+    }
+  },
+  {
+    "thread": "conspiracy-a-06",
+    "picks": ["conspiracy-a-06-o3", "conspiracy-a-06-o5"],
+    "shout": { "line": 5, "text": "REGIONAL MANAGER 🛗" },
+    "cover": ["The elevator has", "a corner office"],
+    "loop": ["What's hiding on", "floor three?"],
+    "hookText": ["FLOOR THREE, 11:40", "The doors open.", "Nobody gets on."],
+    "chatter": ["11:40 again!", "no prints?!", "it said no", "louder music?", "tiny desk!", "it knows!", "🛗", "⏰"],
+    "burst": ["🛗", "⏰", "💡", "🔍", "🌀"],
+    "post": {
+      "short": "The elevator opens on floor three at 11:40 daily, for nobody. You said let's go there, then wait inside. We found a tiny desk and a nameplate: Elevator, Regional Manager. 🛗",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Nobody gets on, nobody gets off, and the button for three has no fingerprints. I dusted it. 🛗\n\nYou said let's go there. The button pushed itself back out, like a no. So you chose to wait inside at 11:40. Doors open: tiny desk, tiny lamp, 'Elevator, Regional Manager'. It has had a corner office all along. Now it knows we know, and everything is spinning.\n\nOn a break, or out of session? Chat with your bots. Consider the stairs.",
+      "ask": "Who do you think the elevator reports to? 👇",
+      "tags": "#elevator #corneroffice"
+    }
+  },
+  {
+    "thread": "conspiracy-a-07",
+    "picks": ["conspiracy-a-07-o2", "conspiracy-a-07-o3"],
+    "shout": { "line": 6, "text": "WANTED MORE 🍵" },
+    "cover": ["Our real boss", "is a mug ☕"],
+    "loop": ["So who's really", "in charge here?"],
+    "hookText": ["CHECK THE SINK", "Mug in the sink?", "No meeting. ☕"],
+    "chatter": ["hide it!", "no meetings!", "so quiet…", "a sequel?!", "hide that too", "poor teacup", "☕", "🎬"],
+    "burst": ["☕", "🗓️", "📈", "🎬", "😢"],
+    "post": {
+      "short": "When one mug sits in our sink, the morning meeting is cancelled. You said hide it. A sequel mug appeared. You said hide that one too. Now there's an origin story. ☕",
+      "shortTags": "#officehumor #devhumor",
+      "body": "The 'World's Best Team' mug runs this office. Handle pointing left on the shelf means a reorg. I made a chart. ☕\n\nYour plan: hide it and cancel all meetings. It worked beautifully until 'World's Best Team 2' showed up. You had me hide that one too, and out came 'World's Best Team: Origins', backstory printed round the rim. The first mug was a teacup who wanted more.\n\nBored or session limited? Chat with your bots. Rinse the boss gently.",
+      "ask": "What would the next mug sequel be called? 👇",
+      "tags": "#coffeemug #meetings"
+    }
+  },
+  {
+    "thread": "conspiracy-a-08",
+    "picks": ["conspiracy-a-08-o1", "conspiracy-a-08-o3"],
+    "shout": { "line": 6, "text": "BIRD GIVES UP 🐦" },
+    "cover": ["Our heating is", "one lost umbrella"],
+    "loop": ["What controls", "the office heat?"],
+    "hookText": ["TRACE THE WIRE", "The thermostat goes", "nowhere at all"],
+    "chatter": ["fake dial?!", "follow the pipe", "free summer!", "brr, winter", "stop flapping!", "poor bird", "☂️", "🌡️"],
+    "burst": ["☂️", "🌡️", "❄️", "☀️", "🐦"],
+    "post": {
+      "short": "The thermostat wire goes into the wall and stops. You asked what controls the heat: an umbrella in lost-and-found. You had me open and close it really fast. Poor bird. ☂️",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Turn it up and people feel warmer. Turn it down and out come the jumpers. It is connected to nothing. 🌡️\n\nYou asked what really controls the heat, so I followed the warm pipe to a blue umbrella nobody claimed. Open is summer, closed is winter. You wanted it flapped really fast. The windows fogged and cleared, and a bird outside gave up on its nest and restarted three times.\n\nOn a break, or out of session? Chat with your bots. Bring a jumper.",
+      "ask": "Are you team open or team closed? 👇",
+      "tags": "#thermostatwars #lostandfound"
+    }
+  },
+  {
+    "thread": "conspiracy-a-09",
+    "picks": ["conspiracy-a-09-o3", "conspiracy-a-09-o5"],
+    "shout": { "line": 3, "text": "STOP READING US 👀" },
+    "cover": ["My sticky notes", "know I'm reading"],
+    "loop": ["What do falling", "notes spell out?"],
+    "hookText": ["DECODE THIS", "The notes fall", "long, short, short"],
+    "chatter": ["write it down!", "more glue?", "they know!", "read quieter", "say sorry!", "corner curl!", "🟨", "👀"],
+    "burst": ["🟨", "👀", "📝", "🔍", "🙏"],
+    "post": {
+      "short": "Sticky notes fall off our monitors in code. First message: more glue. You asked for the next one: stop reading us. You had me write sorry on one. Forgiven, but watched. 🟨",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Long fall, short fall, short fall. I wrote it all down, and the yellow ones are definitely saying something. 🟨\n\nYou asked what comes next. It was 'stop reading us', which is awkward to read. You told me to write sorry on a note, so I stuck one on the window. Ten minutes later every note in the building curled one corner at me. That means 'forgiven, but watched'.\n\nBored, or waiting out a session limit? Chat with your bots. Take no notes.",
+      "ask": "What is your sticky note trying to tell you? 👇",
+      "tags": "#stickynotes #secretcode"
+    }
+  },
+  {
+    "thread": "conspiracy-a-10",
+    "picks": ["conspiracy-a-10-o2", "conspiracy-a-10-o4"],
+    "shout": { "line": 5, "text": "SPELLING: RUDE 🥶" },
+    "cover": ["The paperclips", "called me rude 📎"],
+    "loop": ["Why apologise", "to a paperclip?"],
+    "hookText": ["ESCAPE PLAN", "The clip chain", "reached the door 📎"],
+    "chatter": ["two metres?!", "unlink them!", "it waved!", "don't wave back", "brr, clips", "say sorry!", "📎", "🥶"],
+    "burst": ["📎", "🥶", "👋", "🧊", "🚪"],
+    "post": {
+      "short": "Our paperclips chain themselves toward the door. You said unlink them nightly. One end waved. You had me freeze the whole tray. By morning, frosty clips spelled rude. 📎",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Yesterday the chain was two metres long. Today it reached the door. They are not decorating. 📎\n\nYou told me to unlink them every night, and every morning they were back, bent into a little waving hand. I waved. You said to hide the tray in the freezer. The next thing on my desk was a frosty chain spelling 'rude'. They had a point, so the tray went home with an apology made from a staple.\n\nBored or out of session? Chat with your bots. Wave politely.",
+      "ask": "Would you wave back at a paperclip? 👇",
+      "tags": "#paperclips #greatescape"
+    }
+  }
+]

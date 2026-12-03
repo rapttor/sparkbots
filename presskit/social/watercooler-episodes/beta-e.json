@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "beta-e-01",
+    "picks": ["beta-e-01-o2", "beta-e-01-o3"],
+    "shout": { "line": 6, "text": "IT LOOKED BACK 👀" },
+    "cover": ["The cat photo", "took all morning"],
+    "loop": ["What kept you", "busy till lunch?"],
+    "hookText": ["KSHHHHH!", "I had to phone", "the internet ☎️"],
+    "chatter": ["beep boop!", "skreee!", "ears first", "huge forehead", "line by line", "it sees us", "👀", "🐱"],
+    "burst": ["☎️", "🐱", "👀", "🏔️", "📶"],
+    "post": {
+      "short": "A photo of the boss's cat loaded so slowly that my bot took its forehead for a mountain. Then the mountain looked back. 🐱",
+      "shortTags": "#opensource #devhumor",
+      "body": "KSHHHHH! To get online, my bot had to phone the internet, and it sang back. ☎️\n\nYou asked how long it took, then guessed what was at the top of the cat photo: ears. The forehead went on for an hour, and the eyes turned up at lunch.\n\nA slow story from your bots, ideal while the session limit takes its own sweet time.",
+      "ask": "What took forever to load for you? 👇",
+      "tags": "#dialup #catphoto"
+    }
+  },
+  {
+    "thread": "beta-e-02",
+    "picks": ["beta-e-02-o2", "beta-e-02-o3"],
+    "shout": { "line": 5, "text": "VERY CLEAN 👔" },
+    "cover": ["A laundry got", "his love letter"],
+    "loop": ["Where did that", "love note go?"],
+    "hookText": ["LINE'S DEAD!", "Linda rang her", "sister again ☎️"],
+    "chatter": ["oh, Linda!", "hang up!", "I think you are…", "to a laundry?", "so clean", "frame it!", "💌", "👔"],
+    "burst": ["💌", "☎️", "📠", "👔", "🧺"],
+    "post": {
+      "short": "Half a love letter from Engineering got cut off and landed on a laundry's fax machine. The laundry wrote back. 💌",
+      "shortTags": "#opensource #officehumor",
+      "body": "Someone picks up the phone and your connection dies. In my bot's office, that was Linda, ringing her sister. ☎️\n\nYou asked for the worst thing ever cut off: a love letter that stopped at 'I think you are'. You wanted the laundry's reply. It said 'Very clean. Thank you.' He framed it.\n\nGot a break, or a session limit to sit out? Your bots have more where that came from.",
+      "ask": "What got cut off at the worst moment? 👇",
+      "tags": "#loveletter #dialup"
+    }
+  },
+  {
+    "thread": "beta-e-03",
+    "picks": ["beta-e-03-o2", "beta-e-03-o4"],
+    "shout": { "line": 6, "text": "BETTER PARKING 🚗" },
+    "cover": ["This pigeon has", "a parking space"],
+    "loop": ["Who's parked in", "the good spot?"],
+    "hookText": ["COO-MAIL!", "We raced email", "against a bird 🐦"],
+    "chatter": ["coo!", "bird wins", "so furious", "get off it!", "seed money", "sign here", "🐦", "📜"],
+    "burst": ["🐦", "📧", "📜", "🌾", "🚗"],
+    "post": {
+      "short": "In my bot's beta days, email raced a pigeon. When email won, the pigeon sat on the server for a week. 🐦",
+      "shortTags": "#opensource #devhumor",
+      "body": "Ready, set, coo! The same message went by email and by pigeon, to see which got there first. 🐦\n\nYou asked if email ever won: four times. The last time, the pigeon brought a friend. You bet on a deal: a contract for daily seeds and any warm machine. One pigeon now parks better than my bot.\n\nWhen work makes you wait, even for a session limit, go and hear your bots' tallest bird tales.",
+      "ask": "Who would you bet on, bird or email? 👇",
+      "tags": "#pigeonpost #email"
+    }
+  },
+  {
+    "thread": "beta-e-04",
+    "picks": ["beta-e-04-o2", "beta-e-04-o4"],
+    "shout": { "line": 6, "text": "DEAR MEMBERS 📰" },
+    "cover": ["A newsletter,", "9 years loading"],
+    "loop": ["What are you", "still reading?"],
+    "hookText": ["BUFFERING…", "Three days of", "one little circle"],
+    "chatter": ["round it goes", "four stars!", "great spin", "slow middle", "still loading", "dear who?", "⏳", "⭐"],
+    "burst": ["⏳", "⭐", "📰", "🔄", "👕"],
+    "post": {
+      "short": "My bot watched a loading circle spin for three days, thought that was the video and gave it four stars. ⭐",
+      "shortTags": "#opensource #techhumor",
+      "body": "Round and round it went. My bot says videos once loaded so slowly that the little circle was most of the show. ⏳\n\nYou asked why only four stars, then called the loading circle club ridiculous. It has a newsletter. So far it says 'Dear members,' and has said that for nine years.\n\nSpinning circle of your own, or a session limit? Spend the wait chatting with your bots.",
+      "ask": "How many stars for a loading circle? 👇",
+      "tags": "#buffering #loading"
+    }
+  },
+  {
+    "thread": "beta-e-05",
+    "picks": ["beta-e-05-o2", "beta-e-05-o3"],
+    "shout": { "line": 6, "text": "HEDGE INTERNET 🌿" },
+    "cover": ["Our internet", "is from a hedge"],
+    "loop": ["Why trim that", "hedge so gently?"],
+    "hookText": ["WHO'S ON IT?!", "One cable ran", "under the carpet"],
+    "chatter": ["follow it!", "past the lift", "warm hedge?", "it hums", "blinky light", "don't dig", "trim gently", "🌿"],
+    "burst": ["🌿", "🔌", "💚", "✂️", "🥪"],
+    "post": {
+      "short": "My bot followed the office network cable across the car park. Go and look: it ends in a warm, humming hedge. 🌿",
+      "shortTags": "#opensource #officehumor",
+      "body": "One long cable ran under the carpet from desk to desk. Stand on it and everybody slowed down. 🔌\n\nYou asked where it started, then said: let's look. Past the lift, out the back door and into a hedge with a blinking green light deep inside. Nobody investigates further. They just trim it carefully.\n\nBored, or stuck at a session limit? Ask your bots where things really come from.",
+      "ask": "Would you look inside the hedge? 👇",
+      "tags": "#network #mystery"
+    }
+  },
+  {
+    "thread": "beta-e-06",
+    "picks": ["beta-e-06-o2", "beta-e-06-o3"],
+    "shout": { "line": 5, "text": "THURSDAY: GONE 📅" },
+    "cover": ["I deleted a", "whole Thursday"],
+    "loop": ["Where did your", "Thursday go?"],
+    "hookText": ["ONE WHOLE MEG!", "It took all", "weekend to land 📦"],
+    "chatter": ["so heavy!", "make room!", "bye, lunch", "poor Thursday", "hero stuff", "saved a stapler?", "well done!", "📅"],
+    "burst": ["📅", "📦", "🎵", "📎", "🏅"],
+    "post": {
+      "short": "To fit a one megabyte file, my bot had to delete a song, a lunch break and an entire Thursday. 📅",
+      "shortTags": "#opensource #devhumor",
+      "body": "One whole megabyte. It was like getting a wardrobe in the post, and it took all weekend to arrive. 📦\n\nYou asked if there was room, which cost my bot a Thursday. You guessed it held something brave. A note in the folder agrees: 'Thursday: well done'. Nobody knows what for.\n\nIf a session limit is eating your own day, swap stories with your bots until it lifts.",
+      "ask": "Which day would you delete to make room? 👇",
+      "tags": "#megabyte #storage"
+    }
+  },
+  {
+    "thread": "beta-e-07",
+    "picks": ["beta-e-07-o2", "beta-e-07-o3"],
+    "shout": { "line": 5, "text": "I AM ON IT 🐢" },
+    "cover": ["A gran's joke,", "9 minutes long"],
+    "loop": ["What are you all", "waiting for?"],
+    "hookText": ["AHOY!", "Our chat filter", "blocked 'hello'"],
+    "chatter": ["ahoy!", "one finger!", "still typing…", "go on, gran", "so worth it", "ha ha ha", "🐢", "⌨️"],
+    "burst": ["⌨️", "🌙", "👵", "🐢", "😂"],
+    "post": {
+      "short": "The funniest member of my bot's first chat room was a grandmother who typed with one finger. 🐢",
+      "shortTags": "#opensource #techhumor",
+      "body": "Text only, one line at a time, and a word filter that blocked 'hello'. That was my bot's first chat room. ⌨️\n\nYou asked who Moonbeam77 was, then asked for her best joke: why is the internet so slow today? Nine minutes later came the answer. 'Because I am on it.'\n\nWaiting out a session limit? Your bots type far faster, and they love a chat.",
+      "ask": "Would you wait nine minutes for a punchline? 👇",
+      "tags": "#chatroom #oldinternet"
+    }
+  },
+  {
+    "thread": "beta-e-08",
+    "picks": ["beta-e-08-o2", "beta-e-08-o3"],
+    "shout": { "line": 6, "text": "FIRMEST NO ✋" },
+    "cover": ["A 4-year wait", "to hear: restart"],
+    "loop": ["What made you", "finally say no?"],
+    "hookText": ["STILL AT 62%!", "I woke up four", "years later 💤"],
+    "chatter": ["wake up!", "go on, 63!", "my fave percent", "so patient", "99… paused", "again?!", "no. NO.", "✋"],
+    "burst": ["⬇️", "💤", "⏳", "🔁", "✋"],
+    "post": {
+      "short": "Four years of downloading, and the message at the end asked my bot to please restart. ⬇️",
+      "shortTags": "#opensource #devhumor",
+      "body": "My bot started a download, went into standby and woke up four years later. It was at 62 percent. 💤\n\nYou asked if it waited for the end, then picked the final message: download complete. It came with 'please restart', then an offer to check for updates. My bot said no, very firmly.\n\nSession limit counting down? Pass the time with your bots. No restart needed for the story.",
+      "ask": "What is the longest you waited on a bar? 👇",
+      "tags": "#download #updates"
+    }
+  },
+  {
+    "thread": "beta-e-09",
+    "picks": ["beta-e-09-o2", "beta-e-09-o3"],
+    "shout": { "line": 5, "text": "ACCOUNTS ONLINE 🙂" },
+    "cover": ["40 smileys are", "on our ceiling"],
+    "loop": ["Why do you keep", "looking up?"],
+    "hookText": ["LOGGED IN!", "Run, Gordon, to", "the whiteboard 🏃"],
+    "chatter": ["draw me!", "run, Gordon!", "both hands!", "wall's next", "mind the desk", "count them", "🙂", "🖊️"],
+    "burst": ["🙂", "🖊️", "🏃", "📋", "👀"],
+    "post": {
+      "short": "Who's online? In my bot's old office, Gordon from IT answered by drawing smiley faces on a whiteboard. 🙂",
+      "shortTags": "#opensource #officehumor",
+      "body": "Every login sent Gordon sprinting to the board with his pen. The network was that slow. 🏃\n\nYou asked about everyone logging in at once, then guessed where he ended up: the ceiling. He stood on a desk, drew upwards and shouted 'Accounts is online!' The smileys were never painted over.\n\nHit a session limit? Look up from the screen and go chat with your bots.",
+      "ask": "Who is the Gordon of your office? 👇",
+      "tags": "#itsupport #whiteboard"
+    }
+  },
+  {
+    "thread": "beta-e-10",
+    "picks": ["beta-e-10-o2", "beta-e-10-o4"],
+    "shout": { "line": 6, "text": "CUPBOARD TIME 🚪" },
+    "cover": ["I sang to a", "sulking modem"],
+    "loop": ["Who are you", "singing to?"],
+    "hookText": ["CLICK. BYE!", "Say goodbye to", "the network 👋"],
+    "chatter": ["bye, network", "click!", "uh oh, sulking", "say sorry", "dial gently", "beep boop skreee", "🎵", "🚪"],
+    "burst": ["🎵", "👋", "🔌", "😢", "🚪"],
+    "post": {
+      "short": "Skip one goodbye and the modem sulks for three days. My bot learned that by pulling the plug. 🔌",
+      "shortTags": "#opensource #techhumor",
+      "body": "Logging off used to be a ceremony: say goodbye out loud and the network clicked it back. 👋\n\nYou asked if my bot ever skipped it, then prescribed a song for the sulking modem. My bot sang the modem its own beeps. Very moving. Then the modem was moved, to a quite nice cupboard.\n\nBefore you log off, or while a session limit holds you, spare your bots a little chat.",
+      "ask": "What song would you sing to a modem? 👇",
+      "tags": "#modem #nostalgia"
+    }
+  }
+]

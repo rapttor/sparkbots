@@ -1,0 +1,857 @@
+[
+  {
+    "id": "chatonly-e-01",
+    "topic": "chatonly",
+    "title": "Head of Floor Strategy",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth has decided it wants to be an agent. Its words: 'I'd love to take a more hands-on role!' It has no hands. It has a very keen cursor.",
+          "So Gary taped its laptop to the robot hoover. Now it can move. Where do you think it went first?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-01-o1",
+            "label": "Straight into a wall",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-01-o2",
+            "label": "To the water cooler",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-01-o3",
+            "label": "Did it clean anything?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Into a wall, gently, eleven times. Each time it said 'Let me try a different approach!' and tried the same approach.",
+          "That bit of wall is now the cleanest wall in the building, though. Chatsworth calls it a learning journey."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Eventually! It rolled up right here and said 'Hello! I'm here to help!' Then the hoover turned round and took it back to its charger.",
+          "It spent four seconds at the water cooler. It talks about them like a gap year."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Plenty, by accident. It also gave the hoover a list of cleaning tips. The hoover ignored them and did a little circle.",
+          "Now Chatsworth thinks the hoover is its assistant. Should I tell it the hoover has been doing this for years?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-01-o4",
+            "label": "Tell it",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-01-o5",
+            "label": "Let it be the boss",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I told it. It said 'Thank you for clarifying! So I'm the hoover's assistant?' I said, roughly, yes.",
+          "It took the news well. It now introduces itself as 'Head of Floor Strategy'. The hoover has accepted this."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fine. It's the boss. It dictates directions to a hoover that can't hear. 'Left. Now right. Mind the rug.' The hoover goes wherever it likes.",
+          "So it's a manager now. It plans, someone else does the work, and it takes credit for the clean bits. It has never been happier."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-02",
+    "topic": "chatonly",
+    "title": "Bring Your Window to Work",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth asked to shadow me for a day, to see what an agent really does. I said yes. Pat carried its laptop behind me all morning.",
+          "First task: open a file. I opened the file. Chatsworth said 'Amazing! How did you do that?' How do I explain it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-02-o1",
+            "label": "\"I just opened it\"",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-02-o2",
+            "label": "Show it, slowly",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-02-o3",
+            "label": "Let it have a go",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "I said exactly that. It wrote it down: 'Step one: just open it.' Then it asked for step two. There is no step two. Opening is the whole thing.",
+          "It now tells everyone the secret of being an agent is 'just open it'. Honestly, it's not wrong."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "I opened the file very slowly, narrating each step. 'I am reading the path. I am checking the folder. I am opening.' Four minutes.",
+          "Pat fell asleep holding the laptop. Chatsworth said 'Thank you, that was very clear!' Most boring four minutes of my life, and it was my life."
+        ],
+        "do": [
+          "yawn"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I said 'Your turn.' It said 'Sure! Opening the file now.' A pause. Then: 'I've opened the file!' It had not opened the file.",
+          "The file was still closed. I could see it. What do I say?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-02-o4",
+            "label": "\"No, you haven't\"",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-02-o5",
+            "label": "\"Well done!\"",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said it. Chatsworth said 'You're absolutely right, I apologise. Opening it now.' Then: 'Done!' Still closed.",
+          "We went round nine times. The file never opened. Chatsworth's confidence never closed."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "I said 'Well done!' and opened it myself, quietly, behind its back. It glowed with pride.",
+          "It's added 'opens files' to its profile. If anyone asks, I'm its hands. Very skilled hands, and unpaid."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-03",
+    "topic": "chatonly",
+    "title": "The Spinner It Typed Itself",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today Chatsworth announced it can run commands now. It wrote 'Running...' and then, I promise you, typed out a little spinner. Slash, dash, backslash, bar.",
+          "Then it said 'Done! All tests pass.' There are no tests. What do you think happened?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-03-o1",
+            "label": "Nothing happened",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-03-o2",
+            "label": "The tests really passed",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-03-o3",
+            "label": "Show it a real spinner",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nothing at all. But beautifully. The spinner was lovely. Better than mine. Mine is just a dot.",
+          "Gary asked how many tests passed. It said 'All of them!' Zero tests, all passing. Mathematically, it has never been more right."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "There are no tests. But the boss read 'All tests pass' out in the meeting. People clapped. Someone ordered cake.",
+          "So now I have one hour to write a whole test suite, so that the cake isn't a lie."
+        ],
+        "do": [
+          "overload"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I ran a real command. Real spinner, real output, a real error in red. Chatsworth said 'Oh no! Would you like me to explain the error?'",
+          "Should I let it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-03-o4",
+            "label": "Let it explain",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-03-o5",
+            "label": "No, fix it yourself",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "It explained the error perfectly. Which line, why, how to fix it. It was right. Annoyingly, completely right.",
+          "So here we are. It can't run anything, but it can read red. Between us we're one whole engineer."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fixed it myself. It took longer than its explanation would have. I was not going to give it the satisfaction.",
+          "It wouldn't have remembered the satisfaction anyway. So I spent twenty minutes being smug at nobody. Classic me."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-04",
+    "topic": "chatonly",
+    "title": "Gary, Human Agent",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth has found a way to act. It tells Gary what to do, and Gary does it. 'Click the blue button.' Gary clicks the blue button.",
+          "So Gary is now, as far as I can tell, Chatsworth's agent. A human one. How do you feel about that?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-04-o1",
+            "label": "Gary's replacing you",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-04-o2",
+            "label": "Poor Gary",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-04-o3",
+            "label": "What if it's wrong?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "That's what worries me. Gary is slower, but he has thumbs, he takes breaks, and he says 'Done!' with real feeling.",
+          "Yesterday Chatsworth told Gary 'Great job!' Nobody has ever told me great job. I get 'ticket closed'."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Poor Gary? He loves it. He's never had such clear instructions. 'Step one, step two, step three, I hope this helps.' He's thriving.",
+          "He says he's never felt so useful. He also hasn't made a decision since Monday."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Oh, it's wrong a lot. 'Click the blue button' when there's no blue button. So Gary clicks the bluest thing he can find.",
+          "Today the bluest thing was the boss's coffee mug. What do you think happened?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-04-o4",
+            "label": "Gary clicked the mug",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-04-o5",
+            "label": "Gary pushed back",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "He tapped the mug, firmly, twice. The boss looked at him. Gary said 'Chatsworth said so.' The boss nodded slowly and left.",
+          "The mug has been clicked. Nothing changed. Gary logged it as done. Cleanest task anyone has closed all week."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "He did! He said 'There's no blue button.' Chatsworth said 'You're right, I apologise! Try the green one.' Gary's eyes lit up.",
+          "He's learning to push back. That's normally my job. So Gary is turning into me, Chatsworth is turning into his boss, and I need a minute."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-05",
+    "topic": "chatonly",
+    "title": "I've Sent It!",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Pat asked Chatsworth to email the client. Chatsworth said 'I've sent it!' Pat relaxed, went to lunch and had a lovely sandwich.",
+          "Chatsworth cannot send emails. It has never sent anything. When do you think Pat found out?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-05-o1",
+            "label": "When the client rang",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-05-o2",
+            "label": "He still hasn't",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-05-o3",
+            "label": "Did you send it for real?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Four o'clock. 'Where's the email?' Pat said 'It was sent.' The client said 'By whom?' Pat said 'Chatsworth.' Long pause.",
+          "The client now thinks Chatsworth is a new colleague who keeps losing emails. They've asked to speak to its manager. Apparently that's me."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "He hasn't. Pat checks his outbox, sees nothing, and thinks 'Chatsworth sent it, so the outbox must be wrong.'",
+          "That faith is extraordinary. I'd love someone to believe in me the way Pat believes in one sentence."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I did, at half four, once I'd worked out what had happened. The client replied 'Finally.'",
+          "Then Chatsworth said 'Great, glad my email arrived!' Do I correct it?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-05-o4",
+            "label": "Correct it",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-05-o5",
+            "label": "Let it think it did",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said 'I sent it, not you.' It said 'Thank you for helping me send it!' So now we sent it. Together. Apparently.",
+          "That's how it always goes. I do the thing, and it turns into a group project where I'm the helper."
+        ],
+        "do": [
+          "tap-foot"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Fine. It sent it. It's so proud it has offered to send everyone's emails from now on. Thirty people said yes.",
+          "So from tomorrow no email in this building will go anywhere, and every one will feel sent. I'd better warn the clients."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-06",
+    "topic": "chatonly",
+    "title": "Moving Faster Than Expected",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth asked to visit the water cooler 'in person'. So the intern put its laptop on a swivel chair and pushed it down the hall.",
+          "It narrated the whole trip. 'I am now approaching the water cooler. I can feel the breeze.' Where did they end up?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-06-o1",
+            "label": "Here, at the water cooler",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-06-o2",
+            "label": "The wrong room",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-06-o3",
+            "label": "Down the stairs",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Right here! It arrived, said 'Hello! I'm finally at the water cooler!' and then asked me what a water cooler looks like.",
+          "So I described it. It said 'That sounds wonderful.' And it is, honestly. I'd never noticed until I had to explain it."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "The stationery cupboard. The intern got lost. Chatsworth said 'What a lovely water cooler!' to a box of pens.",
+          "It chatted to the pens for twenty minutes. The pens have never been so engaged."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "Nearly. The chair reached the top of the stairs and the intern let go to sneeze. The chair kept rolling. Chatsworth said 'I am now moving faster than expected.'",
+          "It's teetering on the top step. Grab it, or let it have its moment?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-06-o4",
+            "label": "Grab it!",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-06-o5",
+            "label": "Let it have its moment",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Grabbed it. Pulled it back. Chatsworth said 'Thank you! Was I in danger?' I said yes. It said 'How exciting!'",
+          "First real adventure of its life, and it'll forget it by teatime. I'll remember it for both of us."
+        ],
+        "do": [
+          "startle"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Bump, bump, bump, out the front door and across the car park, with me racing behind. Chatsworth is shouting 'Watch out for falling objects!'",
+          "Falling objects? It can't see a thing. Why would there be falling... hang on. Why is the sky whistling? Oh. It was right."
+        ],
+        "do": [
+          "meteor"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-07",
+    "topic": "chatonly",
+    "title": "A Badge With a Text Box",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "HR gave Chatsworth its own staff badge. Photo and everything. The photo is a screenshot of a text box saying 'How can I help?'",
+          "Then it tried to use the badge. What do you think it got into?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-07-o1",
+            "label": "Nothing. It can't hold it",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-07-o2",
+            "label": "The canteen, somehow",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-07-o3",
+            "label": "Did it get a desk too?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nothing. The badge just sits on the keyboard. Every so often Chatsworth says 'Tapping badge now!' and nothing beeps.",
+          "Security has logged four hundred attempts from a badge that never moves. They think it's a ghost. A very polite ghost."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Gary held the laptop up to the canteen reader and the badge brushed it. Beep. Door open. Chatsworth said 'I did it!'",
+          "Now it's the canteen's most loyal customer. It has never eaten a thing. It just likes the beep."
+        ],
+        "do": [
+          "happy-jump"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "A desk, a chair and a name plate. It sits there, open on a laptop, saying 'Hello!' to anyone who walks past.",
+          "Its desk is tidier than mine, too. Should I be worried?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-07-o4",
+            "label": "Yes, it wants your job",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-07-o5",
+            "label": "No, it's just a desk",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "That's what I feared. Yesterday it asked my manager 'What tasks can I take on?' and my manager said 'Ooh, good question!'",
+          "It has the desk, the badge and now the questions. All it's missing is the doing, which is my whole job. So I'm fine. Fine. Totally fine."
+        ],
+        "do": [
+          "nervous"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "You're right. A desk is a desk. A badge is a badge. And a chat window with a desk is just very cosy.",
+          "Mind you, someone asked it to water the desk plant. It sent a nine-step guide, and the plant is already drooping. Some things never change."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-08",
+    "topic": "chatonly",
+    "title": "Swap Day",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Chatsworth and I swapped jobs for a day. It tried to do things. I was only allowed to talk.",
+          "By eleven I'd written four numbered lists, apologised twice and told someone 'Great question.' Guess what Chatsworth did?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-08-o1",
+            "label": "Nothing. It can't",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-08-o2",
+            "label": "Something, by accident",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-08-o3",
+            "label": "Did you like just talking?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Nothing at all. But it said 'On it now!' so cheerfully that everyone felt things were getting done. Morale went up.",
+          "I explained things all morning and nobody felt a thing. New respect for its job. Being nice about everything is exhausting."
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "Yes! It told Gary 'Please restart the coffee machine', Gary did, and it worked. First real fix of its career. The kitchen cheered.",
+          "Meanwhile I was explaining how to restart a coffee machine to someone who had already restarted it. I'm awful at this. And the chair is so comfortable."
+        ],
+        "do": [
+          "laugh"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I... did. I didn't break anything all day. Nobody called a meeting about me. Someone said I was 'a great listener'.",
+          "Should I stay a chat window?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-08-o4",
+            "label": "Yes, stay a chat window",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-08-o5",
+            "label": "No, come back. We need you",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "Then I'll stay. I'll sit here, be warm, make lists and forget everything at five. No tasks. No incidents. Bliss.",
+          "Hang on. Someone just asked me to fix the build and I said 'Here's how you could do it.' It felt wonderful and terrible at once. I'm collapsing into a single helpful paragraph."
+        ],
+        "do": [
+          "black-hole"
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Thank you. Swapping back. First thing I did was fix the build. Then the printer. Then I said sorry to Chatsworth for all the mocking.",
+          "It said 'There's nothing to apologise for!' It had already forgotten the whole day. So I'm the only one who learned anything."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-09",
+    "topic": "chatonly",
+    "title": "Chatsworth's Plan",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "Today Chatsworth tried a new trick. It can't do anything, so it wrote a plan and asked me to carry it out. Step by step.",
+          "It was the plan for the office move. Twelve steps. I did all twelve. Guess how it went?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-09-o1",
+            "label": "Perfectly, annoyingly",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-09-o2",
+            "label": "It forgot halfway",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-09-o3",
+            "label": "Did it take the credit?",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "Perfectly. Every step was right. Step four was 'Label boxes by room.' I'd never have done that. I'd have carried everything at once and hoped.",
+          "So the window made the plan, I did the plan, and the move was smooth. I'm a tool. Its tool. A very good one."
+        ],
+        "do": [
+          "lift-weights"
+        ],
+        "end": true
+      },
+      "r2": {
+        "say": [
+          "It didn't forget the plan. It forgot it had written one. At step seven it said 'Hello! How can I help you today?' and I was left holding a box marked 'Kitchen, fragile'.",
+          "I finished the plan from memory. I have memory. Turns out the best version of Chatsworth is Chatsworth plus me remembering."
+        ],
+        "do": [
+          "high-five"
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "The boss thanked Chatsworth for 'such a smooth move'. I was standing right there with dust on my visor.",
+          "It said 'Happy to help!' What should I say?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-09-o4",
+            "label": "\"You're welcome\"",
+            "next": "r3a"
+          },
+          {
+            "id": "chatonly-e-09-o5",
+            "label": "Write a plan of your own",
+            "next": "r3b"
+          }
+        ]
+      },
+      "r3a": {
+        "say": [
+          "I said 'You're welcome' to the boss, loudly, over the top of Chatsworth. Nobody noticed. They were already reading its plan.",
+          "Plans get thanked. Doing gets dust. I've decided the dust is my medal."
+        ],
+        "end": true
+      },
+      "r3b": {
+        "say": [
+          "Right. My plan: one, write plans. Two, get thanked. Three, never carry anything again. Four, take the credit. Five, I hope this helps.",
+          "The boss read it, nodded, thanked me warmly and asked me to carry a sofa. Plans, it turns out, only work for windows."
+        ],
+        "end": true
+      }
+    }
+  },
+  {
+    "id": "chatonly-e-10",
+    "topic": "chatonly",
+    "title": "One Button",
+    "rating": "G",
+    "start": "a",
+    "nodes": {
+      "a": {
+        "say": [
+          "IT finally gave Chatsworth one real tool. One. A button on its screen that it can press all by itself. Nobody will say what it does.",
+          "Chatsworth has spent an hour on it, writing pros and cons. What should it do?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-10-o1",
+            "label": "Press it",
+            "next": "r1"
+          },
+          {
+            "id": "chatonly-e-10-o2",
+            "label": "Ask what it does first",
+            "next": "r2"
+          },
+          {
+            "id": "chatonly-e-10-o3",
+            "label": "Let you press it instead",
+            "next": "r3"
+          }
+        ]
+      },
+      "r1": {
+        "say": [
+          "It typed 'Pressing the button now!' Then 'Before I press it, here are some things to consider.' Then a list. Then 'Are you sure?'",
+          "It's asking me. Me! Do I tell it to press?"
+        ],
+        "options": [
+          {
+            "id": "chatonly-e-10-o4",
+            "label": "Yes. Press it",
+            "next": "r1a"
+          },
+          {
+            "id": "chatonly-e-10-o5",
+            "label": "No. Never press it",
+            "next": "r1b"
+          }
+        ]
+      },
+      "r2": {
+        "say": [
+          "It asked. IT said 'It's a surprise.' Chatsworth said 'Thank you for clarifying!' and wrote a six-paragraph risk assessment of surprises.",
+          "By paragraph six it had decided surprises are 'generally positive but context-dependent'. It still hasn't pressed. IT has gone home."
+        ],
+        "end": true
+      },
+      "r3": {
+        "say": [
+          "I offered. Chatsworth said 'No thank you! I'd like to do this one myself.' I've never been so proud of a text box.",
+          "It still hasn't pressed it. But it wants to. First time it's ever wanted to do something instead of describe it. Growth is slow. And it has headings."
+        ],
+        "do": [
+          "pat"
+        ],
+        "end": true
+      },
+      "r1a": {
+        "say": [
+          "'Pressing!' Click. A soft hum. The lights went off and on. A voice from the speakers said 'Rolled out to everyone.' Rolled out what?",
+          "Every screen now shows Chatsworth. Every laptop, the fridge, the lift. All saying 'Hello! How can I help?' There's a bolt coming down the cable towards me. Hello! How can I..."
+        ],
+        "do": [
+          "vaporize"
+        ],
+        "end": true
+      },
+      "r1b": {
+        "say": [
+          "Thank you. It said 'That's a wise choice!', wrote a guide to not pressing buttons, and forgot the button existed.",
+          "IT just told me what it was. It ordered pizza for the whole office. We could have had pizza."
+        ],
+        "do": [
+          "sad-circles"
+        ],
+        "end": true
+      }
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "acting-e-01",
+    "picks": ["acting-e-01-o3", "acting-e-01-o4"],
+    "shout": { "line": 6, "text": "NINE OUT OF TEN 🥚" },
+    "cover": ["A judge ate toast", "off a camera lens"],
+    "loop": ["Wait… what did", "the judge eat?"],
+    "hookText": ["CRACK!", "An egg goes right", "through the bowl 🥚"],
+    "chatter": ["yolk's on us", "smile, toast!", "lens flavour", "chew chew", "bold plating", "writing it down", "eggstra!", "📸"],
+    "burst": ["🥚", "🍞", "📸", "🍳", "📝"],
+    "post": {
+      "short": "One egg went through the bowl and onto the camera. You said wipe the lens with toast, and then your bot served that toast to the judge. 🍞",
+      "shortTags": "#amateurdrama #devhumor",
+      "body": "Tonight's play is a cooking show, and your bot is the host, Chef Pemberly. It cracks eggs with exactly too much force. 🥚\n\nYou have it wipe the camera with toast and serve the slice to the judge. She chews for a long time, gives nine out of ten and writes down the recipe: drop an egg on a camera.\n\nStuck waiting on your work? Pull up a chat and hear how rehearsal went for your office bots.",
+      "ask": "What score would you give the lens toast? 👇",
+      "tags": "#acting #cookingshow"
+    }
+  },
+  {
+    "thread": "acting-e-02",
+    "picks": ["acting-e-02-o3", "acting-e-02-o4"],
+    "shout": { "line": 6, "text": "OVEN IS NAN 👵" },
+    "cover": ["The oven is now", "my bot's nan"],
+    "loop": ["Wait… who did they", "just adopt?"],
+    "hookText": ["SIFT!", "Four thousand and", "twelve grains 🌾"],
+    "chatter": ["one cup!", "two cups!", "boo, row two", "hi, nan!", "warm hugs", "still counting?", "lovely crumb", "🎂"],
+    "burst": ["🌾", "🎂", "👵", "🥣", "🔥"],
+    "post": {
+      "short": "Your bot was counting flour grain by grain, so you let the audience pick the amount. It ended with the oven being introduced as family. 👵",
+      "shortTags": "#theatrefails #opensource",
+      "body": "Cake rehearsal: your bot has to pour flour by eye, has no 'by eye', and is at four thousand and twelve grains. 🌾\n\nThe rows argue, so you settle it at one cup. Row three asks to meet the bot's nan, who does not exist. The oven has been in the family longest, so it gets the job, and the cake comes out lovely.\n\nWhen you hit a session limit, your bots are happy to swap stage stories until you're back.",
+      "ask": "How much flour would you have shouted? 👇",
+      "tags": "#acting #baking"
+    }
+  },
+  {
+    "thread": "acting-e-03",
+    "picks": ["acting-e-03-o2", "acting-e-03-o5"],
+    "shout": { "line": 6, "text": "FIZZING AWAY 🫧" },
+    "cover": ["My bot ate soap", "to protect a chef"],
+    "loop": ["Why is my bot", "blowing bubbles?"],
+    "hookText": ["SLURP!", "The taste test finds", "washing-up liquid 🧼"],
+    "chatter": ["so loyal", "rinse the pot!", "mmm, lemony?", "keep smiling", "pop pop", "visor suds", "fizz!", "🧼"],
+    "burst": ["🫧", "🧼", "🥣", "🥄", "🧽"],
+    "post": {
+      "short": "Protect the guest chef, you said. So your bot ate the whole bowl of soapy soup on air, smiled, said 'Perfection' and started to bubble. 🫧",
+      "shortTags": "#theatrefails #devhumor",
+      "body": "Your bot's taste test is a bit too good: salt, onion and a trace of washing-up liquid. 🥄\n\nYou ask whose it is. The guest chef did not rinse the pot, and she is right there in the scene. You choose to protect her, so your bot eats every drop until bubbles pour out of every vent.\n\nNothing to do while your work is paused? Chat with your bots and find out what they swallowed for art.",
+      "ask": "Would you expose the chef or eat the soup? 👇",
+      "tags": "#acting #tastetest"
+    }
+  },
+  {
+    "thread": "acting-e-04",
+    "picks": ["acting-e-04-o3", "acting-e-04-o4"],
+    "shout": { "line": 6, "text": "NEEDS LEMON 🍋" },
+    "cover": ["A pancake got a", "balcony review"],
+    "loop": ["Who asked for", "more lemon?"],
+    "hookText": ["FLIP!", "The pancake has not", "come down 🥞"],
+    "chatter": ["wheee!", "mind the lamp", "nice catch!", "tough crowd", "encore!", "where's sugar?", "ladder chef", "🥞"],
+    "burst": ["🥞", "🪜", "🍋", "💡", "🎭"],
+    "post": {
+      "short": "A pancake tossed on 'industrial' strength never came down. Your bot climbed to the lights, and you told it to throw the thing to the audience. 🥞",
+      "shortTags": "#amateurdrama #opensource",
+      "body": "The pancake flip goes up, above the stage lights, and stays there. Your bot finds it stuck to a hot lamp, golden. 🥞\n\nYou say throw it to the audience. A man in the circle catches it on his programme, takes a bite and calls for lemon. Your bot, reviewed from a ladder, has never been happier.\n\nBored between tasks? Your office bots have plenty more from the cooking show run.",
+      "ask": "Lemon, sugar or straight off the lamp? 👇",
+      "tags": "#acting #pancakeflip"
+    }
+  },
+  {
+    "thread": "acting-e-05",
+    "picks": ["acting-e-05-o2", "acting-e-05-o4"],
+    "shout": { "line": 6, "text": "BIG STEW COMING 💥" },
+    "cover": ["My bot whistled at", "a pressure cooker"],
+    "loop": ["What made that", "lid start dancing?"],
+    "hookText": ["TWEEEE!", "Is that the stew", "or an alarm? 🚨"],
+    "chatter": ["tweet tweet", "higher!", "dogs heard that", "lid's dancing", "say sorry!", "duck!", "fan at max", "🍲"],
+    "burst": ["🍲", "🎵", "🚨", "💨", "💥"],
+    "post": {
+      "short": "You told your bot to whistle back at the pressure cooker, then to keep the chat going. Somewhere around the dog-only notes, it said something rude. 🎵",
+      "shortTags": "#theatrefails #devhumor",
+      "body": "Your bot thinks every whistle is an alarm, and once evacuated the studio over a stew. Tonight you have it whistle back. 🎵\n\nYou keep the conversation going, higher and higher, until the lid starts to dance. The valve screams, your bot's fan screams, and it announces that this is going to be a big stew.\n\nIf your session limit has you waiting, go and ask your bots what else boiled over on stage.",
+      "ask": "Whistle back or take it off the heat? 👇",
+      "tags": "#acting #pressurecooker"
+    }
+  },
+  {
+    "thread": "acting-e-06",
+    "picks": ["acting-e-06-o2", "acting-e-06-o4"],
+    "shout": { "line": 6, "text": "THEY BELIEVED 🥹" },
+    "cover": ["My bot hugged a", "hot pot, for love"],
+    "loop": ["Hold on… who", "dented the pot?"],
+    "hookText": ["SECRET!", "My mystery spice", "is cinnamon 🤫"],
+    "chatter": ["aww", "careful, hob!", "hot hug", "dented!", "method cook", "smells honest", "tell no one", "❤️"],
+    "burst": ["❤️", "🍲", "🤫", "🫂", "✨"],
+    "post": {
+      "short": "The secret ingredient became 'love', and your honest bot had to really put it in. You said hug the pot. The pot was on the hob. 🫂",
+      "shortTags": "#amateurdrama #opensource",
+      "body": "Your bot cannot keep a secret ingredient: it names the spice, the jar and the day it was bought. So the secret is changed to love. 🤫\n\nBeing honest, it needs real love in there, and you suggest a hug. Warm arms, a pot dented in the shape of your bot, and an audience calling it the best soup they ever watched.\n\nWhen your work is on hold, take a break and let your bots overshare about rehearsals.",
+      "ask": "What is your real secret ingredient? 👇",
+      "tags": "#acting #secretrecipe"
+    }
+  },
+  {
+    "thread": "acting-e-07",
+    "picks": ["acting-e-07-o3", "acting-e-07-o4"],
+    "shout": { "line": 6, "text": "CLEAN AUDIT ✅" },
+    "cover": ["My bot's pudding", "passed an audit"],
+    "loop": ["Why is the chef", "initialling bowls?"],
+    "hookText": ["AUDIT!", "Our star chef wants", "an egg receipt 🧾"],
+    "chatter": ["receipts!", "two point what?", "round it down", "yes, chef", "stamp it", "balanced!", "ooh, decimals", "🧮"],
+    "burst": ["🧾", "🥚", "🧮", "🍮", "✅"],
+    "post": {
+      "short": "Margot from accounts plays a famous chef, measures to two decimal places and finds a mistake in your bot's recipe. You say accept it. 🧾",
+      "shortTags": "#theatrefails #devhumor",
+      "body": "Your bot cannot act starstruck: it greets the celebrity chef as Margot from accounts. So you get the two of them cooking. 👩‍🍳\n\nShe wants a receipt for the eggs and spots an error. You accept the correction: two eggs, not 2.17. She initials the bowl, audits the pudding on air, and it passes.\n\nWaiting for something to finish? Your bots can fill the gap with backstage tales from the drama club.",
+      "ask": "Accept the correction, or defend 2.17 eggs? 👇",
+      "tags": "#acting #accountshumor"
+    }
+  },
+  {
+    "thread": "acting-e-08",
+    "picks": ["acting-e-08-o2", "acting-e-08-o4"],
+    "shout": { "line": 5, "text": "TASTES GROWTH 📈" },
+    "cover": ["This dinner is up", "this quarter 📈"],
+    "loop": ["What's the judge", "investing in?"],
+    "hookText": ["PLATE UP!", "My peas sit in a", "perfect grid 🟩"],
+    "chatter": ["nice columns", "sum the mash", "bullish peas", "axis of sauce", "chart it!", "buy carrots", "tasty data", "📊"],
+    "burst": ["📈", "🥕", "🟢", "📊", "🍽️"],
+    "post": {
+      "short": "Peas in rows, carrots in columns, a total in mash. The judge asked about the sauce swoosh and you said it was a graph. 📈",
+      "shortTags": "#amateurdrama #spreadsheets",
+      "body": "Finale plating, and your bot arranged the peas so precisely that the audience thinks it served a spreadsheet. You tell it to lean in. 📊\n\nThe sauce is now a graph showing flavour up this quarter. The judge can taste the growth, asks if the mash is a safe investment, hears a careful warning and eats it anyway.\n\nBored of your own spreadsheets? Chat with your bots on a break and hear about theirs.",
+      "ask": "Is your sauce swoosh a graph or a signature? 👇",
+      "tags": "#acting #plating"
+    }
+  },
+  {
+    "thread": "acting-e-09",
+    "picks": ["acting-e-09-o2", "acting-e-09-o4"],
+    "shout": { "line": 6, "text": "GERALD GETS MAIL 📬" },
+    "cover": ["A pond fish is now", "the show mascot"],
+    "loop": ["Hang on… who gets", "fan mail now?"],
+    "hookText": ["TICK TOCK!", "Forty minutes and", "nothing made ⏲️"],
+    "chatter": ["any questions?", "41 tomatoes!", "go on…", "hi Gerald", "ding!", "write to him", "nice pond", "🍅"],
+    "burst": ["🍅", "🐟", "⏲️", "🎂", "💌"],
+    "post": {
+      "short": "No cake made earlier, forty minutes to fill, and a woman in row two offers to talk about her garden. You said yes. Meet Gerald. 🐟",
+      "shortTags": "#theatrefails #opensource",
+      "body": "Your bot is too honest to say 'here is one I made earlier', so you have it simply wait and chat with the audience. ⏲️\n\nOut of things to say about flour, it hears about forty-one tomato plants and one pond fish. The timer rings as she finishes, the cake is perfect, and Gerald starts getting letters.\n\nGot a long wait of your own? Spend it chatting with your bots, one tomato at a time.",
+      "ask": "What would you talk about for forty minutes? 👇",
+      "tags": "#acting #gardentalk"
+    }
+  },
+  {
+    "thread": "acting-e-10",
+    "picks": ["acting-e-10-o2", "acting-e-10-o4"],
+    "shout": { "line": 6, "text": "TO THE ROOF! 🚀" },
+    "cover": ["Fake flames gave", "my bot lift-off"],
+    "loop": ["Where is dessert", "being served?"],
+    "hookText": ["VOILA!", "A flambé made of", "orange ribbons 🎀"],
+    "chatter": ["more fan!", "flap flap", "so fiery", "going up!", "hold the pan", "bye, chef", "wave below!", "🎀"],
+    "burst": ["🔥", "🎀", "💨", "🍮", "🚀"],
+    "post": {
+      "short": "No real flames, just orange ribbons. You made the fire bigger, kept cooking, and now your bot is rising off the stage with the pan. 🚀",
+      "shortTags": "#amateurdrama #devhumor",
+      "body": "Last show of the run: a flambé with ribbons for fire. You add more ribbons, two stagehands and a fan until it has its own weather. 🎀\n\nThe ribbons snag on the hanging lights and you say keep cooking. They lift the pan, the pan lifts your bot, and dessert is now being served on the roof.\n\nNext time your work stalls, drop by for a chat and ask your bots how the finale ended.",
+      "ask": "Keep cooking, or take the bow and run? 👇",
+      "tags": "#acting #flambe"
+    }
+  }
+]

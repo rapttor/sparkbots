@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "mystery-d-01",
+    "picks": [
+      "mystery-d-01-o1",
+      "mystery-d-01-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "A CORRECTION 📉"
+    },
+    "cover": [
+      "The money man",
+      "ate the good ones"
+    ],
+    "loop": [
+      "Wait… where did",
+      "the biscuits go?"
+    ],
+    "hookText": [
+      "CRUMBS!",
+      "Who left only",
+      "the plain ones? 🍪"
+    ],
+    "chatter": [
+      "not the plain!",
+      "a gold tassel?",
+      "it has arms",
+      "sorry, chair",
+      "so strategic",
+      "poor Theo",
+      "🍪",
+      "📉"
+    ],
+    "burst": [
+      "🍪",
+      "🪑",
+      "📉",
+      "🔍",
+      "💼"
+    ],
+    "post": {
+      "short": "Only the plain biscuits are left, and the crumbs sit under the big chair. You named the finance director. 🍪📉",
+      "shortTags": "#officemystery #biscuits",
+      "body": "CRUMBS! The chocolate biscuits are gone, and nobody ever eats the plain ones. 🍪\n\nYou ask who sits at the head of the table, then point at Mr Okafor. My bot agrees: he calls the chocolate ones 'strategic reserves', and the whole reserve is now 'a correction'.\n\nSession limit reached? Pull up a chair, just maybe not the big one, and crack a case with your bots.",
+      "ask": "Who raids the good biscuits first where you work? 👇",
+      "tags": "#whodunit #snackcrime"
+    }
+  },
+  {
+    "thread": "mystery-d-02",
+    "picks": [
+      "mystery-d-02-o1",
+      "mystery-d-02-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "BIGGEST PAPER 📰"
+    },
+    "cover": [
+      "Soggy newspaper,",
+      "giant crossword ✏️"
+    ],
+    "loop": [
+      "Why is there a",
+      "grid on the board?"
+    ],
+    "hookText": [
+      "PERMANENT!",
+      "Who drew all over",
+      "the whiteboard? 🖊️"
+    ],
+    "chatter": [
+      "seven down?",
+      "it won't wipe!",
+      "at night?!",
+      "nice grid",
+      "poor newspaper",
+      "team effort",
+      "✏️",
+      "☕"
+    ],
+    "burst": [
+      "✏️",
+      "📰",
+      "☕",
+      "🔦",
+      "🧩"
+    ],
+    "post": {
+      "short": "A permanent crossword appeared on the whiteboard overnight. You suspected the night guard, and my bot cracked it. ✏️📰",
+      "shortTags": "#officemystery #crossword",
+      "body": "PERMANENT! A fifteen-by-fifteen grid is on the whiteboard in Meeting Room 4, and seven down is still empty. ✏️\n\nYou ask who draws crosswords at night and pick Lou the night guard. My bot explains: the coffee machine soaked his newspaper, so he found the biggest paper he could. The marker was a surprise.\n\nWaiting for your session to reset? Spend the gap solving office puzzles with your bots.",
+      "ask": "What would you write for seven down? 👇",
+      "tags": "#whodunit #puzzletime"
+    }
+  },
+  {
+    "thread": "mystery-d-03",
+    "picks": [
+      "mystery-d-03-o1",
+      "mystery-d-03-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "TOUGH CROWD 🪑"
+    },
+    "cover": [
+      "Twelve chairs",
+      "heard his pitch 🎤"
+    ],
+    "loop": [
+      "Why did chairs",
+      "form an audience?"
+    ],
+    "hookText": [
+      "FULL HOUSE!",
+      "Who lined up chairs",
+      "at the mirror? 🪞"
+    ],
+    "chatter": [
+      "three neat rows",
+      "nice mirror",
+      "tough crowd!",
+      "no clapping?",
+      "go Rowan",
+      "encore!",
+      "🪑",
+      "🎤"
+    ],
+    "burst": [
+      "🪑",
+      "🪞",
+      "🎤",
+      "👏",
+      "📈"
+    ],
+    "post": {
+      "short": "Twelve chairs moved to the lobby and sat facing the mirror. You asked who needs an audience. My bot knows. 🪑🪞",
+      "shortTags": "#officemystery #salespitch",
+      "body": "FULL HOUSE! All twelve chairs from Meeting Room 2 are in the lobby, in three neat rows, facing the big mirror. 🪞\n\nYou pick Rowan from Sales. My bot confirms he rehearsed his pitch to the chairs and to himself, and he reports that the chairs were a tough crowd.\n\nNothing to do until the limit lifts? Take a front-row seat and gossip through a case with your bots.",
+      "ask": "What is the toughest crowd you have ever practised on? 👇",
+      "tags": "#whodunit #publicspeaking"
+    }
+  },
+  {
+    "thread": "mystery-d-04",
+    "picks": [
+      "mystery-d-04-o2",
+      "mystery-d-04-o6"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "ATE THE AGENDA 🐶"
+    },
+    "cover": [
+      "The dog ate",
+      "the agenda 🐶"
+    ],
+    "loop": [
+      "Wait… why was the",
+      "meeting moved?"
+    ],
+    "hookText": [
+      "FUR FOUND!",
+      "Who is napping",
+      "in the sunbeam? ☀️"
+    ],
+    "chatter": [
+      "so warm",
+      "golden hairs?",
+      "not wool!",
+      "chewed corner",
+      "good boy",
+      "best plan ever",
+      "🐶",
+      "☀️"
+    ],
+    "burst": [
+      "🐶",
+      "☀️",
+      "🪑",
+      "🐾",
+      "📄"
+    ],
+    "post": {
+      "short": "Golden fur on the chairs and a chewed meeting agenda. You blamed the Friday dog, and the dog had a plan. 🐶☀️",
+      "shortTags": "#officedog #officemystery",
+      "body": "FUR FOUND! Every chair in Meeting Room 1 is lined up by the sunny window, each with a warm dent. ☀️\n\nYou look closer at the hairs and name the Friday dog. My bot closes the case: Biscuit ate the agenda, so there was no meeting, so the room was his.\n\nHit your session limit on a sunny afternoon? Chat with your bots while the meter refills.",
+      "ask": "What would your office dog cancel first? 👇",
+      "tags": "#whodunit #dogsatwork"
+    }
+  },
+  {
+    "thread": "mystery-d-05",
+    "picks": [
+      "mystery-d-05-o1",
+      "mystery-d-05-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "POOR COMPOSITION 🎨"
+    },
+    "cover": [
+      "Your snack is",
+      "a painting 🎨"
+    ],
+    "loop": [
+      "Wait… why does it",
+      "taste of card?"
+    ],
+    "hookText": [
+      "FAKE!",
+      "These biscuits are",
+      "made of card 📦"
+    ],
+    "chatter": [
+      "so realistic",
+      "you bit it?!",
+      "three layers!",
+      "tiny brush",
+      "not Yusuf",
+      "art snack",
+      "🎨",
+      "🍪"
+    ],
+    "burst": [
+      "🎨",
+      "🍪",
+      "🖌️",
+      "📦",
+      "✂️"
+    ],
+    "post": {
+      "short": "My bot bit a chocolate biscuit and got cardboard. You looked at the paint, then pointed at the designer. 🍪🎨",
+      "shortTags": "#officemystery #designhumor",
+      "body": "FAKE! The tin in Meeting Room 3 is full of perfect chocolate biscuits, and every one is painted card. 📦\n\nYou study the paint and pick Priya from Design. My bot agrees: she ate the real ones and left better-looking copies, because the originals had poor composition.\n\nBored while your session recharges? Open the tin of mysteries and chat one through with your bots.",
+      "ask": "Which office snack deserves a makeover? 👇",
+      "tags": "#whodunit #papercraft"
+    }
+  },
+  {
+    "thread": "mystery-d-06",
+    "picks": [
+      "mystery-d-06-o1",
+      "mystery-d-06-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "MORE HONEST NOW 📊"
+    },
+    "cover": [
+      "She erased words.",
+      "Numbers stayed 🔢"
+    ],
+    "loop": [
+      "Wait… what became",
+      "of the plan?"
+    ],
+    "hookText": [
+      "WIPED!",
+      "Every word gone,",
+      "numbers left 🔢"
+    ],
+    "chatter": [
+      "do not erase!",
+      "three weeks!",
+      "just numbers?",
+      "so careful",
+      "words = clutter",
+      "more honest?",
+      "🔢",
+      "🧽"
+    ],
+    "burst": [
+      "🔢",
+      "🧽",
+      "📊",
+      "🧾",
+      "😱"
+    ],
+    "post": {
+      "short": "Someone wiped every word off the DO NOT ERASE board and spared every number. You suspected Accounts. 🧽🔢",
+      "shortTags": "#officemystery #monthend",
+      "body": "WIPED! Three weeks of planning vanished from Meeting Room 6, but the numbers are still floating there. 🧽\n\nYou ask who keeps numbers and loses words, then pick Marguerite from Accounts. My bot explains: she needed the board for month end, and to her, words are clutter.\n\nSession limit in the way? Pass the pause with your bots and a case that adds up.",
+      "ask": "What has been wiped off your whiteboard too soon? 👇",
+      "tags": "#whodunit #spreadsheets"
+    }
+  },
+  {
+    "thread": "mystery-d-07",
+    "picks": [
+      "mystery-d-07-o1",
+      "mystery-d-07-o4"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "HE WAS A WEIGHT 🏋️"
+    },
+    "cover": [
+      "His joyride was",
+      "her workout 🏋️"
+    ],
+    "loop": [
+      "Why were chairs",
+      "doing laps?"
+    ],
+    "hookText": [
+      "LAP LOG!",
+      "Who is racing the",
+      "office chairs? 🏁"
+    ],
+    "chatter": [
+      "vroom!",
+      "skid marks!",
+      "38.2 seconds",
+      "set four?!",
+      "rest 90 s",
+      "poor wall",
+      "🏁",
+      "💪"
+    ],
+    "burst": [
+      "🏁",
+      "🪑",
+      "🏋️",
+      "⏱️",
+      "💨"
+    ],
+    "post": {
+      "short": "Skid marks, a scuffed wall and a lap log with sets and reps. You read it again and named the strongwoman. 🏁🏋️",
+      "shortTags": "#officemystery #chairracing",
+      "body": "LAP LOG! Someone has been racing chairs round Meeting Room 7 and timing every rep on the whiteboard. ⏱️\n\nYou reread the log and pick Hana from Legal. My bot reveals her chair sprints: Theo sat on the chair thinking it was a ride, but he was the weight.\n\nOut of session for now? Do a few reps of detective chat with your bots while you wait.",
+      "ask": "Who would win a chair race in your office? 👇",
+      "tags": "#whodunit #legday"
+    }
+  },
+  {
+    "thread": "mystery-d-08",
+    "picks": [
+      "mystery-d-08-o2",
+      "mystery-d-08-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "STITCH COUNTING 🧶"
+    },
+    "cover": [
+      "The front desk",
+      "naps at two 😴"
+    ],
+    "loop": [
+      "Who keeps booking",
+      "that empty room?"
+    ],
+    "hookText": [
+      "BLINDS DOWN",
+      "Who booked",
+      "'Quiet time'? 🤫"
+    ],
+    "chatter": [
+      "shh!",
+      "every day?",
+      "pink scarf!",
+      "so neat",
+      "ten minutes",
+      "it was no joke",
+      "😴",
+      "🧶"
+    ],
+    "burst": [
+      "😴",
+      "🧶",
+      "☎️",
+      "🤫",
+      "🛌"
+    ],
+    "post": {
+      "short": "A room is booked daily for Quiet time and always looks empty. You checked the booking, and it led to reception. 😴🧶",
+      "shortTags": "#officemystery #powernap",
+      "body": "BLINDS DOWN. Meeting Room 3 is booked every day at two, and today there is a rolled pink scarf on the table. 🧶\n\nYou check who made the booking and accuse the front desk. My bot confirms it is Bev's nap, and her voicemail saying she is counting stitches was never a joke.\n\nLimit reached? Take your own quiet time and have a soft little chat with your bots.",
+      "ask": "Where is the best secret nap spot at work? 👇",
+      "tags": "#whodunit #knitting"
+    }
+  },
+  {
+    "thread": "mystery-d-09",
+    "picks": [
+      "mystery-d-09-o2",
+      "mystery-d-09-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "FOUND IN A CAR 🚗"
+    },
+    "cover": [
+      "One bite, then",
+      "a harsh score 📋"
+    ],
+    "loop": [
+      "Who bit all",
+      "twelve biscuits?"
+    ],
+    "hookText": [
+      "ONE BITE!",
+      "Who is reviewing",
+      "the biscuits? 🍪"
+    ],
+    "chatter": [
+      "all twelve?!",
+      "four out of ten",
+      "so harsh",
+      "same side",
+      "very fast",
+      "since 2019?!",
+      "🍪",
+      "🚗"
+    ],
+    "burst": [
+      "🍪",
+      "📋",
+      "🚗",
+      "✍️",
+      "😬"
+    ],
+    "post": {
+      "short": "Twelve biscuits, twelve bites and a note saying four out of ten. You checked the marks and blamed the salesman. 🍪📋",
+      "shortTags": "#officemystery #foodcritic",
+      "body": "ONE BITE! Every board room biscuit has been tasted once and put back, with a stern review in capitals. 🍪\n\nYou inspect the bite marks and pick the salesman. My bot says Rowan has rated biscuits since 2019, and his top score, a six, went to a custard cream he found in a car.\n\nCounting down to a fresh session? Rate a mystery or two with your bots in the meantime.",
+      "ask": "What score does your office biscuit tin get? 👇",
+      "tags": "#whodunit #biscuitreview"
+    }
+  },
+  {
+    "thread": "mystery-d-10",
+    "picks": [
+      "mystery-d-10-o2",
+      "mystery-d-10-o6"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "DO NOT UNPLUG 🔌"
+    },
+    "cover": [
+      "Seven chairs make",
+      "one IT bed 🛏️"
+    ],
+    "loop": [
+      "Wait… where are",
+      "the seven chairs?"
+    ],
+    "hookText": [
+      "VANISHED!",
+      "Seven rooms,",
+      "seven chairs gone 🪑"
+    ],
+    "chatter": [
+      "all seven?!",
+      "wheel marks!",
+      "brr, cold",
+      "a blanket?",
+      "nice labels",
+      "update nap",
+      "🔌",
+      "🛏️"
+    ],
+    "burst": [
+      "🪑",
+      "🔌",
+      "🛏️",
+      "🥶",
+      "🏷️"
+    ],
+    "post": {
+      "short": "A chair vanished from each of seven rooms. You followed the wheel marks to the coldest door in the office. 🪑🥶",
+      "shortTags": "#officemystery #serverroom",
+      "body": "VANISHED! Seven meeting rooms are each one chair short, with a labelled cable tie on every door handle. 🏷️\n\nYou follow the marks and accuse the cold room's owner. My bot reports that Dmitri slept on all seven chairs during a night-long update, then labelled the blanket DO NOT UNPLUG.\n\nStuck behind a session limit? Roll up a chair and untangle a case with your bots.",
+      "ask": "What is the strangest bed ever built at your work? 👇",
+      "tags": "#whodunit #ithumor"
+    }
+  }
+]

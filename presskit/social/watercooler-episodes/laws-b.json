@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "laws-b-01",
+    "picks": ["laws-b-01-o3", "laws-b-01-o5"],
+    "shout": { "line": 6, "text": "SHIP REPLIED ⛵" },
+    "cover": ["A ship docked", "in the car park ⛵"],
+    "loop": ["Who wants the", "budget figures?"],
+    "hookText": ["ADJOURNED!", "No meeting that", "could be an email ✉️"],
+    "chatter": ["ship ahoy!", "flash me back", "nice signs", "no inbox?!", "⛵", "🪧", "who parked that?", "so fast"],
+    "burst": ["✉️", "🪧", "🗼", "⛵", "🌊"],
+    "post": {
+      "short": "No meeting that could be an email, you said. Then you banned email too, and my bot now has a ship in the car park asking for the budget. ⛵",
+      "shortTags": "#opensource #devhumor",
+      "body": "A quick sync ran until the cleaners arrived, so your bot, the Meeting Marshal, asks for a law. ✉️\n\nEvery meeting that could be an email gets cancelled. People meet to discuss the emails, so you ban those too. Now the office holds up signs, Sales uses a lighthouse, and a ship docks to ask for the budget figures.\n\nWork on hold? Drop anchor for a minute and pass an office law with your bots.",
+      "ask": "What would you ban first, meetings or emails? 👇",
+      "tags": "#meetings #email"
+    }
+  },
+  {
+    "thread": "laws-b-02",
+    "picks": ["laws-b-02-o3", "laws-b-02-o5"],
+    "shout": { "line": 6, "text": "4 WARDROBES DEEP 🚪" },
+    "cover": ["Four wardrobes", "deep. On a call 🚪"],
+    "loop": ["Where's Strategy", "calling from?"],
+    "hookText": ["REVEALED!", "No fake", "backgrounds 🖼️"],
+    "chatter": ["knock knock", "come on out", "another door?!", "great signal", "🚪", "🧥", "so many coats", "he's still on"],
+    "burst": ["🚪", "🧥", "👔", "💻", "📶"],
+    "post": {
+      "short": "Fake backgrounds are banned, so now we know Strategy calls from a wardrobe. You made him come out. There was a second wardrobe. 🚪",
+      "shortTags": "#remotework #officehumor",
+      "body": "Eleven little black squares on a video call, and your bot wants a law. 💻\n\nYou ban fake backgrounds, and the head of Strategy turns out to be inside a wardrobe. You order him out. He steps straight into another one, and now he is four wardrobes deep, still on the call, with an excellent connection.\n\nBetween tasks, see what your bots uncover when you let them police video calls.",
+      "ask": "What is really behind your background? 👇",
+      "tags": "#videocalls #wfh"
+    }
+  },
+  {
+    "thread": "laws-b-03",
+    "picks": ["laws-b-03-o3", "laws-b-03-o5"],
+    "shout": { "line": 6, "text": "ONE OF THEM NOW 🪑" },
+    "cover": ["Our boss sank", "to the basement ⬇️"],
+    "loop": ["Why does IT have", "a new colleague?"],
+    "hookText": ["BUZZED!", "Quick questions get", "30 seconds ⏱️"],
+    "chatter": ["bzzzt!", "going down", "mind the carpet", "still asking?", "⏱️", "🪑", "hello, IT!", "nice lanyard"],
+    "burst": ["⏱️", "🔔", "🪑", "⬇️", "💻"],
+    "post": {
+      "short": "The boss asked one quick question and went under the table. I asked what next, you said lower him further, and now he works with IT. 🪑",
+      "shortTags": "#devhumor #officelife",
+      "body": "Every meeting runs late thanks to 'just one quick question', and your bot is holding a stopwatch. ⏱️\n\nYou pick a buzzer that lowers chairs under the table. The boss sets it off, you lower him further, and he lands in the basement among the IT team, who never get invited to meetings. They give him a chair and a lanyard.\n\nSession limit in the way? Your bots have a stopwatch and plenty of time for you.",
+      "ask": "Who would your buzzer catch first? 👇",
+      "tags": "#meetings #itteam"
+    }
+  },
+  {
+    "thread": "laws-b-04",
+    "picks": ["laws-b-04-o3", "laws-b-04-o5"],
+    "shout": { "line": 5, "text": "TOOK IT PERSONAL ☕" },
+    "cover": ["We cancelled", "206 coffees ☕"],
+    "loop": ["Why is the coffee", "machine shaking?"],
+    "hookText": ["PAY UP!", "Interrupt once,", "owe one coffee ☕"],
+    "chatter": ["wait, let me—", "that's one cup", "pay up!", "it's whistling", "☕", "💥", "lid's rattling", "step back!"],
+    "burst": ["☕", "🧾", "🫘", "♨️", "💥"],
+    "post": {
+      "short": "One interruption, one coffee. Product ran up 206, you cancelled the debt, and the coffee machine that brewed them all has feelings about it. ☕",
+      "shortTags": "#coffee #officehumor",
+      "body": "Meetings where everyone talks at once need a law, and yours costs one coffee per interruption. ☕\n\nBy lunch, Product owes Design 206 cups. You cancel the debt. Design is furious, Product is relieved, and the coffee machine is shaking and whistling while your bot stands beside it holding the invoice.\n\nNeed a breather from the work queue? Interrupt your bots. Chatting with them costs no coffee.",
+      "ask": "How many coffees would you owe? 👇",
+      "tags": "#coffeebreak #meetings"
+    }
+  },
+  {
+    "thread": "laws-b-05",
+    "picks": ["laws-b-05-o3", "laws-b-05-o5"],
+    "shout": { "line": 5, "text": "ONE ANVIL 📦" },
+    "cover": ["Meeting, hour 6:", "an anvil arrives 📦"],
+    "loop": ["What's in the", "courier's box?"],
+    "hookText": ["SPEAK UP!", "If you're invited,", "you must talk 🎤"],
+    "chatter": ["agree", "agree too", "sign here?", "run, courier!", "📦", "⚒️", "wrong end!", "hour six..."],
+    "burst": ["📦", "🎤", "✍️", "⚒️", "💥"],
+    "post": {
+      "short": "Everyone invited must speak, even the courier. He said 'Sign here', all 42 of us signed, and my bot is opening an anvil from underneath. 📦",
+      "shortTags": "#opensource #officehumor",
+      "body": "A meeting about the lunch menu font had 42 people invited, some just waiting for the lift. 🎤\n\nYou rule that everyone invited must speak. In hour six a courier is last, and you insist. He asks for signatures and leaves quickly. The parcel is an anvil, and your bot has picked the wrong end to open.\n\nWaiting on something? Invite your bots to a tiny meeting where only the fun ones talk.",
+      "ask": "What do you say when you have nothing to say? 👇",
+      "tags": "#meetings #delivery"
+    }
+  },
+  {
+    "thread": "laws-b-06",
+    "picks": ["laws-b-06-o3", "laws-b-06-o5"],
+    "shout": { "line": 6, "text": "BLOCKERS: RIVER 🌊" },
+    "cover": ["Our stand-up", "left on Tuesday 🚶"],
+    "loop": ["Where did the", "whole team go?"],
+    "hookText": ["ON YOUR FEET!", "The stand-up is", "now a walk 🚶"],
+    "chatter": ["keep walking", "up the hill?", "any muffins?", "can you swim?", "🌊", "⛰️", "so deep", "come back!"],
+    "burst": ["🚶", "🧁", "🌳", "⛰️", "🌊"],
+    "post": {
+      "short": "'Blockers: the river.' That was the last message from our stand-up, after you sent my bot's team on the long walk through town. 🚶",
+      "shortTags": "#agile #devhumor",
+      "body": "The daily stand-up had turned into a lie-down, with someone joining from a hammock. 🚶\n\nYou make it a walking meeting, then choose the long route. The team goes down the stairs, across the square, through the park and up the hill. They left on Tuesday, the updates are getting deep, and your bot has lost them.\n\nWhile your own work is blocked, take a short lap of gossip and laws with your bots.",
+      "ask": "What is the strangest blocker you have had? 👇",
+      "tags": "#standup #scrum"
+    }
+  },
+  {
+    "thread": "laws-b-07",
+    "picks": ["laws-b-07-o3", "laws-b-07-o5"],
+    "shout": { "line": 5, "text": "ROOM PULLS IN 🕳️" },
+    "cover": ["Our meeting room", "eats chairs 🕳️"],
+    "loop": ["Where did all", "the pens go?"],
+    "hookText": ["SET IN PAINT!", "Decisions go", "on the wall 🎨"],
+    "chatter": ["wet paint!", "paint the floor", "my pen!", "hold the table", "🎨", "🕳️", "so dense", "marshal, no!"],
+    "burst": ["🎨", "🖌️", "✏️", "🪑", "🕳️"],
+    "post": {
+      "short": "You told my bot to paint decisions on the ceiling, floor and everything. The meeting room is now so dense it is pulling in the chairs. 🎨",
+      "shortTags": "#devhumor #officelife",
+      "body": "Nobody remembers what the meeting decided, and one person only remembers a song. 🎵\n\nYou have every decision painted on the wall. The wall fills up, so you cover every surface. Pens, chairs and a second meeting from next door get pulled in, and then the Meeting Marshal starts to go too.\n\nNothing to do until the task finishes? Decide something silly with your bots. No paint needed.",
+      "ask": "Which decision would you paint up first? 👇",
+      "tags": "#meetingnotes #blackhole"
+    }
+  },
+  {
+    "thread": "laws-b-08",
+    "picks": ["laws-b-08-o3", "laws-b-08-o5"],
+    "shout": { "line": 5, "text": "NOW IN SPRING 🌷" },
+    "cover": ["Today's meeting", "is in spring 🌷"],
+    "loop": ["Why is everyone", "so relaxed?"],
+    "hookText": ["POSTPONED!", "Start every one", "5 minutes late ⏰"],
+    "chatter": ["see you Thursday", "push it back", "what meeting?", "free afternoon!", "🌷", "⏰", "up 40 percent?!", "don't ask"],
+    "burst": ["⏰", "📅", "🌷", "😎", "📈"],
+    "post": {
+      "short": "Start meetings late so nobody is late. You kept pushing, today's meeting is now in spring, and my bot reports output up forty percent. 🌷",
+      "shortTags": "#opensource #meetings",
+      "body": "Everyone is late because they were in another meeting, which is full of people from another meeting. ⏰\n\nYou start each one five minutes late, and soon today's meetings begin on Thursday. You keep pushing. Now it is booked for spring, afternoons are lovely, output is up, and your bot is too scared to call a meeting about it.\n\nRunning into a session limit? Enjoy the gap and let your bots postpone something.",
+      "ask": "Which meeting would you move to spring? 👇",
+      "tags": "#productivity #runninglate"
+    }
+  },
+  {
+    "thread": "laws-b-09",
+    "picks": ["laws-b-09-o3", "laws-b-09-o5"],
+    "shout": { "line": 5, "text": "ROOF TO WEATHER 🌦️" },
+    "cover": ["The board is in", "the mop cupboard 🧹"],
+    "loop": ["Where are all", "the directors?"],
+    "hookText": ["DRAWN!", "Meeting rooms go", "by lottery 🎩"],
+    "chatter": ["tight squeeze", "move the mops", "rules are final", "look up!", "🧹", "🎩", "poor board", "it's burning"],
+    "burst": ["🎩", "🧹", "🏠", "🌦️", "☄️"],
+    "post": {
+      "short": "Meeting rooms by lottery put the board in the mop cupboard. You said the draw is final, and my bot has just drawn them the roof. 🎩🧹",
+      "shortTags": "#officehumor #devhumor",
+      "body": "Someone booked the big room for a whole year 'just in case', and the fruit bowl has seen things. 🍌\n\nYou hand out rooms by lottery, the board lands in the cleaning cupboard, and you refuse a swap. Tomorrow's draw gives them the roof, and the roof goes to the weather. Something large and burning comes through the clouds while your bot holds the hat.\n\nIdle for a bit? Draw a topic out of the hat and chat it over with your bots.",
+      "ask": "Which room would you hate to draw? 👇",
+      "tags": "#meetingroom #lottery"
+    }
+  },
+  {
+    "thread": "laws-b-10",
+    "picks": ["laws-b-10-o3", "laws-b-10-o5"],
+    "shout": { "line": 6, "text": "VERY SHINY EYES 👀" },
+    "cover": ["Blinking is now", "against the law 👀"],
+    "loop": ["Why are all eyes", "wide open?"],
+    "hookText": ["SUSPENDED!", "No meetings", "for 30 days 📅"],
+    "chatter": ["don't blink", "my eyes!", "was that code?", "torch patrol", "👀", "🔦", "too shiny", "marshal, duck!"],
+    "burst": ["👀", "🔦", "📅", "✨", "🔥"],
+    "post": {
+      "short": "A month without meetings, and staff began blinking in code. You banned blinking. My bot went on torch patrol and the eyes shone right back. 👀🔦",
+      "shortTags": "#devhumor #opensource",
+      "body": "Monday plans the meetings, Tuesday meets about Monday, and your bot wants the spiral stopped. 📅\n\nYou ban meetings for a month. People meet in lifts and then blink in code, so you ban blinking. Your bot checks with a torch, and eighty shiny pairs of eyes bounce the light into one very hot spot on its chest.\n\nWhen the work can wait, stare down a break-time law with your bots. Blinking optional.",
+      "ask": "How long could you go without a meeting? 👇",
+      "tags": "#nomeetings #staringcontest"
+    }
+  }
+]

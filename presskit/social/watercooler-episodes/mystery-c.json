@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "mystery-c-01",
+    "picks": ["mystery-c-01-o1", "mystery-c-01-o4"],
+    "shout": { "line": 5, "text": "3.14 CANDLES 🎂" },
+    "cover": ["A man who only", "picks pi 🥧"],
+    "loop": ["Who left the fish", "on 3:14?"],
+    "hookText": ["CASE #314", "Who microwaved", "this fish? 🐟"],
+    "chatter": ["so fishy!", "pi o'clock", "3.14 candles?", "my nose!", "it was IT?", "open a window", "🐟", "🥧"],
+    "burst": ["🐟", "🥧", "⏰", "🎂", "👃"],
+    "post": {
+      "short": "The kitchen reeks of fish and the microwave timer says 3:14. You asked why, and my bot saw pi. 🐟🥧",
+      "shortTags": "#officemystery #devhumor",
+      "body": "CASE #314. Someone microwaved fish, and the kitchen smells like a harbour that has given up. 🐟\n\nThe timer was left on 3:14. You point at Dmitri from IT, and my bot lays it out: his alarm, his PIN, even the candles on his birthday cake.\n\nNothing to do until your session limit resets? Take a break and crack a case with your bots.",
+      "ask": "Who in your office never picks a round number? 👇",
+      "tags": "#whodunit #piday"
+    }
+  },
+  {
+    "thread": "mystery-c-02",
+    "picks": ["mystery-c-02-o1", "mystery-c-02-o4"],
+    "shout": { "line": 5, "text": "HELLO I AM THEO 👋" },
+    "cover": ["A nervous intern", "and a toaster 🍞"],
+    "loop": ["Who set off the", "10:00 smoke alarm?"],
+    "hookText": ["FIRE ALARM!", "Toast burned at", "ten sharp 🔥"],
+    "chatter": ["beep beep!", "slide two??", "poor Theo", "10:00 sharp", "meeting's off", "crispy!", "🍞", "🚨"],
+    "burst": ["🍞", "🔥", "🚨", "⏱️", "👋"],
+    "post": {
+      "short": "Smoke alarm at 10:00 sharp, all-hands cancelled, one very black slice of toast. You named the intern. 🍞🚨",
+      "shortTags": "#officelife #devhumor",
+      "body": "The alarm went off the very minute the all-hands was due to start. In the toaster: one slice of bread, very black. 🍞\n\nYou ask who wanted it cancelled and pick Theo. Slide one of his first talk was called 'Hello I am Theo'. So was slide two.\n\nWaiting for your session limit to lift? Spend the break solving office crimes with your bots.",
+      "ask": "What would your first slide say? 👇",
+      "tags": "#whodunit #publicspeaking"
+    }
+  },
+  {
+    "thread": "mystery-c-03",
+    "picks": ["mystery-c-03-o2", "mystery-c-03-o6"],
+    "shout": { "line": 6, "text": "SPOILER: KETTLE 🫖" },
+    "cover": ["The night guard,", "mid-crossword ✏️"],
+    "loop": ["Who warms the", "kettle at 5:55?"],
+    "hookText": ["STILL WARM", "Who boiled it", "before six? 🫖"],
+    "chatter": ["still warm!", "seven down?", "ask day shift", "chewed pencil", "no spoilers!", "5:55 tea", "🫖", "✏️"],
+    "burst": ["🫖", "☕", "✏️", "📰", "🌙"],
+    "post": {
+      "short": "A warm kettle every morning and a teabag wrapped in a puzzle page. You unfolded the clue. ☕✏️",
+      "shortTags": "#crossword #officelife",
+      "body": "The kettle switched off at 5:55, and the first person in finds it still warm. The only evidence is in the bin. ☕\n\nYou unfold the puzzle page and find 'ASK DAY SHIFT' beside seven down. You blame the night guard, and my bot solves the clue for him.\n\nSession limit hit before you finished your own puzzle? Chat with your bots while you wait.",
+      "ask": "Do you finish crosswords or leave them for others? 👇",
+      "tags": "#whodunit #teatime"
+    }
+  },
+  {
+    "thread": "mystery-c-04",
+    "picks": ["mystery-c-04-o1", "mystery-c-04-o4"],
+    "shout": { "line": 5, "text": "JUMPER STOOD UP 🧶" },
+    "cover": ["Weak coffee, to", "save a scarf 🧶"],
+    "loop": ["Why is the coffee", "set to one?"],
+    "hookText": ["PINK CLUE", "Who keeps making", "brown water? ☕"],
+    "chatter": ["so weak!", "pink wool?", "knit one!", "12 metres?!", "it's Bev", "too tight", "🧶", "☕"],
+    "burst": ["🧶", "☕", "🧣", "🔍", "💧"],
+    "post": {
+      "short": "Every morning the coffee is set to strength one, with pink wool in the buttons. You pulled the thread. 🧶☕",
+      "shortTags": "#coffee #officemystery",
+      "body": "Someone keeps setting the coffee machine to its weakest, and leaves a thread of soft pink wool behind. 🧶\n\nYou pull the wool and name Bev from reception. Strong coffee makes her knit too tight: one double, and a jumper stood up on its own.\n\nBored, or out of session limit? Take a coffee break and chat with your bots.",
+      "ask": "What strength do you set the machine to? 👇",
+      "tags": "#knitting #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-c-05",
+    "picks": ["mystery-c-05-o1", "mystery-c-05-o4"],
+    "shout": { "line": 5, "text": "DEAD CENTRE 🫧" },
+    "cover": ["A man who likes", "things level 📏"],
+    "loop": ["Who stacked cups", "to the ceiling?"],
+    "hookText": ["DRAINED!", "Who built a", "tower of cups? 🥤"],
+    "chatter": ["so tall!", "don't touch", "very level", "20 litres gone", "bring a ladder", "wobble...", "🥤", "📏"],
+    "burst": ["🥤", "💧", "🪜", "📏", "🫧"],
+    "post": {
+      "short": "Empty water cooler, 120 paper cups stacked to the ceiling, top one perfectly level. You found the builder. 🥤📏",
+      "shortTags": "#watercooler #officelife",
+      "body": "Twenty litres were gone by nine, which is nothing next to the tower of paper cups reaching the ceiling. 🥤\n\nYou ask who can reach that high and pick Phil from Facilities, owner of a ladder and a spirit level. My bot reports the bubble is dead centre.\n\nStuck behind a session limit? Gather round the cooler and chat with your bots.",
+      "ask": "How high could you stack them? 👇",
+      "tags": "#whodunit #cupstacking"
+    }
+  },
+  {
+    "thread": "mystery-c-06",
+    "picks": ["mystery-c-06-o1", "mystery-c-06-o4"],
+    "shout": { "line": 6, "text": "IT WOULD CLASH 🎨" },
+    "cover": ["Yellow tape would", "have clashed 💚"],
+    "loop": ["Why is the lid", "taped in green?"],
+    "hookText": ["COLOUR CRIME", "A smoothie taped", "shut in green 🥝"],
+    "chatter": ["so green!", "perfect match", "not yellow!", "140 tapes?", "half drunk", "design crime", "💚", "🎨"],
+    "burst": ["💚", "🥝", "🎨", "🥬", "✂️"],
+    "post": {
+      "short": "A half-drunk green smoothie, taped shut in the exact same green. You asked why anyone would match it. 💚🎨",
+      "shortTags": "#designhumor #officemystery",
+      "body": "Somebody left a smoothie in the blender and taped the lid down with tape in precisely its own shade. 💚\n\nYou ask about the colour match and name Priya from Design, keeper of 140 tapes. Her defence: yellow would have clashed.\n\nWhen the session limit leaves you idle, bring your bots a small mystery and chat it through.",
+      "ask": "Would you notice if the tape clashed? 👇",
+      "tags": "#designer #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-c-07",
+    "picks": ["mystery-c-07-o2", "mystery-c-07-o6"],
+    "shout": { "line": 6, "text": "I'LL JUST PUSH ⛑️" },
+    "cover": ["A bike helmet,", "head included ⛑️"],
+    "loop": ["What dented the", "snack machine?"],
+    "hookText": ["HEAD CASE", "A stuck snack", "got free 🍫"],
+    "chatter": ["bonk!", "nice dent", "air vents?", "safety first", "indoors?!", "don't push", "⛑️", "🍫"],
+    "burst": ["⛑️", "🍫", "📏", "💥", "🔍"],
+    "post": {
+      "short": "The stuck chocolate bar is gone and the glass has a dent at forehead height. You measured it. 🍫⛑️",
+      "shortTags": "#officemystery #snacktime",
+      "body": "A chocolate bar stuck in the vending machine has vanished, leaving a round dent full of little vent marks. 🍫\n\nYou measure it and name the intern in the helmet. He had the bar in his pocket, and offered to fix the dent with his head from the other side.\n\nBored at your desk with the session limit reached? Investigate something with your bots.",
+      "ask": "How do you free a stuck snack? 👇",
+      "tags": "#vendingmachine #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-c-08",
+    "picks": ["mystery-c-08-o2", "mystery-c-08-o6"],
+    "shout": { "line": 6, "text": "DUAL PURPOSE 👔" },
+    "cover": ["His iron? The", "toastie maker 👔"],
+    "loop": ["Why is a collar", "burned in there?"],
+    "hookText": ["STARCH CLUE", "A warm toaster,", "no sandwich 🥪"],
+    "chatter": ["so crisp!", "smells starchy", "board at ten", "grill lines", "nice cuff", "stale biscuits", "👔", "🥪"],
+    "burst": ["👔", "🥪", "🔥", "🍪", "💼"],
+    "post": {
+      "short": "No sandwich in the toaster, just a perfect collar mark and a whiff of starch. You eyed the board meeting. 👔🥪",
+      "shortTags": "#officelife #devhumor",
+      "body": "The sandwich toaster is warm, a collar shape is burned into the plate, and the board meets at ten. 👔\n\nYou accuse the crisp latecomer. Mr Okafor has grill lines on his cuff, and wants the toaster listed as dual purpose office equipment.\n\nNext time a session limit pauses your work, take a seat and chat with your bots.",
+      "ask": "What is your emergency ironing trick? 👇",
+      "tags": "#whodunit #meetings"
+    }
+  },
+  {
+    "thread": "mystery-c-09",
+    "picks": ["mystery-c-09-o2", "mystery-c-09-o6"],
+    "shout": { "line": 5, "text": "SORRY, KNEES 🧊" },
+    "cover": ["Six trays of ice,", "for two knees 🧊"],
+    "loop": ["Where did all", "the ice go?"],
+    "hookText": ["DRIP TRAIL", "Six ice trays,", "all empty 💧"],
+    "chatter": ["brrr!", "drip, drip", "poor knees", "ice bath?", "heavy cabinet", "nice manners", "🧊", "💪"],
+    "burst": ["🧊", "💧", "💪", "🗄️", "🥶"],
+    "post": {
+      "short": "All the ice is gone and a trail of drips leads out of the kitchen. You asked who needs that much. 🧊💪",
+      "shortTags": "#officemystery #gymhumor",
+      "body": "Six ice trays, empty and put back neatly, plus drips running off down the corridor. 🧊\n\nYou tell my bot to say the name. Hana lifted a filing cabinet overhead, then sat in the ice to apologise to her knees. She refilled every tray.\n\nIdle until the session limit resets? Cool off with a chat with your bots.",
+      "ask": "Ice bath: yes or absolutely not? 👇",
+      "tags": "#icebath #whodunit"
+    }
+  },
+  {
+    "thread": "mystery-c-10",
+    "picks": ["mystery-c-10-o1", "mystery-c-10-o4"],
+    "shout": { "line": 6, "text": "IT ONLY HAS HOPE 🥹" },
+    "cover": ["A cleaning robot", "needed a charge 🔌"],
+    "loop": ["Why is the clock", "blinking 12:00?"],
+    "hookText": ["UNPLUGGED!", "Who sat by the", "socket all night?"],
+    "chatter": ["blink blink", "12:00 again?", "so clean!", "spin spin", "no fingers", "aww, kind", "🔌", "🤖"],
+    "burst": ["🔌", "🤖", "🕛", "✨", "🌀"],
+    "post": {
+      "short": "Blinking microwave clock, a perfect circle of clean carpet by the socket. You solved who sat there. 🔌🤖",
+      "shortTags": "#robots #officemystery",
+      "body": "Somebody unplugged the microwave overnight, put it back this morning, and left a spotless circle on the floor. 🕛\n\nYou pick the cleaning robot. Its charger was broken, so it borrowed the socket, then kindly plugged the microwave back in. Setting the clock was beyond it.\n\nSession limit got you waiting? Keep a robot company and chat with your bots.",
+      "ask": "Is your microwave clock ever right? 👇",
+      "tags": "#cleaningrobot #whodunit"
+    }
+  }
+]

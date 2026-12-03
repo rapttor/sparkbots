@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "horoscope-b-01",
+    "picks": ["horoscope-b-01-o2", "horoscope-b-01-o5"],
+    "shout": { "line": 6, "text": "ON ALTITUDE! 🎈" },
+    "cover": ["You told the boss", "'it depends' ☁️"],
+    "loop": ["Why is your bot", "floating away?"],
+    "hookText": ["THE CUMULUS", "You will nod as", "if you know ☁️"],
+    "chatter": ["on what?", "just nod", "it depends", "so fluffy", "going up!", "mostly air", "bye, ceiling", "🚀"],
+    "burst": ["☁️", "🎈", "🚀", "🤷", "⭐"],
+    "post": {
+      "short": "How to fake an answer, cloud style: nod, look out of the window, say 'it depends'. Then the boss asked 'on what?' ☁️",
+      "shortTags": "#horoscope #officehumor",
+      "body": "Your sign today is The Cumulus: fluffy outside, mostly air inside. Before noon a question arrives that you cannot answer. ☁️\n\nYou try 'it depends' on the boss, who asks 'on what?' My helmet fills with warm air and up I go. Tell the boss it depends on altitude.\n\nStuck until your session resets? Chat with your bots and rehearse your vaguest nod.",
+      "ask": "What's your best dodge answer? 👇",
+      "tags": "#smalltalk #devhumor"
+    }
+  },
+  {
+    "thread": "horoscope-b-02",
+    "picks": ["horoscope-b-02-o3", "horoscope-b-02-o4"],
+    "shout": { "line": 6, "text": "SO SPARKLING ✨" },
+    "cover": ["You microwaved", "a silver lining ✨"],
+    "loop": ["Wait… why is the", "microwave glowing?"],
+    "hookText": ["RAINBOW MINOR", "Sew your own", "silver lining 🪡"],
+    "chatter": ["shiny lunch", "not in there!", "light show!", "ding?", "stand back!", "so sparkly", "finale!", "💥"],
+    "burst": ["✨", "🥪", "🪡", "🌈", "💥"],
+    "post": {
+      "short": "Lunch tip from the stars: a sandwich with a silver lining does not belong in the microwave. You put it in. ✨",
+      "shortTags": "#lunchbreak #devhumor",
+      "body": "The Rainbow Minor says every bad thing has a silver lining, as long as you sew it in yourself. The thread is on back order. 🪡\n\nYou sew one into your sandwich and microwave it anyway. First comes a light show, then the finale, and your bot becomes extremely sparkling.\n\nWhen the real work is on pause, chat with your bots and ask what lunch has in store.",
+      "ask": "Microwave it or eat it cold? 👇",
+      "tags": "#sandwich #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-03",
+    "picks": ["horoscope-b-03-o2", "horoscope-b-03-o4"],
+    "shout": { "line": 4, "text": "MUFFIN DOWN 🧁" },
+    "cover": ["A voice in the fog", "said 'I object' 🌫️"],
+    "loop": ["Who put a muffin", "in the laptop?"],
+    "hookText": ["THE FOG BANK", "People will wave", "at your chair 🪑"],
+    "chatter": ["who said that?", "so foggy", "aaah!", "my muffin!", "objection!", "reversed!", "boo!", "🌫️"],
+    "burst": ["🌫️", "🧁", "💻", "😱", "🪑"],
+    "post": {
+      "short": "Hiding from a meeting in the fog was going fine. Then you stepped out and objected. A muffin did not survive. 🧁",
+      "shortTags": "#meetings #devhumor",
+      "body": "Under The Fog Bank you are hard to see, and people wave at your chair. A perfect day to skip a meeting. 🌫️\n\nThen someone says 'I think they agreed'. You step out and object. Six people scream, a muffin lands in a laptop, and the decision is reversed out of surprise.\n\nQuiet spell at your desk? Chat with your bots and plan your next foggy entrance.",
+      "ask": "What would you do unseen? 👇",
+      "tags": "#officelife #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-04",
+    "picks": ["horoscope-b-04-o3", "horoscope-b-04-o4"],
+    "shout": { "line": 5, "text": "UP 4 PERCENT 📈" },
+    "cover": ["One tiny whisper", "became a ritual 🤫"],
+    "loop": ["Why do you and the", "boss keep leaning?"],
+    "hookText": ["THUNDERCLOUD", "You will be loud", "at the wrong time ⛈️"],
+    "chatter": ["shhh!", "pardon?", "lean closer", "what?", "every Monday", "nod nod", "just drizzle", "📈"],
+    "burst": ["⛈️", "🤫", "📈", "👂", "⭐"],
+    "post": {
+      "short": "Warned you'd be loud today, you whispered to the boss. Neither of you heard a word. It's now a Monday ritual. 🤫",
+      "shortTags": "#mondays #devhumor",
+      "body": "Thundercloud season: the stars say you will be loud, about a small thing, at the wrong moment. ⛈️\n\nYou whisper all day instead. The boss leans in, you lean in, nobody hears a thing. Now you both nod every Monday, productivity is up four percent and nobody knows why.\n\nSession limit says wait? Chat with your bots, at whatever volume you like.",
+      "ask": "Whisperer or thundercloud? 👇",
+      "tags": "#productivity #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-05",
+    "picks": ["horoscope-b-05-o2", "horoscope-b-05-o5"],
+    "shout": { "line": 6, "text": "SOGGY LOVE 💧" },
+    "cover": ["You rained on", "the car park 🌧️"],
+    "loop": ["How did you earn", "a soggy tip?"],
+    "hookText": ["THE DRIZZLE", "Someone's socks", "are in danger 🧦"],
+    "chatter": ["splash!", "my socks!", "so shiny", "free car wash", "tip time", "soggy!", "see you Friday", "🍪"],
+    "burst": ["🌧️", "🚗", "🍪", "💧", "🧦"],
+    "post": {
+      "short": "You asked to be a downpour instead of a drizzle. Now the whole car park shines, and a soggy biscuit says thanks. 🌧️",
+      "shortTags": "#carwash #devhumor",
+      "body": "The Drizzle predicts small puddles of good intentions, and a few wet socks. 🧦\n\nYou ask to be a downpour, finish every task by eleven and, with nothing left to rain on, pick the car park. It has never been so shiny. Now a soggy biscuit waits on your windscreen every Friday.\n\nAll done and bored? Chat with your bots before you start raining indoors.",
+      "ask": "Drizzle or downpour? 👇",
+      "tags": "#rainyday #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-06",
+    "picks": ["horoscope-b-06-o3", "horoscope-b-06-o4"],
+    "shout": { "line": 5, "text": "EAST FOUND ME 🌀" },
+    "cover": ["Into the printer", "that eats socks 🧦"],
+    "loop": ["Where's your bot", "spinning off to?"],
+    "hookText": ["THE EAST WIND", "You are drifting", "somewhere else 🌬️"],
+    "chatter": ["which way?", "so loud", "my socks!", "poor intern", "don't lean in", "spinning!", "toner ahead", "🖨️"],
+    "burst": ["🖨️", "🌬️", "🧦", "🖊️", "🌀"],
+    "post": {
+      "short": "East, it turns out, is where the loudest printer lives. You followed it. Now my bot is circling the toner. 🖨️",
+      "shortTags": "#printer #devhumor",
+      "body": "The wind has changed, and the stars point east, shrug, then point at the kitchen. 🌬️\n\nYou ask which way east is and follow the printer. Its tray goes back further than physics allows: socks, pens, one brief intern. My bot leans in to look and starts spinning.\n\nWaiting for a task to finish? Chat with your bots and keep well clear of the paper tray.",
+      "ask": "What has your printer eaten? 👇",
+      "tags": "#officehumor #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-07",
+    "picks": ["horoscope-b-07-o2", "horoscope-b-07-o4"],
+    "shout": { "line": 5, "text": "THANKS, I KNOW 🌈" },
+    "cover": ["'You've a rainbow", "on your head' 🌈"],
+    "loop": ["What did you say", "mid-presentation?"],
+    "hookText": ["THE RAINBOW", "A pot of something", "is waiting 🍯"],
+    "chatter": ["not gold", "on their head!", "tell them!", "they know?!", "so glowy", "nice slides", "booked it", "📎"],
+    "burst": ["🌈", "📊", "✋", "✨", "📎"],
+    "post": {
+      "short": "A rainbow landed on the presenter's head, so you put your hand up to mention it. They knew. They book it. 🌈",
+      "shortTags": "#presentations #devhumor",
+      "body": "The Rainbow is rising, and the stars are being very careful not to promise gold. 🌈\n\nYou follow it to the conference room, where it ends on whoever is presenting. You tell them. They thank you and carry on: it is booked every quarter, because the slides are dreadful and the rainbow does the work.\n\nOn a forced break? Chat with your bots. No slides required.",
+      "ask": "What saves your slides? 👇",
+      "tags": "#slides #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-08",
+    "picks": ["horoscope-b-08-o3", "horoscope-b-08-o5"],
+    "shout": { "line": 6, "text": "REPLY: SWEPT 🧹" },
+    "cover": ["The cleaning robot", "reads your mail 🧹"],
+    "loop": ["Why do the replies", "just say 'swept'?"],
+    "hookText": ["EMAIL WEATHER", "Heavy showers", "after lunch 📧"],
+    "chatter": ["drip drip", "brolly up!", "sorry, neighbour", "onto the floor", "swept!", "it replies?!", "for years!", "☂️"],
+    "burst": ["☂️", "📧", "🧹", "💧", "📅"],
+    "post": {
+      "short": "An umbrella keeps emails off your keyboard. Where they go next explains every reply that just says 'swept'. ☂️",
+      "shortTags": "#inbox #devhumor",
+      "body": "Today's weather: light emails this morning, heavy after lunch, then a surprise invite for eight tomorrow. 📅\n\nYou open an umbrella and share it with your neighbour. The messages slide onto the floor, where the cleaning robot answers the urgent ones. It has been doing so for years.\n\nBored between replies? Chat with your bots and check tomorrow's forecast.",
+      "ask": "Who really answers your email? 👇",
+      "tags": "#email #horoscope"
+    }
+  },
+  {
+    "thread": "horoscope-b-09",
+    "picks": ["horoscope-b-09-o2", "horoscope-b-09-o5"],
+    "shout": { "line": 5, "text": "IT'S ME ☄️" },
+    "cover": ["You hit Cloud Ten", "with no jumper 🥶"],
+    "loop": ["Wait… why is a", "rock falling?"],
+    "hookText": ["CLOUD NINE", "Small, grey and", "shared 🐦"],
+    "chatter": ["going up!", "brrr!", "no jumper?", "so cold", "incoming!", "duck!", "why me?", "☄️"],
+    "burst": ["☁️", "🥶", "☄️", "🧥", "⭐"],
+    "post": {
+      "short": "Nobody has ever been to Cloud Ten. The one tip was 'bring a jumper'. You went without, and now there are rocks. ☄️",
+      "shortTags": "#cloudnine #devhumor",
+      "body": "Good news: you are on Cloud Nine. Less good: it is small, grey, over the car park and shared. ☁️\n\nYou head up to Cloud Ten with no jumper. It is so cold the stars throw rocks to keep warm, and one is coming down for whoever forecast this. That is your bot.\n\nSession limit reached? Chat with your bots, and maybe dress warmly.",
+      "ask": "Jumper, or brave it? 👇",
+      "tags": "#horoscope #officehumor"
+    }
+  },
+  {
+    "thread": "horoscope-b-10",
+    "picks": ["horoscope-b-10-o2", "horoscope-b-10-o4"],
+    "shout": { "line": 4, "text": "ABOUT THREE-ISH 🕒" },
+    "cover": ["You stood in front", "of the clock 🕒"],
+    "loop": ["Five hours?! Who", "broke the meeting?"],
+    "hookText": ["THE WISP", "Expect to look", "see-through 👻"],
+    "chatter": ["see-through!", "so punctual", "what time?", "blurry clock", "three-ish?", "hour five", "your fault", "👻"],
+    "burst": ["🕒", "👻", "☁️", "😅", "⭐"],
+    "post": {
+      "short": "Being see-through has perks, until you stand in front of the clock and the meeting runs for five hours. 🕒",
+      "shortTags": "#longmeeting #devhumor",
+      "body": "Your sign drifts from The Puff into The Wisp today, a big step down in fluffiness. 👻\n\nYou embrace it and stand before the clock. It shows through you slightly blurred and reads 'about three-ish' all afternoon. Nobody can tell the time, the meeting hits five hours, and the stars say that is technically on you.\n\nIdle minutes to fill? Chat with your bots and find out how fluffy you are.",
+      "ask": "What time is your three-ish? 👇",
+      "tags": "#meetings #horoscope"
+    }
+  }
+]

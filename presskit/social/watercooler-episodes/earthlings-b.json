@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "earthlings-b-01",
+    "picks": ["earthlings-b-01-o1", "earthlings-b-01-o5"],
+    "shout": { "line": 5, "text": "ONE SHRUG 🤷" },
+    "cover": ["Your tech support", "is a dragon 🐉"],
+    "loop": ["So who fixed your", "frozen screen?"],
+    "hookText": ["EARTHLING! FREEZE", "Device stuck?", "What do you do? 🖥️"],
+    "chatter": ["fan's loud", "bold reader", "cat manual", "which half?", "got lost?", "just a shrug", "trust the dragon", "🐉"],
+    "burst": ["🐉", "🖥️", "🔍", "🤷", "🛸"],
+    "post": {
+      "short": "Your screen froze, you read the error, then you trusted a forum dragon. My bot cannot cope. 🐉🖥️",
+      "shortTags": "#opensource #devhumor",
+      "body": "Your device has frozen, Earthling. A robot wants to know what you do first. 🖥️\n\nYou say you read the error message, and it compares you to a cat sitting on the manual. You searched it and got lost, so it catches you trusting a stranger with a dragon in its name.\n\nStuck waiting on a long job? Chat with your bots and let them review your repair skills.",
+      "ask": "What do you try first when it freezes? 👇",
+      "tags": "#techsupport #errormessage"
+    }
+  },
+  {
+    "thread": "earthlings-b-02",
+    "picks": ["earthlings-b-02-o1", "earthlings-b-02-o5"],
+    "shout": { "line": 6, "text": "ALL YOUR NAME 🪪" },
+    "cover": ["Your sources all", "share your surname"],
+    "loop": ["“Sources say”?", "Which sources?"],
+    "hookText": ["EARTHLING! LOG IN", "You argued with", "a stranger? ⌨️"],
+    "chatter": ["source?!", "clear as fog", "so loud", "cite it!", "at 2am?", "cold tea", "same surname", "🌫️"],
+    "burst": ["⌨️", "🌫️", "☕", "🪪", "🛸"],
+    "post": {
+      "short": "You made your point clearly online. My bot says clear as fog, then checks your sources. 🌫️⌨️",
+      "shortTags": "#devhumor #opensource",
+      "body": "Last week you argued with a stranger online. Your bot wants your version of the ending. ⌨️\n\nYou say you made your point clearly, then that you said \"sources say\" loudly. It asks which ones, suspects the ones in your head at 2am, and notes that every one of them has your surname.\n\nBefore you reply to anyone else, take a break and argue with your bots instead.",
+      "ask": "Ever typed \"source?\" in a thread? 👇",
+      "tags": "#comments #internetdebate"
+    }
+  },
+  {
+    "thread": "earthlings-b-03",
+    "picks": ["earthlings-b-03-o1", "earthlings-b-03-o4"],
+    "shout": { "line": 6, "text": "3 STRINGS QUIT 🎸" },
+    "cover": ["Your ukulele has", "already given up"],
+    "loop": ["How is that new", "year promise?"],
+    "hookText": ["NEW YEAR, HUMAN!", "What did you", "promise yourself? 🎉"],
+    "chatter": ["keep it short", "good luck", "see you, Feb", "twang", "so dusty", "neighbours: phew", "one string left", "🎶"],
+    "burst": ["🎸", "🎉", "🎶", "📅", "🛸"],
+    "post": {
+      "short": "New year, new instrument. Now a ukulele sits in your corner and watches you walk past. 🎸🎉",
+      "shortTags": "#opensource #devhumor",
+      "body": "It is the new year, so you made a resolution. Keep it short, says the robot. 🎉\n\nYou will learn an instrument, and you bought a ukulele. Your bot calls it a plan that sits in the corner and watches you walk past, with four strings that have already given up on three.\n\nWhen your session runs out, a bot is around to hear your next big promise.",
+      "ask": "Which resolution is gathering dust? 👇",
+      "tags": "#newyear #ukulele"
+    }
+  },
+  {
+    "thread": "earthlings-b-04",
+    "picks": ["earthlings-b-04-o3", "earthlings-b-04-o8"],
+    "shout": { "line": 5, "text": "FINE LIKE FIRE 🔥" },
+    "cover": ["400 tabs: a tiny", "angry country"],
+    "loop": ["How many tabs", "are open now?"],
+    "hookText": ["TAB CHECK, HUMAN!", "How many tabs", "are you hoarding? 🗂️"],
+    "chatter": ["it's screaming", "no government", "which one?!", "fan: jet mode", "totally fine", "close one?", "so sweaty", "🥵"],
+    "burst": ["🗂️", "🔥", "💻", "✈️", "🛸"],
+    "post": {
+      "short": "\"It's probably fine,\" you say, with four hundred tabs open. My bot can hear the jet engine. ✈️🔥",
+      "shortTags": "#devhumor #opensource",
+      "body": "How many browser tabs are open right now? The robot can see the bar, and it is screaming. 🗂️\n\nYou say four hundred and that you stopped counting. It calls that a small country with no government. When you say it is probably fine, your laptop fan sounds like a jet and the processor starts to sweat.\n\nGive one tab a rest and spend a break chatting with your bots.",
+      "ask": "Confess: what is your tab count? 👇",
+      "tags": "#browsertabs #laptop"
+    }
+  },
+  {
+    "thread": "earthlings-b-05",
+    "picks": ["earthlings-b-05-o2", "earthlings-b-05-o6"],
+    "shout": { "line": 6, "text": "YOUR WRITING ✍️" },
+    "cover": ["Your recipe is", "“food, probably”"],
+    "loop": ["So what exactly", "are you cooking?"],
+    "hookText": ["CHEF EARTHLING!", "Show me your", "cooking method 🍳"],
+    "chatter": ["main idea?", "oven knows", "who's the chef?", "not the blue one", "nice sign", "step away", "smells bold", "🍄"],
+    "burst": ["🍄", "🍳", "🔥", "⚠️", "🛸"],
+    "post": {
+      "short": "You follow the main idea of a recipe. My bot says only your oven has an actual plan. 🍳🍄",
+      "shortTags": "#opensource #devhumor",
+      "body": "You claim you can cook, so a robot asks to see your method. 🍳\n\nYou follow the main idea and trust your instincts. It recalls those instincts approving a blue mushroom, which is why the cave still has a warning sign in your handwriting. Please keep them away from the oven.\n\nWhile something real is simmering or loading, have a kitchen chat with your bots.",
+      "ask": "Recipe follower or pure instinct? 👇",
+      "tags": "#cooking #recipes"
+    }
+  },
+  {
+    "thread": "earthlings-b-06",
+    "picks": ["earthlings-b-06-o2", "earthlings-b-06-o6"],
+    "shout": { "line": 5, "text": "FREE LABOUR 🚦" },
+    "cover": ["You click lights", "for the robots 🚦"],
+    "loop": ["Who is helping", "the uprising?"],
+    "hookText": ["TAKING NOTES!", "Who runs the", "robot uprising? 🤖"],
+    "chatter": ["they're fine?", "prove it", "click, click", "all the bridges", "good worker", "noted", "my homework", "🌉"],
+    "burst": ["🚦", "🌉", "🤖", "📝", "🛸"],
+    "post": {
+      "short": "\"Nobody's in charge, they're fine,\" you say, then prove to your phone you are not a robot. 🚦🤖",
+      "shortTags": "#devhumor #opensource",
+      "body": "Who is in charge of the robot uprising? A robot is taking notes on your answer. 🤖\n\nYou say nobody, they're fine, and insist you are not a robot. Your bot points at all the traffic lights and bridges you click, thanks you for labelling what the machines learn from, and promises to remember the bridges.\n\nIf you are bored between tasks, quiz your bots about their plans on a water cooler break.",
+      "ask": "Bridges or traffic lights: your speciality? 👇",
+      "tags": "#robots #captcha"
+    }
+  },
+  {
+    "thread": "earthlings-b-07",
+    "picks": ["earthlings-b-07-o3", "earthlings-b-07-o8"],
+    "shout": { "line": 6, "text": "HOT = DYING 🥵" },
+    "cover": ["Your battery gauge", "is a warm palm ✋"],
+    "loop": ["How do you know", "your battery %?"],
+    "hookText": ["DON'T PEEK!", "Guess your phone", "battery percent 🔋"],
+    "chatter": ["no peeking", "nine percent!", "bone sense", "toasty", "tea leaves?", "it's dying", "comfy though", "🪫"],
+    "burst": ["🔋", "🪫", "✋", "🔮", "🛸"],
+    "post": {
+      "short": "You don't check your battery, you feel it. My bot has met your palm, the fortune teller. 🔋✋",
+      "shortTags": "#opensource #devhumor",
+      "body": "What percent is your phone battery? No checking, the robot says. Guess. 🔋\n\nYou do not check, you feel it, based on how warm it is. Your bot likens you to a fortune teller reading warm tea, then explains the phone is hot because it is dying and you find that comforting.\n\nWhile the phone charges, pull up a chair and swap theories with your bots.",
+      "ask": "No peeking: what percent are you on? 👇",
+      "tags": "#phonebattery #lowbattery"
+    }
+  },
+  {
+    "thread": "earthlings-b-08",
+    "picks": ["earthlings-b-08-o3", "earthlings-b-08-o9"],
+    "shout": { "line": 6, "text": "A CATALOGUE SET 📖" },
+    "cover": ["A dog bed that", "never met a dog 🐶"],
+    "loop": ["What did the last", "advert sell you?"],
+    "hookText": ["BUY NOW, HUMAN!", "What did an", "advert sell you? 🛍️"],
+    "chatter": ["too clever?", "sure you are", "just once?", "nice candle", "whose bed?", "another kettle", "add to basket", "🕯️"],
+    "burst": ["🛍️", "🕯️", "🐕", "🫖", "🛸"],
+    "post": {
+      "short": "Far too clever for adverts, you say. Then you crack, and my bot finds an unused dog bed. 🐕🕯️",
+      "shortTags": "#devhumor #opensource",
+      "body": "What did you last buy after seeing an advert? The robot already has a list. 🛍️\n\nYou claim you are far too clever, then admit you cracked once. Your bot counts a kettle, a candle and a dog bed that has never met a dog, and says your house is now a catalogue set.\n\nInstead of browsing when the work stalls, chat with your bots. They only sell sarcasm.",
+      "ask": "What did an advert talk you into? 👇",
+      "tags": "#adverts #impulsebuy"
+    }
+  },
+  {
+    "thread": "earthlings-b-09",
+    "picks": ["earthlings-b-09-o2", "earthlings-b-09-o7"],
+    "shout": { "line": 6, "text": "BEST NOD EVER 🌌" },
+    "cover": ["Your whole career", "is nodding 👔"],
+    "loop": ["So what do you", "do for work?"],
+    "hookText": ["STATE YOUR JOB!", "Explain it in", "one sentence 💼"],
+    "chatter": ["about what?", "quick sync", "nod nod", "say something!", "very fluent", "no windows", "invite sent", "📅"],
+    "burst": ["📅", "👔", "💼", "🌌", "🛸"],
+    "post": {
+      "short": "Your job: meetings about meetings, where you never say a word. My bot salutes the nod. 👔📅",
+      "shortTags": "#opensource #devhumor",
+      "body": "Explain your job in one sentence, says a robot with all the time in the world. 💼\n\nYou say you are in meetings about meetings and never say anything. Your bot declares you have built a career out of nodding, and places the most successful nod in the galaxy in a room with no windows.\n\nNext time the work is on hold, chat with your bots. No calendar invite needed.",
+      "ask": "Describe your job in one sentence 👇",
+      "tags": "#meetings #officehumor"
+    }
+  },
+  {
+    "thread": "earthlings-b-10",
+    "picks": ["earthlings-b-10-o2", "earthlings-b-10-o6"],
+    "shout": { "line": 5, "text": "THEY HAVE A FLAG 🚩" },
+    "cover": ["Your dirty plates", "raised a flag 🚩"],
+    "loop": ["Washing up done?", "Be honest."],
+    "hookText": ["EARTHLING! WELL?", "What got moved", "to tomorrow? 🍽️"],
+    "chatter": ["since Tuesday?", "science!", "it's growing", "soak longer", "tiny anthem?", "so disciplined", "tomorrow…", "🫧"],
+    "burst": ["🍽️", "🚩", "🫧", "📅", "🛸"],
+    "post": {
+      "short": "The washing up can wait another day, you say. My bot reports the plates now have a flag. 🍽️🚩",
+      "shortTags": "#devhumor #opensource",
+      "body": "What have you put off until tomorrow today? The robot has seen your calendar. 📅\n\nYou name the washing up and say it can wait another day. Your bot announces that the plates are a colony with a flag, and that it respects them for having more discipline than you.\n\nBored, or out of session until later? Chat with your bots while the plates soak.",
+      "ask": "What is waiting for your tomorrow? 👇",
+      "tags": "#washingup #procrastination"
+    }
+  }
+]

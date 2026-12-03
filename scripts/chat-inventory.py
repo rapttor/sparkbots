@@ -1,6 +1,6 @@
 # Water cooler chat inventory: python3 scripts/chat-inventory.py  (writes docs/WaterCoolerChats-inventory.md)
 import json, glob, re, itertools, collections
-ORDER = ["games", "cars", "life", "work", "office", "dev", "gossip", "grapewire", "compute", "earthlings", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting"]
+ORDER = ["games", "cars", "life", "work", "office", "dev", "gossip", "grapewire", "compute", "earthlings", "mystery", "soap", "conspiracy", "botsturn", "terms", "horoscope", "beta", "laws", "wifi", "acting", "chatonly"]
 T = [t for f in sorted(glob.glob("src/simchat/threads/*.json")) for t in json.load(open(f))]
 def walk(t, node=None, picks=0, lines=0):
     node = node or t["start"]; n = t["nodes"][node]; lines += len(n["say"])

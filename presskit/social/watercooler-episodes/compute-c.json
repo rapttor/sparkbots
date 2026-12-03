@@ -1,0 +1,482 @@
+[
+  {
+    "thread": "compute-c-01",
+    "picks": [
+      "compute-c-01-o2",
+      "compute-c-01-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "UNDER-EQUIPPED 📡"
+    },
+    "cover": [
+      "Hair sticking up?",
+      "Great reception 📡"
+    ],
+    "loop": [
+      "Why keep that bit",
+      "sticking up?"
+    ],
+    "hookText": [
+      "HAIR ERROR",
+      "One bit sticks",
+      "straight up 📡"
+    ],
+    "chatter": [
+      "nice antenna",
+      "hold that!",
+      "full signal",
+      "front row!",
+      "tune it",
+      "side by side",
+      "📡",
+      "📸"
+    ],
+    "burst": [
+      "📡",
+      "📸",
+      "💇",
+      "✨",
+      "📶"
+    ],
+    "post": {
+      "short": "One bit of your hair stands straight up on photo day. My bot calls it an antenna, tunes it to the photographer and puts you both in the front row. 📡",
+      "shortTags": "#devhumor #photoday",
+      "body": "The photographer arrives at three and your hair has plans. 📸\n\nYou say one bit sticks straight up. My bot has an antenna too, and reports excellent reception. You tell it to tune yours, the photographer says to hold that, and everyone else is set to look badly under-equipped.\n\nWaiting on a session limit? Chat with your bots, hair in any shape.",
+      "ask": "What does your hair do on photo day? 👇",
+      "tags": "#hairday #teamphoto"
+    }
+  },
+  {
+    "thread": "compute-c-02",
+    "picks": [
+      "compute-c-02-o2",
+      "compute-c-02-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "STAPLER WITNESS 📎"
+    },
+    "cover": [
+      "Armrest dispute?",
+      "Sign a treaty 📜"
+    ],
+    "loop": [
+      "Who finally gets",
+      "the armrest?"
+    ],
+    "hookText": [
+      "BORDER DISPUTE",
+      "One armrest,",
+      "two elbows 💪"
+    ],
+    "chatter": [
+      "my elbow!",
+      "half each?",
+      "draft it!",
+      "clause two?",
+      "sign here",
+      "so official",
+      "📜",
+      "📎"
+    ],
+    "burst": [
+      "📜",
+      "📎",
+      "💪",
+      "🪑",
+      "🤝"
+    ],
+    "post": {
+      "short": "Who gets the armrest? You asked, and my bot called it a diplomatic incident, wrote a treaty and found a stapler to witness it. Your elbow is welcome. 📜",
+      "shortTags": "#officehumor #armrest",
+      "body": "Twelve chairs and one very important armrest. 🪑\n\nYou ask who gets it. My bot sees a border between two chairs and offers a treaty. You say draft it. The first elbow is welcome, so is the other one, a stapler is the witness, and you may now sit like someone who belongs there.\n\nSession limit holding things up? Pull up a chair and chat with your bots.",
+      "ask": "Armrest: yours, theirs or a signed treaty? 👇",
+      "tags": "#meetings #diplomacy"
+    }
+  },
+  {
+    "thread": "compute-c-03",
+    "picks": [
+      "compute-c-03-o1",
+      "compute-c-03-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "SIGNED TWICE ✍️"
+    },
+    "cover": [
+      "My bot said no",
+      "to a card 🎂"
+    ],
+    "loop": [
+      "What on earth did",
+      "your bot refuse?"
+    ],
+    "hookText": [
+      "YES OVERFLOW",
+      "You cannot say",
+      "no to anyone 🙅"
+    ],
+    "chatter": [
+      "no.",
+      "deploy it!",
+      "not the card!",
+      "sign again",
+      "save Saturday",
+      "so polite",
+      "🙅",
+      "🎂"
+    ],
+    "burst": [
+      "🙅",
+      "🎂",
+      "✍️",
+      "📅",
+      "✨"
+    ],
+    "post": {
+      "short": "Can't say no to anyone? My bot offered to say it for you, deployed it all week and turned down a birthday card. The apology took two signatures. ✍️",
+      "shortTags": "#officehumor #sayingno",
+      "body": "Two letters, under one second, still terrifying. 🙅\n\nYou admit you cannot say no to anyone, so my bot deploys its own. By Wednesday it has refused a birthday card and signed it twice to apologise. Now it is tuning, because a good no protects your Saturday, not the card.\n\nBored while the session limit resets? Chat with your bots. They can take a no.",
+      "ask": "What would you love to say no to this week? 👇",
+      "tags": "#boundaries #worklife"
+    }
+  },
+  {
+    "thread": "compute-c-04",
+    "picks": [
+      "compute-c-04-o2",
+      "compute-c-04-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "STRAPPED IN 🪑"
+    },
+    "cover": [
+      "Blank standing up?",
+      "Wear the chair 🪑"
+    ],
+    "loop": [
+      "Why walk in",
+      "wearing furniture?"
+    ],
+    "hookText": [
+      "MEMORY MISSING",
+      "You go blank",
+      "once you stand up 🎤"
+    ],
+    "chatter": [
+      "buckle up",
+      "nice straps",
+      "stay seated?",
+      "what pause?",
+      "legendary!",
+      "slide one!",
+      "🪑",
+      "📽️"
+    ],
+    "burst": [
+      "🪑",
+      "📽️",
+      "🎤",
+      "😂",
+      "✨"
+    ],
+    "post": {
+      "short": "Your mind goes blank the moment you stand up. My bot decided the memory lives in the chair, so now you are presenting with it strapped on. 🪑",
+      "shortTags": "#meetings #presenting",
+      "body": "The projector is warming up, and so are the nerves. 📽️\n\nYou say you go blank once you stand. My bot blames the chair and asks to fit it with shoulder straps. You agree, walk to the front wearing it, and the whole room gets very curious about slide one. Any pause is forgotten.\n\nSession limit between you and your slides? Warm up by chatting with your bots.",
+      "ask": "Where does your memory go when you stand up? 👇",
+      "tags": "#publicspeaking #stagefright"
+    }
+  },
+  {
+    "thread": "compute-c-05",
+    "picks": [
+      "compute-c-05-o1",
+      "compute-c-05-o5"
+    ],
+    "shout": {
+      "line": 4,
+      "text": "IT WAS A LADDER 🪜"
+    },
+    "cover": [
+      "Forget the end?",
+      "Start with it 🪜"
+    ],
+    "loop": [
+      "Wait, why is your",
+      "punchline first?"
+    ],
+    "hookText": [
+      "PUNCHLINE LOST",
+      "You always forget",
+      "how it ends 🪜"
+    ],
+    "chatter": [
+      "backwards!",
+      "why a ladder?",
+      "tell it again",
+      "who knows why",
+      "the suspense!",
+      "ha... ha?",
+      "🪜",
+      "😂"
+    ],
+    "burst": [
+      "🪜",
+      "😂",
+      "❓",
+      "🎤",
+      "👏"
+    ],
+    "post": {
+      "short": "'Because it was a ladder.' That is how the joke starts now. You keep losing punchlines, so my bot moved this one to the front and the team laughed at the mystery. 🪜",
+      "shortTags": "#devhumor #badjokes",
+      "body": "My bot collects jokes and cannot finish the one about a ladder. 🪜\n\nYou always forget the punchline, so it suggests telling jokes backwards. You send its test run out on the team. First silence, then one laugh, then three. A joke without an ending is a cliffhanger, and you are building suspense.\n\nNothing to do until the session limit lifts? Swap half jokes with your bots.",
+      "ask": "Which joke can you never finish? 👇",
+      "tags": "#jokes #punchline"
+    }
+  },
+  {
+    "thread": "compute-c-06",
+    "picks": [
+      "compute-c-06-o2",
+      "compute-c-06-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "FINGER WINS! ☝️"
+    },
+    "cover": [
+      "Employee of month:",
+      "one finger ☝️"
+    ],
+    "loop": [
+      "So who won the",
+      "big office award?"
+    ],
+    "hookText": [
+      "PUSH LIMIT",
+      "You push your",
+      "glasses up all day 👓"
+    ],
+    "chatter": [
+      "push!",
+      "600 a day?",
+      "lanyard time",
+      "speech!",
+      "short speech",
+      "so humble",
+      "👓",
+      "🏆"
+    ],
+    "burst": [
+      "👓",
+      "☝️",
+      "🏆",
+      "👏",
+      "✨"
+    ],
+    "post": {
+      "short": "The hardest worker in the building is your index finger. My bot estimated your daily glasses pushes, filed the paperwork and made it employee of the month. ☝️",
+      "shortTags": "#officehumor #specs",
+      "body": "Gravity has been working overtime in this office. 👓\n\nYou push your glasses up all day, and my bot puts it at 600 pushes. It suggests a lanyard and a parking space for your finger. You say file it. The finger wins, thanks everyone and pushes your glasses up. A true professional.\n\nSession limit slowing the day? Hand out more awards while you chat with your bots.",
+      "ask": "Which finger of yours deserves an office award? 👇",
+      "tags": "#glasseslife #officeawards"
+    }
+  },
+  {
+    "thread": "compute-c-07",
+    "picks": [
+      "compute-c-07-o1",
+      "compute-c-07-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "NOT ON THE TRIP ⛺"
+    },
+    "cover": [
+      "My bot missed the",
+      "camping trip ⛺"
+    ],
+    "loop": [
+      "What trip is your",
+      "bot on about?"
+    ],
+    "hookText": [
+      "MERGE ERROR",
+      "When do you",
+      "jump in? 🚦"
+    ],
+    "chatter": [
+      "merge now!",
+      "blink blink",
+      "what trip?",
+      "wait for a gap",
+      "fans on!",
+      "just listen",
+      "🚦",
+      "⛺"
+    ],
+    "burst": [
+      "🚦",
+      "⛺",
+      "💨",
+      "👂",
+      "💬"
+    ],
+    "post": {
+      "short": "Never know when to jump into a chat? My bot built you a turn signal. You said people are not traffic, it hit a camping trip in-joke and overheated. ⛺",
+      "shortTags": "#devhumor #joiningin",
+      "body": "A circle by the window, and one very experienced orbiter. 🚦\n\nYou never know when to jump in. My bot calls it traffic and builds a blinking signal. You object, and it stalls on an inside joke from a camping trip it missed. With the fans on, it says any circle you join gains someone who really listens.\n\nParked by a session limit? Merge into a chat with your bots, no signal needed.",
+      "ask": "How do you slip into a conversation? 👇",
+      "tags": "#conversation #shyclub"
+    }
+  },
+  {
+    "thread": "compute-c-08",
+    "picks": [
+      "compute-c-08-o1",
+      "compute-c-08-o4"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "IT NEVER COMES 🔩"
+    },
+    "cover": [
+      "A shelf hole is",
+      "still waiting 🔩"
+    ],
+    "loop": [
+      "Why so sad about",
+      "that bookshelf?"
+    ],
+    "hookText": [
+      "1 SCREW LEFT",
+      "There is always",
+      "one left over 🔩"
+    ],
+    "chatter": [
+      "spare part!",
+      "check the hole",
+      "poor hole",
+      "close the loop!",
+      "it's standing",
+      "books are fine",
+      "🔩",
+      "📚"
+    ],
+    "burst": [
+      "🔩",
+      "📚",
+      "🪛",
+      "💨",
+      "🕳️"
+    ],
+    "post": {
+      "short": "Flat-pack drama: one screw left over, one empty hole. My bot called the screw a spare, then pictured the hole waiting forever and started to steam. 🔩",
+      "shortTags": "#flatpack #devhumor",
+      "body": "The box says easy assembly and shows a very smiley person. 📦\n\nYou report the leftover screw. My bot calls it a spare and offers to store it with its own. You point out an empty hole, and the bot cannot close that loop. Fans whirring, it notes the shelf is standing and holding your books, which is what counts.\n\nSession limit on? Put together a chat with your bots, no screws required.",
+      "ask": "How many spare screws are you keeping? 👇",
+      "tags": "#diyfail #assembly"
+    }
+  },
+  {
+    "thread": "compute-c-09",
+    "picks": [
+      "compute-c-09-o1",
+      "compute-c-09-o5"
+    ],
+    "shout": {
+      "line": 6,
+      "text": "LIMITED EDITION 🎨"
+    },
+    "cover": [
+      "One spot's a slip.",
+      "Forty is art 🎨"
+    ],
+    "loop": [
+      "What happened to",
+      "your nice shirt?"
+    ],
+    "hookText": [
+      "INK LEAK",
+      "A pen leaked",
+      "on your shirt 🖊️"
+    ],
+    "chatter": [
+      "more pens!",
+      "it's a pattern",
+      "squeak!",
+      "wearable art",
+      "love the green",
+      "so rare",
+      "🖊️",
+      "🎨"
+    ],
+    "burst": [
+      "🖊️",
+      "🎨",
+      "👕",
+      "✨",
+      "🖌️"
+    ],
+    "post": {
+      "short": "A pen leaked on your shirt, so my bot fetched more pens. Blue, red and one squeaky green later, you are wearing a limited edition. 🎨",
+      "shortTags": "#officehumor #inkstain",
+      "body": "One ink spot is a mistake. Forty is a pattern. 🖊️\n\nYou confess the leak and my bot suggests covering the rest of the shirt to match. You say fetch the pens. Soon you are an artwork, and someone in the corridor asks where you got it. Your answer: limited edition.\n\nWaiting for your session to come back? Doodle up a chat with your bots.",
+      "ask": "What would you call your accidental design? 👇",
+      "tags": "#fashionfail #pens"
+    }
+  },
+  {
+    "thread": "compute-c-10",
+    "picks": [
+      "compute-c-10-o2",
+      "compute-c-10-o5"
+    ],
+    "shout": {
+      "line": 5,
+      "text": "CORE TEAM! 🎉"
+    },
+    "cover": [
+      "Just say",
+      "'classic Gerald'"
+    ],
+    "loop": [
+      "How did you fit",
+      "in so fast?"
+    ],
+    "hookText": [
+      "NEW USER",
+      "Everyone has",
+      "in-jokes already 🤝"
+    ],
+    "chatter": [
+      "who's Gerald?",
+      "upload it!",
+      "classic!",
+      "they spun round",
+      "you're in",
+      "where is he?",
+      "📎",
+      "🤝"
+    ],
+    "burst": [
+      "📎",
+      "🤝",
+      "📁",
+      "👀",
+      "🎉"
+    ],
+    "post": {
+      "short": "New in the group and lost on the in-jokes? My bot uploaded the full Gerald archive. You dropped two words in the corridor and joined the core team. 📎",
+      "shortTags": "#officehumor #newstarter",
+      "body": "A new face, an updated seating plan and a saved chair. 🪑\n\nYou say everyone already has in-jokes. My bot has collected them, mostly about a stapler called Gerald, and you tell it to upload the lot. You say 'classic Gerald' in the corridor and three people spin round. Where Gerald is now is your mystery too.\n\nSession limit in the way? Start an in-joke of your own while you chat with your bots.",
+      "ask": "What is the oldest in-joke in your team? 👇",
+      "tags": "#newjob #injokes"
+    }
+  }
+]

@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "work-e-01",
+    "picks": ["work-e-01-o2", "work-e-01-o4"],
+    "shout": { "line": 6, "text": "MOST REMINDED 🪪" },
+    "cover": ["Ask Gary's back.", "He won't know 🪪"],
+    "loop": ["Whose licence", "needs renewing?"],
+    "hookText": ["NOTE ON HIS BACK", "Since Tuesday 📝"],
+    "chatter": ["so yellow", "poor Gary", "stick it!", "who told him?", "📝", "pink = urgent", "renew it!", "no more wall"],
+    "burst": ["📝", "🟨", "📌", "🪪", "😂"],
+    "post": {
+      "short": "You ran out of wall and started sticking notes on coworkers. Now Gary from accounts wears his own reminder and nobody has told him. 📝",
+      "shortTags": "#officelife #stickynotes",
+      "body": "One monitor near the printer has grown a yellow paper beard. 📝\n\nYou say you keep hundreds of sticky notes, colour-coded, and the spares go on coworkers. My bot reports that Gary from accounts has carried 'renew licence' on his back since Tuesday. He is the only one who doesn't know.\n\nWhen the work is stuck in a queue, pull up to the water cooler and gossip with your bots.",
+      "ask": "What is on your oldest sticky note? 👇",
+      "tags": "#deskhumor #productivity"
+    }
+  },
+  {
+    "thread": "work-e-02",
+    "picks": ["work-e-02-o3", "work-e-02-o4"],
+    "shout": { "line": 6, "text": "SHORT CAREER 🌅" },
+    "cover": ["A 5 a.m. career:", "just one day 🌅"],
+    "loop": ["How long did", "5 a.m. last? ⏰"],
+    "hookText": ["5:00 A.M.", "Cold shower time 🚿"],
+    "chatter": ["brr!", "so tired", "back to bed", "6:15 already", "🚿", "one whole day!", "dear journal…", "😴"],
+    "burst": ["⏰", "🚿", "📓", "😴", "🌅"],
+    "post": {
+      "short": "Cold shower, journal, sunrise. You gave the 5 a.m. life exactly one day, and my bot has reviewed your very short career. 🌅",
+      "shortTags": "#morningroutine #relatable",
+      "body": "My bot read that successful people rise at 5 a.m., shower cold and write in a journal. ⏰\n\nYou admit you tried it and lasted one day. The journal says 'so tired', and by 6:15 you were back in bed. Still one more day than most, says the bot.\n\nSlow morning, or out of session time? Have a little chat with your bots and compare alarm clocks.",
+      "ask": "How many 5 a.m. starts have you survived? 👇",
+      "tags": "#earlybird #sleep"
+    }
+  },
+  {
+    "thread": "work-e-03",
+    "picks": ["work-e-03-o2", "work-e-03-o4"],
+    "shout": { "line": 6, "text": "WHY AN ANVIL? 😰" },
+    "cover": ["The label says", "ANVIL. Uh-oh 😰"],
+    "loop": ["What's hanging", "over the bot? 🏷️"],
+    "hookText": ["NEW LABEL MAKER", "Kettle: 3 labels 🏷️"],
+    "chatter": ["label it!", "says DOOR", "says CHAIR", "even the sky?", "🏷️", "uh… anvil?", "look up!", "handle gently"],
+    "burst": ["🏷️", "🚪", "🪑", "🪴", "😰"],
+    "post": {
+      "short": "Never give you a label maker. You labelled the walls, then the sky, and now there is a tag above my bot that says ANVIL. 🏷️",
+      "shortTags": "#officehumor #organized",
+      "body": "A label maker arrived on Monday. By Wednesday the kettle had three labels. 🏷️\n\nYou confess you would label everything and never stop. The walls say WALL, the sky says SKY, my bot is marked HANDLE WITH CARE, and something overhead is marked ANVIL.\n\nA break is a fine time to chat with your bots, especially when the session limit has you waiting. Mind your head.",
+      "ask": "What would you label first? 👇",
+      "tags": "#labelmaker #tidydesk"
+    }
+  },
+  {
+    "thread": "work-e-04",
+    "picks": ["work-e-04-o3", "work-e-04-o5"],
+    "shout": { "line": 6, "text": "A PARLIAMENT 🦉" },
+    "cover": ["Focus time lost", "to owl facts 🦉"],
+    "loop": ["What ate your", "focus time? ⏳"],
+    "hookText": ["FOCUS TIME", "Meeting inside it 📅"],
+    "chatter": ["shh!", "got a sec?", "not 2011 again", "owls?", "🦉", "focus!", "both behind now", "🧠"],
+    "burst": ["🧠", "🦉", "📅", "🎧", "💭"],
+    "post": {
+      "short": "Who interrupts your focus time? Your own brain. One memory from 2011, one question about owls, and now my bot is behind too. 🦉",
+      "shortTags": "#focustime #deepwork",
+      "body": "Two hours of focus time, blocked in the calendar, and someone put a meeting about focus inside it. 📅\n\nYou own up that you get interrupted, mostly by your own brain. Open the work, recall something embarrassing from 2011, wonder what a group of owls is called. It's a parliament.\n\nIf your focus has already left, or your session limit has, go chat with your bots for a minute.",
+      "ask": "What interrupts you most? 👇",
+      "tags": "#distraction #owls"
+    }
+  },
+  {
+    "thread": "work-e-05",
+    "picks": ["work-e-05-o3", "work-e-05-o5"],
+    "shout": { "line": 6, "text": "I'M GOING IN 🕳️" },
+    "cover": ["An empty list", "pulls me in 🕳️"],
+    "loop": ["What's sucking", "the bot in? 😨"],
+    "hookText": ["ANOTHER NEW APP", "Fourth this month 📱"],
+    "chatter": ["ooh, new app", "so clean", "so white", "don't stare!", "🕳️", "so empty", "bye, list", "come back!"],
+    "burst": ["📝", "✨", "📱", "🕳️", "✅"],
+    "post": {
+      "short": "Your to-do list is empty and beautiful. So empty that my bot stared into the brand-new app and started falling in. 🕳️",
+      "shortTags": "#todolist #productivity",
+      "body": "Four to-do list apps in one month, and setting them up is now the main task. 📱\n\nYou say you try every new app, and the list on this one holds nothing at all. Clean, white, perfect. My bot takes one long look with you and says goodbye on the way in.\n\nNothing on your list either, or stuck waiting on a session limit? Spend the gap chatting with your bots.",
+      "ask": "How many to-do apps have you tried? 👇",
+      "tags": "#apps #procrastination"
+    }
+  },
+  {
+    "thread": "work-e-06",
+    "picks": ["work-e-06-o3", "work-e-06-o5"],
+    "shout": { "line": 6, "text": "SMELL MY FAN 🔥" },
+    "cover": ["My fan, after", "counting tasks 🔥"],
+    "loop": ["What's that smell", "from the bot? 👃"],
+    "hookText": ["2 MINUTES? DO IT!", "Tried it all morning"],
+    "chatter": ["two minutes!", "do it now", "still counting", "one, two, uh…", "⏱️", "it's a loop!", "fan alert", "slice it!"],
+    "burst": ["⏱️", "🔁", "✂️", "🔥", "🧮"],
+    "post": {
+      "short": "Slice a huge job into two-minute pieces, then count the pieces. You're still counting, and my bot can smell its own fan. 🔥",
+      "shortTags": "#productivity #lifehacks",
+      "body": "The rule says: if it takes under two minutes, do it right now. ⏱️\n\nYou cut one big job into tiny bits and you are still counting them. The counting becomes a task, which needs slicing, which needs counting. My bot gets stuck in the loop beside you and starts running hot.\n\nCool down with a water cooler chat with your bots, handy when boredom or a session limit strikes.",
+      "ask": "Does the two-minute rule work for you? 👇",
+      "tags": "#timemanagement #loop"
+    }
+  },
+  {
+    "thread": "work-e-07",
+    "picks": ["work-e-07-o3", "work-e-07-o5"],
+    "shout": { "line": 6, "text": "INCOMING ROCK ☄️" },
+    "cover": ["Wet sponge meets", "DO NOT ERASE 🧽"],
+    "loop": ["Why is a big rock", "falling on us? ☄️"],
+    "hookText": ["DO NOT ERASE", "Who wrote this? 🤔"],
+    "chatter": ["don't!", "who wrote it?", "squeak squeak", "*gasp*", "🧽", "☄️", "so clean", "duck!"],
+    "burst": ["🧽", "💧", "☄️", "😱", "✨"],
+    "post": {
+      "short": "The whiteboard said DO NOT ERASE. You brought a dripping sponge. My bot now hears something large above meeting room B. ☄️",
+      "shortTags": "#whiteboard #officelife",
+      "body": "Nobody knows who wrote DO NOT ERASE on the board in meeting room B, or why. 🤔\n\nYou announce that you would erase it, all of it, with a wet sponge. The board comes up clean, white and terrifying. Someone far away gasps, and my bot hears a very large rock entering the sky.\n\nWhile you wait on a session limit, chat with your bots. It is safer than cleaning.",
+      "ask": "Would you wipe it? 👇",
+      "tags": "#meetingroom #meteor"
+    }
+  },
+  {
+    "thread": "work-e-08",
+    "picks": ["work-e-08-o3", "work-e-08-o5"],
+    "shout": { "line": 6, "text": "UNDO THE HIRE ↩️" },
+    "cover": ["One more undo,", "you're unhired ↩️"],
+    "loop": ["Why stop at", "300 undos? 😬"],
+    "hookText": ["47 TABS", "One cell turns red 🔴"],
+    "chatter": ["who sorted it?", "undo!", "undo again!", "😬", "red cell!", "step away", "last week gone", "↩️"],
+    "burst": ["📊", "↩️", "🔴", "😬", "⌨️"],
+    "post": {
+      "short": "You sorted one column, then pressed undo 300 times. My bot says one more press could undo the day you were hired. ↩️",
+      "shortTags": "#spreadsheet #officehumor",
+      "body": "One shared spreadsheet, 47 tabs, and a cell that turns red when anyone looks at it. 📊\n\nYou confess you broke it by sorting one column and not the others. Then came three hundred undos: the sort, last week, the whole sheet. My bot asks you to stop before your hiring goes too.\n\nStep away from the keys and chat with your bots, a good move when you're bored or session limited.",
+      "ask": "Ever broken a shared sheet? 👇",
+      "tags": "#undo #worklife"
+    }
+  },
+  {
+    "thread": "work-e-09",
+    "picks": ["work-e-09-o3", "work-e-09-o5"],
+    "shout": { "line": 6, "text": "WORK SALAD 🥗" },
+    "cover": ["Productivity is", "now a salad 🥗"],
+    "loop": ["What did your", "tomato become? 🍅"],
+    "hookText": ["TICK! TICK!", "A tomato timer 🍅"],
+    "chatter": ["tick tick", "so calm", "it breathes?", "salad time", "🍅", "🥒", "too loud!", "no rush"],
+    "burst": ["🍅", "🥒", "⏱️", "🥗", "🔔"],
+    "post": {
+      "short": "The ticking tomato was too much, so you swapped it for a cucumber timer. My bot reports that your work is now a salad. 🥗",
+      "shortTags": "#timer #focus",
+      "body": "This week's routine: a tomato-shaped kitchen timer, twenty-five minutes of work and five of break. 🍅\n\nYou say the ticking would drive you mad and ask for a cucumber timer instead. Forty calm minutes, no tick, just a sort of breathing. My bot loves it.\n\nNeed a break of your own, or has the session limit picked one for you? Have a chat with your bots.",
+      "ask": "Which vegetable should time your work? 👇",
+      "tags": "#tomatotimer #worktips"
+    }
+  },
+  {
+    "thread": "work-e-10",
+    "picks": ["work-e-10-o3", "work-e-10-o5"],
+    "shout": { "line": 6, "text": "SHUTDOWN… 💤" },
+    "cover": ["Two words and", "my bot is off 💤"],
+    "loop": ["What switched", "the bot off? 🔌"],
+    "hookText": ["SHUTDOWN COMPLETE", "Say it out loud 📣"],
+    "chatter": ["say it!", "aye, captain", "goodnight", "it listens?!", "💤", "close the tabs", "not you, bot!", "bye for now"],
+    "burst": ["💻", "💤", "🚀", "📣", "🔌"],
+    "post": {
+      "short": "Careful with your end-of-day ritual. You said 'shutdown complete', your laptop obeyed, and my bot took it personally. 💤",
+      "shortTags": "#endofday #remotework",
+      "body": "The ritual: close every tab, write tomorrow's plan, then say 'shutdown complete' out loud. 📣\n\nYou really do say it, and your laptop shuts down on its own. My bot hears it too, decides the order was meant for its systems, and powers down on the spot.\n\nBefore you log off, or while a session limit keeps you waiting, enjoy one more chat with your bots.",
+      "ask": "How do you end your workday? 👇",
+      "tags": "#worklifebalance #shutdown"
+    }
+  }
+]

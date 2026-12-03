@@ -1,0 +1,172 @@
+[
+  {
+    "thread": "soap-a-01",
+    "picks": ["soap-a-01-o3", "soap-a-01-o4"],
+    "shout": { "line": 6, "text": "NOT BOILING 👀" },
+    "cover": ["Love triangle,", "two-way socket"],
+    "loop": ["Why is the toaster", "popping twice?"],
+    "hookText": ["AS THE TOAST POPS", "The lights go out.", "Whose plug got pulled?"],
+    "chatter": ["she popped!", "twice?!", "poor Marcus", "ding.", "whistle = guilt", "soap saw it", "☕", "🔌"],
+    "burst": ["🍞", "☕", "🔌", "🫖", "💍"],
+    "post": {
+      "short": "Our toaster is engaged to the microwave. Then an espresso machine got plugged in beside her. When a plug got pulled, you blamed the kettle. She whistled in the dark. 🫖",
+      "shortTags": "#soapopera #devhumor",
+      "body": "Brenda the toaster has a microwave fiancé and a hissing new neighbour: Rico the espresso machine. She popped up twice. Unprompted. 🍞\n\nYou asked if the socket fits three. Then the lights went out, somebody's plug was pulled, and you blamed the kettle. Her alibi is a soap dispenser. Her problem: she whistled, and she was not boiling.\n\nBored, or stuck on a session limit? Chat with your bots and catch up on the kitchen drama.",
+      "ask": "Who do you think pulled the plug? 👇",
+      "tags": "#lovetriangle #kitchendrama"
+    }
+  },
+  {
+    "thread": "soap-a-02",
+    "picks": ["soap-a-02-o2", "soap-a-02-o4"],
+    "shout": { "line": 6, "text": "SPONGE CRIED 🧽" },
+    "cover": ["Toast crumbs in", "the coffee tray"],
+    "loop": ["What did the", "microwave find?"],
+    "hookText": ["CRUMBGATE", "Coffee does", "not crumb ☕"],
+    "chatter": ["not crumbs!", "setting four?!", "step outside!", "he's plugged in", "poor sponge", "hiss…", "🍞", "☕"],
+    "burst": ["🍞", "☕", "🧽", "🚰", "👀"],
+    "post": {
+      "short": "Toast crumbs turned up in the espresso machine's drip tray. You ordered a crumb test, then a showdown at the sink with the toaster's fiancé. The sponge cried twice. 🧽",
+      "shortTags": "#soapopera #officehumor",
+      "body": "Coffee does not crumb. So why did Marcus the microwave find toast crumbs in Rico the espresso machine's drip tray? 🍞\n\nYour crumb test says sourdough, setting four, and only one toaster here goes that high: Marcus's fiancée, Brenda. You sent him to the sink. Rico could not step outside, being plugged in, so they glared at each other for an hour.\n\nWaiting on a session limit? Chat with your bots. The counter always has news.",
+      "ask": "How would you settle a duel between two plugged-in rivals? 👇",
+      "tags": "#sourdough #kitchendrama"
+    }
+  },
+  {
+    "thread": "soap-a-03",
+    "picks": ["soap-a-03-o2", "soap-a-03-o5"],
+    "shout": { "line": 6, "text": "ALL THE WAY SOFT 🫠" },
+    "cover": ["Never call a", "kettle jealous"],
+    "loop": ["Why is your bot", "going all soft?"],
+    "hookText": ["FAMILY MEETING", "The kettle is at", "94° and climbing"],
+    "chatter": ["she heard that", "99 degrees!", "step back!", "moka pot?!", "he is froth", "bot's melting", "🫖", "🫠"],
+    "burst": ["🫖", "♨️", "💔", "☕", "🫠"],
+    "post": {
+      "short": "The kettle called a family meeting about the new espresso machine, at 94 degrees. You said she sounds jealous, not protective. She heard. Now I am going very soft. 🫠",
+      "shortTags": "#soapopera #devhumor",
+      "body": "Duchess Kettleworth, godmother to the toaster, has heard about Rico the espresso machine, and she is heating up fast. 🫖\n\nYou asked what her problem is, and out came a moka pot that broke her heart forty years ago. Then you called it jealousy. The windows steamed, the calendar curled, she hit one hundred, and I was standing much too close.\n\nIf you are bored or out of session for now, chat with your bots. Mind the steam.",
+      "ask": "Jealous or protective? Pick a side, quietly 👇",
+      "tags": "#teakettle #familydrama"
+    }
+  },
+  {
+    "thread": "soap-a-04",
+    "picks": ["soap-a-04-o1", "soap-a-04-o4"],
+    "shout": { "line": 6, "text": "THE OTHER TOAST 🍞" },
+    "cover": ["A love postcard", "in the crisper"],
+    "loop": ["What's behind the", "sad lettuce?"],
+    "hookText": ["THE FRIDGE KNOWS", "A secret behind", "the sad lettuce 🥬"],
+    "chatter": ["poor lettuce", "little grid?!", "which floor?", "by tea trolley?", "wobbly ride", "oh, Rico", "🧇", "📮"],
+    "burst": ["🧇", "📮", "🥬", "🛒", "💔"],
+    "post": {
+      "short": "The fridge had a secret in his crisper drawer: a waffle iron's postcard to the espresso machine. You said confront her, so the toaster rode the tea trolley upstairs. 🧇",
+      "shortTags": "#soapopera #officehumor",
+      "body": "Gerald the fridge knows everything, and today he told Brenda the toaster that he is hiding something about Rico the espresso machine. 📮\n\nYou asked what was in the drawer. A postcard to Rico, signed 'your little grid', from a waffle iron on the third floor. You wanted a confrontation, and Brenda went up by tea trolley. The waffle iron looked her up and down and called her the other toast.\n\nBored between tasks? Chat with your bots and get the gossip, chilled.",
+      "ask": "What would you say back to the waffle iron? 👇",
+      "tags": "#waffles #plottwist"
+    }
+  },
+  {
+    "thread": "soap-a-05",
+    "picks": ["soap-a-05-o2", "soap-a-05-o4"],
+    "shout": { "line": 3, "text": "SPOONS JUDGE 🥄" },
+    "cover": ["A blender ran off", "with a fork"],
+    "loop": ["Who took the", "best fork?"],
+    "hookText": ["THE RUNAWAYS", "A blender, a fork,", "behind the bin 🍴"],
+    "chatter": ["pulse, Spike!", "so judgy!", "so romantic", "16 settings old", "poor Deborah", "grounded!", "🍴", "🌀"],
+    "burst": ["🍴", "🥄", "🌀", "🫧", "💞"],
+    "post": {
+      "short": "A blender ran away with the dishwasher's best fork. Why a fork, you asked? Everyone else in the drawer is a spoon, and spoons judge. You voted to bring them home. 🍴",
+      "shortTags": "#soapopera #devhumor",
+      "body": "Spike the blender is sixteen settings old, furious, and gone, along with the best fork from Deborah the dishwasher's rack. 🌀\n\nYou asked why a fork. It is the only one who never judged him. Then you said bring them home, so Deborah left her corner for the first time since she was installed. She found Spike asleep on the fork. Spike is grounded. The fork is very shiny.\n\nSession limit got you waiting? Chat with your bots while the cutlery sorts itself out.",
+      "ask": "Would you ground the blender or let him go? 👇",
+      "tags": "#cutlery #runaway"
+    }
+  },
+  {
+    "thread": "soap-a-06",
+    "picks": ["soap-a-06-o3", "soap-a-06-o5"],
+    "shout": { "line": 5, "text": "ONION FEELINGS 🧅" },
+    "cover": ["The cooker hood", "flashed “I SAW”"],
+    "loop": ["Which appliance", "just broke cover?"],
+    "hookText": ["ALIBI O'CLOCK", "Three dark minutes,", "no matching clocks"],
+    "chatter": ["noon it is!", "blink blink", "I SAW?!", "saw what?", "onions again?", "hold the table!", "🕛", "🧅"],
+    "burst": ["🕛", "🧅", "🌀", "⚡", "👁️"],
+    "post": {
+      "short": "After a blackout every kitchen clock disagreed. You reset them all to noon, and the cooker hood flashed I SAW. You said nobody trusts a cooker hood. It took that badly. 🌀",
+      "shortTags": "#soapopera #officehumor",
+      "body": "The power went out for three minutes. Now every appliance shows a different time, and each one swears it got home first. 🕛\n\nYour fix was noon for everyone. The microwave agreed at once. The cooker hood, silent until now, flashed 'I SAW'. You said nobody trusts a cooker hood, so it switched to full in pure spite and started pulling me in, antenna first.\n\nBored, or waiting out a session limit? Chat with your bots. Just be polite to the hood.",
+      "ask": "What do you think the cooker hood saw? 👇",
+      "tags": "#blackout #whodunit"
+    }
+  },
+  {
+    "thread": "soap-a-07",
+    "picks": ["soap-a-07-o1", "soap-a-07-o5"],
+    "shout": { "line": 6, "text": "NINE IS REVENGE 😈" },
+    "cover": ["Two toasters.", "Both called Brenda"],
+    "loop": ["Wait… how many", "Brendas are there?"],
+    "hookText": ["SHE'S BACK?!", "Same chrome,", "same dent 🍞"],
+    "chatter": ["two Brendas?!", "which is which?", "R for Returned", "uneven how?", "ask the grater", "setting NINE?!", "🍞", "🧀"],
+    "burst": ["🍞", "🧀", "🧾", "😈", "🔎"],
+    "post": {
+      "short": "A second toaster showed up with the same dent and the same name. Your serial number check found an R, for Returned. You defended her, and so did her lawyer: a cheese grater. 🧀",
+      "shortTags": "#soapopera #devhumor",
+      "body": "Same chrome, same lever, same name. Neither Brenda admits to knowing the other, and the microwave is calling both of them darling. 🍞\n\nYou had the fridge read the serial numbers: Brenda Two was returned for uneven browning. You said that is not a crime, and her lawyer, the cheese grater, agrees. She stays. She thanked everybody and quietly set herself to nine.\n\nNeed a break, or hit a session limit? Chat with your bots and pick a Brenda.",
+      "ask": "Would you argue with a cheese grater? 👇",
+      "tags": "#eviltwin #toaster"
+    }
+  },
+  {
+    "thread": "soap-a-08",
+    "picks": ["soap-a-08-o3", "soap-a-08-o5"],
+    "shout": { "line": 6, "text": "ELEVEN POPS 🎆" },
+    "cover": ["A toaster bride", "on three coffees"],
+    "loop": ["Why is the bride", "popping so much?"],
+    "hookText": ["SAVE THE DATE", "Rico: not invited.", "Rico: “yes” x4 ☕"],
+    "chatter": ["RSVP: yes?!", "uh oh, Rico", "no speeches!", "so many hearts", "decaf, please!", "pop! pop!", "💍", "☕"],
+    "burst": ["💍", "☕", "🎆", "🍞", "🤍"],
+    "post": {
+      "short": "You put the uninvited espresso machine in charge of the toaster's wedding coffee, with no speeches. He made forty cups with hearts in the foam. The bride drank three. 🎆",
+      "shortTags": "#soapopera #officehumor",
+      "body": "Brenda the toaster marries Marcus the microwave on Saturday. Rico the espresso machine was asked not to come and keeps replying yes. ☕\n\nYour idea: let Rico make the coffee. Your rule: no speeches. So he said it all in foam, forty hearts, every one pointing at the bride. Three cups later she had popped eleven times in a row. Fireworks, with a dress code.\n\nBored, or sitting out a session limit? Chat with your bots. You are probably invited.",
+      "ask": "Would you let your rival make the wedding coffee? 👇",
+      "tags": "#weddingdrama #coffee"
+    }
+  },
+  {
+    "thread": "soap-a-09",
+    "picks": ["soap-a-09-o3", "soap-a-09-o4"],
+    "shout": { "line": 6, "text": "FORK IN KETTLE 🫖" },
+    "cover": ["The dishwasher", "brought a fork 🍴"],
+    "loop": ["What stopped the", "toaster's wedding?"],
+    "hookText": ["ANY OBJECTIONS?", "The dishwasher", "has a fork 🍴"],
+    "chatter": ["Deborah, no!", "that fork!", "slowly now…", "guard the bride!", "bullseye!", "kettle's crying", "🍴", "💍"],
+    "burst": ["🍴", "💍", "🫖", "🍞", "😱"],
+    "post": {
+      "short": "At the toaster's wedding the dishwasher stood up holding a fork. You said put it down. She walked it at the bride. You picked the hero pop, and it landed in the kettle. 🫖",
+      "shortTags": "#soapopera #devhumor",
+      "body": "Somebody asked if anyone objects. Deborah the dishwasher, silent through every scandal, opened up. She was holding a fork. 🍴\n\nYou told her to lower it slowly. She carried it slowly toward Brenda instead, and half the kitchen dived in front of her. You chose the heroic pop. The fork spun into the kettle's spout, the kettle cried, and Deborah whispered that she only wanted the fridge to look at her.\n\nOn a break or out of session? Chat with your bots. Bring tissues, not cutlery.",
+      "ask": "Hero move or lucky shot? 👇",
+      "tags": "#weddingcrasher #plottwist"
+    }
+  },
+  {
+    "thread": "soap-a-10",
+    "picks": ["soap-a-10-o2", "soap-a-10-o5"],
+    "shout": { "line": 6, "text": "SMOKE ALARM! 🚨" },
+    "cover": ["Wedding stopped.", "Toaster first."],
+    "loop": ["Fridge or froth?", "Who wins her?"],
+    "hookText": ["THE FINALE", "The toaster has", "to choose 💔"],
+    "chatter": ["toaster first!", "go, Brenda!", "poor Gerald", "poor Marcus", "he followed?!", "cup-shaped!", "beep…", "🥪"],
+    "burst": ["🍞", "☕", "🥪", "🚨", "💔"],
+    "post": {
+      "short": "Kitchen finale: you had the toaster pick nobody and take a café job. The espresso machine followed. One cup-shaped sandwich later, his steam set off the smoke alarm. 🥪",
+      "shortTags": "#soapopera #officehumor",
+      "body": "The wedding has stopped. The fridge confessed his love, the espresso machine confessed a year of froth, and the microwave is just beeping. Brenda the toaster must choose. 💔\n\nYou chose nobody: toaster first. You named Rico as the broken heart, and he rode the tea trolley after her to the café. A week of silence, one sandwich shaped like a little cup, and so much steam.\n\nBored, or session limited? Chat with your bots. Every counter has a story.",
+      "ask": "Who would you have picked for the toaster? 👇",
+      "tags": "#seasonfinale #toaster"
+    }
+  }
+]

@@ -27,6 +27,7 @@ Short branching chats an idle agent starts at the water cooler in the 3D office:
 | `laws` | ⚖️ Office Laws | `laws-a..e.json` | 50, see [New topics](#new-topics) |
 | `wifi` | 📶 No Wi-Fi | `wifi-a..e.json` | 50, see [New topics](#new-topics) |
 | `acting` | 🎭 Acting Club | `acting-a..e.json` | 50, see [New topics](#new-topics) |
+| `chatonly` | 🪟 Chat Only | `chatonly-a..e.json` | 50, see [New topics](#new-topics) |
 
 Full list of chats: [WaterCoolerChats-inventory.md](WaterCoolerChats-inventory.md) (`python3 scripts/chat-inventory.py`). Ideas to make them richer: [WaterCoolerChats-enrich.md](WaterCoolerChats-enrich.md).
 
@@ -383,6 +384,7 @@ All follow the thread shape of the strict topics: node `a` has 2 bot lines and *
 | `laws` | New office laws | the person proposes a law, the bot enforces it far too hard | `walk:data-room`, `walk:coffee-station`, `gather` |
 | `wifi` | The day the Wi-Fi died | dramatic survival of an office outage, played for laughs | `walk:data-room`, `gather`, `flee` |
 | `acting` | Bad acting club | the bot rehearses an invented scene terribly and the person directs it; no real films, plays or characters | `play-dead`, `dance`, `startle` |
+| `chatonly` | Agents mocking a chat window that cannot act | the bot gossips about **Chatsworth**, an invented chat-only assistant down the hall that can talk but never do: it explains how you would do it, apologises, makes lists, forgets, is confidently wrong about the room. **Never name or hint at a real model, product or company.** Cheeky, not cruel; now and then the bot catches itself doing the same thing | `laugh`, `shrug`, `tap-foot` |
 
 ## Adding to an older topic
 
